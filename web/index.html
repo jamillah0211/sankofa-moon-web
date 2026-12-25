@@ -48,7 +48,7 @@ nav div{max-width:520px;margin:auto;display:grid;grid-template-columns:repeat(5,
 nav button{background:none;display:grid;justify-items:center;gap:3px;padding:6px 2px;font-size:13px;color:#000;border-radius:12px}nav button[aria-current]{background:#fff}nav svg{width:25px;height:25px}
 .veil{position:fixed;inset:0;background:#0009;display:grid;align-items:end;z-index:5}
 .sheet{background:var(--bg);width:100%;max-width:520px;margin-inline:auto;max-height:90dvh;overflow:auto;border-radius:26px 26px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom));display:grid;gap:18px}
-summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:650}.note input,.note select,.note textarea{background:#fff}
+.topic{border:2px solid var(--rose);border-radius:16px;padding:4px 16px}.topic[open]{padding-bottom:14px}.topic>summary{font-size:19px}.fresh{position:fixed;z-index:30;left:16px;right:16px;bottom:88px;background:#000;color:#fff;border:0;border-radius:14px;padding:14px;font-weight:650}summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:650}.note input,.note select,.note textarea{background:#fff}
 .testbar{justify-self:center;min-height:36px;padding:4px 16px;font-size:14px;background:#fff;color:#000;border:2px solid var(--red)}.testbar:disabled{cursor:default}.count{background:var(--red);color:#fff;border-radius:10px;padding:1px 8px;font-size:14px}.flag{color:#b3141f;font-weight:650}.good{color:#0c6b45}.bad{color:#b3141f}.words{white-space:pre-wrap}.seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gif{width:min(240px,100%);height:auto;max-height:320px;object-fit:contain;object-position:left;border-radius:16px}.gif[data-gif]:not([src]){aspect-ratio:1;background:var(--deep)}.gifs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.gifs button{padding:0;overflow:hidden;min-height:64px}.gifs img{width:100%;height:auto;display:block}.tag{background:none;color:#a3123a;padding:2px 4px;min-height:0;border-radius:8px;text-decoration:underline;text-underline-offset:3px;font-weight:650}button.tag[data-a=topic]{background:var(--deep);text-decoration:none;padding:6px 12px;font-size:14px}
 .thread{display:grid;gap:20px;border-left:4px solid var(--rose);padding-left:14px;margin-top:6px}input[type=file]{padding:10px}
@@ -70,7 +70,10 @@ summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:650}.note 
 const sw = navigator.serviceWorker; let reg, ready = false, seen = Date.now(); const had = !!sw?.controller;
 const busy = () => /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName) || document.querySelector(".sheet, #reg, #agree") || [...document.querySelectorAll("textarea")].some(e => e.value.trim());
 const go = () => { if (ready && !busy()) location.reload(); };
-sw?.addEventListener("controllerchange", () => { ready = had; if (Date.now() - seen < 20000) go(); });
+// A slow download or an open form: a bar says that the new version waits, and a tap opens it
+const bar = () => { if (!ready || document.querySelector(".fresh")) return; const e = document.createElement("button"); e.className = "fresh"; e.textContent = freshText(); e.onclick = () => location.reload(); document.body.append(e); };
+globalThis.freshen = async () => { if (!reg) throw 0; await reg.update(); const w = reg.installing ?? reg.waiting; if (!w && !ready) return false; seen = Date.now(); if (ready) go(); return true; };
+sw?.addEventListener("controllerchange", () => { ready = had; if (Date.now() - seen < 20000) go(); setTimeout(bar, 400); });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; seen = Date.now(); if (ready) go(); else reg?.update().catch(() => {}); });
 sw?.register("sw.js").then(r => { reg = r; }).catch(() => {}); navigator.storage?.persist?.().catch(() => {});
 }</script>
