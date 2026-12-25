@@ -1,4 +1,9 @@
 // The line to the community server (Supabase). With an empty config.js both apps run on sample data on this device.
+// Where the care team's sign in is kept: until the app closes, or for a day once the authenticator's code was right
+const Daily = (() => { const P = "sankofamoon.staff.", E = P + "ends", q = f => { try { return f(); } catch { return null; } }, on = () => +(q(() => localStorage.getItem(E)) ?? 0) > Date.now(); return {
+  getItem: k => on() ? q(() => localStorage.getItem(P + k)) : (q(() => { localStorage.removeItem(P + k); localStorage.removeItem(E); }), q(() => sessionStorage.getItem(k))),
+  setItem(k, v) { q(() => on() ? localStorage.setItem(P + k, v) : sessionStorage.setItem(k, v)); }, removeItem(k) { q(() => { sessionStorage.removeItem(k); localStorage.removeItem(P + k); localStorage.removeItem(E); localStorage.removeItem(P + "who"); }); },
+  keep(k, ms, who) { q(() => { const v = sessionStorage.getItem(k); if (!v) return; localStorage.setItem(P + k, v); localStorage.setItem(P + "who", who); localStorage.setItem(E, Date.now() + ms); sessionStorage.removeItem(k); }); }, get who() { return on() ? q(() => localStorage.getItem(P + "who")) ?? "" : ""; } }; })();
 const Api = (cfg, store) => {
   const base = (cfg?.url ?? "").replace(/\/$/, ""), live = !!(base && cfg.key), KEY = "sankofamoon.session";
   let session = null; try { session = JSON.parse(store.getItem(KEY)); } catch {}
@@ -12,7 +17,22 @@ const Api = (cfg, store) => {
   const take = d => keep({ access_token: d.access_token, refresh_token: d.refresh_token, until: Date.now() + (d.expires_in ?? 3600) * 1000 - 60000 });
   let renewing = null, joining = null;
   const fresh = async () => { if (session && Date.now() > session.until) await (renewing ??= call("/auth/v1/token?grant_type=refresh_token", { refresh_token: session.refresh_token }, false).then(take, e => { if (e.status) keep(null); throw e; }).finally(() => { renewing = null; })); };
+  // PASSKEYS: the phone's face, fingerprint or code. Only a public key ever leaves the phone
+  const un64 = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0)), to64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""), hasKeys = () => !!globalThis.PublicKeyCredential && !!navigator.credentials;
+  const ids = l => (l ?? []).map(x => ({ ...x, id: un64(x.id) })), base64 = c => ({ id: c.id, rawId: to64(c.rawId), type: c.type, clientExtensionResults: c.getClientExtensionResults?.() ?? {}, ...(c.authenticatorAttachment ? { authenticatorAttachment: c.authenticatorAttachment } : {}) });
+  let ways = null; const RAND = n => to64(crypto.getRandomValues(new Uint8Array(n)));
   return {
+    // Which other ways to sign in are switched on in Supabase. Asked once; a way that is off shows no button
+    ways: () => ways ??= Promise.all([call("/auth/v1/settings", null, false, "GET").catch(() => ({})), hasKeys() ? call("/auth/v1/passkeys/authentication/options", {}, false).then(() => true, () => false) : false]).then(([s, k]) => ({ apple: !!s.external?.apple, google: !!s.external?.google, passkey: k })),
+    async addKey() { await fresh(); const o = await call("/auth/v1/passkeys/registration/options"), q = o.options.publicKey ?? o.options, c = await navigator.credentials.create({ publicKey: { ...q, challenge: un64(q.challenge), user: { ...q.user, id: un64(q.user.id) }, excludeCredentials: ids(q.excludeCredentials) } });
+      await call("/auth/v1/passkeys/registration/verify", { challenge_id: o.challenge_id, credential: { ...base64(c), response: { clientDataJSON: to64(c.response.clientDataJSON), attestationObject: to64(c.response.attestationObject), transports: c.response.getTransports?.() ?? [] } } }); },
+    async useKey() { const o = await call("/auth/v1/passkeys/authentication/options", {}, false), q = o.options.publicKey ?? o.options, c = await navigator.credentials.get({ publicKey: { ...q, challenge: un64(q.challenge), allowCredentials: ids(q.allowCredentials) } }), r = c.response;
+      const d = await call("/auth/v1/passkeys/authentication/verify", { challenge_id: o.challenge_id, credential: { ...base64(c), response: { clientDataJSON: to64(r.clientDataJSON), authenticatorData: to64(r.authenticatorData), signature: to64(r.signature), ...(r.userHandle ? { userHandle: to64(r.userHandle) } : {}) } } }, false), s = d.session ?? d; take(s); return d.user?.email ?? s.user?.email ?? ""; },
+    // Apple and Google, with PKCE: the answer works only on the phone that asked
+    async goto(who) { const v = RAND(48), h = to64(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(v))); localStorage.setItem("sankofamoon.pkce", v); location.href = `${base}/auth/v1/authorize?provider=${who}&redirect_to=${encodeURIComponent(location.origin + location.pathname)}&code_challenge=${h}&code_challenge_method=s256`; },
+    async back(code) { const v = localStorage.getItem("sankofamoon.pkce"); localStorage.removeItem("sankofamoon.pkce"); if (!v) throw new Error("not asked here"); const d = await call("/auth/v1/token?grant_type=pkce", { auth_code: code, code_verifier: v }, false); take(d); return d.user?.email ?? ""; },
+    async fn(name, args) { await fresh(); return call("/functions/v1/" + name, args); },
+    remember: (ms, who) => store.keep?.(KEY, ms, who),
     live, get signedIn() { return !!session; }, signOut: () => keep(null),
     async rpc(name, args) { await fresh(); return call("/rest/v1/rpc/" + name, args); },
     // A phone notice for a message. backend/push checks again that the owner asks
