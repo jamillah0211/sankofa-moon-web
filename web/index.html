@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sankofa Moon</title>
+<meta name="claude:search" content="A working phone app prototype for tracking periods, trying to conceive, pregnancy, the months after birth, perimenopause and menopause beside the phases of the moon. People log days, see a predicted range, browse 122 self care, somatic, soup, tea, stretch and exercise traditions, add their own rituals and share them in age separated circles. White, pink, gold and red with black text, real NASA moon images, woven pattern bands, and drawn portraits of Black and brown people in shades from beige to deep brown. Reviewers, moderators and the owner approve posts and ideas inside the app. Runs in test mode with a sample community and a test checklist. Owners make coupons and send messages. In English, Spanish, Chinese and Korean.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:light;--bg:#fff;--deep:#fde9ed;--well:#fbd9e0;--ink:#000;--soft:#000;--moon:#f3b93a;--night:#000;--red:#c8202b;--rose:#f28ba0;--gold:#edb02f;--wine:#7d1230}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--deep);color:var(--ink);font:16px/1.5 ui-rounded,"SF Pro Rounded",Nunito,system-ui,"Noto Sans SC","Noto Sans KR",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:32px;line-height:1.1}h2{font-size:21px;line-height:1.25}h3{font-size:17px;line-height:1.3}
+button,input,select,textarea{font:inherit;color:inherit}
+button{border:0;background:var(--well);border-radius:14px;min-height:44px;padding:9px 16px;font-weight:650;cursor:pointer}
+button.on,button.main{background:var(--moon);color:var(--night)}button.bare{background:none;padding-inline:8px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,select,textarea{width:100%;min-height:48px;border:0;border-radius:12px;background:var(--well);padding:11px 14px;font-size:16px}
+option{background:#fff;color:#000}label{display:grid;gap:6px;font-weight:600}
+small,.soft{color:var(--soft)}small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sankofa Moon">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+</head>
+<body>
+<style>
+#app{max-width:520px;min-height:100%;margin:auto;background:var(--bg);padding:calc(18px + env(safe-area-inset-top)) 18px calc(112px + env(safe-area-inset-bottom));display:grid;align-content:start;gap:22px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>.grow{flex:1}.save{font-size:14px;font-weight:600}.pics{display:flex;justify-content:center;isolation:isolate}.pics img{width:92px;height:92px;border-radius:50%;border:4px solid var(--bg);margin-inline:-9px}.pics img:only-child,.pics:has(img:nth-child(2):last-child) img{width:124px;height:124px}.note button:not(.main):not(.bare){background:#fff}.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px}.check{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:500}.check input{width:24px;min-height:24px;flex:none;accent-color:#c8202b}[hidden]{display:none!important}.between{justify-content:space-between}
+.stack{display:grid;gap:14px}.tight{display:grid;gap:5px}
+.hero{display:grid;justify-items:center;gap:12px;text-align:center}.hero svg{width:min(270px,70vw);height:auto}.hero strong{font-size:44px;line-height:1.05}
+.band{margin-inline:-18px;height:18px;display:block;width:calc(100% + 36px)}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-inline:-18px;padding:2px 18px 6px;scrollbar-width:none}.tabs button{flex:none}
+.item{display:grid;gap:7px;padding-block:18px;border-top:1px solid #f3c4cd}.item:first-child{border-top:0;padding-top:4px}.item b{font-weight:650}
+.place{color:#000;font-weight:650;font-size:15px}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px}.seg button{padding-inline:8px;overflow-wrap:break-word}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.cal button{padding:0;min-height:54px;border-radius:12px;background:none;display:grid;align-content:center;justify-items:center;gap:2px;font-weight:600}
+.cal .per{background:var(--rose);color:#000}.cal .next{background:#fbd0d8}.cal .fert{background:#fbe2a6}.cal button{position:relative;padding-bottom:8px!important}.cal button:disabled{color:#000}.cal u{position:absolute;inset:auto 5px 3px;height:5px;border-radius:5px}.cal .est u{opacity:.55}.cal .ovul span{border:2.5px solid #000;border-radius:50%;min-width:28px;line-height:23px;background:#fff}.legend{display:flex;flex-wrap:wrap;gap:6px 16px}.legend .bar{display:inline-block;width:18px;height:6px;border-radius:5px;margin-right:7px;vertical-align:3px}.legend .egg{display:inline-block;width:14px;height:14px;border-radius:50%;border:2.5px solid #000;margin-right:7px;vertical-align:-2px}.key{display:inline-block;width:14px;height:14px;border-radius:5px;background:#fbe2a6;margin-right:8px;vertical-align:-2px}.cal .now{outline:3px solid var(--gold);outline-offset:-1px}.cal i{width:7px;height:7px;border-radius:9px;background:#000}.cal svg{width:14px;height:14px}.cal .nolog i{background:none}
+.note{background:var(--deep);border-radius:16px;padding:16px;display:grid;gap:6px}.warn{background:#fff;color:#000;border:3px solid var(--red);border-radius:16px;padding:16px}
+nav{position:fixed;inset:auto 0 0;background:var(--moon);z-index:3;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav div{max-width:520px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{background:none;display:grid;justify-items:center;gap:3px;padding:6px 2px;font-size:13px;color:#000;border-radius:12px}nav button[aria-current]{background:#fff}nav svg{width:25px;height:25px}
+.veil{position:fixed;inset:0;background:#0009;display:grid;align-items:end;z-index:5}
+.sheet{background:var(--bg);width:100%;max-width:520px;margin-inline:auto;max-height:90dvh;overflow:auto;border-radius:26px 26px 0 0;padding:20px 18px calc(24px + env(safe-area-inset-bottom));display:grid;gap:18px}
+summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:650}.note input,.note select,.note textarea{background:#fff}
+.testbar{justify-self:center;min-height:36px;padding:4px 16px;font-size:14px;background:#fff;color:#000;border:2px solid var(--red)}.testbar:disabled{cursor:default}.count{background:var(--red);color:#fff;border-radius:10px;padding:1px 8px;font-size:14px}.flag{color:#b3141f;font-weight:650}.good{color:#0c6b45}.bad{color:#b3141f}.words{white-space:pre-wrap}.seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gif{width:min(240px,100%);height:auto;max-height:320px;object-fit:contain;object-position:left;border-radius:16px}.gif[data-gif]:not([src]){aspect-ratio:1;background:var(--deep)}.gifs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.gifs button{padding:0;overflow:hidden;min-height:64px}.gifs img{width:100%;height:auto;display:block}.tag{background:none;color:#a3123a;padding:2px 4px;min-height:0;border-radius:8px;text-decoration:underline;text-underline-offset:3px;font-weight:650}button.tag[data-a=topic]{background:var(--deep);text-decoration:none;padding:6px 12px;font-size:14px}
+.thread{display:grid;gap:20px;border-left:4px solid var(--rose);padding-left:14px;margin-top:6px}input[type=file]{padding:10px}
+.bars{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;height:84px;align-items:end}.bars i{background:var(--red);border-radius:5px;min-height:5px}.bars i.z{background:#f9cdd6}
+</style>
+<main id="app"></main>
+<div id="over"></div>
+<script src="config.js"></script>
+<script src="test.js"></script>
+<script src="content.js"></script>
+<script src="moon.js"></script>
+<script src="api.js"></script>
+<script src="local.js"></script>
+<script src="staff.js"></script>
+<script src="native.js"></script>
+<script src="app.js"></script>
+<script>{
+// New versions arrive by themselves: the app looks when it opens and when someone comes back to it, and restarts only if nothing is being typed
+const sw = navigator.serviceWorker; let reg, ready = false, seen = Date.now(); const had = !!sw?.controller;
+const busy = () => /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName) || document.querySelector(".sheet, #reg, #agree") || [...document.querySelectorAll("textarea")].some(e => e.value.trim());
+const go = () => { if (ready && !busy()) location.reload(); };
+sw?.addEventListener("controllerchange", () => { ready = had; if (Date.now() - seen < 20000) go(); });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; seen = Date.now(); if (ready) go(); else reg?.update().catch(() => {}); });
+sw?.register("sw.js").then(r => { reg = r; }).catch(() => {}); navigator.storage?.persist?.().catch(() => {});
+}</script>
+</body>
+</html>
