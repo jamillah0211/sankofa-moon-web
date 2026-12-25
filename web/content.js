@@ -282,7 +282,7 @@ const UI = {
 "autooff":["Turn off automatic billing","Desactivar el cobro automático","关闭自动扣款","자동 결제 끄기"],
 "autogone":["Automatic billing is off. Your trial still runs to its end.","El cobro automático está desactivado. Tu prueba sigue hasta el final.","自动扣款已关闭。试用仍会到期结束。","자동 결제를 껐어요. 체험은 끝날 때까지 계속돼요."],
 "autosoon":["Your free trial ends on {d}. Then {p} is charged every month. To pay nothing, cancel at least 1 day before.","Tu prueba gratis termina el {d}. Luego se cobran {p} cada mes. Para no pagar, cancela al menos 1 día antes.","免费试用将于{d}结束，之后每月扣款{p}。如不想付款，请至少提前1天取消。","무료 체험이 {d}에 끝나고 매달 {p}이 결제돼요. 내지 않으려면 최소 1일 전에 해지하세요."],
-"havecode":["I have an invite code","Tengo un código de invitación","我有邀请码","초대 코드가 있어요"],
+"havecode":["Have a code?","¿Tienes un código?","有优惠码吗？","코드가 있나요?"],
 "usecode":["Use code","Usar código","使用","코드 쓰기"],
 "codeday":["Your code opens everything until {d}.","Tu código abre todo hasta el {d}.","优惠码已生效，全部功能开放至{d}。","코드로 {d}까지 모두 쓸 수 있어요."],
 "codeoff":["{c}: {n}% off your next payment.","{c}: {n}% menos en tu próximo pago.","{c}:下次付款减{n}%。","{c}: 다음 결제 {n}% 할인."],
@@ -348,7 +348,7 @@ const UI = {
 "gifno":["GIFs from phones are off right now.","Los GIF del teléfono están desactivados por ahora.","目前不能上传手机中的动图。","지금은 휴대폰 GIF를 올릴 수 없어요."],
 "empty":["Write something or add a GIF.","Escribe algo o agrega un GIF.","请写点内容或添加动图。","글을 쓰거나 GIF를 넣어 주세요."],
 "daily":["You've reached today's limit. Try again tomorrow.","Llegaste al límite de hoy. Inténtalo mañana.","已达到今天的上限，请明天再试。","오늘 한도에 도달했어요. 내일 다시 해 주세요."],
-"delsure":["Tap again to delete {n}","Toca otra vez para eliminar a {n}","再点一次删除{n}","한 번 더 누르면 {n} 삭제"],
+"delsure":["Tap Delete again. The comments under it go too.","Toca Borrar otra vez. También se borran los comentarios.","再点一次删除，下面的评论也会一起删除。","삭제를 한 번 더 누르세요. 아래 댓글도 함께 지워져요."],
 "g_moon":["The moon through its phases","La luna y sus fases","月相变化","모양이 바뀌는 달"],
 "g_heart":["A beating heart","Un corazón que late","跳动的心","두근거리는 하트"],
 "g_tea":["Steaming tea","Té humeante","冒着热气的茶","김이 나는 차"],
@@ -645,6 +645,7 @@ const UI = {
 "in4":["Cervix: the small opening at the bottom of the uterus","Cuello uterino: la pequeña abertura al final del útero","宫颈：子宫底部的小开口","자궁경부: 자궁 아래쪽의 작은 입구"],
 "in5":["Vagina: the stretchy path from the cervix to the outside","Vagina: el camino elástico del cuello uterino hacia afuera","阴道：从宫颈通向体外的弹性通道","질: 자궁경부에서 밖으로 이어지는 잘 늘어나는 길"],
 "linklost":["A linked account was made on another phone, in your browser, or before you added the app to your Home Screen. Type the same invite code to open it here.","Hay una cuenta vinculada hecha en otro teléfono, en el navegador o antes de agregar la app a tu pantalla de inicio. Escribe el mismo código de invitación para abrirla aquí.","你有一个关联账号是在另一部手机、浏览器或添加到主屏幕之前建立的。输入同一个邀请码，就能在这里打开。","다른 휴대폰이나 브라우저에서, 또는 홈 화면에 앱을 추가하기 전에 연결한 계정이 있어요. 같은 초대 코드를 입력하면 여기서 열려요."],
+"haveinv":["I have an invite code","Tengo un código de invitación","我有邀请码","초대 코드가 있어요"],
 "codeonly":["Invite code","Código de invitación","邀请码","초대 코드"],
 "linkgo":["Link accounts","Vincular cuentas","关联账号","계정 연결하기"],
 "linkcode":["Show the invite code","Ver el código de invitación","显示邀请码","초대 코드 보기"],
@@ -652,6 +653,7 @@ const UI = {
 "linkdone":["Linked","Vinculado","已关联","연결됐어요"],
 "sharedyou":["Shared with you","Compartido contigo","分享给你的","나에게 공유됨"],
 "delperson":["Delete {n}","Eliminar a {n}","删除{n}","{n} 삭제"],
+"delpsure":["Tap again to delete {n}","Toca otra vez para eliminar a {n}","再点一次删除{n}","한 번 더 누르면 {n} 삭제"],
 "deltitle":["Delete a person you added","Eliminar a una persona que agregaste","删除你添加的成员","추가한 사람 삭제하기"],
 "deltxt":["This deletes their profile and whole log from this phone for good. It doesn't touch an account of their own.","Borra para siempre su perfil y todo su registro de este teléfono. No afecta una cuenta propia que tenga.","这会从这部手机上永久删除对方的资料和全部记录，不影响对方自己的账号。","이 휴대폰에서 그 사람의 프로필과 기록 전체를 영구히 지워요. 그 사람의 자기 계정에는 영향이 없어요."],
 "deleted":["Deleted","Eliminado","已删除","삭제했어요"],
@@ -674,7 +676,7 @@ const UI = {
 };
 const CONTENT = {
 "whatsnew":[
-{"v":18,"t":[["Linked accounts now open on a new phone or in the Home Screen app. Type the same invite code again","What someone shares with you now shows on Today","You can delete a person you added, under You","Teen guides are organized by topic and by age: 13 to 15, and 16 and 17"],["Las cuentas vinculadas ahora se abren en otro teléfono o en la app de la pantalla de inicio. Escribe otra vez el mismo código","Lo que alguien comparte contigo ahora aparece en Hoy","Puedes eliminar a una persona que agregaste, en Tú","Las guías para jóvenes están ordenadas por tema y edad: de 13 a 15, y 16 y 17"],["关联账号现在可以在新手机或主屏幕应用里打开。再输入一次同一个邀请码","别人分享给你的内容现在显示在今天页","可以在我的页面删除你添加的成员","青少年指南按主题和年龄整理：13到15岁，16和17岁"],["연결된 계정을 새 휴대폰이나 홈 화면 앱에서도 열 수 있어요. 같은 초대 코드를 다시 입력하세요","나에게 공유된 내용이 오늘 화면에 보여요","추가한 사람을 나 화면에서 삭제할 수 있어요","청소년 가이드를 주제와 나이로 정리했어요: 13~15세, 16~17세"]]},
+{"v":19,"t":[["Linked accounts now open on a new phone or in the Home Screen app. Type the same invite code again","What someone shares with you now shows on Today","You can delete a person you added, under You","Teen guides are organized by topic and by age: 13 to 15, and 16 and 17"],["Las cuentas vinculadas ahora se abren en otro teléfono o en la app de la pantalla de inicio. Escribe otra vez el mismo código","Lo que alguien comparte contigo ahora aparece en Hoy","Puedes eliminar a una persona que agregaste, en Tú","Las guías para jóvenes están ordenadas por tema y edad: de 13 a 15, y 16 y 17"],["关联账号现在可以在新手机或主屏幕应用里打开。再输入一次同一个邀请码","别人分享给你的内容现在显示在今天页","可以在我的页面删除你添加的成员","青少年指南按主题和年龄整理：13到15岁，16和17岁"],["연결된 계정을 새 휴대폰이나 홈 화면 앱에서도 열 수 있어요. 같은 초대 코드를 다시 입력하세요","나에게 공유된 내용이 오늘 화면에 보여요","추가한 사람을 나 화면에서 삭제할 수 있어요","청소년 가이드를 주제와 나이로 정리했어요: 13~15세, 16~17세"]]},
 {"v":17,"t":[["New for teens: Your cycle, explained. The 4 phases in plain words, with pictures","New for teens: Get to know your body. Skin, sleep, period products, body changes and boundaries"],["Nuevo para jóvenes: Tu ciclo, explicado. Las 4 fases en palabras simples, con dibujos","Nuevo para jóvenes: Conoce tu cuerpo. Piel, sueño, productos para el periodo, cambios y límites"],["青少年新内容：了解你的周期。用简单的话和图讲4个阶段","青少年新内容：认识你的身体。皮肤、睡眠、经期用品、身体变化和界限"],["청소년 새 가이드: 내 주기 알아보기. 4가지 시기를 쉬운 말과 그림으로","청소년 새 가이드: 내 몸 알아가기. 피부, 잠, 생리용품, 몸의 변화와 경계"]]},
 {"v":16,"t":[["Forgot your password? A recovery code now lets you set a new one. Make yours when the app asks"],["¿Olvidaste la contraseña? Ahora un código de recuperación te permite crear otra. Crea el tuyo cuando la app lo pida"],["忘记密码？现在可以用恢复码设置新密码。应用提示时请生成你的恢复码"],["비밀번호를 잊으셨나요? 이제 복구 코드로 새로 정할 수 있어요. 앱이 안내하면 코드를 만들어 두세요"]]},
 {"v":15,"t":[["Register once, and the app fits you: age, gender, what you track and how you eat","New Nourish recipes, avatars, profiles and invites by email or text","New guides for teens, midlife, gender around the world, and gynecologists, midwives and doulas","The app now updates by itself"],["Regístrate una vez y la app se adapta a ti: edad, género, lo que registras y cómo comes","Nuevas recetas en Nutrir, avatares, perfiles e invitaciones por correo o mensaje","Nuevas guías para jóvenes, mediana edad, género en el mundo, y ginecólogas, parteras y doulas","La app ahora se actualiza sola"],["注册一次，应用就会按你的年龄、性别、记录内容和饮食方式调整","新增滋养食谱、头像、个人资料，以及邮件或短信邀请","新增指南：青少年、中年、世界各地的性别，以及妇科医生、助产士和导乐","应用现在会自动更新"],["한 번 가입하면 나이, 성별, 기록할 것, 식습관에 맞게 앱이 바뀌어요","새 영양 레시피, 아바타, 프로필, 이메일과 문자 초대","새 가이드: 청소년, 중년, 세계의 성별, 산부인과 의사와 조산사와 둘라","이제 앱이 스스로 업데이트돼요"]]}
