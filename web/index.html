@@ -6,7 +6,7 @@
 <meta name="claude:search" content="A working phone app prototype for tracking periods, trying to conceive, pregnancy, the months after birth, perimenopause and menopause beside the phases of the moon. People log days, see a predicted range, browse 122 self care, somatic, soup, tea, stretch and exercise traditions, add their own rituals and share them in age separated circles. White, pink, gold and red with black text, real NASA moon images, woven pattern bands, and drawn portraits of Black and brown people in shades from beige to deep brown. Reviewers, moderators and the owner approve posts and ideas inside the app. Runs in test mode with a sample community and a test checklist. Owners make coupons and send messages. In English, Spanish, Chinese and Korean.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
-:root{color-scheme:light;--bg:#fff;--deep:#fde9ed;--well:#fbd9e0;--ink:#000;--soft:#000;--moon:#f3b93a;--night:#000;--red:#c8202b;--rose:#f28ba0;--gold:#edb02f;--wine:#7d1230}
+:root{color-scheme:light;--bg:#fdeff2;--deep:#fde9ed;--face:#fff8f9;--line:#b9566f;--dim:#7d123026;--well:#fbd9e0;--ink:#000;--soft:#000;--moon:#f3b93a;--night:#000;--red:#c8202b;--rose:#f28ba0;--gold:#edb02f;--wine:#7d1230}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--deep);color:var(--ink);font:16px/1.5 ui-rounded,"SF Pro Rounded",Nunito,system-ui,"Noto Sans SC","Noto Sans KR",sans-serif;overflow-x:clip}
@@ -22,7 +22,7 @@ small,.soft{color:var(--soft)}small{font-size:14px}
 .months{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px;background:#fdf1d2;border-radius:16px;padding:8px 4px;color:#1a1210}.months figure{margin:0;text-align:center;border-radius:12px;padding:3px 0;font-size:14px}.months svg{width:100%;height:auto;display:block}.months .on{background:var(--gold);font-weight:750}
 </style>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fdeff2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sankofa Moon">
 <link rel="manifest" href="manifest.webmanifest">
@@ -54,6 +54,46 @@ nav button{background:none;display:grid;justify-items:center;gap:3px;padding:6px
 .gif{width:min(240px,100%);height:auto;max-height:320px;object-fit:contain;object-position:left;border-radius:16px}.gif[data-gif]:not([src]){aspect-ratio:1;background:var(--deep)}.gifs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.gifs button{padding:0;overflow:hidden;min-height:64px}.gifs img{width:100%;height:auto;display:block}.tag{background:none;color:#a3123a;padding:2px 4px;min-height:0;border-radius:8px;text-decoration:underline;text-underline-offset:3px;font-weight:650}button.tag[data-a=topic]{background:var(--deep);text-decoration:none;padding:6px 12px;font-size:14px}
 .thread{display:grid;gap:20px;border-left:4px solid var(--rose);padding-left:14px;margin-top:6px}input[type=file]{padding:10px}
 .bars{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;height:84px;align-items:end}.bars i{background:var(--red);border-radius:5px;min-height:5px}.bars i.z{background:#f9cdd6}
+</style>
+<style>
+/* THE LOOK. Soft, raised surfaces with 2 shadows, pressed ones with an inner shadow. A shadow alone is too faint for many eyes, so every control also has a line of 3 to 1 or more, a chosen one a thick dark line, and text stays black.
+   "Easier to see" under You (html.see), and the phone's own Increase Contrast, take the shadows away and draw dark lines */
+:root{--up:-5px -5px 12px #fff,6px 7px 16px var(--dim);--low:-3px -3px 7px #fff,3px 4px 9px var(--dim);--in:inset 3px 3px 7px #7d123033,inset -3px -3px 7px #fff;--edge:1px solid var(--line)}
+body{background:var(--bg)}
+h1{font-size:34px;font-weight:780;letter-spacing:-.022em}h2{font-weight:740;letter-spacing:-.012em}
+button,a.btn,label.btn{border:var(--edge);border-radius:18px;box-shadow:var(--low);min-height:48px;transition:box-shadow .16s,transform .16s}
+button:active,a.btn:active{box-shadow:var(--in);transform:scale(.985)}
+button.main,a.btn.main{border-color:#8a5a00;background:linear-gradient(145deg,#f8c654,#eeb02f)}
+button.on{box-shadow:inset 3px 3px 7px #7a4d0059,inset -2px -2px 6px #ffe7ab;border:2px solid #1a1210;background:var(--moon)}
+button.bare{border:0;box-shadow:none;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:5px;border-radius:12px}button.bare:active{box-shadow:none}
+button:disabled:not(.cal button){opacity:.6;box-shadow:none}
+:focus-visible{outline:3px solid #1a1210;outline-offset:3px}
+input,select,textarea,.note input,.note select,.note textarea{background:#fff;border:1.5px solid var(--line);border-radius:16px;box-shadow:inset 2px 2px 6px #7d123024}
+input[type=checkbox],input[type=radio]{box-shadow:none;width:26px;min-height:26px;padding:0}
+.note,.stats div,.item,.topic,.cal,.gif{border-radius:24px}
+.note,.stats div,.item,.topic,.cal{background:var(--face);border:1px solid #f3c4cd;box-shadow:var(--up)}
+.note{padding:18px;gap:10px}.note button:not(.main):not(.bare):not(.on){background:var(--well)}.stats div{padding:14px}
+.item,.item:first-child{padding:18px;border-top:1px solid #f3c4cd}.item+.item{margin-top:16px}
+.topic .item,.note .item,.sheet .item,.thread .item{background:none;border:0;border-top:1px solid #e9a9b6;border-radius:0;box-shadow:none;padding:16px 0;margin:0}.topic .item:first-child,.note .item:first-child{border-top:0}
+.topic{border:var(--edge);padding:6px 18px}.topic .note{box-shadow:none}
+.cal{padding:12px 8px}.cal button{border:0;box-shadow:none;min-height:52px}.cal button:active{transform:none}.cal .per,.cal .fert,.cal .next,.cal .evfree,.cal .evpaid,.cal .evboth{box-shadow:inset 1px 1px 3px #7d12302e}.cal .now{outline:3px solid #1a1210;outline-offset:-2px}
+summary{display:flex;align-items:center;gap:12px;list-style:none;min-height:48px}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;margin-left:auto;margin-right:6px;width:9px;height:9px;border:solid #1a1210;border-width:0 2.6px 2.6px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .16s}details[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.herb{border-top:1px solid #e9a9b6}.herb:first-of-type{border-top:0}
+.hero svg{width:min(300px,76vw);padding:9px;border-radius:50%;background:var(--face);border:1px solid #f3c4cd;box-shadow:-9px -9px 22px #fff,10px 12px 28px #7d123033}.hero strong{font-size:50px;font-weight:800;letter-spacing:-.035em}
+.pics img,.who{box-shadow:var(--low)}.who{border:1px solid #f3c4cd}
+.tiles{gap:14px}.tiles button{border-radius:24px;padding:16px 10px;background:var(--face);box-shadow:var(--up)}.tabs{gap:10px;padding:8px 18px 14px}.seg{gap:10px}.seg button{padding-inline:5px;font-size:15.5px}.ten{gap:8px}
+.gifs button{border:0}.avatars button{border:2px solid transparent;box-shadow:none;background:none}.avatars button.on{border-color:#1a1210;background:var(--moon)}
+button.tag{border:0;box-shadow:none}button.tag[data-a=topic]{border:var(--edge)}
+nav{inset:auto 12px calc(10px + env(safe-area-inset-bottom));max-width:496px;margin:auto;border-radius:28px;padding:7px;background:linear-gradient(145deg,#f8c654,#eeb02f);border:1px solid #8a5a00;box-shadow:0 8px 24px #7d123045}
+body::after{content:"";position:fixed;inset:auto 0 0;height:calc(104px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 62%);z-index:2;pointer-events:none}body:has(nav[hidden])::after{display:none}.note.row{display:flex}
+nav button{border:1px solid transparent;border-radius:22px;box-shadow:none;min-height:54px}nav button[aria-current]{background:var(--face);border-color:#8a5a00;box-shadow:inset 2px 2px 5px #7a4d0040}
+#app{padding-bottom:calc(128px + env(safe-area-inset-bottom))}.sheet{border-radius:32px 32px 0 0;padding-top:22px}.fresh{bottom:calc(98px + env(safe-area-inset-bottom));min-height:48px}
+.warn{border-radius:20px}.months,.page{border:1px solid #f3c4cd}.months{border-radius:20px}.testbar{box-shadow:none}
+html.see{--bg:#fff;--face:#fff;--line:#000;--up:none;--low:none;--in:inset 0 0 0 3px #000;--edge:2px solid #000}
+html.see #app,html.see .sheet{zoom:1.16}
+html.see :is(.note,.stats div,.item,.topic,.cal,.hero svg,.who,.tiles button,nav,.months){border:2px solid #000;box-shadow:none}html.see :is(.topic,.note,.sheet,.thread) .item{border:0;border-top:2px solid #000}html.see :is(button.main,a.btn.main,nav){background:var(--moon);border-color:#000}html.see button.on{box-shadow:inset 0 0 0 3px #000}html.see button.bare{border:0;text-decoration-color:#000}html.see :is(input,select,textarea){border:2px solid #000!important;box-shadow:none}html.see small{font-size:16px}html.see .sheet{max-height:77dvh}html.see .seg{grid-template-columns:repeat(auto-fit,minmax(122px,1fr))}html.see nav button{font-size:14.5px;font-weight:750;padding-inline:0}html.see .cal button{border:0}
+@media (prefers-contrast:more){:root{--bg:#fff;--face:#fff;--line:#000;--up:none;--low:none;--edge:2px solid #000}:is(.note,.stats div,.item,.topic,.cal,.hero svg,.who,.tiles button,nav,.months){border-color:#000;box-shadow:none}}
+@media (forced-colors:active){button.on{border-width:4px}summary::after{border-color:ButtonText}}
 </style>
 <main id="app"></main>
 <div id="over"></div>
