@@ -19,6 +19,7 @@ input,select,textarea{width:100%;min-height:48px;border:0;border-radius:12px;bac
 option{background:#fff;color:#000}label{display:grid;gap:6px;font-weight:600}
 small,.soft{color:var(--soft)}small{font-size:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.months{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px;background:#fdf1d2;border-radius:16px;padding:8px 4px;color:#1a1210}.months figure{margin:0;text-align:center;border-radius:12px;padding:3px 0;font-size:14px}.months svg{width:100%;height:auto;display:block}.months .on{background:var(--gold);font-weight:750}
 </style>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
@@ -66,6 +67,7 @@ nav button{background:none;display:grid;justify-items:center;gap:3px;padding:6px
 <script src="native.js"></script>
 <script src="art.js"></script>
 <script src="health.js"></script>
+<script src="mama.js"></script>
 <script src="app.js"></script>
 <script>{
 // New versions arrive by themselves: the app looks when it opens and when someone comes back to it, and restarts only if nothing is being typed
