@@ -84,8 +84,10 @@ async function signIn(email, password, code) {
 }
 // The account is open. Its saved data comes next, then the Circle. Care team tools wait under You until someone opens them
 async function arrived(email, password, code) {
-  const got = await Vault.enter(email, password, code).catch(e => { console.error(e); return "off"; }); S.account = email; page = ""; regMode = ""; if (got === "open") view = "today"; save(); draw(); toast(T(got === "open" && S.people.length ? "vback" : "accwelcome")); await sync(); if (Vault.on) Vault.push().catch(() => {}); if (net.state?.staff && password && !staff.stays(email)) staff.offer(email, password); draw();
+  const got = await Vault.enter(email, password, code).catch(e => { console.error(e); return "off"; }); S.account = email; page = ""; regMode = ""; if (got === "open") view = "today"; save(); draw(); toast(T(got === "open" && S.people.length ? "vback" : "accwelcome")); await sync(); if (Vault.on) Vault.push().catch(() => {}); if (net.state?.staff && password && !staff.stays(email)) staff.offer(email, password); draw(); if (password && !needReg()) await freshCode();
 }
+// A recovery code from before the backup can't open it, so the person gets a new one at once
+const freshCode = () => Vault.noCode && net.state ? newRecovery().catch(() => {}) : 0;
 async function keepAccount(email, password) { try { await server.anonymous(); await server.update({ email }); await server.update({ password }); S.account = email; await Vault.enter(email, password); page = ""; save(); draw(); toast(T("accsaved")); Vault.push().catch(() => {}); } catch (e) { why(e); } }
 const profilePage = p => { const own = p === me(); return `${b("page", "‹ " + T("back"), "bare", 'data-v="" style="justify-self:start"')}<div class="row">${face(p.avatar, 96)}<h1>${esc(p.name)}</h1></div>${band(3)}<form id="pname2" class="stack"><label>${T("name")}<input id="pn2" maxlength="20" required value="${esc(p.name)}"></label><button>${T("save")}</button></form>${avatarPick(p)}
   ${own ? `<section class="stack">${S.account ? `<div class="tight"><b>${T("email")}</b><span>${esc(S.account)}</span></div>${b("recovnew", T("recovnew"))}<small>${T("recovold")}</small><div id="passbox">${passBox()}</div>` : ""}<form id="phoneform" class="stack"><label>${T("phone")}<input id="ph" type="tel" autocomplete="tel" maxlength="22" value="${esc(myPhone ?? "")}" ${myPhone === undefined ? "disabled" : ""}></label><small>${T("phonewhy")}</small><small>${T("phonesoon")}</small><button ${myPhone === undefined ? "disabled" : ""}>${T("save")}</button>${myPhone ? b("phoneoff", T("phoneoff"), "bare", 'type="button"') : ""}</form></section>` : ""}`; };
@@ -690,7 +692,7 @@ async function regNext(f) {
   if (!old) { S.seen = +VERSION; S.hi = true; } S.reg = VERSION; const plan = d.plan, auto = d.auto && age(x) >= 18, pay = d.pay, link = d.link; S.draft = null; regPass = ""; view = "today"; page = ""; save(); draw();
   if (plan === "try") { try { if (!auto) S.trial = await Native.trial(); else if (Native.real) setPlan(await Native.autoTrial()); else { S.trial = Date.now(); S.auto = pay; } } catch { toast(T("offline")); } remind(); } else if (plan === "buy") await acts.buy(pay);
   if (link === "1" || link === "2") await takeInvite(link === "1"); S.invite = ""; S.inviter = "";
-  save(); draw(1); await sync(); if (made) await newRecovery().catch(() => {});   // if this fails, Today asks for it
+  save(); draw(1); await sync(); if (made || Vault.noCode) await newRecovery().catch(() => {});   // if this fails, Today asks for it
 }
 
 // LINKED ACCOUNTS. The invite code makes the key. The server sees only its fingerprint and locked text
@@ -723,7 +725,7 @@ const Vault = (() => {
   const push = () => { clearTimeout(timer); return line(send); };
   addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && v?.dirty) push().catch(() => {}); }); addEventListener("online", () => { if (v?.dirty) push().catch(() => {}); });
   return {
-    get on() { return live() && !!v?.k; }, get waiting() { return !!v?.dirty; }, locked: false, push,
+    get on() { return live() && !!v?.k; }, get waiting() { return !!v?.dirty; }, get noCode() { return live() && !!v?.k && !v.w?.r; }, locked: false, push,
     // After every save on this phone. Waits 2 seconds, so that a row of taps is 1 upload
     touch() { if (!live() || !v?.k || !S.people.length) return; const h = mark(text()); if (h === v.h) return; v.dirty = 1; keepV(); clearTimeout(timer); timer = setTimeout(() => push().catch(() => {}), 2000); },
     look: () => line(async () => { if (!live() || !S.account || !server.signedIn) return; if (!v?.k) { if (!asked) { const r = await server.rpc("vault_get", { known: 0 }); asked = true; if (r && !Vault.locked) { Vault.locked = true; draw(1); } } return; } if (await pull()) draw(1); if (v.dirty) await send(); }),
@@ -742,7 +744,7 @@ const Vault = (() => {
   };
 })();
 const vaultCard = () => TEST || TRY || !S.account || Vault.on ? "" : `<form id="${Vault.locked ? "vaultopen" : "vaultpass"}" class="note stack"><h2>${T(Vault.locked ? "vlockh" : "vh")}</h2><p>${T(Vault.locked ? "vlock" : "vtxt")}</p><label>${T(Vault.locked ? "vsecret" : "oldpass")}<input type="password" name="s" autocomplete="current-password" required></label><button class="main">${T(Vault.locked ? "vopen" : "vgo")}</button>${Vault.locked ? "" : b("recovnew", T("recovnew"), "bare", 'type="button"')}${Vault.locked ? b("vnew", T(armed === "vnew" ? "vnewsure" : "vnew"), "bare", 'type="button"') : ""}</form>`;
-async function vaultForm(id, s) { try { if (id === "vaultpass") { await server.check(S.account, s); await Vault.enter(S.account, s); } else { const c = s.toUpperCase().replace(/[^A-Z2-9]/g, ""); await Vault.enter(S.account, s); if (Vault.locked && c.length === 20) await Vault.enter(S.account, "", c); if (Vault.locked) return toast(T("vwrong")); } save(); await Vault.push(); draw(); toast(T("vdone")); await sync(); } catch (e) { why(e); } }
+async function vaultForm(id, s) { try { if (id === "vaultpass") { await server.check(S.account, s); await Vault.enter(S.account, s); } else { const c = s.toUpperCase().replace(/[^A-Z2-9]/g, ""); await Vault.enter(S.account, s); if (Vault.locked && c.length === 20) await Vault.enter(S.account, "", c); if (Vault.locked) return toast(T("vwrong")); } save(); await Vault.push(); draw(); toast(T("vdone")); await sync(); await freshCode(); } catch (e) { why(e); } }
 booted = true;
 
 // What a linked person can see. Sex, fertility signs, hormones, checkups and pregnancy are left out: such stages say only that the calendar is private
