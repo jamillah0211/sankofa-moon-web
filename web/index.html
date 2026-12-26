@@ -99,6 +99,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:34px;text-overflow:
 .ten{display:flex;flex-wrap:wrap;justify-content:center}.ten button{flex:0 0 calc((100% - 40px)/6);min-width:0;padding-inline:0}
 .tiles>:last-child:nth-child(odd),.stats>:last-child:nth-child(odd){grid-column:1/-1}
 @media (max-width:400px){nav div{grid-template-columns:repeat(5,auto)}}
+nav div.four{grid-template-columns:repeat(4,minmax(0,1fr))!important}.note button.on:not(.main):not(.bare){background:var(--moon)}
 @media (max-width:374px){nav{inset-inline:6px;padding:5px}nav button{font-size:12px;padding-inline:0;letter-spacing:-.02em}html.see nav button{font-size:12px}h1{font-size:30px}}
 html.see{--bg:#fff;--face:#fff;--line:#000;--up:none;--low:none;--in:inset 0 0 0 3px #000;--edge:2px solid #000}
 html.see #app,html.see .sheet{zoom:1.16}
