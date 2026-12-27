@@ -2,10 +2,14 @@
 [build]
   publish = "web"
   command = ""
+  # A push that changes only site/ (the website, on Cloudflare) publishes nothing here
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- web netlify.toml"
 
+# The old address asks the new one through this file if the move is ready
 [[headers]]
   for = "/sw.js"
   [headers.values]
+    Access-Control-Allow-Origin = "*"
     Cache-Control = "no-cache"
 
 [[headers]]
