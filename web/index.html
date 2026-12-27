@@ -45,6 +45,10 @@ button.starcard{display:grid;grid-template-columns:78px 1fr;gap:14px;align-items
 .elb{display:grid;grid-template-columns:minmax(64px,auto) 1fr auto;gap:10px;align-items:center}.elb i{height:10px;border-radius:6px;background:linear-gradient(90deg,var(--main),#c79a4b)}
 html.still .ti,html.still button.tcard .ti{transition:none;animation:none!important}@media (prefers-reduced-motion:reduce){.ti,button.tcard .ti{transition:none!important;animation:none!important}}
 html.see .tf b,html.see .tn{color:#fff}html.see .mean{border-left-color:#000}
+.sr{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}label.btn:focus-within{outline:3px solid var(--pm);outline-offset:3px}
+.world{border-radius:24px;overflow:hidden;margin:0 -8px;box-shadow:0 0 0 1.5px var(--pm),0 14px 26px -16px #000a}.world svg{display:block;width:100%;height:auto}.world path,.world circle{fill:#8f9bc4;fill-opacity:.42;stroke:var(--n0);stroke-width:.5;cursor:pointer}.world .gold{fill:#f0c566;fill-opacity:1;stroke:#7a551c}.world .gold:hover,.world path:hover{fill:#fff0c4;fill-opacity:1}
+.fadeout{-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent)}.got .gif{justify-self:center}.mini{display:inline-block;width:48px;height:48px;border-radius:14px;overflow:hidden;flex:none}.mini svg{display:block;width:100%;height:100%}
+.pulled{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start}.pulled .tf{position:static;display:grid;transform:none;backface-visibility:visible}
 </style>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f4efe5">
@@ -221,6 +225,7 @@ html.see[class*=look-] :is(.note,.stats div,.item,.topic,.cal,.plan,.months){bac
 <script src="sky.js"></script>
 <script src="living.js"></script>
 <script src="places.js"></script>
+<script src="world.js"></script>
 <script src="astro.js"></script>
 <script src="app.js"></script>
 <script>{
