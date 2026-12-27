@@ -1,10 +1,10 @@
 // All words of the website: English, Spanish, Simplified Chinese, Korean
 const WORDS = {
 "skip": [
-"Skip to the waiting list",
-"Ir a la lista de espera",
-"跳到候补名单",
-"대기자 명단으로 가기"
+"Skip to what is inside",
+"Ir al contenido",
+"跳到主要内容",
+"본문으로 가기"
 ],
 "language": [
 "Language",
@@ -288,6 +288,222 @@ const WORDS = {
 "2026年12月27日",
 "2026년 12월 27일"
 ],
+"n1": [
+"Inside",
+"Qué incluye",
+"内容",
+"담긴 것"
+],
+"n2": [
+"Ratings",
+"Valoraciones",
+"评分",
+"평가"
+],
+"n3": [
+"Plans",
+"Planes",
+"方案",
+"요금제"
+],
+"open": [
+"Open the app",
+"Abrir la app",
+"打开应用",
+"앱 열기"
+],
+"fh": [
+"What's inside",
+"Qué hay dentro",
+"里面有什么",
+"무엇이 담겨 있나요"
+],
+"f1": [
+"Care that fits your day",
+"Cuidados a la medida de tu día",
+"贴合你一天的关怀",
+"하루에 맞는 돌봄"
+],
+"f1t": [
+"Rituals, food and drinks matched to your phase, how you feel, your diet and what you need to avoid.",
+"Rituales, comidas y bebidas según tu fase, cómo te sientes, tu dieta y lo que debes evitar.",
+"根据你的阶段、感受、饮食和需要避开的东西,搭配仪式、食物与饮品。",
+"주기 단계와 기분, 식단, 피해야 할 것에 맞춘 리추얼과 음식, 음료."
+],
+"f2": [
+"Roots, with credit",
+"Raíces, con su nombre",
+"有名有姓的根",
+"출처를 밝히는 뿌리"
+],
+"f2t": [
+"Practices from Africa and its diaspora, Asia, the Americas, the Pacific and beyond, each with where it comes from.",
+"Prácticas de África y su diáspora, Asia, América, el Pacífico y más, cada una con su origen.",
+"来自非洲及其散居族群、亚洲、美洲、太平洋等地的习俗,每一项都注明出处。",
+"아프리카와 디아스포라, 아시아, 아메리카, 태평양 등지의 풍습을 유래와 함께 소개해요."
+],
+"f3": [
+"Cards and stars",
+"Cartas y estrellas",
+"牌与星",
+"카드와 별"
+],
+"f3t": [
+"Oracle and tarot cards, your birth chart, and the moon. For reflection, never prediction. Off until you want it.",
+"Cartas de oráculo y tarot, tu carta natal y la luna. Para reflexionar, nunca para predecir. Apagado hasta que lo quieras.",
+"神谕与塔罗牌、你的星盘和月亮。用于自省,绝不预言。需要时才开启。",
+"오라클과 타로 카드, 출생 차트, 그리고 달. 예언이 아닌 성찰을 위해, 원할 때만 켜요."
+],
+"f4": [
+"Four languages",
+"Cuatro idiomas",
+"四种语言",
+"네 가지 언어"
+],
+"f4t": [
+"English, Spanish, Simplified Chinese and Korean, all the way through.",
+"Inglés, español, chino simplificado y coreano, en toda la app.",
+"全程支持英语、西班牙语、简体中文和韩语。",
+"영어, 스페인어, 중국어 간체, 한국어로 모두 볼 수 있어요."
+],
+"f5": [
+"For your clinician",
+"Para tu profesional de salud",
+"给你的医护人员",
+"의료진과 함께"
+],
+"f5t": [
+"See your trends, then share a clear report when you choose to.",
+"Mira tus tendencias y comparte un informe claro cuando tú quieras.",
+"查看自己的趋势,并在你愿意时分享一份清晰的报告。",
+"추세를 살펴보고, 원할 때 알아보기 쉬운 보고서를 나눠요."
+],
+"f6": [
+"Linked, by choice",
+"En conexión, si quieres",
+"自愿相连",
+"원할 때만 연결"
+],
+"f6t": [
+"Share with a partner or your teen only what both of you agree to.",
+"Comparte con tu pareja o con tu adolescente solo lo que ambas partes acepten.",
+"与伴侣或青少年子女分享时,只分享双方都同意的内容。",
+"파트너나 청소년 자녀와는 서로 동의한 것만 나눠요."
+],
+"rh": [
+"What people say",
+"Lo que dice la gente",
+"大家怎么说",
+"사람들의 이야기"
+],
+"rhow": [
+"Ratings come from adults with an account, and this page updates by itself. Low ones show as well. We hold back words only for private details, hate, spam, unsafe advice, or when they aren't about the app.",
+"Las valoraciones son de personas adultas con cuenta, y esta página se actualiza sola. Las bajas también aparecen. Solo retenemos palabras por datos privados, odio, spam, consejos peligrosos o si no tratan de la app.",
+"评分来自有账户的成年人,本页自动更新,低分同样会显示。只有涉及隐私、仇恨、垃圾内容、不安全建议或与应用无关的文字才会被保留不发。",
+"평가는 계정이 있는 성인이 남기고, 이 페이지는 저절로 새로워져요. 낮은 평가도 보여요. 글은 개인 정보, 혐오, 스팸, 위험한 조언이거나 앱과 관계없을 때만 보류해요."
+],
+"of5": [
+"{n} of 5 birds",
+"{n} de 5 aves",
+"5只鸟中的{n}只",
+"새 5마리 중 {n}마리"
+],
+"one": [
+"from 1 rating",
+"de 1 valoración",
+"来自1个评分",
+"평가 1개"
+],
+"many": [
+"from {n} ratings",
+"de {n} valoraciones",
+"来自{n}个评分",
+"평가 {n}개"
+],
+"none": [
+"No ratings yet. The first ones will show here.",
+"Aún no hay valoraciones. Las primeras aparecerán aquí.",
+"还没有评分,最早的评分会显示在这里。",
+"아직 평가가 없어요. 첫 평가가 여기에 보여요."
+],
+"anon": [
+"Someone in the community",
+"Alguien de la comunidad",
+"社区里的一位成员",
+"커뮤니티의 한 분"
+],
+"tester": [
+"wrote this while testing",
+"lo escribió durante la prueba",
+"写于测试期间",
+"테스트 중에 쓴 글"
+],
+"eh": [
+"Classes and events",
+"Clases y eventos",
+"课程与活动",
+"수업과 행사"
+],
+"et": [
+"Join and pay in the app with your account. Your place and the link show up there.",
+"Apúntate y paga en la app con tu cuenta. Tu lugar y el enlace aparecen ahí.",
+"在应用中用你的账户报名和付款,名额与链接都会显示在那里。",
+"앱에서 내 계정으로 신청하고 결제해요. 자리와 링크도 거기에 보여요."
+],
+"vh2": [
+"Class recordings",
+"Grabaciones de clases",
+"课程录像",
+"수업 녹화"
+],
+"inapp": [
+"Open in the app",
+"Abrir en la app",
+"在应用中打开",
+"앱에서 열기"
+],
+"ph2": [
+"Free or Plus",
+"Gratis o Plus",
+"免费版或 Plus",
+"무료 또는 Plus"
+],
+"pr1": [
+"Plus: $9.99 a month or $106.99 a year",
+"Plus: $9.99 al mes o $106.99 al año",
+"Plus:每月 $9.99 或每年 $106.99",
+"Plus: 월 $9.99 또는 연 $106.99"
+],
+"pr2": [
+"Ages 16 and 17: $4.99 a month or $52.99 a year, bought by a parent or guardian. Under 16: everything for their age is free.",
+"De 16 y 17 años: $4.99 al mes o $52.99 al año, lo compra su madre, padre o tutor. Menores de 16: todo lo de su edad es gratis.",
+"16和17岁:每月 $4.99 或每年 $52.99,由父母或监护人购买。16岁以下:适合其年龄的内容全部免费。",
+"만 16~17세: 월 $4.99 또는 연 $52.99, 부모나 보호자가 구매해요. 만 16세 미만: 나이에 맞는 모든 내용이 무료예요."
+],
+"pr3": [
+"You choose whether a plan renews. Nothing is ticked for you, and 1 tap turns renewal off. It is one account, on your phone and on the web.",
+"Tú eliges si el plan se renueva. Nada viene marcado y con 1 toque desactivas la renovación. Es una sola cuenta, en tu teléfono y en la web.",
+"是否续订由你选择,不会替你勾选,点一下即可关闭续订。手机与网页共用同一个账户。",
+"자동 갱신은 직접 골라요. 미리 체크된 것은 없고, 한 번 누르면 꺼져요. 휴대폰과 웹에서 한 계정으로 써요."
+],
+"oh": [
+"Start with your cycle today",
+"Empieza hoy con tu ciclo",
+"今天就从你的周期开始",
+"오늘 내 주기부터 시작해요"
+],
+"ot": [
+"Open Sankofa Moon in your browser and add it to your Home Screen. The iPhone and Android store apps come next, with the same account.",
+"Abre Sankofa Moon en tu navegador y agrégala a tu pantalla de inicio. Después llegarán las apps de iPhone y Android, con la misma cuenta.",
+"在浏览器中打开 Sankofa Moon,并添加到主屏幕。iPhone 和安卓商店版随后推出,使用同一个账户。",
+"브라우저에서 Sankofa Moon을 열고 홈 화면에 추가하세요. 아이폰과 안드로이드 스토어 앱도 같은 계정으로 이어서 나와요."
+],
+"signin": [
+"Already testing? Sign in",
+"¿Ya la estás probando? Inicia sesión",
+"已在测试?请登录",
+"이미 테스트 중이신가요? 로그인"
+],
 "whyh": [
 "Why Sankofa Moon?",
 "¿Por qué Sankofa Moon?",
@@ -311,5 +527,83 @@ const WORDS = {
 "Sankofa Moon acompaña un despertar multicultural. Al reconectar con nuestras tradiciones, también nos reencontramos y vemos cuánto nos parecemos. Nuestras diferencias son especiales y merecen celebración, respeto, cuidado y honra.",
 "Sankofa Moon 支持一场多元文化的觉醒。当我们与自己的传统重新相连,也就与彼此重新相连,看见我们多么相似。我们的不同同样珍贵,值得庆祝、尊重、关爱与敬重。",
 "산코파 문은 여러 문화가 함께 깨어나는 일을 도와요. 전통과 다시 이어지면 서로와도 다시 이어지고, 우리가 얼마나 닮았는지 보게 돼요. 다름은 특별하고, 축하와 존중, 돌봄과 공경을 받을 만해요."
+],
+"cp_free": [
+"Free",
+"Gratis",
+"免费",
+"무료"
+],
+"cp_yes": [
+"Included",
+"Incluido",
+"包含",
+"포함"
+],
+"cp_no": [
+"Not included",
+"No incluido",
+"不包含",
+"미포함"
+],
+"cp_1": [
+"Period dates, flow, calendar and predictions",
+"Fechas, flujo, calendario y predicciones",
+"经期日期、流量、日历和预测",
+"생리 날짜, 양, 달력, 예측"
+],
+"cp_2": [
+"Every safety note and help line",
+"Todas las notas de seguridad y líneas de ayuda",
+"所有安全提示与求助热线",
+"모든 안전 안내와 도움 전화"
+],
+"cp_3": [
+"Card of the day, sun, moon and rising signs",
+"Carta del día, sol, luna y ascendente",
+"每日一牌,太阳、月亮和上升星座",
+"오늘의 카드, 태양·달·상승 별자리"
+],
+"cp_4": [
+"Locked backup, Face ID and linked accounts",
+"Copia de seguridad cerrada, Face ID y cuentas vinculadas",
+"加锁备份、面容识别与关联账户",
+"잠긴 백업, Face ID, 연결된 계정"
+],
+"cp_5": [
+"Rituals and recipes matched to your day",
+"Rituales y recetas según tu día",
+"按你的一天匹配的仪式与食谱",
+"하루에 맞춘 리추얼과 레시피"
+],
+"cp_6": [
+"Symptoms, mood, sleep, fertility signs and hot flashes",
+"Síntomas, ánimo, sueño, señales de fertilidad y sofocos",
+"症状、情绪、睡眠、生育信号和潮热",
+"증상, 기분, 수면, 가임 신호, 열감"
+],
+"cp_7": [
+"All guides, from hips to herbs",
+"Todas las guías, de las caderas a las hierbas",
+"全部指南,从髋部到草药",
+"골반부터 약초까지 모든 가이드"
+],
+"cp_8": [
+"Trends and a report for your clinician",
+"Tendencias y un informe para tu profesional de salud",
+"趋势,以及给医护人员的报告",
+"추세와 의료진에게 보여 줄 보고서"
+],
+"cp_9": [
+"The Circles, classes and events",
+"Los Círculos, clases y eventos",
+"圈子、课程与活动",
+"서클, 수업, 행사"
+],
+"cp_10": [
+"Full birth chart and larger card readings",
+"Carta natal completa y lecturas más amplias",
+"完整星盘与多张牌解读",
+"전체 출생 차트와 여러 장 카드 풀이"
 ]
 };

@@ -11,9 +11,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#join" data-t="skip">Skip to the waiting list</a>
+<a class="skip" href="#inside" data-t="skip">Skip to what is inside</a>
 <header>
   <a class="name" href="./">Sankofa Moon</a>
+  <nav><a href="#inside" data-t="n1">Inside</a><a href="#ratings" data-t="n2">Ratings</a><a href="#plans" data-t="n3">Plans</a></nav>
+  <a class="in" href="https://app.sankofamoon.com" data-t="signin" data-before>Already testing? Sign in</a>
   <label><span class="hide" data-t="language">Language</span><select id="lang"><option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="ko">한국어</option></select></label>
 </header>
 <main>
@@ -21,7 +23,9 @@
   <img class="bird" src="img/bird.webp" width="709" height="720" alt="" data-alt="birdalt">
   <h1 data-t="h1">Your cycle, your moon, your roots</h1>
   <p class="lead" data-t="lead">Sankofa Moon follows your cycle beside the moon, and brings back rituals, food and care from cultures around the world.</p>
-  <a class="btn gold" href="#join" data-t="cta">Join the waiting list</a>
+  <a class="score" id="score" href="#ratings" hidden></a>
+  <a class="btn gold" href="#join" data-t="cta" data-before>Join the waiting list</a>
+  <a class="btn gold" href="https://app.sankofamoon.com" data-t="open" data-after hidden>Open the app</a>
   <p class="small" data-t="soon">Coming to iPhone and Android.</p>
 </section>
 
@@ -29,6 +33,18 @@
   <figure><img src="img/today.webp" width="585" height="1266" alt="" data-alt="a1"><figcaption><b data-t="s1">Today</b><span data-t="s1t">Where you are in your cycle, under tonight's moon.</span></figcaption></figure>
   <figure><img src="img/calendar.webp" width="585" height="1266" loading="lazy" alt="" data-alt="a2"><figcaption><b data-t="s2">Calendar</b><span data-t="s2t">Periods, phases and fertile days, as estimates that learn from your log.</span></figcaption></figure>
   <figure><img src="img/rituals.webp" width="585" height="1266" loading="lazy" alt="" data-alt="a3"><figcaption><b data-t="s3">Rituals</b><span data-t="s3t">Care chosen for your day, with the culture it comes from.</span></figcaption></figure>
+</section>
+
+<section class="inside" id="inside">
+  <h2 data-t="fh">What's inside</h2>
+  <ul>
+    <li><img src="img/g-ritual.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f1">Care that fits your day</b><span data-t="f1t">Rituals, food and drinks matched to your phase, how you feel, your diet and what you need to avoid.</span></li>
+    <li><img src="img/g-conch.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f2">Roots, with credit</b><span data-t="f2t">Practices from Africa and its diaspora, Asia, the Americas, the Pacific and beyond, each with where it comes from.</span></li>
+    <li><img src="img/g-tarot.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f3">Cards and stars</b><span data-t="f3t">Oracle and tarot cards, your birth chart, and the moon. For reflection, never prediction. Off until you want it.</span></li>
+    <li><img src="img/g-talk.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f4">Four languages</b><span data-t="f4t">English, Spanish, Simplified Chinese and Korean, all the way through.</span></li>
+    <li><img src="img/g-moon.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f5">For your clinician</b><span data-t="f5t">See your trends, then share a clear report when you choose to.</span></li>
+    <li><img src="img/g-hug.webp" width="240" height="240" loading="lazy" alt=""><b data-t="f6">Linked, by choice</b><span data-t="f6t">Share with a partner or your teen only what both of you agree to.</span></li>
+  </ul>
 </section>
 
 <section class="split">
@@ -51,7 +67,31 @@
   <p data-t="why1"></p><p data-t="why2"></p><p data-t="why3"></p>
 </section>
 
-<section class="join" id="join">
+<section class="rate" id="ratings">
+  <h2 data-t="rh">What people say</h2>
+  <div id="avg"></div>
+  <div id="revs"></div>
+  <p class="small" data-t="rhow">Ratings come from adults with an account, and this page updates by itself. Low ones show as well. We hold back words only for private details, hate, spam, unsafe advice, or when they aren't about the app.</p>
+</section>
+
+<section class="events" id="events" hidden>
+  <h2 data-t="eh">Classes and events</h2>
+  <p class="small" data-t="et">Join and pay in the app with your account. Your place and the link show up there.</p>
+  <ul id="evs"></ul>
+</section>
+<section class="events" id="videos" hidden>
+  <h2 data-t="vh2">Class recordings</h2>
+  <ul id="vids"></ul>
+</section>
+
+<section class="plans" id="plans">
+  <h2 data-t="ph2">Free or Plus</h2>
+  <table><thead><tr><td></td><th scope="col" data-t="cp_free">Free</th><th scope="col">Plus</th></tr></thead><tbody id="cmp"></tbody></table>
+  <p><b data-t="pr1">Plus: $9.99 a month or $106.99 a year</b><br><span data-t="pr2">Ages 16 and 17: $4.99 a month or $52.99 a year, bought by a parent or guardian. Under 16: everything for their age is free.</span></p>
+  <p class="small" data-t="pr3">You choose whether a plan renews. Nothing is ticked for you, and 1 tap turns renewal off. It is one account, on your phone and on the web.</p>
+</section>
+
+<section class="join" id="join" data-before>
   <div class="card">
     <h2 data-t="jh">Join the waiting list</h2>
     <p data-t="jt">We'll write when Sankofa Moon opens. Nothing else.</p>
@@ -69,6 +109,9 @@
       <p id="said" role="status"></p>
     </form>
   </div>
+</section>
+<section class="join" id="start" data-after hidden>
+  <div class="card"><h2 data-t="oh">Start with your cycle today</h2><p data-t="ot">Open Sankofa Moon in your browser and add it to your Home Screen. The iPhone and Android store apps come next, with the same account.</p><a class="btn dark" href="https://app.sankofamoon.com" data-t="open">Open the app</a></div>
 </section>
 </main>
 <footer>
