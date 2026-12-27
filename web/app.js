@@ -2,7 +2,7 @@
 const KEY = TRY ? "sankofamoon.tryout" : "sankofamoon.v1", OLD = TRY ? ["-", "--"] : ["sacredmoon.v1", "mooncycle.v1"], $ = s => document.querySelector(s), app = $("#app"), over = $("#over");
 const LANGS = [["en", "English"], ["es", "Español"], ["zh", "中文"], ["ko", "한국어"]], HTMLLANG = { en: "en", es: "es", zh: "zh-Hans", ko: "ko" };
 const guess = (navigator.language || "en").slice(0, 2), fresh = () => ({ lang: HTMLLANG[guess] ? guess : "en", people: [], cur: 0, plus: false, until: 0, trial: null, agreed: null, remind: true, intimate: false, mine: [], checks: [], notes: "", auto: false, gift: 0, off: null, read: [], push: false, topic: "", account: "", reg: "", draft: null, links: [], saved: [], invite: "", team: false, noteam: false });
-const VERSION = "41";   // raise it with every build that goes to testers. It stands at the end of You
+const VERSION = "42";   // raise it with every build that goes to testers. It stands at the end of You
 let S = fresh(), view = "today", tab = 0, world = -1, month = 0, graph = 0, sheet = null, skip = 0, range = null, armed = false, page = "", autoPick = false;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD[0]) || localStorage.getItem(OLD[1]) || "{}") }; } catch {}
 (S.people ?? []).forEach(p => { delete p.pap; });   // a question that is gone since version 37
@@ -141,8 +141,9 @@ const FACE = "sankofamoon.face", faceFlag = v => { try { return v === undefined 
 // Turns it on: with the passkey that this account has, or a new one
 async function addFace() {
   let got = null; const had = faceOn();
-  if (had) got = await server.faceCheck(lockGet()?.id).catch(() => null);
-  if (!got) { if (had && net.state?.staff) { toast(T("passnot")); return false; } try { got = await server.addKey(); } catch (e) { if (e.name === "InvalidStateError") got = await server.faceCheck().catch(() => null); if (!got) { toast(T(e.status === 403 ? "passstaff" : e.status ? "offline" : "passnot")); return false; } } }
+  // The account may have a passkey that belongs to the old address or another phone. Asking for it first showed a sheet with nothing in it. So a phone that never used one makes its own
+  if (had && (lockGet()?.id || net.state?.staff)) got = await server.faceCheck(lockGet()?.id).catch(() => null);
+  if (!got) { if (had && net.state?.staff) { toast(T("passstaff")); return false; } try { got = await server.addKey(); } catch (e) { if (e.name === "InvalidStateError") got = await server.faceCheck().catch(() => null); if (!got) { toast(T(e.status === 403 ? "passstaff" : e.status ? "offline" : "passnot")); return false; } } }
   S.key = true; faceFlag("on"); lockPut({ on: true, id: got.id, user: got.user }); if (net.state) net.state.faceid = Math.max(1, net.state.faceid ?? 0); await Vault.addFace(server.face).catch(() => {}); save(); toast(T("passok")); return true;
 }
 // Asked once on each phone, after registering, signing in or an update
