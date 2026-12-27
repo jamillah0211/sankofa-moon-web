@@ -1,0 +1,964 @@
+Europe/Lisbon|Atlantic/Azores|Atlantic/Madeira|Europe/Madrid
+Aveiro|Azores|Beja|Braga|Bragança|Castelo Branco|Coimbra|Faro|Guarda|Leiria|Lisbon|Madeira|Portalegre|Porto|Santarém|Setúbal|Viana do Castelo|Vila Real|Viseu|Évora
+Abrantes|14|39.47|-8.20
+Abraveses|18|40.68|-7.92
+Abrigada|10|39.14|-9.02
+Adaúfe|3|41.59|-8.40
+A dos Cunhados|10|39.15|-9.30
+A dos Francos|9|39.32|-9.05
+Afurada de Baixo|13|41.14|-8.65
+Aguada de Cima||40.52|-8.43
+Água de Pau|1|37.72|-25.51|1
+Água de Pena|11|32.70|-16.78|2
+Água Longa|13|41.25|-8.49
+Águas Santas|13|41.21|-8.58
+Aguçadoura|13|41.43|-8.78
+Águeda||40.58|-8.44
+Aguiar da Beira|8|40.82|-7.54
+Ajuda|10|38.70|-9.21
+Alagoa|12|39.36|-7.54
+Alandroal|19|38.70|-7.40
+Albergaria-a-Velha||40.69|-8.48
+Albufeira|7|37.09|-8.25
+Alcabideche|10|38.73|-9.41
+Alcácer do Sal|15|38.37|-8.51
+Alcains|5|39.92|-7.46
+Alcanede|14|39.42|-8.82
+Alcanena|14|39.46|-8.67
+Alcanhões|14|39.30|-8.66
+Alcântara|10|38.70|-9.17
+Alcantarilha|7|37.13|-8.35
+Alcobaça|9|39.55|-8.98
+Alcochete|15|38.76|-8.96
+Alcoentre|10|39.21|-8.96
+Alcoitão|10|38.73|-9.39
+Alcoutim|7|37.47|-7.47|3
+Aldeia de Joanes|5|40.14|-7.52
+Aldeia de Paio Pires|15|38.62|-9.08
+Aldeia Nova|2|37.93|-7.41|3
+Aldoar|13|41.17|-8.67
+Alegrete|12|39.24|-7.32
+Alenquer|10|39.05|-9.01
+Alfama|10|38.71|-9.13
+Alfândega da Fé|4|41.34|-6.96
+Alfarelos|6|40.15|-8.65
+Alfeizerão|9|39.50|-9.10
+Alfena|13|41.24|-8.52
+Alferrarede|14|39.48|-8.17
+Alfornelos|10|38.76|-9.21
+Alfragide|10|38.73|-9.22
+Algés|10|38.70|-9.23
+Algoz|7|37.16|-8.30
+Algueirão|10|38.80|-9.34
+Alhadas|6|40.19|-8.79
+Alhandra|10|38.93|-9.01
+Alhos Vedros|15|38.65|-9.02
+Alijó|17|41.28|-7.47
+Aljezur|7|37.32|-8.80
+Aljubarrota|9|39.57|-8.93
+Aljustrel|2|37.88|-8.17
+Almada|15|38.68|-9.16
+Almancil|7|37.09|-8.03
+Almargem|10|38.84|-9.27
+Almeirim|14|39.21|-8.63
+Almodôvar|2|37.51|-8.06
+Almograve|2|37.66|-8.79
+Alpendurada|13|41.09|-8.25
+Alpiarça|14|39.26|-8.58
+Alqueidão da Serra|9|39.62|-8.78
+Alter do Chão|12|39.20|-7.66
+Alto da Maia|13|41.21|-8.57
+Altura|7|37.18|-7.50
+Alvaiázere|9|39.82|-8.38
+Alvalade|10|38.75|-9.14
+Alvide|10|38.71|-9.42
+Alvito|2|38.26|-7.99
+Alvor|7|37.13|-8.59
+Alvorninha|9|39.38|-9.04
+Amadora|10|38.75|-9.23
+Amarante|13|41.27|-8.08
+Amares|3|41.63|-8.35
+Ameal|13|41.17|-8.60
+Amiães de Baixo|14|39.44|-8.73
+Amor|9|39.80|-8.86
+Amora|15|38.63|-9.12
+Amorim|13|41.41|-8.75
+Anadia||40.44|-8.43
+Ançã|6|40.27|-8.52
+Angeiras|13|41.27|-8.71
+Angra do Heroísmo|1|38.65|-27.22|1
+Angústias|1|38.53|-28.63|1
+Anjos|10|38.73|-9.14
+Ansião|9|39.91|-8.44
+Anta|13|41.27|-8.63
+Antanhol|6|40.17|-8.46
+Apelação|10|38.81|-9.13
+Apúlia|3|41.49|-8.76
+Apúlia e Fão|3|41.51|-8.77
+Aradas||40.62|-8.64
+Arazede|6|40.29|-8.65
+Arco da Calheta|11|32.72|-17.15|2
+Arcos||40.45|-8.44
+Arcos|3|41.52|-8.42
+Arcos de Valdevez|16|41.85|-8.42
+Arcozelo|13|41.06|-8.63
+Areeiro|10|38.74|-9.14
+Areosa|13|41.18|-8.59
+Areosa|16|41.72|-8.86
+Arganil|6|40.22|-8.05
+Argivai|13|41.38|-8.73
+Argoncilhe||41.03|-8.54
+Armação de Pêra|7|37.10|-8.36
+Armamar|18|41.11|-7.69
+Arões|3|41.46|-8.21
+Arouca||40.93|-8.24
+Arraiolos|19|38.72|-7.98
+Arranhó|10|38.95|-9.13
+Arrentela|15|38.62|-9.10
+Arrifana||40.92|-8.50
+Arrifes|1|37.77|-25.70|1
+Arronches|12|39.12|-7.29
+Arruda dos Vinhos|10|38.98|-9.08
+Árvore|13|41.34|-8.72
+Assafarge|6|40.16|-8.43
+Atalaia|12|39.46|-7.87
+Atouguia da Baleia|9|39.34|-9.33
+Avanca||40.81|-8.57
+Aveiras de Cima|10|39.14|-8.90
+Aveiro||40.65|-8.65
+Avelar|9|39.92|-8.36
+Aveleda|3|41.52|-8.47
+Aver-o-Mar|13|41.41|-8.78
+Aves|13|41.37|-8.41
+Avintes|13|41.11|-8.55
+Avis|12|39.05|-7.89
+Azambuja|10|39.07|-8.87
+Azeitão|15|38.52|-9.01
+Azenha|13|41.08|-8.62
+Azevedo|13|41.15|-8.57
+Azinhaga|10|39.05|-9.35
+Azinhaga|14|39.35|-8.53
+Azoia|10|38.78|-9.48
+Azueira|10|39.01|-9.29
+Baguim do Monte|13|41.19|-8.54
+Baião|13|41.16|-8.03
+Bairro Alto|10|38.71|-9.14
+Bairro da Madre de Deus|10|38.74|-9.12
+Bairro do Alto da Boavista|10|38.74|-9.21
+Bairro do Loreto|6|40.23|-8.45
+Bairro Novo|3|41.54|-8.41
+Bairro Silva Braga|13|41.17|-8.63
+Baixa|10|38.71|-9.14
+Balazar|13|41.40|-8.62
+Baltar|13|41.19|-8.39
+Barcarena|10|38.73|-9.28
+Barcelos|3|41.53|-8.62
+Barqueiros|3|41.49|-8.73
+Barrancos|2|38.13|-6.98|3
+Barreiro|15|38.66|-9.07
+Barro||40.62|-8.62
+Barrosas|13|41.36|-8.30
+Batalha|9|39.66|-8.82
+Beato António|10|38.73|-9.10
+Beduido||40.76|-8.56
+Beiriz de Baixo|13|41.40|-8.72
+Beja|2|38.01|-7.86
+Belas|10|38.78|-9.26
+Bela Vista|13|41.16|-8.59
+Belém|10|38.70|-9.19
+Belmonte|5|40.36|-7.35
+Belver|4|41.25|-7.28
+Bemfica|14|39.14|-8.69
+Benavente|14|38.98|-8.81
+Benedita|9|39.42|-8.97
+Benfica|10|38.75|-9.20
+Bensafrim|7|37.16|-8.74
+Beringel|2|38.06|-7.98
+Biscoitos|1|38.78|-27.25|1
+Boaventura|11|32.82|-16.97|2
+Boa Vista|9|39.78|-8.75
+Boavista dos Pinheiros|2|37.58|-8.66
+Bobadela|10|38.81|-9.10
+Boliqueime|7|37.14|-8.16
+Bombarral|9|39.27|-9.16
+Bomfim|13|41.15|-8.59
+Bonjoia|13|41.15|-8.58
+Borba|19|38.81|-7.45
+Boticas|17|41.69|-7.67
+Bougado|13|41.34|-8.55
+Braga|3|41.55|-8.42
+Bragança|4|41.81|-6.76
+Branca||40.77|-8.48
+Brito|3|41.46|-8.36
+Buarcos|6|40.17|-8.88
+Bucelas|10|38.90|-9.12
+Buraca|10|38.73|-9.20
+Cabanas de Tavira|7|37.14|-7.60
+Cabanas de Torres|10|39.16|-9.07
+Cabanas de Viriato|18|40.48|-7.97
+Cabeça Gorda|2|37.92|-7.79
+Cabeceiras de Basto|3|41.51|-7.99
+Cabo Ruivo|10|38.76|-9.10
+Cabouco|1|37.77|-25.57|1
+Cacém|10|38.77|-9.30
+Cacia||40.68|-8.60
+Cacilhas|15|38.69|-9.15
+Cadafais|10|39.00|-9.00
+Cadaval|10|39.24|-9.10
+Cais do Pico|1|38.53|-28.32|1
+Caldas da Rainha|9|39.40|-9.14
+Caldas de Vizela|3|41.38|-8.31
+Caldelas|3|41.67|-8.38
+Calendário|3|41.40|-8.53
+Calheta|1|38.60|-28.02|1
+Calheta|11|32.73|-17.18|2
+Camacha (Porto Santo)|11|33.09|-16.34|2
+Camacha (Santa Cruz)|11|32.68|-16.84|2
+Câmara de Lobos|11|32.65|-16.98|2
+Camarate|10|38.80|-9.13
+Campanário|11|32.67|-17.04|2
+Campanhã|13|41.16|-8.57
+Campelos|10|39.20|-9.24
+Campinas|13|41.17|-8.65
+Campo|13|41.19|-8.46
+Campo|18|40.71|-7.91
+Campo de Besteiros|18|40.56|-8.13
+Campo De Ourique|10|38.72|-9.17
+Campo Grande|10|38.75|-9.17
+Campolide|10|38.73|-9.16
+Campo Maior|12|39.02|-7.06
+Campo Pequeno|10|38.74|-9.14
+Canas de Senhorim|18|40.50|-7.90
+Candoso|3|41.43|-8.32
+Caneças|10|38.81|-9.23
+Canelas|13|41.08|-8.60
+Canhas|11|32.69|-17.11|2
+Caniçal|11|32.74|-16.74|2
+Caniço|11|32.65|-16.84|2
+Canidelo|13|41.12|-8.65
+Cano|12|38.96|-7.76
+Cantanhede|6|40.35|-8.59
+Caparica|15|38.66|-9.20
+Caranguejeira|9|39.75|-8.71
+Carapinheira|6|40.21|-8.65
+Carcavelos|10|38.69|-9.32
+Carnaxide|10|38.73|-9.25
+Carnide|10|38.77|-9.18
+Carrazeda de Anciães|4|41.24|-7.31
+Carregado|10|39.02|-8.98
+Carregal do Sal|18|40.43|-8.00
+Carreira|9|39.87|-8.85
+Cartaxo|14|39.16|-8.79
+Carvalhosa|13|41.30|-8.36
+Carvoeiro|7|37.10|-8.47
+Cascais|10|38.70|-9.42
+Castanheira de Pera|9|40.01|-8.21
+Castanheira do Ribatejo|10|38.99|-8.97
+Castelo Branco|1|38.52|-28.71|1
+Castelo Branco|5|39.82|-7.49
+Castelo de Paiva||41.06|-8.26
+Castelo de Vide|12|39.42|-7.46
+Castelões de Cepeda|13|41.20|-8.34
+Castelo Viegas|6|40.16|-8.41
+Castro Daire|18|40.90|-7.93
+Castro Marim|7|37.22|-7.44
+Castro Verde|2|37.70|-8.09
+Caxias|10|38.70|-9.28
+Cela|9|39.54|-9.03
+Celorico da Beira|8|40.64|-7.39
+Celorico de Basto|3|41.39|-8.00
+Cercal|15|37.80|-8.67
+Charneca|10|38.78|-9.14
+Charneca de Caparica|15|38.62|-9.19
+Chavão|3|41.45|-8.60
+Chaves|17|41.74|-7.47
+Chelas|10|38.74|-9.12
+Cidade Universitária|10|38.75|-9.16
+Cinfães|18|41.07|-8.09
+Cobre|10|38.71|-9.44
+Coimbra|6|40.21|-8.42
+Colares|10|38.80|-9.45
+Comporta|15|38.38|-8.79
+Conceição|7|37.15|-7.60
+Condeixa-a-Nova|6|40.11|-8.50
+Constância|14|39.48|-8.34
+Contumil|13|41.17|-8.58
+Coronado|13|41.29|-8.56
+Corroios|15|38.64|-9.15
+Cortegaça||40.95|-8.62
+Coruche|14|38.96|-8.53
+Corujeira|13|41.16|-8.58
+Corujeira de Dentro|11|32.67|-16.92|2
+Costa da Caparica|15|38.64|-9.23
+Costa de Caparica|15|38.64|-9.24
+Cova da Moura|10|39.06|-9.35
+Covilhã|5|40.28|-7.51
+Crestuma|13|41.07|-8.50
+Cristelo|3|41.48|-8.70
+Cruz|13|41.17|-8.58
+Cuba|2|38.17|-7.89
+Cucujães||40.87|-8.51
+Curral das Freiras|11|32.72|-16.97|2
+Custoias|8|41.11|-7.32
+Damaia|10|38.75|-9.21
+Darque|16|41.68|-8.80
+Eiras|6|40.25|-8.42
+Eirol||40.61|-8.54
+Eixo||40.63|-8.57
+Elvas|12|38.88|-7.16
+Entroncamento|14|39.47|-8.47
+Ericeira|10|38.96|-9.42
+Ermesinde|13|41.22|-8.55
+Ermidas|15|38.00|-8.38
+Ervedosa do Douro|18|41.17|-7.47
+Esgueira||40.65|-8.63
+Esmoriz||40.96|-8.63
+Espargo||40.92|-8.57
+Espinho||41.01|-8.64
+Espinho|3|41.55|-8.36
+Esporões|3|41.51|-8.42
+Esposende|3|41.54|-8.78
+Estarreja||40.76|-8.57
+Estela|13|41.45|-8.75
+Estói|7|37.10|-7.89
+Estômbar|7|37.15|-8.49
+Estoril|10|38.71|-9.40
+Estreito da Calheta|11|32.74|-17.19|2
+Estreito de Câmara de Lobos|11|32.66|-17.00|2
+Estremoz|19|38.84|-7.59
+Évora|19|38.57|-7.90
+Fafe|3|41.45|-8.17
+Faial|11|32.78|-16.85|2
+Fajã da Ovelha|11|32.77|-17.23|2
+Fajã de Baixo|1|37.75|-25.65|1
+Falagueira|10|38.76|-9.23
+Falcão|13|41.16|-8.58
+Famalicão|9|39.54|-9.08
+Famões|10|38.79|-9.21
+Fanhões|10|38.88|-9.15
+Fânzeres|13|41.17|-8.53
+Faria|3|41.48|-8.67
+Faro|7|37.02|-7.93
+Fátima|14|39.62|-8.65
+Favaios|17|41.27|-7.50
+Fazendas de Almeirim|14|39.18|-8.57
+Feira||40.93|-8.54
+Felgueiras|13|41.37|-8.19
+Fenais da Ajuda|1|37.85|-25.32|1
+Fenais da Luz|1|37.82|-25.64|1
+Ferragudo|7|37.12|-8.52
+Ferreira|13|41.27|-8.34
+Ferreira do Alentejo|2|38.06|-8.11
+Ferreira do Zêzere|14|39.69|-8.29
+Ferreiras|7|37.13|-8.24
+Ferreiros (Amares)|3|41.63|-8.36
+Ferreiros (Vila Nova de Famalicão)|3|41.35|-8.55
+Ferrel|9|39.36|-9.32
+Feteira|1|38.65|-27.15|1
+Fiães||40.99|-8.53
+Figueira da Foz|6|40.15|-8.86
+Figueira de Castelo Rodrigo|8|40.89|-6.96
+Figueiró|13|41.30|-8.17
+Figueiró dos Vinhos|9|39.90|-8.28
+Fontanelas|10|38.85|-9.44
+Fonte Bastardo|1|38.69|-27.08|1
+Fornos de Algodres|8|40.63|-7.54
+Fortios|12|39.32|-7.50
+Foz do Arelho|9|39.44|-9.21
+Foz do Douro|13|41.15|-8.67
+Foz do Sousa|13|41.10|-8.50
+Fradelos|3|41.37|-8.60
+Francos|13|41.17|-8.64
+Frazão|13|41.26|-8.40
+Freamunde|13|41.29|-8.34
+Freixo de Espada à Cinta|4|41.09|-6.81
+Fronteira|12|39.06|-7.65
+Frossos|3|41.57|-8.45
+Funchal|11|32.67|-16.93|2
+Fundão|5|40.14|-7.50
+Furnas|1|37.78|-25.31|1
+Fuzeta|7|37.05|-7.75
+Gaeiras|9|39.37|-9.13
+Gafanha||40.64|-8.71
+Gafanha da Encarnação||40.62|-8.73
+Galegos|3|41.56|-8.57
+Gandra|3|41.52|-8.76
+Gandra|13|41.20|-8.43
+Gavião|12|39.46|-7.93
+Gemunde|13|41.27|-8.65
+Godim|13|41.15|-8.59
+Godim|17|41.17|-7.80
+Góis|6|40.16|-8.11
+Golegã|14|39.40|-8.49
+Gondizalves|3|41.54|-8.46
+Gondomar|13|41.14|-8.53
+Graça|10|38.72|-9.13
+Grândola|15|38.18|-8.57
+Granja|13|41.15|-8.57
+Grijó|13|41.03|-8.58
+Gualtar|3|41.57|-8.39
+Guarda|8|40.54|-7.27
+Gueifães|13|41.22|-8.60
+Gueral|3|41.46|-8.63
+Guia|7|37.13|-8.30
+Guifões|13|41.20|-8.67
+Guimarães|3|41.44|-8.30
+Guisande|3|41.48|-8.45
+Gulpilhares|13|41.08|-8.64
+Horta|1|38.54|-28.63|1
+Idanha-a-Nova|5|39.92|-7.24
+Ílhavo||40.60|-8.67
+Intendente|10|38.72|-9.14
+Joane|3|41.44|-8.41
+Jovim|13|41.11|-8.52
+Juncal|9|39.60|-8.90
+Lago|3|41.62|-8.41
+Lagoa|1|37.74|-25.57|1
+Lagoa|7|37.14|-8.45
+Lagos|7|37.10|-8.67
+Lajes (Lajes do Pico)|1|38.40|-28.25|1
+Lajes (Praia da Vitória)|1|38.76|-27.10|1
+Lajes das Flores|1|39.38|-31.18|1
+Lamas||40.99|-8.57
+Lamego|18|41.10|-7.81
+Laranjeiro|7|37.07|-7.81
+Laranjeiro|15|38.66|-9.15
+Lavos|6|40.09|-8.83
+Lavra|13|41.26|-8.72
+Lavradio|15|38.67|-9.05
+Leça da Palmeira|13|41.19|-8.70
+Leça do Bailio|13|41.21|-8.63
+Leiria|9|39.74|-8.81
+Lever|13|41.07|-8.48
+Linda-a-Velha|10|38.71|-9.24
+Linhó|10|38.77|-9.38
+Lisbon|10|38.73|-9.15
+Lobão||40.99|-8.49
+Lordelo|3|41.37|-8.38
+Lordelo|13|41.23|-8.40
+Lordelo do Ouro|13|41.15|-8.65
+Loriga|8|40.33|-7.69
+Lorvão|6|40.26|-8.32
+Loulé|7|37.14|-8.02
+Loureira|9|39.66|-8.69
+Loures|10|38.83|-9.17
+Louriçal|9|40.00|-8.74
+Lourinhã|10|39.24|-9.31
+Lourosa||40.98|-8.55
+Lousã|6|40.12|-8.25
+Lousada|13|41.28|-8.28
+Lumiar|10|38.77|-9.16
+Luso||40.38|-8.38
+Lustosa|13|41.34|-8.32
+Luz|7|37.09|-7.70
+Mação|14|39.56|-7.99
+Macedo de Cavaleiros|4|41.54|-6.96
+Maceira|9|39.69|-8.89
+Maceirinha|9|39.67|-8.90
+Machico|11|32.72|-16.77|2
+Macieira da Maia|13|41.34|-8.67
+Macieira de Cambra||40.86|-8.37
+Macieira de Rates|3|41.44|-8.63
+Madalena|1|38.54|-28.53|1
+Madalena (Paredes)|13|41.22|-8.33
+Madalena (Vila Nova de Gaia)|13|41.10|-8.65
+Madalena|14|39.57|-8.45
+Mafra|10|38.94|-9.33
+Maia|1|37.83|-25.39|1
+Maia|13|41.24|-8.62
+Malveira|10|38.93|-9.26
+Mangualde|18|40.60|-7.76
+Manta Rota|7|37.17|-7.52
+Manteigas|8|40.40|-7.54
+Marco da Oliveirinha||40.61|-8.62
+Marco de Canavezes|13|41.18|-8.15
+Margaride|13|41.36|-8.20
+Marinha Grande|9|39.75|-8.93
+Marinhais|14|39.05|-8.70
+Marinhas|3|41.56|-8.78
+Mariz|3|41.53|-8.67
+Marmelete|7|37.31|-8.67
+Marvão|12|39.39|-7.38
+Marvila|10|38.74|-9.10
+Massamá|10|38.75|-9.28
+Massarelos|13|41.15|-8.63
+Matosinhos|13|41.18|-8.69
+Meadela|16|41.71|-8.80
+Mealhada||40.38|-8.45
+Meca|10|39.08|-9.03
+Mêda|8|40.97|-7.26
+Meia Via|14|39.47|-8.50
+Meinedo|13|41.25|-8.26
+Melres|13|41.07|-8.40
+Mem Martins|10|38.79|-9.34
+Merelim|3|41.59|-8.47
+Mértola|2|37.64|-7.66
+Mesão Frio|17|41.16|-7.89
+Mexilhoeira Grande|7|37.16|-8.61
+Milagres|9|39.79|-8.79
+Milharado|10|38.95|-9.20
+Milheirós|13|41.21|-8.59
+Milheirós de Poiares||40.92|-8.47
+Minas de São Domingos|2|37.67|-7.50|3
+Minde|14|39.52|-8.69
+Mindelo|13|41.32|-8.72
+Mira|6|40.43|-8.74
+Mira|9|39.54|-8.72
+Miramar|13|41.07|-8.65
+Miranda do Corvo|6|40.09|-8.33
+Miranda do Douro|4|41.50|-6.27
+Mirandela|4|41.49|-7.19
+Mire de Tibães|3|41.56|-8.48
+Mogadouro|4|41.34|-6.71
+Moimenta da Beira|18|40.98|-7.62
+Moita|15|38.65|-8.99
+Moita dos Ferreiros|10|39.25|-9.22
+Monção|16|42.08|-8.48|3
+Moncarapacho|7|37.08|-7.79
+Monchique|7|37.32|-8.56
+Mondim de Basto|17|41.41|-7.95
+Monforte|12|39.05|-7.44
+Monsanto|14|39.46|-8.71
+Montalegre|17|41.82|-7.79
+Montalvinho|14|39.48|-8.31
+Montalvo|14|39.48|-8.30
+Montargil|12|39.08|-8.17
+Monte Estoril|10|38.71|-9.41
+Monte Gordo|7|37.18|-7.45
+Montemor-o-Novo|19|38.65|-8.21
+Montemor-o-Velho|6|40.17|-8.69
+Monte Real|9|39.85|-8.86
+Monte Redondo|9|39.90|-8.83
+Montijo|15|38.71|-8.97
+Mora|19|38.94|-8.16
+Moreira (Gondomar)|13|41.06|-8.39
+Moreira (Maia)|13|41.25|-8.65
+Moreira de Conegos|3|41.39|-8.34
+Mortágua|18|40.40|-8.23
+Moscavide e Portela|10|38.78|-9.10
+Mosteirô||40.90|-8.53
+Mosteiros|1|37.89|-25.82|1
+Moura|2|38.14|-7.45|3
+Mourão|19|38.38|-7.34|3
+Mozelos|16|41.87|-8.40
+Murça|17|41.41|-7.45
+Murtosa||40.74|-8.64
+Nadadouro|9|39.42|-9.19
+Nariz||40.54|-8.59
+Nazaré|9|39.60|-9.07
+Negreiros|3|41.44|-8.61
+Negrelos|13|41.35|-8.40
+Neiral|13|41.15|-8.58
+Nelas|18|40.53|-7.85
+Neves|2|38.02|-7.81
+Nevogilde|13|41.17|-8.68
+Nine|3|41.46|-8.55
+Nisa|12|39.51|-7.65
+Noeda|13|41.15|-8.58
+Nogueira|13|41.24|-8.59
+Nogueira da Regedoura||41.01|-8.59
+Nordeste|1|37.83|-25.15|1
+Nossa Senhora do Monte|11|32.67|-16.90|2
+Óbidos|9|39.36|-9.16
+Odemira|2|37.60|-8.64
+Odivelas|10|38.79|-9.18
+Oeiras|10|38.69|-9.31
+Oiã||40.54|-8.54
+Oleiros|5|39.92|-7.91
+Olhalvo|10|39.10|-9.07
+Olhão|7|37.03|-7.84
+Olho Marinho|9|39.33|-9.23
+Olhos de Água|7|37.09|-8.19
+Olivais|10|38.77|-9.11
+Olival|10|38.77|-9.25
+Olival|13|41.05|-8.54
+Olival Basto|10|38.79|-9.17
+Oliveira|3|41.48|-8.47
+Oliveira de Azemeis||40.84|-8.48
+Oliveira de Frades|18|40.73|-8.17
+Oliveira do Bairro||40.51|-8.49
+Oliveira do Douro|13|41.12|-8.58
+Oliveira do Hospital|6|40.36|-7.86
+Oliveira do Mondego|6|40.32|-8.22
+Oliveirinha||40.61|-8.59
+Ota|10|39.11|-8.99
+Ourém|14|39.64|-8.59
+Ourique|2|37.65|-8.23
+Ovar||40.86|-8.63
+Paço de Arcos|10|38.70|-9.29
+Paços|13|41.16|-8.67
+Paços de Brandão||40.98|-8.58
+Paços de Ferreira|13|41.28|-8.38
+Paderne|7|37.18|-8.20
+Paialvo|14|39.56|-8.47
+Palhaça||40.53|-8.60
+Palmeira|3|41.59|-8.43
+Palmela|15|38.57|-8.90
+Pampilhosa||40.34|-8.43
+Pampilhosa da Serra|6|40.05|-7.95
+Paranhos|13|41.17|-8.60
+Parchal|7|37.14|-8.52
+Pardilhó||40.80|-8.63
+Parede|10|38.69|-9.35
+Paredes|13|41.20|-8.33
+Paredes de Coura|16|41.91|-8.56
+Parque das Nações|10|38.77|-9.10
+Pataias|9|39.67|-9.00
+Pedras Rubras|13|41.24|-8.67
+Pedrógão Grande|9|39.92|-8.15
+Pedroso|13|41.41|-8.75
+Pedrouços|13|41.19|-8.59
+Pego|14|39.46|-8.15
+Penacova|6|40.27|-8.28
+Penafiel|13|41.21|-8.28
+Penamacor|5|40.17|-7.17
+Penedo Gordo|2|37.98|-7.92
+Penedono|18|40.99|-7.39
+Penela|6|40.03|-8.38
+Peniche|9|39.36|-9.38
+Pêra|7|37.12|-8.34
+Perafita|13|41.18|-8.25
+Pereiro|13|41.17|-8.65
+Perelhal|3|41.53|-8.69
+Pero Pinheiro|10|38.86|-9.32
+Perozinho|13|41.07|-8.59
+Peso da Régua|17|41.16|-7.79
+Piedade|15|38.67|-9.16
+Pinhal Novo|15|38.63|-8.91
+Pinheiro Grande|14|39.39|-8.43
+Pinheiro Manso|13|41.16|-8.65
+Pinhel|8|40.77|-7.07
+Poceirão|14|38.83|-8.79
+Poiares|6|40.21|-8.26
+Pombal|9|39.92|-8.63
+Ponta Delgada|1|37.74|-25.67|1
+Ponta do Sol|11|32.68|-17.10|2
+Ponta Garça|1|37.72|-25.37|1
+Ponte|3|41.47|-8.33
+Ponte da Barca|16|41.80|-8.42
+Ponte de Lima|16|41.77|-8.58
+Ponte de Sôr|12|39.25|-8.01
+Pontével|14|39.15|-8.84
+Pontinha|10|38.77|-9.20
+Porches|7|37.13|-8.40
+Portalegre|12|39.29|-7.43
+Portel|19|38.31|-7.70
+Portimão|7|37.14|-8.54
+Porto|13|41.15|-8.61
+Porto Covo|15|37.85|-8.79
+Porto da Cruz|11|32.77|-16.83|2
+Porto de Mós|7|37.09|-8.68
+Porto de Mós|9|39.60|-8.82
+Porto Judeu|1|38.65|-27.12|1
+Porto Martins|1|38.68|-27.06|1
+Porto Moniz|11|32.87|-17.17|2
+Porto Salvo|10|38.72|-9.30
+Povoação|1|37.75|-25.25|1
+Póvoa de Lanhoso|3|41.58|-8.27
+Póvoa de Santa Iria|10|38.86|-9.06
+Póvoa de Santo Adrião|10|38.80|-9.17
+Póvoa de Varzim|13|41.38|-8.76
+Póvoa e Meadas|12|39.51|-7.52
+Prado|3|41.60|-8.46
+Pragal|15|38.67|-9.17
+Praia da Vitória|1|38.73|-27.07|1
+Praia do Ribatejo|14|39.47|-8.35
+Prazeres|10|38.71|-9.17
+Principe Real|10|38.72|-9.15
+Prior Velho|10|38.79|-9.12
+Proença-a-Nova|5|39.75|-7.92
+Quarteira|7|37.07|-8.10
+Queijas|10|38.72|-9.26
+Quelfes|7|37.06|-7.82
+Queluz|10|38.76|-9.25
+Quinta de Santo António|15|38.65|-9.24
+Quinta do Anjo|15|38.57|-8.94
+Quinta Do Conde|15|38.57|-9.04
+Quinta do Gato||40.63|-8.62
+Rabo de Peixe|1|37.81|-25.58|1
+Ramada|10|38.80|-9.19
+Ramalde do Meio|13|41.18|-8.64
+Real|3|41.56|-8.44
+Rebordões|13|41.36|-8.42
+Rebordosa|13|41.22|-8.41
+Recarei|13|41.15|-8.41
+Redondo|19|38.65|-7.55
+Refojos de Basto|3|41.51|-8.00
+Reguengo|12|39.30|-7.39
+Reguengos de Monsaraz|19|38.43|-7.53
+Relva|1|37.75|-25.72|1
+Rendufe|3|41.63|-8.41
+Resende|18|41.11|-7.97
+Restelo|10|38.70|-9.21
+Riachos|14|39.44|-8.51
+Riba de Ave|3|41.40|-8.39
+Ribeira Brava|11|32.67|-17.06|2
+Ribeira de Frades|6|40.21|-8.48
+Ribeira de Pena|17|41.52|-7.80
+Ribeira Grande|1|38.52|-28.70|1
+Ribeira Grande (Ribeira Grande)|1|37.82|-25.52|1
+Ribeirão|3|41.36|-8.57
+Ribeira Seca (Calheta de São Jorge)|1|38.60|-27.98|1
+Ribeira Seca (Ribeira Grande)|1|37.82|-25.53|1
+Ribeira Seca (Vila Franca do Campo)|1|37.72|-25.42|1
+Ribeirinha|1|38.66|-27.18|1
+Rio de Loba|18|40.67|-7.88
+Rio de Mouro|10|38.77|-9.33
+Rio Maior|14|39.34|-8.94
+Rio Mau (Penafiel)|13|41.06|-8.37
+Rio Mau (Vila do Conde)|13|41.40|-8.68
+Rio Meão||40.96|-8.58
+Rio Tinto|13|41.18|-8.56
+Ronfe|3|41.44|-8.38
+Rosairinho|15|38.68|-9.01
+Rosto de Cão|1|37.74|-25.64|1
+Sabrosa|17|41.27|-7.58
+Sabugal|8|40.35|-7.09
+Sacavém|10|38.79|-9.11
+Sagres|7|37.01|-8.94
+Salir de Matos|9|39.43|-9.09
+Salreu||40.74|-8.56
+Salvada|2|37.94|-7.77
+Salvaterra de Magos|14|39.03|-8.79
+Samil|4|41.78|-6.76
+Samora Correia|14|38.94|-8.87
+Samouco|15|38.72|-9.00
+Sande|3|41.70|-8.39
+Sandim|13|41.04|-8.51
+Sanfins||40.93|-8.53
+Sangalhos||40.49|-8.47
+Santa Bárbara|1|38.70|-27.34|1
+Santa Bárbara de Nexe|7|37.11|-7.97
+Santa Catarina da Serra|9|39.68|-8.69
+Santa Clara|6|40.20|-8.44
+Santa Comba Dão|18|40.40|-8.13
+Santa Cruz|11|32.69|-16.79|2
+Santa Cruz|17|41.76|-7.47
+Santa Cruz da Graciosa|1|39.09|-28.01|1
+Santa Cruz das Flores|1|39.46|-31.13|1
+Santa Cruz do Bispo|13|41.21|-8.67
+Santa Iria da Azóia|10|38.84|-9.10
+Santa Luzia|7|37.10|-7.66
+Santa Luzia|11|32.66|-16.91|2
+Santa Margarida da Coutada|14|39.45|-8.32
+Santa Maria de Avioso|13|41.27|-8.61
+Santa Maria de Belém|10|38.70|-9.20
+Santa Maria Maior|11|32.65|-16.89|2
+Santa Marta de Penaguião|17|41.21|-7.78
+Santana|11|32.80|-16.88|2
+Santarém|14|39.23|-8.69
+Santiago do Cacém|15|38.02|-8.69
+Santo André|12|39.06|-8.24
+Santo André|15|38.06|-8.78
+Santo Antão do Tojal|10|38.85|-9.14
+Santo António|11|32.66|-16.93|2
+Santo António da Charneca|15|38.63|-9.03
+Santo António dos Olivais|6|40.22|-8.41
+Santo Isidoro|10|39.00|-9.40
+Santo Izidoro|13|41.21|-8.14
+Santo Ovídio|13|41.11|-8.60
+Santos-o-Velho|10|38.71|-9.16
+Santo Tirso|13|41.34|-8.48
+São Bartolomeu|1|38.67|-27.29|1
+São Bartolomeu|10|39.28|-9.28
+São Bartolomeu de Messines|7|37.26|-8.29
+São Brás de Alportel|7|37.15|-7.89
+São Domingos de Rana|10|38.70|-9.34
+São Félix da Marinha|13|41.04|-8.62
+São Gonçalo|11|32.66|-16.87|2
+São João||40.87|-8.61
+São João da Madeira||40.90|-8.49
+São João da Pesqueira|18|41.15|-7.40
+São João das Lampas|10|38.87|-9.40
+São João da Talha|10|38.82|-9.10
+São João de Areias|18|40.39|-8.07
+São João de Ver||40.96|-8.55
+São João dos Montes|10|38.94|-9.02
+São Jorge|11|32.82|-16.90|2
+São Jorge de Arroios|10|38.73|-9.14
+São Julião|12|39.32|-7.31
+São Julião do Tojal|10|38.86|-9.13
+São Luis|2|37.72|-8.66
+São Mamede|10|38.71|-9.14
+São Mamede de Infesta|13|41.19|-8.61
+São Marcos da Serra|7|37.36|-8.38
+São Martinho|11|32.64|-16.94|2
+São Martinho do Bispo|6|40.21|-8.46
+São Martinho do Porto|9|39.51|-9.13
+São Mateus|1|38.66|-27.27|1
+São Miguel de Rio Torto|14|39.43|-8.22
+São Miguel do Couto|13|41.33|-8.46
+São Paulo|10|38.71|-9.14
+São Paulo de Frades|6|40.25|-8.39
+São Pedro da Cadeira|10|39.07|-9.37
+São Pedro da Cova|13|41.14|-8.50
+São Pedro de Alva|6|40.30|-8.17
+São Pedro do Sul|18|40.76|-8.07
+São Romão|8|40.40|-7.71
+São Roque||40.87|-8.47
+São Roque|1|37.75|-25.64|1
+São Roque|11|32.67|-16.92|2
+São Roque do Pico|1|38.52|-28.31|1
+São Sebastião|1|38.67|-27.09|1
+São Sebastião da Pedreira|10|38.73|-9.15
+São Teotónio|2|37.51|-8.71
+São Tiago de Custoias|13|41.20|-8.63
+São Vicente|1|37.82|-25.67|1
+São Vicente|11|32.80|-17.04|2
+São Vicente do Paul|14|39.35|-8.62
+Sardão|13|41.12|-8.59
+Sardoal|14|39.53|-8.16
+Sarilhos Pequenos|15|38.68|-8.98
+Sátão|18|40.74|-7.73
+Seia|8|40.42|-7.71
+Seixal|15|38.64|-9.10
+Seixezelo|13|41.03|-8.55
+Selho|3|41.42|-8.35
+Semelhe|3|41.55|-8.46
+Sendim|4|41.39|-6.43
+Senhora da Graça dos Padrões|2|37.56|-7.97
+Senhora da Hora|13|41.19|-8.65
+Senhora da Luz|7|37.09|-8.73
+Senhora do Porto|13|41.17|-8.63
+Sequeira|8|40.55|-7.23
+Sermonde|13|41.05|-8.58
+Sernancelhe|18|40.90|-7.49
+Seroa|13|41.27|-8.43
+Serpa|2|37.95|-7.60
+Serra de El-Rei|9|39.33|-9.27
+Sertã|5|39.80|-8.10
+Serzedelo|3|41.40|-8.37
+Serzedo|3|41.41|-8.23
+Serzedo|13|41.05|-8.62
+Sesimbra|15|38.44|-9.10
+Sete Rios|10|38.74|-9.16
+Setúbal|15|38.52|-8.89
+Sever do Vouga||40.73|-8.37
+Silva Escura|13|41.26|-8.58
+Silvalde||40.99|-8.63
+Silveira|10|39.11|-9.36
+Silves|7|37.19|-8.44
+Sines|15|37.96|-8.87
+Sintra|10|38.80|-9.38
+Sobrado|13|41.21|-8.45
+Sobral de Monte Agraço|10|39.02|-9.15
+Sobralinho|10|38.92|-9.03
+Sobreda|15|38.65|-9.19
+Sobreira|17|41.52|-7.80
+Sobreposta|3|41.55|-8.34
+Sol Posto||40.63|-8.62
+Soure|6|40.06|-8.63
+Souto||40.98|-8.62
+Souto da Carpalhosa|9|39.85|-8.84
+Tábua|6|40.36|-8.03
+Tabuaço|18|41.12|-7.57
+Tadim|3|41.51|-8.49
+Taipas|3|41.48|-8.35
+Tarouca|18|41.02|-7.78
+Tavarede|6|40.17|-8.85
+Tavira|7|37.13|-7.65
+Tebosa|3|41.48|-8.48
+Teixoso|5|40.31|-7.46
+Telões|13|41.31|-8.11
+Terras de Bouro|3|41.72|-8.31
+Terrugem|10|38.71|-9.29
+Tocha|6|40.31|-8.75
+Tomar|14|39.60|-8.41
+Tondela|18|40.52|-8.08
+Torre de Moncorvo|4|41.17|-7.05
+Torres Novas|14|39.48|-8.54
+Torres Vedras|10|39.09|-9.26
+Trafaria|15|38.67|-9.23
+Tramagal|14|39.45|-8.25
+Trancoso|8|40.78|-7.35
+Travanca|6|40.32|-8.19
+Treixedo|18|40.43|-8.09
+Trofa|13|41.34|-8.56
+Tunes|7|37.17|-8.26
+Turquel|9|39.46|-8.98
+Ulgueira|10|38.79|-9.48
+Unhos|10|38.82|-9.12
+Urgeses|3|41.43|-8.30
+Urra|12|39.23|-7.40
+Vagos||40.56|-8.68
+Vairão|13|41.33|-8.67
+Valadares (Baião)|13|41.15|-7.98
+Valadares (Vila Nova de Gaia)|13|41.09|-8.63
+Valado de Frades|9|39.58|-9.02
+Valbom|13|41.13|-8.56
+Vale da Amoreira|12|39.07|-7.70
+Vale de Cambra||40.85|-8.39
+Vale de Figueira|14|39.31|-8.63
+Vale de Santarém|14|39.19|-8.73
+Válega||40.84|-8.58
+Valença|16|42.03|-8.65|3
+Valenza|16|42.02|-8.63
+Valongo||40.62|-8.45
+Valongo|13|41.19|-8.50
+Valpaços|17|41.61|-7.31
+Várzea|3|41.52|-8.58
+Velas|1|38.68|-28.21|1
+Venda do Pinheiro|10|38.92|-9.23
+Vendas Novas|19|38.68|-8.46
+Ventosa|10|39.13|-9.08
+Vermoim|13|41.24|-8.61
+Vestiaria|9|39.55|-9.00
+Vialonga|10|38.87|-9.08
+Viana do Alentejo|19|38.33|-8.00
+Viana do Castelo|16|41.69|-8.83
+Vidago|17|41.64|-7.57
+Vidais|9|39.37|-9.05
+Vidigueira|2|38.21|-7.80
+Vieira de Leiria|9|39.87|-8.93
+Vieira do Minho|3|41.63|-8.14
+Vila|16|42.03|-8.16
+Vila Baleira|11|33.06|-16.33|2
+Vilaça|3|41.52|-8.48
+Vila Chã||40.87|-8.47
+Vila Chã de Ourique|14|39.17|-8.77
+Vila Cova|3|41.55|-8.72
+Vila Cova|13|41.32|-8.16
+Vila da Lixa|13|41.32|-8.15
+Vila de Rei|5|39.68|-8.15
+Vila do Bispo|7|37.08|-8.91
+Vila do Conde|13|41.35|-8.75
+Vila Flor|4|41.31|-7.15
+Vila Franca de Xira|10|38.96|-8.99
+Vila Franca do Campo|1|37.72|-25.43|1
+Vila Frescainha|3|41.54|-8.64
+Vila Meã|13|41.25|-8.18
+Vilamoura|7|37.09|-8.12
+Vila Nova da Barquinha|14|39.46|-8.44
+Vila Nova da Telha (Maia)|13|41.26|-8.67
+Vila Nova da Telha (Vila Nova de Gaia)|13|41.07|-8.64
+Vila Nova De Cacela|7|37.17|-7.53
+Vila Nova de Cerveira|16|41.94|-8.74
+Vila Nova de Famalicão|3|41.41|-8.52
+Vila Nova de Foz Côa|8|41.08|-7.14
+Vila Nova de Gaia|13|41.12|-8.61
+Vila Nova de Milfontes|2|37.72|-8.78
+Vila Nova de Paiva|18|40.85|-7.73
+Vila Pouca de Aguiar|17|41.50|-7.64
+Vila Praia de Âncora|16|41.81|-8.85
+Vilar||40.63|-8.63
+Vilar de Andorinho|13|41.11|-8.59
+Vilar de Figos|3|41.48|-8.65
+Vilar do Paraíso|13|41.09|-8.62
+Vila Real|17|41.30|-7.74
+Vila Real de Santo António|7|37.20|-7.42
+Vilarinho|13|41.36|-8.33
+Vila Seca|3|41.50|-8.69
+Vila Velha de Ródão|5|39.66|-7.68
+Vila Verde|3|41.65|-8.44
+Vila Verde dos Francos|10|39.15|-9.12
+Vila Viçosa|19|38.78|-7.42
+Vilela|17|41.23|-7.60
+Vimeiro|10|39.18|-9.32
+Vimioso|4|41.58|-6.53
+Vinhais|4|41.84|-7.01
+Viseu|18|40.66|-7.91
+Vizela|3|41.39|-8.26
+Vizela|13|41.38|-8.25
+Vouzela|18|40.72|-8.11
+Zambujeira do Mar|2|37.53|-8.78
+Zibreira|14|39.48|-8.61

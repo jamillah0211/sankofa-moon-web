@@ -1,0 +1,647 @@
+Pacific/Auckland|Pacific/Chatham
+Auckland|Bay of Plenty|Canterbury|Chatham Islands|Gisborne|Hawke's Bay Region|Manawatu-Wanganui|Marlborough|Nelson Region|Northland|Otago|Southland|Taranaki Region|Tasman District|Waikato Region|Wellington Region|West Coast
+Acacia Bay|14|-38.70|176.03
+Addington|2|-43.55|172.62
+Ahipara|9|-35.17|173.16
+Aidanfield|2|-43.57|172.57
+Akina|5|-39.65|176.84
+Albany||-36.72|174.70
+Alexandra|10|-45.25|169.37
+Alicetown|15|-41.21|174.89
+Allenton|2|-43.89|171.74
+Amberley|2|-43.16|172.73
+Andersons Bay|10|-45.90|170.53
+Aotea|15|-39.63|175.31
+Arakura|15|-41.23|174.95
+Aranui|2|-43.51|172.70
+Aro Valley|15|-41.29|174.76
+Arrowtown|10|-44.94|168.81
+Arthurs Point|10|-44.98|168.67
+Ascot Park|15|-41.12|174.87
+Ashburton|2|-43.90|171.73
+Ashhurst|6|-40.29|175.75
+Atawhai|8|-41.23|173.32
+Auckland||-36.85|174.76
+Avalon|15|-41.20|174.92
+Avenal|11|-46.40|168.34
+Avondale||-36.88|174.70
+Avondale|2|-43.50|172.69
+Avonhead|2|-43.51|172.55
+Avonside|2|-43.52|172.66
+Awakeri|1|-38.00|176.90
+Awapuni|6|-40.38|175.58
+Awarua Plains|11|-46.48|168.38
+Balaclava|10|-45.89|170.46
+Balclutha|10|-46.23|169.75
+Balmoral||-36.89|174.74
+Bayswater||-36.82|174.77
+Bay View|5|-39.42|176.87
+Beach Haven||-36.79|174.68
+Beachlands||-36.88|175.00
+Beckenham|2|-43.56|172.64
+Belfast|2|-43.45|172.63
+Bell Block|12|-39.03|174.15
+Belmont||-36.81|174.79
+Belmont|15|-41.19|174.91
+Bethlehem|1|-37.69|176.11
+Bexley|2|-43.51|172.71
+Birchville|15|-41.09|175.09
+Birkdale||-36.80|174.70
+Birkenhead||-36.81|174.72
+Bishopdale|2|-43.48|172.58
+Bishopdale|8|-41.29|173.26
+Blenheim|7|-41.52|173.95
+Blockhouse Bay||-36.92|174.70
+Bluff|11|-46.60|168.33
+Botany Downs||-36.91|174.92
+Boulcott|15|-41.20|174.91
+Brighton|10|-45.95|170.33
+Brightwater|13|-41.38|173.12
+Brockville|10|-45.86|170.45
+Brooklyn|15|-41.31|174.76
+Brown Owl|15|-41.10|175.09
+Browns Bay||-36.72|174.74
+Bryndwr|2|-43.50|172.59
+Bucklands Beach||-36.86|174.90
+Bulls|6|-40.17|175.38
+Burnham|2|-43.62|172.32
+Burnside|2|-43.50|172.56
+Burwood|2|-43.50|172.70
+Cable Bay|9|-34.99|173.49
+Camborne|15|-41.09|174.87
+Cambridge|14|-37.88|175.44
+Campbells Bay||-36.75|174.76
+Cannons Creek|15|-41.14|174.87
+Carterton|15|-41.02|175.53
+Casebrook|2|-43.48|172.59
+Cashmere|2|-43.57|172.63
+Castlepoint|15|-40.90|176.22
+Caversham|10|-45.89|170.47
+Chatswood||-36.82|174.71
+Christchurch|2|-43.53|172.63
+Churton Park|15|-41.21|174.81
+Clarks Beach||-37.14|174.71
+Clarkville|2|-43.42|172.62
+Claudelands|14|-37.78|175.28
+Clevedon||-37.00|175.05
+Clifton|2|-43.56|172.75
+Clifton|11|-46.45|168.36
+Clive|5|-39.58|176.92
+Cloverlea|6|-40.35|175.59
+Cockle Bay||-36.90|174.94
+Colville|14|-36.63|175.47
+Concord|10|-45.90|170.45
+Coromandel|14|-36.76|175.50
+Corstorphine|10|-45.90|170.46
+Crofton Downs|15|-41.26|174.76
+Cromwell|10|-45.04|169.20
+Dairy Flat||-36.67|174.65
+Dallington|2|-43.51|172.67
+Dannevirke|6|-40.21|176.10
+Darfield|2|-43.48|172.12
+Dargaville|9|-35.93|173.88
+Days Bay|15|-41.28|174.91
+Diamond Harbour|2|-43.63|172.73
+Drury||-37.10|174.95
+Dunedin|10|-45.87|170.50
+Ealing|2|-44.05|171.42
+Eastbourne|15|-41.30|174.90
+Eastern Beach||-36.87|174.90
+East Gore|11|-46.09|168.95
+East Taieri|10|-45.90|170.33
+Eden Terrace||-36.87|174.76
+Edgecumbe|1|-37.98|176.83
+Ellerslie||-36.90|174.81
+Eltham|12|-39.43|174.30
+Enner Glynn|8|-41.31|173.25
+Epsom||-36.89|174.77
+Epuni|15|-41.20|174.93
+Fairfield|10|-45.90|170.40
+Farm Cove||-36.89|174.88
+Favona||-36.93|174.80
+Featherston|15|-41.11|175.32
+Fendalton|2|-43.52|172.60
+Fitzherbert|6|-40.38|175.63
+Fitzroy|12|-39.05|174.10
+Flaxmere|5|-39.62|176.78
+Forrest Hill||-36.76|174.75
+Foxton|6|-40.47|175.29
+Foxton Beach|6|-40.46|175.23
+Frankleigh Park|12|-39.08|174.06
+Frankton|10|-45.02|168.73
+Frankton Junction|14|-37.80|175.27
+Freemans Bay||-36.85|174.74
+Gate Pa|1|-37.72|176.14
+Georgetown|11|-46.42|168.36
+Geraldine|2|-44.09|171.24
+Gisborne|4|-38.65|178.00
+Gladstone|11|-46.39|168.35
+Glendale|15|-41.25|174.95
+Glendene||-36.89|174.64
+Glendowie||-36.86|174.87
+Glengarry|11|-46.40|168.37
+Glen Innes||-36.87|174.86
+Gleniti|2|-44.38|171.20
+Glenwood|2|-44.38|171.19
+Gore|11|-46.10|168.94
+Grafton||-36.86|174.77
+Grasmere|11|-46.38|168.33
+Green Bay||-36.93|174.67
+Greenhithe||-36.77|174.69
+Green Island|10|-45.89|170.43
+Greerton|1|-37.73|176.13
+Grenada North|15|-41.19|174.84
+Grenada Village|15|-41.21|174.82
+Grey Lynn||-36.86|174.74
+Greymouth|16|-42.47|171.20
+Greytown|15|-41.08|175.46
+Half Moon Bay||-36.88|174.89
+Halfway Bush|10|-45.85|170.47
+Halswell|2|-43.58|172.57
+Hamilton|14|-37.78|175.28
+Hamilton East|14|-37.79|175.29
+Hamilton West|14|-37.79|175.27
+Hampstead|2|-43.91|171.75
+Hamurana|1|-38.03|176.27
+Hanmer Springs|2|-42.52|172.82
+Harewood|2|-43.48|172.58
+Haruru|9|-35.28|174.05
+Hastings|5|-39.64|176.85
+Hataitai|15|-41.30|174.79
+Haumoana|5|-39.60|176.95
+Hauraki||-36.80|174.78
+Havelock North|5|-39.67|176.88
+Hawera|12|-39.59|174.28
+Hawthorndale|11|-46.40|168.38
+Heathcote Valley|2|-43.58|172.71
+Heidelberg|11|-46.43|168.37
+Hei Hei|2|-43.53|172.52
+Helensville||-36.68|174.45
+Henderson||-36.88|174.62
+Heretaunga (Upper Hutt City)|15|-41.15|175.03
+Hicks Bay|4|-37.60|178.30
+Highland Park||-36.90|174.90
+Hikurangi|9|-35.60|174.30
+Hillcrest||-36.79|174.73
+Hillsborough||-36.92|174.75
+Hillsborough|2|-43.56|172.67
+Hokitika|16|-42.72|170.97
+Hokowhitu|6|-40.36|175.63
+Homai||-37.02|174.88
+Homedale|15|-41.27|174.95
+Hoon Hay|2|-43.56|172.61
+Hornby|2|-43.55|172.53
+Houghton Bay|15|-41.34|174.79
+Howick||-36.89|174.93
+Huntly|14|-37.56|175.16
+Huntsbury|2|-43.57|172.65
+Hurdon|12|-39.08|174.04
+Ilam|2|-43.52|172.57
+Inglewood|12|-39.16|174.18
+Invercargill|11|-46.40|168.35
+Island Bay|15|-41.34|174.77
+Jack's Point|10|-45.07|168.75
+Jerusalem|6|-39.55|175.07
+Johnsonville|15|-41.22|174.80
+Judea|1|-37.70|176.14
+Judgeford|15|-41.12|174.93
+Kaharoa|1|-38.00|176.23
+Kaiapoi|2|-43.38|172.64
+Kaikohe|9|-35.40|173.80
+Kaitaia|9|-35.11|173.26
+Kaiti|4|-38.67|178.03
+Karaka Bays|15|-41.31|174.83
+Karori|15|-41.28|174.74
+Karoro|16|-42.47|171.19
+Katikati|1|-37.55|175.92
+Kaukapakapa||-36.62|174.50
+Kawakawa|9|-35.38|174.07
+Kawerau|1|-38.10|176.70
+Kelburn|15|-41.28|174.77
+Kelson|15|-41.18|174.93
+Kelston||-36.90|174.66
+Kelvin Grove|6|-40.33|175.65
+Kenmure|10|-45.88|170.46
+Kennedys Bush|2|-43.60|172.58
+Kensington|2|-44.41|171.25
+Kerikeri|9|-35.23|173.95
+Kew|11|-46.43|168.35
+Khandallah|15|-41.24|174.79
+Kihikihi|14|-38.03|175.35
+Kilbirnie|15|-41.32|174.80
+Kingsland||-36.87|174.73
+Kingswell|11|-46.44|168.36
+Kirwee|2|-43.50|172.22
+Kohimarama||-36.86|174.84
+Konini||-36.93|174.64
+Kopuaranga|15|-40.83|175.67
+Kumeu||-36.77|174.57
+Ladbrooks|2|-43.62|172.53
+Lake Hawea|10|-44.61|169.26
+Leeston|2|-43.77|172.30
+Leigh||-36.28|174.82
+Levin|6|-40.63|175.28
+Lincoln||-36.86|174.62
+Lincoln|2|-43.65|172.48
+Loburn|2|-43.25|172.53
+Lower Hutt|15|-41.22|174.92
+Lyall Bay|15|-41.33|174.79
+Lynfield||-36.93|174.72
+Lynmouth|12|-39.06|174.05
+Lyttelton|2|-43.60|172.72
+Macandrew Bay|10|-45.87|170.60
+Mahora|5|-39.62|176.84
+Mairehau|2|-43.50|172.64
+Maketu|1|-37.77|176.45
+Manaia|12|-39.55|174.13
+Mangapapa|4|-38.64|178.01
+Mangawhai|9|-36.12|174.57
+Mangawhai Heads|9|-36.09|174.57
+Mangere||-36.97|174.80
+Mangere East||-36.97|174.82
+Mangorei|12|-39.15|174.08
+Manukau City||-36.99|174.88
+Manurewa||-37.02|174.88
+Manurewa East||-37.02|174.91
+Maoribank|15|-41.11|175.09
+Maori Hill|10|-45.86|170.49
+Mapua|13|-41.25|173.10
+Maraenui|5|-39.51|176.90
+Maraetai||-36.88|175.05
+Maramarua|14|-37.25|175.23
+Marchwiel|2|-44.38|171.23
+Martinborough|15|-41.21|175.43
+Marton|6|-40.07|175.38
+Marybank|8|-41.23|173.32
+Maryhill|10|-45.88|170.48
+Massey||-36.84|174.61
+Massey East||-36.83|174.62
+Masterton|15|-40.96|175.66
+Matamata|14|-37.81|175.76
+Mataura|11|-46.18|168.85
+Maungaraki|15|-41.21|174.87
+Maungatapere|9|-35.75|174.20
+Maupuia|15|-41.30|174.82
+Mayfield|7|-41.50|173.95
+McLaren Park||-36.89|174.61
+Meadowbank||-36.87|174.82
+Mellons Bay||-36.88|174.93
+Melrose|15|-41.32|174.79
+Merivale|2|-43.51|172.61
+Merrilands|12|-39.07|174.10
+Methven|2|-43.63|171.65
+Milford||-36.77|174.77
+Milson|6|-40.33|175.61
+Milton|10|-46.12|169.97
+Mission Bay||-36.85|174.83
+Moana|8|-41.28|173.25
+Moera|15|-41.23|174.90
+Moerewa|9|-35.38|174.03
+Monaco|8|-41.30|173.21
+Morningside||-36.87|174.73
+Morningside|9|-35.73|174.32
+Mornington|10|-45.88|170.47
+Mornington|15|-41.32|174.77
+Morrinsville|14|-37.65|175.52
+Mosgiel|10|-45.88|170.35
+Motueka|13|-41.13|173.02
+Moturoa|12|-39.06|174.04
+Mount Cook|15|-41.30|174.77
+Mount Eden||-36.88|174.76
+Mount Maunganui|1|-37.64|176.19
+Mount Pleasant|2|-43.56|172.72
+Mount Victoria|15|-41.30|174.79
+Muriwai Beach||-36.84|174.43
+Murrays Bay||-36.73|174.75
+Murupara|1|-38.47|176.70
+Musselburgh|10|-45.90|170.51
+Naenae|15|-41.20|174.94
+Napier|5|-39.49|176.91
+Narrow Neck||-36.82|174.80
+Nelson|8|-41.27|173.28
+Nelson South|8|-41.29|173.27
+Netherby|2|-43.90|171.76
+New Brighton|2|-43.52|172.73
+New Brighton North|2|-43.49|172.72
+Newfield|11|-46.42|168.38
+Newlands|15|-41.22|174.82
+New Lynn||-36.91|174.69
+Newmarket||-36.87|174.78
+New Plymouth|12|-39.07|174.08
+Newton||-36.86|174.75
+Newtown|15|-41.31|174.78
+New Windsor||-36.90|174.70
+Ngaio|15|-41.25|174.77
+Ngaruawahia|14|-37.67|175.16
+Ngatea|14|-37.28|175.50
+Ngongotaha|1|-38.08|176.20
+Ngunguru|9|-35.62|174.50
+Normanby|12|-39.53|174.28
+Normandale|15|-41.20|174.88
+Northcote|2|-43.49|172.61
+North East Valley|10|-45.85|170.53
+Northland|15|-41.28|174.76
+North Shore||-36.80|174.75
+Northwood|2|-43.46|172.61
+Oakura|12|-39.12|173.95
+Oamaru|10|-45.10|170.97
+Ohakune|6|-39.41|175.40
+Ohinemutu|1|-38.15|176.28
+Ohope Beach|1|-37.98|177.08
+Omokoroa|1|-37.65|176.03
+Onehunga||-36.92|174.78
+Onekawa|5|-39.51|176.89
+Onepoto|15|-41.11|174.84
+Onerahi|9|-35.77|174.37
+Oneroa||-36.78|175.01
+Opaheke||-37.08|174.97
+Opawa|2|-43.55|172.66
+Opoho|10|-45.85|170.52
+Opotiki|1|-38.01|177.29
+Opua|9|-35.32|174.12
+Opunake|12|-39.46|173.86
+Oranga||-36.91|174.79
+Oratia||-36.92|174.62
+Orewa||-36.58|174.68
+Oriental Bay|15|-41.29|174.79
+Oropi|1|-37.84|176.16
+Ostend||-36.80|175.04
+Otahuhu||-36.94|174.84
+Otaki|15|-40.76|175.15
+Otaki Beach|15|-40.75|175.12
+Otangarei|9|-35.69|174.31
+Otara||-36.95|174.87
+Otatara|11|-46.43|168.30
+Oteha Valley||-36.72|174.72
+Otorohanga|14|-38.18|175.20
+Otumoetai|1|-37.67|176.14
+Owairaka||-36.89|174.71
+Owhiro Bay|15|-41.34|174.75
+Oxford|2|-43.30|172.18
+Paekakariki|15|-40.99|174.95
+Paeroa|14|-37.37|175.67
+Pahiatua|6|-40.45|175.84
+Paihia|9|-35.28|174.09
+Pakuranga||-36.88|174.92
+Pakuranga Heights||-36.91|174.88
+Palmerston|10|-45.48|170.72
+Palmerston North|6|-40.36|175.61
+Panmure||-36.88|174.87
+Papakowhai|15|-41.11|174.87
+Papakura||-37.06|174.94
+Papanui|2|-43.50|172.62
+Paparangi|15|-41.22|174.82
+Papatoetoe||-36.97|174.84
+Papatowai|10|-46.56|169.47
+Parakai||-36.65|174.43
+Paraparaumu|15|-40.92|175.02
+Paremata|15|-41.12|174.87
+Paremoremo||-36.77|174.67
+Parklands|2|-43.48|172.69
+Parkside|2|-44.40|171.25
+Parkway|15|-41.25|174.92
+Parnell||-36.87|174.78
+Patea|12|-39.76|174.48
+Patumahoe||-37.18|174.83
+Pauanui|14|-37.02|175.87
+Pauatahanui|15|-41.10|174.92
+Pegasus|2|-43.31|172.69
+Petone|15|-41.23|174.87
+Picton|7|-41.29|174.01
+Piha||-36.95|174.47
+Pinehaven|15|-41.16|175.00
+Pine Hill|10|-45.84|170.52
+Pirongia|14|-38.00|175.20
+Pleasant Point|2|-44.27|171.13
+Plimmerton|15|-41.08|174.87
+Point Chevalier||-36.86|174.70
+Pokeno|14|-37.25|175.02
+Ponsonby||-36.85|174.73
+Porirua|15|-41.13|174.85
+Port Chalmers|10|-45.82|170.62
+Portobello|10|-45.85|170.65
+Prebbleton|2|-43.58|172.52
+Pukekohe East||-37.20|174.95
+Pukerua Bay|15|-41.03|174.90
+Putaruru|14|-38.05|175.78
+Queenstown|10|-45.03|168.66
+Queenwood|14|-37.75|175.27
+Raetihi|6|-39.43|175.28
+Raglan|14|-37.80|174.88
+Rahotu|12|-39.33|173.80
+Rakaia|2|-43.75|172.02
+Ramarama||-37.15|174.95
+Rangiora|2|-43.30|172.58
+Rangiriri|14|-37.43|175.13
+Rapaura|7|-41.47|173.90
+Raumanga|9|-35.74|174.31
+Raumati Beach|15|-40.92|174.98
+Raupunga|5|-39.03|177.22
+Raureka|5|-39.64|176.82
+Ravensbourne|10|-45.87|170.55
+Rawene|9|-35.40|173.50
+Redcliffs|2|-43.56|172.74
+Red Hill||-37.06|174.97
+Redwood|2|-43.47|172.61
+Redwoodtown|7|-41.53|173.95
+Remuera||-36.88|174.80
+Renwick|7|-41.50|173.83
+Riccarton|2|-43.53|172.59
+Richmond|2|-43.51|172.65
+Richmond|11|-46.41|168.36
+Richmond|13|-41.33|173.18
+Riverhead||-36.75|174.60
+Riverstone Terraces|15|-41.11|175.04
+Riverton|11|-46.35|168.02
+Rolleston|2|-43.58|172.38
+Rosebank||-36.87|174.67
+Rosedale||-36.75|174.71
+Rosedale|11|-46.39|168.36
+Roseneath|15|-41.29|174.80
+Roslyn|6|-40.34|175.63
+Roslyn|10|-45.87|170.48
+Rothesay Bay||-36.73|174.74
+Rotorua|1|-38.14|176.25
+Royal Oak||-36.91|174.77
+Ruakaka|9|-35.91|174.45
+Runanga|16|-42.40|171.25
+Russley|2|-43.52|172.53
+Saint Clair|10|-45.92|170.48
+Saint Heliers||-36.85|174.87
+Saint Johns||-36.87|174.84
+Saint Kilda|10|-45.90|170.50
+Saint Martins|2|-43.56|172.65
+Saint Marys Bay||-36.84|174.74
+Sandringham||-36.89|174.73
+Sawyers Bay|10|-45.82|170.60
+Schnapper Rock||-36.75|174.69
+Seatoun|15|-41.32|174.83
+Seaview|2|-44.40|171.24
+Shannon|6|-40.55|175.42
+Shelly Park||-36.91|174.95
+Shiel Hill|10|-45.89|170.53
+Shirley|2|-43.50|172.65
+Silverdale||-36.62|174.68
+Silverstream|15|-41.15|175.00
+Snells Beach||-36.41|174.72
+Sockburn|2|-43.53|172.56
+Solway|15|-40.96|175.61
+Somerfield|2|-43.56|172.63
+Southbridge|2|-43.82|172.25
+South Dunedin|10|-45.89|170.49
+South New Brighton|2|-43.52|172.73
+Southshore|2|-43.55|172.75
+Spotswood|12|-39.07|174.03
+Spreydon|2|-43.56|172.62
+Springlands|7|-41.51|173.94
+Stoke|8|-41.32|173.23
+Stokes Valley|15|-41.18|174.98
+Stratford|12|-39.34|174.28
+Strathern|11|-46.43|168.36
+Strathmore Park|15|-41.33|174.82
+Strowan|2|-43.51|172.61
+Sumner|2|-43.57|172.76
+Sunnyhills||-36.90|174.88
+Sunnyvale||-36.89|174.63
+Swannanoa|2|-43.38|172.47
+Sydenham|2|-43.55|172.64
+Tahunanui|8|-41.29|173.25
+Taihape|6|-39.68|175.80
+Tainui|10|-45.90|170.52
+Taipa|9|-35.00|173.47
+Tairua|14|-37.02|175.85
+Taita|15|-41.18|174.95
+Takaka|13|-40.85|172.80
+Takanini||-37.04|174.93
+Takapuna||-36.79|174.78
+Takaro|6|-40.36|175.59
+Tamaki||-36.89|174.86
+Tamarau|4|-38.68|178.05
+Taneatua|1|-38.07|177.02
+Tangiteroria|9|-35.82|174.05
+Taradale|5|-39.53|176.85
+Taumarunui|6|-38.88|175.26
+Taupiri|14|-37.62|175.18
+Taupo|14|-38.68|176.08
+Tauranga|1|-37.69|176.17
+Tawa|15|-41.17|174.83
+Te Anau|11|-45.42|167.72
+Te Aro|15|-41.29|174.78
+Te Aroha|14|-37.53|175.71
+Te Atatu Peninsula||-36.84|174.65
+Te Atatu South||-36.86|174.65
+Te Awamutu|14|-38.01|175.33
+Te Hapara|4|-38.65|177.99
+Te Kauwhata|14|-37.40|175.15
+Te Kuiti|14|-38.34|175.17
+Templeton|2|-43.55|172.47
+Temple View|14|-37.82|175.23
+Temuka|2|-44.23|171.28
+Te Papapa||-36.92|174.80
+Te Puke|1|-37.78|176.33
+Terrace End|6|-40.35|175.63
+Thames|14|-37.14|175.54
+Thorndon|15|-41.28|174.78
+Three Kings||-36.90|174.75
+Tikipunga|9|-35.69|174.32
+Timaru|2|-44.40|171.25
+Tiniroto|4|-38.77|177.57
+Tinwald|2|-43.92|171.72
+Titahi Bay|15|-41.10|174.83
+Titirangi||-36.94|174.66
+Tokoroa|14|-38.23|175.87
+Totara Park|15|-41.11|175.07
+Tuakau|14|-37.27|174.94
+Turangi|14|-38.99|175.81
+Twizel|2|-44.26|170.10
+Unsworth Heights||-36.75|174.72
+Upper Hutt|15|-41.14|175.05
+Upper Riccarton|2|-43.53|172.57
+Utuhina|1|-38.14|176.23
+Victoria|1|-38.14|176.25
+Vogeltown|12|-39.08|174.08
+Vogeltown|15|-41.31|174.77
+Wadestown|15|-41.27|174.77
+Waharoa|14|-37.77|175.77
+Waiatarua||-36.93|174.58
+Waihi|14|-37.38|175.83
+Waihi Beach|1|-37.40|175.93
+Waikanae|15|-40.88|175.07
+Waikawa|7|-41.27|174.05
+Waikiwi|11|-46.38|168.33
+Waikouaiti|10|-45.59|170.65
+Waikowhai|16|-43.45|169.88
+Waikuku Beach|2|-43.28|172.72
+Waima||-36.94|174.63
+Waimairi Beach|2|-43.48|172.72
+Waimataitai|2|-44.38|171.24
+Waimate|2|-44.73|171.05
+Waimate North|9|-35.32|173.88
+Waimauku||-36.75|174.50
+Wainoni|2|-43.51|172.68
+Wainui|4|-38.69|178.07
+Wainuiomata|15|-41.27|174.95
+Waipawa|15|-41.41|175.52
+Waipu|9|-35.98|174.45
+Wairau Valley||-36.77|174.74
+Wairau Valley|7|-41.57|173.53
+Wairoa (Wairoa District)|5|-39.03|177.37
+Waitakere||-36.85|174.54
+Waitangi|3|-43.95|-176.56|1
+Waitangirua|15|-41.12|174.88
+Waitara|12|-39.00|174.24
+Waitoa|14|-37.62|175.63
+Waiuku||-37.25|174.73
+Waiwhetu|15|-41.22|174.91
+Wakari|10|-45.85|170.48
+Wakefield|13|-41.40|173.05
+Wallaceville|15|-41.13|175.05
+Waltham|2|-43.55|172.65
+Wanaka|10|-44.70|169.15
+Warkworth||-36.40|174.67
+Washdyke|2|-44.35|171.23
+Washington Valley|8|-41.27|173.27
+Waterloo|15|-41.22|174.93
+Waterview||-36.88|174.69
+Watlington|2|-44.40|171.23
+Wattle Downs||-37.04|174.89
+Waverley|10|-45.88|170.54
+Welbourn|12|-39.07|174.09
+Wellington|15|-41.29|174.78
+Wellington Central|15|-41.29|174.78
+Wellsford||-36.28|174.52
+West End|2|-44.39|171.22
+West End|6|-40.37|175.60
+Western Heights||-36.88|174.61
+West Eyreton|2|-43.35|172.38
+West Harbour||-36.82|174.61
+West Melton|2|-43.52|172.37
+Westmere||-36.86|174.72
+Westmorland|2|-43.58|172.60
+Weston|10|-45.08|170.92
+Westown|12|-39.07|174.06
+Westport|16|-41.75|171.60
+Whakarongo|6|-40.33|175.67
+Whakatane|1|-37.96|176.99
+Whangamata|14|-37.20|175.87
+Whanganui|6|-39.93|175.05
+Whangaparaoa||-36.63|174.77
+Whangarei|9|-35.73|174.32
+Whataupoko|4|-38.65|178.02
+Whitby|15|-41.11|174.89
+Whitford||-36.93|174.97
+Whitianga|14|-36.83|175.70
+Wigram|2|-43.55|172.55
+Wilton|15|-41.27|174.76
+Windsor|11|-46.40|168.36
+Windsor Park||-36.74|174.74
+Wingatui|10|-45.88|170.38
+Winton|11|-46.15|168.33
+Wiri||-37.00|174.86
+Witherlea|7|-41.53|173.95
+Woburn|15|-41.22|174.90
+Woodend|2|-43.32|172.67
+Woodlands Park||-36.95|174.62
+Woodridge|15|-41.22|174.83
+Woodville|6|-40.34|175.87
+Yaldhurst|2|-43.52|172.52

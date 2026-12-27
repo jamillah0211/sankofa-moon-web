@@ -1,0 +1,44 @@
+Asia/Qatar
+Al Daayen|Al Khor|Al Wakrah|Al-Shahaniya|Baladiyat ad Dawhah|Baladiyat ar Rayyan|Madinat ash Shamal|Umm Salal
+Ad Dawḩah al Jadīdah|4|25.28|51.53
+Al Ghānim|4|25.28|51.54
+Al Ghuwayrīyah|1|25.83|51.25
+Al Hilāl al Gharbīyah|4|25.26|51.53
+Al Hilāl ash Sharqīyah|4|25.26|51.55
+Al Hitmī|4|25.28|51.55
+Al Jumaylīyah|3|25.61|51.09
+Al Khawr|1|25.68|51.51
+Al Manşūrah|4|25.27|51.53
+Al Markhīyah|4|25.32|51.50
+Al Maţār al ‘Atīq|4|25.25|51.56
+Al ‘Unayzah|4|25.34|51.51
+Al Wakrah|2|25.17|51.60
+Al Wukayr|2|25.15|51.54
+An Najmah|4|25.27|51.54
+Ar Rayyān|5|25.29|51.42
+Ar Ruways|6|26.14|51.21
+Ash Shīḩānīyah|3|25.37|51.22
+As Sadd|4|25.29|51.50
+As Sulţah al Jadīdah|4|25.26|51.51
+Ath Thumāmah Khamsūn|4|25.22|51.55
+Ath Thumāmah Sab‘ah wa Arba‘ūn|4|25.24|51.56
+Ath Thumāmah Sittah wa Arba‘ūn|4|25.23|51.54
+Aţ Ţarfah|4|25.37|51.49
+Az̧ Z̧a‘āyin||25.58|51.48
+Doha|4|25.29|51.53
+Dukhān|3|25.42|50.78
+Farīj al Amīr|5|25.29|51.47
+Farīj Kulayb|4|25.31|51.49
+Farīq al Hitmī|4|25.29|51.53
+Fuwayriţ|6|26.03|51.37
+Lusail||25.42|51.51
+Madīnat ash Shamāl|6|26.13|51.20
+Madīnat Khalīfah|4|25.32|51.48
+Mu‘aydhir Rawḑat Rāshid|5|25.26|51.40
+Musay‘īd|2|24.99|51.55
+Nu‘ayjah|4|25.25|51.53
+Umm Bāb|5|25.21|50.81
+Umm Ghuwaylīnah|3|25.59|51.15
+Umm Lakhbā|4|25.34|51.47
+Umm Şalāl ‘Alī|7|25.47|51.40
+Umm Şalāl Muḩammad|7|25.42|51.41

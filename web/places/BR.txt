@@ -1,0 +1,5833 @@
+America/Sao_Paulo|America/Fortaleza|America/Bahia|America/Recife|America/Maceio|America/Belem|America/Cuiaba|America/Araguaina|America/Campo_Grande|America/Manaus|America/Porto_Velho|America/Santarem|America/Argentina/Cordoba|America/Rio_Branco|America/Boa_Vista|America/La_Paz|America/Eirunepe|America/Noronha|America/Asuncion|America/Guyana|America/Cayenne|America/Montevideo|America/Lima
+Acre|Alagoas|Amapá|Amazonas|Bahia|Ceará|Espírito Santo|Federal District|Goiás|Maranhão|Mato Grosso|Mato Grosso do Sul|Minas Gerais|Paraná|Paraíba|Pará|Pernambuco|Piauí|Rio Grande do Norte|Rio Grande do Sul|Rio de Janeiro|Rondônia|Roraima|Santa Catarina|Sergipe|São Paulo|Tocantins
+Abadia de Goiás|8|-16.76|-49.44
+Abadia dos Dourados|12|-18.49|-47.40
+Abadiânia|8|-16.20|-48.71
+Abaeté|12|-19.16|-45.45
+Abaetetuba|15|-1.72|-48.88|5
+Abaiara|5|-7.36|-39.05|1
+Abaíra|4|-13.25|-41.66|2
+Abaré|4|-8.72|-39.11|2
+Abatiá|13|-23.30|-50.31
+Abdon Batista|23|-27.61|-51.02
+Abelardo Luz|23|-26.56|-52.33
+Abel Figueiredo|15|-4.95|-48.39|5
+Abre Campo|12|-20.30|-42.48
+Abreu e Lima|16|-7.91|-34.90|3
+Abreulândia|26|-9.62|-49.15|7
+Acaiaca|12|-20.36|-43.14
+Açailândia|9|-4.95|-47.50|1
+Acajutiba|4|-11.66|-38.02|2
+Acará|15|-1.96|-48.20|5
+Acarape|5|-4.22|-38.71|1
+Acaraú|5|-2.89|-40.12|1
+Acari|18|-6.44|-36.64|1
+Acari|20|-22.82|-43.34
+Acauã|17|-8.21|-41.08|1
+Aceguá|19|-31.87|-54.17
+Acopiara|5|-6.10|-39.45|1
+Acorizal|10|-15.20|-56.37|6
+Acrelândia (Acrelândia)||-9.83|-66.88|15
+Acreúna|8|-17.40|-50.38
+Açu|18|-5.58|-36.91|1
+Açucena|12|-19.07|-42.55
+Adamantina|25|-21.69|-51.07
+Adelândia|8|-16.41|-50.17
+Adolfo|25|-21.23|-49.64
+Adrianópolis|13|-24.66|-48.99
+Adustina|4|-10.53|-38.10|4
+Afogados da Ingazeira|16|-7.75|-37.64|3
+Afonso Bezerra|18|-5.50|-36.51|1
+Afonso Cláudio|6|-20.07|-41.12
+Afonso Cunha|9|-4.13|-43.32|1
+Afrânio|16|-8.52|-41.01|3
+Afuá|15|-0.16|-50.39|5
+Agrestina|16|-8.46|-35.94|3
+Agricolândia|17|-5.80|-42.66|1
+Agrolândia|23|-27.41|-49.83
+Agronômica|23|-27.27|-49.71
+Água Azul do Norte (Água Azul do Norte)|15|-6.79|-50.47|5
+Água Boa|10|-14.05|-52.16|6
+Água Boa|12|-18.00|-42.39
+Água Branca|1|-9.26|-37.94|4
+Água Branca|14|-7.51|-37.64|3
+Água Branca|17|-5.89|-42.64|1
+Água Clara|11|-20.45|-52.88|8
+Água Comprida|12|-20.06|-48.11
+Água Doce|23|-27.00|-51.56
+Água Doce do Maranhão|9|-2.84|-42.11|1
+Água Doce do Norte|6|-18.55|-40.98
+Água Fria|4|-11.87|-38.77|2
+Água Fria de Goiás|8|-14.98|-47.78
+Aguaí|25|-22.06|-46.98
+Água Limpa|8|-18.07|-48.76
+Aguanil|12|-20.94|-45.39
+Água Nova|18|-6.21|-38.29|1
+Água Preta|16|-8.71|-35.53|3
+Água Rasa|12|-20.43|-45.17
+Agua Rasa|25|-23.57|-46.57
+Água Santa|19|-28.18|-52.03
+Águas Belas|16|-9.11|-37.12|3
+Águas Claras|7|-15.84|-48.03
+Águas da Prata|25|-21.94|-46.72
+Águas de Chapecó|23|-27.07|-52.99
+Águas de Lindóia|25|-22.48|-46.63
+Águas de Santa Bárbara|25|-22.88|-49.24
+Águas de São Pedro|25|-22.60|-47.88
+Águas Formosas|12|-17.08|-40.94
+Águas Frias|23|-26.88|-52.86
+Águas Lindas de Goiás|8|-15.76|-48.28
+Águas Mornas|23|-27.69|-48.82
+Águas Vermelhas|12|-15.75|-41.46
+Agudo|19|-29.65|-53.24
+Agudos|25|-22.47|-48.99
+Agudos do Sul|13|-25.99|-49.34
+Águia Branca|6|-18.98|-40.74
+Aguiar|14|-7.09|-38.17|1
+Aguiarnópolis|26|-6.56|-47.47|1
+Aimorés|12|-19.50|-41.06
+Aiquara|4|-14.13|-39.89|2
+Aiuaba|5|-6.57|-40.12|1
+Aiuruoca|12|-21.98|-44.60
+Ajuricaba|19|-28.24|-53.77
+Alagoa|12|-22.17|-44.64
+Alagoa Grande|14|-7.04|-35.63|1
+Alagoa Nova|14|-7.07|-35.76|1
+Alagoinha|14|-6.95|-35.55|1
+Alagoinha|16|-8.47|-36.78|3
+Alagoinha do Piauí|17|-7.01|-40.94|1
+Alagoinhas|4|-12.14|-38.42|2
+Alambari|25|-23.55|-47.90
+Albertina|12|-22.20|-46.62
+Alcântara|9|-2.40|-44.42|1
+Alcântaras|5|-3.59|-40.55|1
+Alcantil|14|-7.74|-36.06|1
+Alcinópolis|11|-18.32|-53.71|8
+Alcobaça|4|-17.52|-39.20|2
+Aldeias Altas|9|-4.63|-43.47|1
+Alecrim|19|-27.66|-54.76|12
+Alegre|6|-20.76|-41.53
+Alegrete|19|-29.78|-55.79
+Alegrete do Piauí|17|-7.24|-40.86|1
+Alegria|19|-27.83|-54.06
+Além Paraíba|12|-21.89|-42.70
+Alenquer|15|-1.94|-54.74|11
+Alexandria|18|-6.41|-38.02|1
+Alexânia|8|-16.08|-48.51
+Alfenas|12|-21.43|-45.95
+Alfredo Chaves|6|-20.64|-40.75
+Alfredo Marcondes|25|-21.96|-51.41
+Alfredo Vasconcelos|12|-21.15|-43.78
+Alfredo Wagner|23|-27.70|-49.33
+Algodão de Jandaíra|14|-6.90|-36.01|1
+Alhandra|14|-7.44|-34.91|1
+Aliança|16|-7.60|-35.23|3
+Aliança do Tocantins|26|-11.31|-48.94|7
+Almadina|4|-14.71|-39.64|2
+Almas|26|-11.57|-47.17|7
+Almeirim|15|-1.52|-52.58|11
+Almenara|12|-16.18|-40.69
+Almino Afonso|18|-6.15|-37.77|1
+Almirante Tamandaré|13|-25.32|-49.31
+Almirante Tamandaré do Sul|19|-28.11|-52.91
+Aloândia|8|-17.73|-49.48
+Alpercata|12|-18.99|-41.99
+Alpestre|19|-27.25|-53.03
+Alpinópolis|12|-20.86|-46.39
+Alta Floresta|10|-9.88|-56.09|6
+Alta Floresta d'Oeste (Alta Floresta d'Oeste)|21|-11.97|-61.95|10
+Altair|25|-20.52|-49.06
+Altamira|15|-3.20|-52.21|5
+Altamira do Maranhão|9|-4.17|-45.47|1
+Altamira do Paraná|13|-24.80|-52.71
+Altaneira|5|-7.00|-39.74|1
+Alter do Chão|15|-2.50|-54.95|11
+Alterosa|12|-21.25|-46.14
+Altinho|16|-8.49|-36.06|3
+Altinópolis|25|-21.03|-47.37
+Alto Alegre|19|-28.77|-52.99
+Alto Alegre (Alto Alegre)|22|2.90|-61.50|14
+Alto Alegre|25|-21.58|-50.16
+Alto Alegre do Maranhão|9|-4.21|-44.45|1
+Alto Alegre do Pindaré|9|-3.67|-45.85|1
+Alto Alegre dos Parecis|21|-12.13|-61.85|10
+Alto Araguaia|10|-17.31|-53.22|8
+Alto Bela Vista|23|-27.46|-51.88
+Alto Boa Vista|10|-11.67|-51.38|6
+Alto Caparaó|12|-20.44|-41.87
+Alto De Pinheiros|25|-23.55|-46.71
+Alto do Rodrigues|18|-5.29|-36.76|1
+Alto Feliz|19|-29.39|-51.31
+Alto Garças|10|-16.94|-53.53|8
+Alto Horizonte|8|-14.20|-49.34
+Alto Jequitibá|12|-20.43|-41.96
+Alto Longá|17|-5.25|-42.21|1
+Altônia|13|-23.87|-53.90
+Alto Paraguai|10|-14.51|-56.48|6
+Alto Paraíso|13|-23.51|-53.73
+Alto Paraíso|21|-9.72|-63.31|10
+Alto Paraíso de Goiás|8|-14.14|-47.52
+Alto Paraná|13|-23.13|-52.32
+Alto Parnaíba|9|-9.11|-45.93|1
+Alto Piquiri|13|-24.03|-53.44
+Alto Rio Doce|12|-21.03|-43.41
+Alto Rio Novo|6|-19.06|-41.02
+Altos|17|-5.04|-42.46|1
+Alto Santo|5|-5.52|-38.27|1
+Alto Taquari|10|-17.84|-53.28|8
+Alumínio|25|-23.54|-47.26
+Alvarães|3|-3.22|-64.80|9
+Alvarenga|12|-19.42|-41.73
+Álvares Florence|25|-20.32|-49.91
+Álvares Machado|25|-22.08|-51.47
+Álvaro de Carvalho|25|-22.09|-49.72
+Alvinlândia|25|-22.44|-49.76
+Alvinópolis|12|-20.11|-43.05
+Alvorada|19|-30.00|-51.08
+Alvorada|26|-12.48|-49.12|7
+Alvorada de Minas|12|-18.74|-43.37
+Alvorada d'Oeste|21|-11.34|-62.29|10
+Alvorada do Gurguéia|17|-8.45|-43.87|1
+Alvorada do Norte|8|-14.48|-46.49|2
+Alvorada do Sul|13|-22.78|-51.23
+Amajari|22|3.65|-61.37|14
+Amambai|11|-23.10|-55.23|8
+Amapá|2|2.04|-50.79|5
+Amapá do Maranhão|9|-1.68|-46.01|1
+Amaporã|13|-23.10|-52.79
+Amaraji|16|-8.38|-35.45|3
+Amaral Ferrador|19|-30.88|-52.26
+Amaralina|8|-13.93|-49.30
+Amarante|17|-6.24|-42.85|1
+Amarante do Maranhão|9|-5.57|-46.74|1
+Amargosa|4|-13.03|-39.60|2
+Amaturá|3|-3.37|-68.20|9
+Amélia Rodrigues|4|-12.40|-38.76|2
+América Dourada|4|-11.46|-41.44|2
+Americana|25|-22.74|-47.33
+Americano do Brasil|8|-16.25|-49.98
+Américo Brasiliense|25|-21.72|-48.10
+Américo de Campos|25|-20.30|-49.73
+Ametista do Sul|19|-27.36|-53.18
+Amontada|5|-3.36|-39.83|1
+Amorinópolis|8|-16.62|-51.09
+Amparo|14|-7.57|-37.06|3
+Amparo|25|-22.70|-46.76
+Amparo do São Francisco|24|-10.13|-36.93|4
+Amparo do Serra|12|-20.51|-42.80
+Ampére|13|-25.91|-53.47
+Anadia|1|-9.68|-36.30|4
+Anagé|4|-14.61|-41.14|2
+Anahy|13|-24.64|-53.13
+Anajás|15|-0.99|-49.94|5
+Anajatuba|9|-3.26|-44.62|1
+Analândia|25|-22.13|-47.66
+Anamã|3|-3.58|-61.40|9
+Ananás|26|-6.37|-48.07|7
+Ananindeua|15|-1.37|-48.37|5
+Anápolis|8|-16.33|-48.95
+Anapu|15|-3.47|-51.20|5
+Anapurus|9|-3.67|-43.12|1
+Anastácio|11|-20.48|-55.81|8
+Anaurilândia|11|-22.19|-52.72|8
+Anchieta|6|-20.81|-40.65
+Anchieta|23|-26.53|-53.33
+Andaraí|4|-12.81|-41.33|2
+Andirá|13|-23.05|-50.23
+Andorinha|4|-10.34|-39.84|2
+Andradas|12|-22.07|-46.57
+Andradina|25|-20.90|-51.38
+André da Rocha|19|-28.63|-51.57
+Andrelândia|12|-21.74|-44.31
+Angatuba|25|-23.49|-48.41
+Angelândia|12|-17.73|-42.27
+Angélica|11|-22.16|-53.77|8
+Angelim|16|-8.89|-36.29|3
+Angelina|23|-27.57|-48.99
+Angical|4|-12.01|-44.69|2
+Angical do Piauí|17|-6.09|-42.74|1
+Angico|26|-6.39|-47.86|7
+Angicos|18|-5.67|-36.60|1
+Angra dos Reis|20|-23.01|-44.32
+Anguera|4|-12.15|-39.25|2
+Ângulo|13|-23.19|-51.92
+Anhanguera|25|-23.43|-46.79
+Anhembi|25|-22.79|-48.13
+Anhumas|25|-22.30|-51.39
+Anicuns|8|-16.46|-49.96
+Anísio de Abreu|17|-9.19|-43.05|1
+Anita Garibaldi|23|-27.69|-51.13
+Anitápolis|23|-27.90|-49.13
+Anori|3|-3.77|-61.64|9
+Anta Gorda|19|-28.97|-52.00
+Antas|4|-10.41|-38.33|4
+Antonina|13|-25.43|-48.71
+Antonina do Norte|5|-6.78|-39.99|1
+Antônio Almeida|17|-7.22|-44.20|1
+Antônio Cardoso|4|-12.44|-39.12|2
+Antônio Carlos|12|-21.32|-43.75
+Antônio Carlos|23|-27.52|-48.77
+Antônio Dias|12|-19.65|-42.87
+Antônio Gonçalves|4|-10.57|-40.28|2
+Antônio João|11|-22.19|-55.95|8
+Antônio Martins|18|-6.21|-37.91|1
+Antônio Olinto|13|-25.99|-50.20
+Antônio Prado|19|-28.86|-51.28
+Antônio Prado de Minas|12|-21.02|-42.11
+Aparecida|14|-6.78|-38.09|1
+Aparecida|25|-22.85|-45.23
+Aparecida de Goiânia|8|-16.82|-49.24
+Aparecida d'Oeste|25|-20.45|-50.88
+Aparecida do Rio Doce|8|-18.30|-51.15
+Aparecida do Rio Negro|26|-9.95|-47.97|7
+Aparecida do Taboado|11|-20.09|-51.09
+Aperibé|20|-21.62|-42.10
+Apiacá|6|-21.15|-41.57
+Apiacás (Apiacás)|10|-9.54|-57.45|6
+Apiaí|25|-24.51|-48.84
+Apicum-Açu|9|-1.53|-45.08|1
+Apiúna|23|-27.04|-49.39
+Apodi|18|-5.66|-37.80|1
+Aporá|4|-11.66|-38.08|2
+Aporé|8|-18.97|-51.93|8
+Apuarema|4|-13.86|-39.74|2
+Apucarana|13|-23.55|-51.46
+Apuí|3|-7.20|-59.89|9
+Apuiarés|5|-3.95|-39.43|1
+Aquidabã|24|-10.28|-37.02|4
+Aquidauana|11|-20.47|-55.79|8
+Aquiraz|5|-3.90|-38.39|1
+Arabutã|23|-27.16|-52.14
+Araçagi|14|-6.85|-35.38|1
+Araçaí|12|-19.20|-44.25
+Aracaju|24|-10.91|-37.07|4
+Araçariguama|25|-23.44|-47.06
+Araçás|4|-12.21|-38.20|2
+Aracati|5|-4.56|-37.77|1
+Aracatu|4|-14.43|-41.46|2
+Araçatuba|25|-21.21|-50.43
+Araci|4|-11.33|-38.97|2
+Aracitaba|12|-21.34|-43.38
+Aracoiaba|5|-4.37|-38.81|1
+Araçoiaba|16|-7.79|-35.09|3
+Araçoiaba da Serra|25|-23.51|-47.61
+Aracruz|6|-19.82|-40.27
+Araçu|8|-16.36|-49.68
+Araçuaí|12|-16.85|-42.07
+Aragarças|8|-15.90|-52.25
+Aragoiânia|8|-16.91|-49.45
+Aragominas|26|-7.16|-48.53|7
+Araguacema|26|-8.80|-49.56|5
+Araguaçu|26|-12.93|-49.83|7
+Araguaiana|10|-15.73|-51.83
+Araguaína|26|-7.19|-48.21|7
+Araguainha|10|-16.86|-53.03|6
+Araguanã|9|-2.95|-45.66|1
+Araguanã|26|-6.58|-48.64|7
+Araguapaz|8|-15.09|-50.63
+Araguari|12|-18.65|-48.19
+Araguatins|26|-5.65|-48.11|7
+Araioses|9|-2.89|-41.90|1
+Aral Moreira|11|-22.93|-55.64|18
+Aramari|4|-12.08|-38.50|2
+Arambaré|19|-30.91|-51.50
+Arame|9|-4.89|-46.01|1
+Aramina|25|-20.09|-47.79
+Arandu|25|-23.13|-49.05
+Arantina|12|-21.91|-44.26
+Arapeí|25|-22.67|-44.45
+Arapiraca|1|-9.75|-36.66|4
+Arapoema|26|-7.66|-49.06|5
+Araponga|12|-20.67|-42.52
+Arapongas|13|-23.42|-51.42
+Araporã|12|-18.44|-49.19
+Arapoti|13|-24.16|-49.83
+Arapuá|12|-19.03|-46.16
+Arapuã|13|-24.32|-51.79
+Araputanga|10|-15.47|-58.35|6
+Araquari|23|-26.37|-48.72
+Arara|14|-6.83|-35.76|1
+Araranguá|23|-28.94|-49.50
+Araraquara|25|-21.79|-48.18
+Araras|25|-22.36|-47.38
+Ararendá|5|-4.75|-40.83|1
+Arari|9|-3.45|-44.78|1
+Araricá|19|-29.61|-50.92
+Araripe|5|-7.21|-40.14|1
+Araripina|16|-7.58|-40.50|1
+Araruama|20|-22.87|-42.34
+Araruna|13|-23.93|-52.50
+Araruna|14|-6.56|-35.74|1
+Arataca|4|-15.26|-39.41|2
+Aratiba|19|-27.39|-52.30
+Aratuba|5|-4.42|-39.05|1
+Aratuípe|4|-13.08|-39.00|2
+Arauá|24|-11.26|-37.62|4
+Araucária|13|-25.59|-49.41
+Araújos|12|-19.95|-45.17
+Araxá|2|0.00|-51.06|5
+Araxá|12|-19.59|-46.94
+Arcadas|25|-22.72|-46.85
+Arceburgo|12|-21.36|-46.94
+Arco-Íris|25|-21.77|-50.47
+Arcos|12|-20.28|-45.54
+Arcoverde|16|-8.42|-37.05|3
+Areado|12|-21.36|-46.15
+Areal|20|-22.23|-43.11
+Arealva|25|-22.03|-48.91
+Areia|14|-6.96|-35.69|1
+Areia Branca|18|-4.96|-37.14|1
+Areia Branca|24|-10.76|-37.32|4
+Areia de Baraúnas|14|-7.12|-36.94|1
+Areial|14|-7.06|-35.93|1
+Areias|25|-22.58|-44.70
+Areiópolis|25|-22.67|-48.66
+Arenápolis|10|-14.45|-56.85|6
+Arenópolis|8|-16.39|-51.56
+Arês|18|-6.19|-35.16|1
+Argirita|12|-21.61|-42.84
+Aricanduva|12|-17.87|-42.56
+Aricanduva|25|-23.57|-46.52
+Arinos|12|-15.92|-46.11
+Aripuanã|10|-10.18|-59.45|6
+Ariquemes|21|-9.91|-63.04|10
+Ariranha|25|-21.19|-48.79
+Ariranha do Ivaí|13|-24.39|-51.59
+Armação|23|-27.75|-48.51
+Armação dos Búzios|20|-22.75|-41.88
+Armazém|23|-28.26|-49.02
+Arneiroz|5|-6.32|-40.16|1
+Aroazes|17|-6.12|-41.79|1
+Aroeiras|14|-7.55|-35.71|1
+Aroeiras do Itaim|17|-7.28|-41.56|1
+Arraial|17|-6.65|-42.53|1
+Arraial do Cabo|20|-22.97|-42.03
+Arraias|26|-12.93|-46.94|7
+Arroio do Meio|19|-29.40|-51.95
+Arroio do Padre|19|-31.44|-52.42
+Arroio do Sal|19|-29.55|-49.89
+Arroio dos Ratos|19|-30.08|-51.73
+Arroio do Tigre|19|-29.33|-53.09
+Arroio Grande|19|-32.24|-53.09
+Arroio Trinta|23|-26.93|-51.34
+Artur Alvim|25|-23.54|-46.49
+Artur Nogueira|25|-22.57|-47.17
+Aruanã|8|-14.92|-51.08|6
+Arujá|25|-23.40|-46.32
+Arvoredo|23|-27.07|-52.46
+Arvorezinha|19|-28.87|-52.18
+Ascurra|23|-26.96|-49.38
+Aspásia|25|-20.16|-50.73
+Assaí|13|-23.37|-50.84
+Assaré|5|-6.87|-39.88|1
+Assis|25|-22.66|-50.41
+Assis Brasil||-10.94|-69.57|13
+Assis Chateaubriand|13|-24.42|-53.52
+Assunção|14|-7.07|-36.73|1
+Assunção do Piauí|17|-5.86|-41.05|1
+Astolfo Dutra|12|-21.32|-42.86
+Astorga|13|-23.23|-51.67
+Atalaia|1|-9.50|-36.02|4
+Atalaia|13|-23.15|-52.05
+Atalaia do Norte|3|-4.37|-70.19|16
+Atalanta|23|-27.42|-49.78
+Ataléia|12|-18.04|-41.11
+Atibaia|25|-23.12|-46.55
+Atilio Vivacqua|6|-20.91|-41.20
+Atins|9|-2.57|-42.74|1
+Augustinópolis|26|-5.47|-47.89|5
+Augusto Corrêa|15|-1.02|-46.63|1
+Augusto de Lima|12|-18.11|-44.27
+Augusto Pestana|19|-28.51|-53.99
+Áurea|19|-27.70|-52.05
+Aurelino Leal|4|-14.32|-39.33|2
+Auriflama|25|-20.69|-50.55
+Aurilândia|8|-16.68|-50.46
+Aurora|5|-6.94|-38.97|1
+Aurora|23|-27.32|-49.64
+Aurora do Pará|15|-2.13|-47.56|5
+Aurora do Tocantins|26|-12.71|-46.41|7
+Autazes|3|-3.58|-59.13|9
+Avaí|25|-22.15|-49.33
+Avanhandava|25|-21.46|-49.95
+Avaré|25|-23.10|-48.93
+Aveiro|15|-3.61|-55.33|11
+Avelino Lopes|17|-10.14|-43.95|2
+Avelinópolis|8|-16.47|-49.76
+Axixá|9|-2.84|-44.05|1
+Axixá do Tocantins (Axixá do Tocantins)|26|-5.62|-47.79|7
+Axixá do Tocantins (São Miguel do Tocantins)|26|-5.61|-47.77|7
+Babaçulândia|26|-7.20|-47.76|1
+Bacabal|9|-4.23|-44.78|1
+Bacabeira|9|-2.97|-44.32|1
+Bacuri|9|-1.73|-45.14|1
+Bacurituba|9|-2.71|-44.74|1
+Bady Bassitt|25|-20.92|-49.45
+Baependi|12|-21.96|-44.89
+Bagé|19|-31.33|-54.11
+Bagre|15|-1.90|-50.21|5
+Baía da Traição|14|-6.69|-34.94|1
+Baía Formosa|18|-6.37|-35.01|1
+Baianópolis|4|-12.31|-44.54|2
+Baião|15|-2.79|-49.67|5
+Bairro da Penha|25|-23.37|-46.31
+Bairro Parque Nossa Senhora do Carmo|25|-23.41|-46.32
+Baixa do QuinQuim|18|-5.22|-35.62|1
+Baixa Grande|4|-11.96|-40.17|2
+Baixa Grande do Ribeiro|17|-7.85|-45.21|1
+Baixio|5|-6.73|-38.72|1
+Baixo Guandu|6|-19.52|-41.02
+Balbinos|25|-21.90|-49.36
+Baldim|12|-19.29|-43.96
+Baliza|8|-16.20|-52.55|6
+Balneário Arroio do Silva|23|-28.99|-49.42
+Balneário Barra do Sul|23|-26.46|-48.61
+Balneário Camboriú|23|-26.99|-48.63
+Balneário Gaivota|23|-29.16|-49.58
+Balneário Piçarras|23|-26.76|-48.67
+Balneário Pinhal|19|-30.26|-50.24
+Balneário Rincão|23|-28.83|-49.24
+Bálsamo|25|-20.74|-49.58
+Balsa Nova|13|-25.58|-49.64
+Balsas|9|-7.53|-46.04|1
+Bambuí|12|-20.01|-45.98
+Banabuiú|5|-5.31|-38.92|1
+Bananal|25|-22.68|-44.32
+Bananeiras|14|-6.75|-35.63|1
+Bandeira|12|-15.88|-40.56|2
+Bandeira do Sul|12|-21.73|-46.39
+Bandeirante|23|-26.77|-53.64|12
+Bandeirantes|11|-19.92|-54.36|8
+Bandeirantes|13|-23.11|-50.37
+Bandeirantes do Tocantins|26|-7.76|-48.58|7
+Bannach|15|-7.35|-50.40|5
+Banzaê|4|-10.58|-38.61|2
+Barão|19|-29.38|-51.50
+Barão de Antonina|25|-23.63|-49.56
+Barão de Cocais|12|-19.95|-43.49
+Barão de Cotegipe|19|-27.62|-52.38
+Barão de Grajaú|9|-6.76|-43.02|1
+Barão de Melgaço|10|-16.19|-55.97|6
+Barão do Monte Alto|12|-21.24|-42.24
+Barão do Triunfo|19|-30.39|-51.73
+Baraúna|14|-6.64|-36.25|1
+Baraúna|18|-5.08|-37.62|1
+Barbacena|12|-21.23|-43.77
+Barbalha|5|-7.31|-39.30|1
+Barbosa|25|-21.27|-49.95
+Barbosa Ferraz|13|-24.03|-52.01
+Barcarena|15|-1.51|-48.63|5
+Barcelona|18|-5.95|-35.93|1
+Barcelos|3|-0.97|-62.93|9
+Bariri|25|-22.07|-48.74
+Barra|4|-11.09|-43.14|2
+Barra Bonita|23|-26.65|-53.44|12
+Barra Bonita|25|-22.49|-48.56
+Barracão|13|-26.25|-53.63|12
+Barracão|19|-27.67|-51.46
+Barra da Estiva|4|-13.63|-41.33|2
+Barra dAlcântara|17|-6.52|-42.11|1
+Barra da Tijuca|20|-23.00|-43.37
+Barra de Guabiraba|16|-8.42|-35.66|3
+Barra de Santana|14|-7.52|-36.00|1
+Barra de Santa Rosa|14|-6.72|-36.06|1
+Barra de Santo Antônio|1|-9.40|-35.51|4
+Barra de São Francisco|6|-18.75|-40.89
+Barra de São Miguel|1|-9.84|-35.91|4
+Barra de São Miguel|14|-7.75|-36.32|1
+Barra do Bugres|10|-15.07|-57.18|6
+Barra do Chapéu|25|-24.47|-49.02
+Barra do Choça|4|-14.88|-40.58|2
+Barra do Corda|9|-5.51|-45.24|1
+Barra do Garças|10|-15.89|-52.26|6
+Barra do Guarita|19|-27.19|-53.71
+Barra do Jacaré|13|-23.11|-50.18
+Barra do Mendes|4|-11.81|-42.06|2
+Barra do Ouro (Barra do Ouro)|26|-7.69|-47.68|7
+Barra do Piraí|20|-22.47|-43.83
+Barra do Quaraí|19|-30.21|-57.55
+Barra do Ribeiro|19|-30.29|-51.30
+Barra do Rio Azul|19|-27.41|-52.41
+Barra do Rocha|4|-14.21|-39.60|2
+Barra dos Coqueiros|24|-10.91|-37.04|4
+Barra do Turvo|25|-24.76|-48.50
+Barra Funda|19|-27.92|-53.04
+Barra Funda|25|-23.52|-46.67
+Barra Longa|12|-20.28|-43.04
+Barra Mansa|20|-22.54|-44.17
+Barras|17|-4.24|-42.29|1
+Barra Velha|23|-26.63|-48.68
+Barreira|5|-4.29|-38.64|1
+Barreiras|4|-12.15|-44.99|2
+Barreiras do Piauí|17|-9.92|-45.48|1
+Barreirinha|3|-2.79|-57.07|9
+Barreirinhas|9|-2.76|-42.83|1
+Barreiro do Jaíba|12|-15.62|-43.59
+Barreiros|16|-8.82|-35.19|3
+Barretos|25|-20.56|-48.57
+Barrinha|25|-21.19|-48.16
+Barro (Barro)|5|-7.18|-38.78|1
+Barro (Lavras da Mangabeira)|5|-6.72|-38.87|1
+Barro Alto|4|-11.76|-41.91|2
+Barro Alto|8|-14.97|-48.92
+Barrocas|4|-11.53|-39.08|2
+Barro Duro|17|-5.82|-42.51|1
+Barrolândia|26|-9.84|-48.73|7
+Barro Preto|4|-14.81|-39.47|2
+Barroquinha|5|-3.02|-41.14|1
+Barros Cassal|19|-29.09|-52.58
+Barroso|12|-21.19|-43.98
+Barueri|25|-23.51|-46.88
+Bastos|25|-21.92|-50.73
+Bataguassu|11|-21.71|-52.42
+Batalha|1|-9.68|-37.12|4
+Batalha|17|-4.03|-42.08|1
+Batatais|25|-20.89|-47.59
+Batayporã|11|-22.30|-53.27|8
+Baturité|5|-4.33|-38.88|1
+Bauru|25|-22.31|-49.06
+Bayeux|14|-7.12|-34.93|1
+Bebedouro|25|-20.95|-48.48
+Beberibe|5|-4.18|-38.13|1
+Beira Rio|4|-12.25|-42.76|2
+Bela Cruz|5|-3.05|-40.17|1
+Belágua|9|-3.15|-43.51|1
+Bela Vista|11|-22.11|-56.53|8
+Bela Vista|25|-23.56|-46.65
+Bela Vista da Caroba|13|-25.88|-53.66
+Bela Vista de Goiás|8|-16.97|-48.95
+Bela Vista de Minas|12|-19.83|-43.09
+Bela Vista do Maranhão|9|-3.74|-45.25|1
+Bela Vista do Paraíso|13|-23.00|-51.19
+Bela Vista do Piauí|17|-7.97|-41.87|1
+Bela Vista do Toldo|23|-26.27|-50.46
+Belém|1|-9.57|-36.49|4
+Belém|14|-6.69|-35.53|1
+Belém|15|-1.46|-48.50|5
+Belem|25|-23.54|-46.59
+Belém de Maria|16|-8.63|-35.83|3
+Belém de São Francisco|16|-8.75|-38.97|2
+Belém do Brejo do Cruz|14|-6.19|-37.54|1
+Belém do Piauí|17|-7.38|-40.97|1
+Belford Roxo|20|-22.76|-43.40
+Belmiro Braga|12|-21.95|-43.41
+Belmonte|4|-15.86|-38.88|2
+Belmonte|23|-26.84|-53.58|12
+Belo Campo|4|-15.04|-41.26
+Belo Horizonte|12|-19.92|-43.94
+Belo Jardim|16|-8.34|-36.42|3
+Belo Monte|1|-9.83|-37.28|4
+Belo Oriente|12|-19.22|-42.48
+Belo Vale|12|-20.41|-44.02
+Belterra|15|-2.64|-54.94|11
+Beneditinos|17|-5.45|-42.37|1
+Benedito Leite|9|-7.22|-44.56|1
+Benedito Novo|23|-26.78|-49.36
+Benevides|15|-1.36|-48.24|5
+Benjamin Constant|3|-4.38|-70.03|16
+Benjamin Constant do Sul|19|-27.51|-52.60
+Bento de Abreu|25|-21.27|-50.81
+Bento Fernandes|18|-5.69|-35.82|1
+Bento Gonçalves|19|-29.17|-51.52
+Bequimão|9|-2.45|-44.78|1
+Berilo|12|-16.95|-42.47
+Berizal|12|-15.61|-41.74
+Bernardino Batista|14|-6.45|-38.55|1
+Bernardino de Campos|25|-23.01|-49.47
+Bernardo do Mearim|9|-4.63|-44.76|1
+Bernardo Sayão|26|-7.87|-48.89|5
+Bertioga|25|-23.85|-46.14
+Bertolínia|17|-7.64|-43.95|1
+Bertópolis|12|-17.06|-40.57
+Beruri|3|-3.90|-61.37|9
+Betânia|16|-8.27|-38.03|3
+Betânia do Piauí|17|-8.15|-40.80|1
+Betim|12|-19.97|-44.20
+Bezerros|16|-8.23|-35.80|3
+Bias Fortes|12|-21.61|-43.76
+Bicas|12|-21.73|-43.06
+Biguaçu|23|-27.49|-48.66
+Bilac|25|-21.40|-50.47
+Biquinhas|12|-18.78|-45.50
+Birigui|25|-21.29|-50.34
+Biritiba Mirim|25|-23.57|-46.04
+Biritinga|4|-11.62|-38.80|2
+Bituruna|13|-26.16|-51.55
+Blumenau|23|-26.92|-49.07
+Boa Cica|18|-5.28|-35.57|1
+Boa Esperança|6|-18.54|-40.30
+Boa Esperança|12|-21.09|-45.57
+Boa Esperança|13|-24.24|-52.79
+Boa Esperança do Iguaçu|13|-25.64|-53.21
+Boa Esperança do Norte|10|-13.51|-55.15|6
+Boa Esperança do Sul|25|-21.99|-48.39
+Boa Hora|17|-4.41|-42.12|1
+Boa Nova|4|-14.36|-40.21|2
+Boa Saúde|18|-6.16|-35.60|1
+Boa Ventura|14|-7.41|-38.22|1
+Boa Ventura de São Roque|13|-24.88|-51.54
+Boa Viagem|5|-5.13|-39.73|1
+Boa Vista|14|-7.26|-36.24|1
+Boa Vista|22|2.82|-60.67|14
+Boa Vista da Aparecida|13|-25.44|-53.41
+Boa Vista das Missões|19|-27.66|-53.31
+Boa Vista do Buricá|19|-27.67|-54.11
+Boa Vista do Cadeado|19|-28.58|-53.81
+Boa Vista do Gurupi|9|-1.79|-46.30|1
+Boa Vista do Incra|19|-28.82|-53.39
+Boa Vista do Ramos|3|-2.97|-57.59|9
+Boa Vista do Sul|19|-29.35|-51.68
+Boa Vista do Tupim|4|-12.66|-40.61|2
+Boca da Mata|1|-9.64|-36.22|4
+Boca do Acre|3|-8.75|-67.40|9
+Bocaina|17|-6.94|-41.32|1
+Bocaina|25|-22.14|-48.52
+Bocaina de Minas|12|-22.17|-44.39
+Bocaina do Sul|23|-27.74|-49.94
+Bocaiúva|12|-17.11|-43.81
+Bocaiúva do Sul|13|-25.21|-49.12
+Bodó|18|-5.99|-36.41|1
+Bodocó|16|-7.78|-39.94|3
+Bodoquena (Bodoquena)|11|-20.54|-56.72|8
+Bofete|25|-23.10|-48.26
+Boituva|25|-23.28|-47.67
+Bombinhas|23|-27.15|-48.49
+Bom Conselho|16|-9.17|-36.68|3
+Bom Despacho|12|-19.74|-45.25
+Bom Jardim (Bom Jardim)|9|-3.54|-45.61|1
+Bom Jardim (Feira Nova do Maranhão)|9|-7.02|-46.48|1
+Bom Jardim|16|-7.80|-35.59|3
+Bom Jardim|20|-22.15|-42.42
+Bom Jardim da Serra|23|-28.34|-49.62
+Bom Jardim de Goiás|8|-16.21|-52.17
+Bom Jardim de Minas|12|-21.95|-44.19
+Bom Jesus|14|-6.82|-38.65|1
+Bom Jesus|17|-9.07|-44.36|1
+Bom Jesus|18|-5.98|-35.58|1
+Bom Jesus|19|-28.67|-50.42
+Bom Jesus|23|-26.73|-52.39
+Bom Jesus da Lapa|4|-13.26|-43.42|2
+Bom Jesus da Penha|12|-21.02|-46.52
+Bom Jesus da Serra|4|-14.37|-40.51|2
+Bom Jesus das Selvas|9|-4.48|-46.85|1
+Bom Jesus de Goiás|8|-18.22|-49.73
+Bom Jesus do Amparo|12|-19.70|-43.47
+Bom Jesus do Araguaia|10|-12.17|-51.51|6
+Bom Jesus do Galho|12|-19.83|-42.32
+Bom Jesus do Itabapoana|20|-21.13|-41.68
+Bom Jesus do Norte|6|-21.13|-41.68
+Bom Jesus do Oeste|23|-26.69|-53.10
+Bom Jesus dos Perdões|25|-23.14|-46.47
+Bom Jesus do Sul|13|-26.19|-53.60
+Bom Jesus do Tocantins|15|-5.05|-48.61|5
+Bom Jesus do Tocantins|26|-8.96|-48.17|7
+Bom Lugar|9|-4.37|-45.03|1
+Bom Princípio|19|-29.49|-51.35
+Bom Princípio do Piauí|17|-3.19|-41.64|1
+Bom Progresso|19|-27.54|-53.87
+Bom Repouso|12|-22.47|-46.15
+Bom Retiro|23|-27.80|-49.49
+Bom Retiro|25|-23.53|-46.64
+Bom Retiro do Sul|19|-29.61|-51.94
+Bom Sucesso|12|-21.03|-44.76
+Bom Sucesso|13|-23.71|-51.76
+Bom Sucesso|14|-6.45|-37.93|1
+Bom Sucesso de Itararé|25|-24.32|-49.14
+Bom Sucesso do Sul|13|-26.07|-52.83
+Bonfim|12|-20.33|-44.24
+Bonfim|22|3.36|-59.83|19
+Bonfim do Piauí|17|-9.17|-42.88|1
+Bonfinópolis|8|-16.62|-48.96
+Bonfinópolis de Minas|12|-16.57|-45.99
+Boninal|4|-12.70|-41.83|2
+Bonito|4|-11.97|-41.27|2
+Bonito|11|-21.12|-56.48|8
+Bonito|15|-1.36|-47.31|5
+Bonito|16|-8.47|-35.73|3
+Bonito de Minas|12|-15.32|-44.76
+Bonito de Santa Fé|14|-7.31|-38.52|1
+Bonópolis (Bonópolis)|8|-13.64|-49.81
+Boqueirão|14|-7.48|-36.13|1
+Boqueirão|18|-5.23|-35.54|1
+Boqueirão do Leão|19|-29.30|-52.43
+Boqueirão do Piauí|17|-4.49|-42.12|1
+Boquim|24|-11.15|-37.62|4
+Boquira|4|-12.82|-42.73|2
+Boracéia|25|-22.19|-48.78
+Borba|3|-4.39|-59.59|9
+Borborema|14|-6.80|-35.58|1
+Borborema|25|-21.62|-49.07
+Borda da Mata|12|-22.27|-46.17
+Borebi|25|-22.57|-48.97
+Borrazópolis|13|-23.94|-51.59
+Bosque Saúde|25|-23.61|-46.62
+Bossoroca|19|-28.73|-54.90
+Botafogo|20|-22.95|-43.18
+Botelhos|12|-21.63|-46.40
+Botucatu|25|-22.89|-48.45
+Botumirim|12|-16.86|-43.01
+Botuporã|4|-13.38|-42.52|2
+Botuverá|23|-27.20|-49.07
+Bozano|19|-28.37|-53.77
+Braço do Norte|23|-28.27|-49.17
+Braço do Trombudo|23|-27.36|-49.89
+Braga|19|-27.61|-53.74
+Bragança|15|-1.05|-46.77|1
+Bragança Paulista|25|-22.95|-46.54
+Braganey|13|-24.82|-53.12
+Branquinha|1|-9.25|-36.02|4
+Brás|25|-23.55|-46.62
+Brasilândia|11|-21.26|-52.04|8
+Brasilandia|25|-23.45|-46.69
+Brasilândia de Minas|12|-17.01|-46.01
+Brasilândia do Sul|13|-24.20|-53.52
+Brasilândia do Tocantins|26|-8.39|-48.48|7
+Brasiléia||-11.02|-68.75|13
+Brasileira|17|-4.13|-41.78|1
+Brasília|7|-15.78|-47.93
+Brasília de Minas|12|-16.21|-44.43
+Brasil Novo|15|-3.31|-52.54|11
+Brasnorte|10|-12.12|-58.00|6
+Brás Pires|12|-20.92|-43.24
+Braúna|25|-21.50|-50.32
+Braúnas|12|-19.06|-42.72
+Brazabrantes|8|-16.43|-49.39
+Brazlândia|7|-15.68|-48.20
+Brazópolis|12|-22.47|-45.61
+Brejão|16|-9.03|-36.57|3
+Brejetuba|6|-20.15|-41.29
+Brejinho (Brejinho)|16|-7.35|-37.29|1
+Brejinho (Petrolândia)|16|-9.10|-38.28|3
+Brejinho|18|-6.19|-35.36|1
+Brejinho de Nazaré|26|-11.00|-48.57|7
+Brejo|9|-3.68|-42.75|1
+Brejo Alegre|25|-21.17|-50.19
+Brejo da Madre de Deus|16|-8.15|-36.37|3
+Brejo de Areia|9|-4.33|-45.58|1
+Brejo do Cruz|14|-6.35|-37.50|1
+Brejo do Piauí|17|-8.21|-42.83|1
+Brejo dos Santos|14|-6.38|-37.82|1
+Brejões|4|-13.10|-39.80|2
+Brejo Grande|24|-10.43|-36.47|4
+Brejo Grande do Araguaia|15|-5.70|-48.41|7
+Brejolândia|4|-12.49|-43.96|2
+Brejo Santo|5|-7.49|-38.99|1
+Breu Branco (Breu Branco)|15|-4.00|-49.51|5
+Breves|15|-1.68|-50.48|5
+Britânia|8|-15.24|-51.16
+Brochier|19|-29.55|-51.59
+Brodowski|25|-20.99|-47.66
+Brotas|25|-22.28|-48.13
+Brotas de Macaúbas|4|-12.00|-42.63|2
+Brumadinho|12|-20.14|-44.20
+Brumado|4|-14.20|-41.67|2
+Brunópolis|23|-27.31|-50.84
+Brusque|23|-27.10|-48.91
+Bueno Brandão|12|-22.44|-46.35
+Buenópolis|12|-17.87|-44.18
+Buenos Aires|16|-7.72|-35.33|3
+Buerarema|4|-14.96|-39.30|2
+Bugre|12|-19.43|-42.24
+Buíque|16|-8.62|-37.16|3
+Bujari||-9.83|-67.95|13
+Bujaru|15|-1.51|-48.04|5
+Buri|25|-23.80|-48.59
+Buritama|25|-21.07|-50.15
+Buriti|9|-3.94|-42.92|1
+Buriti Alegre|8|-18.14|-49.04
+Buriti Bravo|9|-5.84|-43.83|1
+Buriticupu|9|-4.32|-46.45|1
+Buriti de Goiás|8|-16.18|-50.43
+Buriti dos Lopes|17|-3.17|-41.87|1
+Buriti dos Montes|17|-5.31|-41.10|1
+Buriti do Tocantins|26|-5.32|-48.23|5
+Buritinópolis|8|-14.46|-46.44|2
+Buritirama|4|-10.71|-43.63|2
+Buritirama|9|-5.59|-47.02|1
+Buritirana|9|-5.59|-47.02|1
+Buritis|12|-15.62|-46.42
+Buritis|21|-10.21|-63.83|10
+Buritizal|25|-20.19|-47.71
+Buritizeiro|12|-17.35|-44.96
+Butanta|25|-23.57|-46.73
+Butiá|19|-30.12|-51.96
+Butia Inferior|19|-28.07|-54.89
+Caapiranga|3|-3.33|-61.21|9
+Caaporã|14|-7.52|-34.91|3
+Caarapó|11|-22.63|-54.82|8
+Caatiba|4|-14.98|-40.41|2
+Cabaceiras|14|-7.49|-36.29|1
+Cabaceiras do Paraguaçu|4|-12.54|-39.19|2
+Cabeceira Grande|12|-16.03|-47.09
+Cabeceiras|8|-15.80|-46.93
+Cabeceiras do Piauí|17|-4.48|-42.31|1
+Cabedelo|14|-6.98|-34.83|1
+Cabixi|21|-13.50|-60.55|15
+Cabo de Santo Agostinho|16|-8.29|-35.03|3
+Cabo Frio|20|-22.89|-42.03
+Cabo Verde|12|-21.47|-46.40
+Cabrália Paulista|25|-22.46|-49.34
+Cabreúva|25|-23.31|-47.13
+Cabrobó|16|-8.51|-39.31|2
+Caçador|23|-26.78|-51.02
+Caçapava|25|-23.10|-45.71
+Caçapava do Sul|19|-30.51|-53.48
+Cacaulândia|21|-10.34|-62.90|10
+Cacequi|19|-29.88|-54.83
+Cáceres|10|-16.07|-57.68|6
+Cachoeira|4|-12.60|-38.97|2
+Cachoeira Alta|8|-18.76|-50.94
+Cachoeira da Prata|12|-19.52|-44.45
+Cachoeira de Goiás|8|-16.67|-50.65
+Cachoeira de Minas|12|-22.36|-45.78
+Cachoeira de Pajeú|12|-15.97|-41.50
+Cachoeira do Arari|15|-1.01|-48.96|5
+Cachoeira do Piriá|15|-1.76|-46.55|1
+Cachoeira dos Índios|14|-6.93|-38.67|1
+Cachoeira do Sul|19|-30.04|-52.89
+Cachoeira Dourada|8|-18.49|-49.48
+Cachoeira Dourada|12|-18.52|-49.50
+Cachoeira Grande|9|-2.93|-44.05|1
+Cachoeira Paulista|25|-22.66|-45.01
+Cachoeiras de Macacu|20|-22.46|-42.65
+Cachoeirinha|16|-8.49|-36.23|3
+Cachoeirinha|19|-29.95|-51.09
+Cachoeirinha|25|-23.45|-46.66
+Cachoeirinha|26|-6.12|-47.92|7
+Cachoeiro de Itapemirim|6|-20.85|-41.11
+Cacimba de Areia|14|-7.13|-37.16|1
+Cacimba de Dentro|14|-6.64|-35.79|1
+Cacimbas|14|-7.21|-37.06|1
+Cacimbinhas|1|-9.40|-36.99|4
+Cacique Doble|19|-27.77|-51.66
+Cacoal|21|-11.44|-61.45|10
+Caconde|25|-21.53|-46.64
+Caçu|8|-18.56|-51.13
+Cacuia|20|-22.81|-43.19
+Caculé|4|-14.50|-42.22|2
+Caém|4|-11.09|-40.44|2
+Caetanópolis|12|-19.30|-44.42
+Caetanos|4|-14.34|-40.91|2
+Caeté|12|-19.88|-43.67
+Caetés|16|-8.77|-36.62|3
+Caetité|4|-14.07|-42.48|2
+Cafarnaum|4|-11.69|-41.47|2
+Cafeara|13|-22.79|-51.72
+Cafelândia|13|-24.62|-53.32
+Cafelândia|25|-21.80|-49.61
+Cafezal do Sul|13|-23.90|-53.51
+Caiabu|25|-22.01|-51.24
+Caiana|12|-20.70|-41.92
+Caiapônia|8|-16.96|-51.81
+Caibaté|19|-28.29|-54.64
+Caibi|23|-27.07|-53.25
+Caiçara|14|-6.62|-35.47|1
+Caiçara|19|-27.27|-53.43
+Caiçara do Norte|18|-5.06|-36.05|1
+Caiçara do Rio do Vento|18|-5.76|-36.00|1
+Caicó|18|-6.46|-37.10|1
+Caieiras|25|-23.36|-46.74
+Cairu|4|-13.49|-39.04|2
+Caiuá|25|-21.83|-52.00
+Cajamar|25|-23.36|-46.88
+Cajapió|9|-2.88|-44.67|1
+Cajari|9|-3.32|-45.01|1
+Cajati|25|-24.74|-48.12
+Cajazeiras|14|-6.89|-38.56|1
+Cajazeiras do Piauí|17|-6.79|-42.39|1
+Cajazeirinhas|14|-6.96|-37.81|1
+Cajobi|25|-20.88|-48.81
+Cajueiro (Cajueiro)|1|-9.40|-36.15|4
+Cajueiro (Limoeiro de Anadia)|1|-9.71|-36.45|4
+Cajueiro|18|-5.15|-35.52|1
+Cajueiro da Praia|17|-2.93|-41.34|1
+Cajuri|12|-20.79|-42.80
+Cajuru|25|-21.28|-47.30
+Calçado|16|-8.74|-36.33|3
+Calçoene|2|2.50|-50.95|5
+Caldas|12|-21.92|-46.39
+Caldas Brandão|14|-7.17|-35.34|1
+Caldas Brandão (Caldas Brandão)|14|-7.10|-35.33|1
+Caldas Novas|8|-17.74|-48.63
+Caldazinha|8|-16.71|-49.00
+Caldeirão Grande|4|-11.02|-40.30|2
+Caldeirão Grande do Piauí|17|-7.33|-40.64|1
+Califórnia|13|-23.67|-51.36
+Calmon|23|-26.60|-51.10
+Calumbi|16|-7.94|-38.15|3
+Camacan|4|-15.42|-39.50|2
+Camaçari|4|-12.70|-38.32|2
+Camacho|12|-20.63|-45.16
+Camalaú|14|-7.89|-36.82|1
+Camamu|4|-13.95|-39.10|2
+Camanducaia|12|-22.76|-46.14
+Camapuã|11|-19.53|-54.04|8
+Camaquã|19|-30.85|-51.81
+Camaragibe|16|-8.02|-34.98|3
+Camargo|19|-28.59|-52.20
+Cambará|13|-23.05|-50.07
+Cambará do Sul|19|-29.05|-50.14
+Cambé|13|-23.28|-51.28
+Cambira|13|-23.60|-51.58
+Camboriú|23|-27.03|-48.65
+Cambuci|20|-21.58|-41.91
+Cambuci|25|-23.56|-46.62
+Cambuí|12|-22.61|-46.06
+Cambuquira|12|-21.85|-45.30
+Cametá|15|-2.24|-49.50|5
+Camocim|5|-2.90|-40.84|1
+Camocim de São Félix|16|-8.36|-35.76|3
+Campanário|12|-18.24|-41.73
+Campanha|12|-21.84|-45.40
+Campestre|1|-8.85|-35.57|4
+Campestre|12|-21.71|-46.25
+Campestre da Serra|19|-28.79|-51.09
+Campestre de Goiás|8|-16.76|-49.69
+Campestre do Maranhão|9|-6.17|-47.36|1
+Campinaçu|8|-13.79|-48.57
+Campina da Lagoa|13|-24.59|-52.80
+Campina das Missões|19|-27.99|-54.84
+Campina do Monte Alegre|25|-23.59|-48.48
+Campina do Simão|13|-25.11|-51.81
+Campina Grande|14|-7.23|-35.88|1
+Campina Grande do Sul|13|-25.31|-49.06
+Campinápolis|10|-14.54|-52.80|6
+Campinas|23|-27.59|-48.61
+Campinas|25|-22.91|-47.06
+Campinas do Piauí|17|-7.66|-41.88|1
+Campinas do Sul|19|-27.72|-52.63
+Campina Verde|12|-19.54|-49.49
+Campinorte|8|-14.31|-49.15
+Campo Alegre|1|-9.78|-36.35|4
+Campo Alegre|23|-26.19|-49.27
+Campo Alegre de Goiás|8|-17.63|-47.78
+Campo Alegre de Lourdes|4|-9.52|-43.01|2
+Campo Alegre do Fidalgo|17|-8.38|-41.84|1
+Campo Azul|12|-16.50|-44.81
+Campo Belo|12|-20.90|-45.28
+Campo Belo|25|-23.63|-46.67
+Campo Belo do Sul|23|-27.90|-50.76
+Campo Bom|19|-29.68|-51.05
+Campo Bonito|13|-25.03|-52.99
+Campo do Brito|24|-10.73|-37.49|4
+Campo do Meio|12|-21.11|-45.83
+Campo do Tenente|13|-25.98|-49.68
+Campo Erê|23|-26.39|-53.08
+Campo Florido|12|-19.76|-48.57
+Campo Formoso|4|-10.51|-40.32|2
+Campo Grande|1|-10.23|-36.50|4
+Campo Grande|11|-20.44|-54.65|8
+Campo Grande|18|-5.86|-37.31|1
+Campo Grande|25|-23.67|-46.69
+Campo Grande do Piauí|17|-7.13|-41.04|1
+Campo Largo|13|-25.46|-49.53
+Campo Largo do Piauí|17|-3.81|-42.63|1
+Campo Limpo|25|-23.64|-46.77
+Campo Limpo de Goiás|8|-16.29|-49.09
+Campo Limpo Paulista|25|-23.21|-46.78
+Campo Magro|13|-25.37|-49.45
+Campo Maior|17|-4.83|-42.17|1
+Campo Mourão|13|-24.04|-52.38
+Campo Novo|19|-27.68|-53.80
+Campo Novo de Rondônia (Campo Novo de Rondônia)|21|-10.60|-63.61|10
+Campo Novo do Parecis (Campo Novo do Parecis)|10|-13.68|-57.89|6
+Campo Redondo|18|-6.24|-36.18|1
+Campos Altos|12|-19.70|-46.17
+Campos Belos|8|-13.04|-46.77|7
+Campos Borges|19|-28.89|-53.00
+Campos de Júlio (Campos de Júlio)|10|-13.90|-59.15|6
+Campos do Jordão|25|-22.74|-45.59
+Campos dos Goytacazes|20|-21.75|-41.33
+Campos Gerais|12|-21.23|-45.76
+Campos Lindos|26|-7.99|-46.87|1
+Campos Novos|23|-27.40|-51.23
+Campos Novos Paulista|25|-22.60|-50.00
+Campos Sales|5|-7.07|-40.38|1
+Campos Verdes|8|-14.26|-49.66
+Campo Verde|10|-15.55|-55.17|6
+Campo Verde|11|-20.42|-54.07|8
+Camutanga|16|-7.41|-35.27|1
+Canaã|12|-20.69|-42.62
+Canaã dos Carajás|15|-6.52|-49.85|5
+Canabrava do Norte|10|-11.05|-51.83|6
+Cananéia|25|-25.01|-47.93
+Canapi|1|-9.12|-37.60|4
+Canápolis|4|-13.07|-44.20|2
+Canápolis|12|-18.73|-49.20
+Canarana|4|-11.68|-41.77|2
+Canarana|10|-13.55|-52.27|6
+Canas|25|-22.70|-45.06
+Cana Verde|12|-21.02|-45.18
+Canavieira|17|-7.69|-43.72|1
+Canavieiras|4|-15.68|-38.95|2
+Candangolândia|7|-15.85|-47.95
+Candeal|4|-11.81|-39.12|2
+Candeias|4|-12.67|-38.55|2
+Candeias|12|-20.77|-45.28
+Candeias do Jamari|21|-8.81|-63.70|10
+Candelária|19|-29.67|-52.79
+Candiba|4|-14.41|-42.87|2
+Cândido de Abreu|13|-24.57|-51.33
+Cândido Godói|19|-27.95|-54.75
+Cândido Mendes|9|-1.45|-45.73|1
+Cândido Mota|25|-22.75|-50.39
+Cândido Rodrigues|25|-21.33|-48.63
+Cândido Sales|4|-15.51|-41.24|2
+Candiota|19|-31.56|-53.67
+Candói|13|-25.57|-52.05
+Canela|19|-29.36|-50.81
+Canelinha|23|-27.27|-48.77
+Cangaiba|25|-23.50|-46.52
+Canguaretama|18|-6.38|-35.13|1
+Canguçu|19|-31.39|-52.68
+Canhoba|24|-10.14|-36.98|4
+Canhotinho|16|-8.88|-36.19|3
+Canindé|5|-4.36|-39.31|1
+Canindé de São Francisco|24|-9.66|-37.79|4
+Canitar|25|-23.01|-49.78
+Canoas|19|-29.92|-51.18
+Canoinhas|23|-26.18|-50.39
+Cansanção|4|-10.67|-39.50|2
+Cantá|22|2.61|-60.60|14
+Cantagalo|12|-18.53|-42.63
+Cantagalo|13|-25.37|-52.13
+Cantagalo|20|-21.98|-42.37
+Cantanhede|9|-3.63|-44.38|1
+Canto do Buriti|17|-8.11|-42.94|1
+Canudos|4|-9.90|-39.03|2
+Canudos do Vale|19|-29.32|-52.24
+Canutama|3|-6.53|-64.38|9
+Capanema|13|-25.67|-53.81
+Capanema|15|-1.20|-47.18|5
+Capão Alto|23|-27.94|-50.51
+Capão Bonito|25|-24.01|-48.35
+Capão Bonito do Sul|19|-28.13|-51.39
+Capão da Canoa|19|-29.75|-50.01
+Capão do Cipó|19|-28.93|-54.56
+Capão do Leão|19|-31.76|-52.48
+Capao Redondo|25|-23.67|-46.78
+Caparaó|12|-20.52|-41.90
+Capela|1|-9.41|-36.07|4
+Capela|24|-10.50|-37.05|4
+Capela de Santana|19|-29.70|-51.32
+Capela do Alto|25|-23.47|-47.73
+Capela do Alto Alegre|4|-11.67|-39.84|2
+Capela Nova|12|-20.92|-43.62
+Capelinha|12|-17.69|-42.52
+Capetinga|12|-20.62|-47.05
+Capim|14|-6.92|-35.17|1
+Capim Branco|12|-19.55|-44.12
+Capim Grosso|4|-11.38|-40.01|2
+Capinópolis|12|-18.68|-49.57
+Capinzal|23|-27.34|-51.61
+Capinzal do Norte|9|-4.73|-44.33|1
+Capistrano|5|-4.47|-38.90|1
+Capitão|19|-29.27|-51.99
+Capitão Andrade|12|-19.07|-41.86
+Capitão de Campos|17|-4.46|-41.94|1
+Capitão Enéas|12|-16.32|-43.71
+Capitão Gervásio Oliveira|17|-8.49|-41.82|1
+Capitão Leônidas Marques|13|-25.48|-53.61
+Capitão Poço|15|-1.75|-47.06|5
+Capitólio|12|-20.62|-46.05
+Capivari|25|-23.00|-47.51
+Capivari de Baixo|23|-28.44|-48.96
+Capivari do Sul|19|-30.14|-50.51
+Capixaba||-10.57|-67.68|15
+Capoeiras|16|-8.73|-36.63|3
+Caputira|12|-20.17|-42.27
+Caraá|19|-29.79|-50.44
+Caracaraí|22|1.82|-61.13|14
+Caracol|11|-22.01|-57.02|8
+Caracol|17|-9.28|-43.33|1
+Caraguatatuba|25|-23.62|-45.41
+Caraí|12|-17.19|-41.69
+Caraíbas|4|-14.73|-41.26|2
+Carambeí|13|-24.95|-50.12
+Caranaíba|12|-20.88|-43.74
+Carandaí|12|-20.95|-43.81
+Carangola|12|-20.73|-42.03
+Carapebus|20|-22.19|-41.66
+Carapicuíba|25|-23.52|-46.84
+Caratinga|12|-19.79|-42.14
+Carauari|3|-4.88|-66.90|9
+Caraúbas|14|-7.72|-36.49|1
+Caraúbas|18|-5.79|-37.56|1
+Caraúbas do Piauí|17|-3.48|-41.84|1
+Caravelas|4|-17.71|-39.25|2
+Carazinho|19|-28.28|-52.79
+Carbonita|12|-17.53|-43.02
+Cardeal da Silva|4|-11.94|-37.95|2
+Cardoso|25|-20.08|-49.91
+Cardoso Moreira|20|-21.49|-41.62
+Careaçu|12|-22.04|-45.70
+Careiro|3|-3.77|-60.37|9
+Careiro da Várzea|3|-3.20|-59.83|9
+Cariacica|6|-20.26|-40.42
+Carianos|23|-27.66|-48.54
+Caridade|5|-4.23|-39.19|1
+Caridade do Piauí|17|-7.73|-40.99|1
+Carinhanha|4|-14.30|-43.77|2
+Carira|24|-10.36|-37.70|4
+Cariré|5|-3.95|-40.47|1
+Caririaçu|5|-7.04|-39.28|1
+Cariri do Tocantins|26|-11.89|-49.16|7
+Cariús|5|-6.54|-39.50|1
+Carlinda|10|-9.96|-55.83|6
+Carlópolis|13|-23.43|-49.72
+Carlos Barbosa|19|-29.30|-51.50
+Carlos Chagas|12|-17.70|-40.77
+Carlos Gomes|19|-27.72|-51.91
+Carmésia|12|-19.09|-43.14
+Carmo|20|-21.93|-42.61
+Carmo da Cachoeira|12|-21.46|-45.22
+Carmo da Mata|12|-20.56|-44.87
+Carmo de Minas|12|-22.12|-45.13
+Carmo do Cajuru|12|-20.18|-44.77
+Carmo do Paranaíba|12|-19.00|-46.32
+Carmo do Rio Claro|12|-20.97|-46.12
+Carmo do Rio Verde|8|-15.35|-49.71
+Carmolândia|26|-7.03|-48.40|7
+Carmópolis|24|-10.65|-36.99|4
+Carmópolis de Minas|12|-20.54|-44.63
+Carnaíba (Carnaíba)|16|-7.81|-37.79|3
+Carnaíba (Ibimirim)|16|-8.70|-37.67|3
+Carnaúba dos Dantas|18|-6.56|-36.59|1
+Carnaubais|18|-5.34|-36.83|1
+Carnaubal|5|-4.17|-40.94|1
+Carnaubeira da Penha|16|-8.32|-38.74|3
+Carnaubinha|18|-5.21|-35.44|1
+Carneirinho|12|-19.70|-50.69
+Carneiros|1|-9.48|-37.38|4
+Caroebe|22|0.88|-59.70|14
+Carolina|9|-7.34|-47.46|1
+Carpina|16|-7.85|-35.25|3
+Carrancas|12|-21.49|-44.64
+Carrao|25|-23.55|-46.54
+Carrapateira|14|-7.04|-38.34|1
+Carrasco Bonito|26|-5.32|-48.03|5
+Caruaru|16|-8.28|-35.98|3
+Carutapera|9|-1.21|-46.02|1
+Carvalhópolis|12|-21.78|-45.84
+Carvalhos|12|-22.00|-44.46
+Carvoeira|23|-27.60|-48.53
+Casa Branca|25|-21.77|-47.09
+Casa Grande|12|-20.79|-43.93
+Casa Nova|4|-9.17|-40.98|2
+Casa Verde|25|-23.50|-46.66
+Casca|19|-28.56|-51.98
+Cascalho Rico|12|-18.58|-47.88
+Cascavel|5|-4.13|-38.24|1
+Cascavel|13|-24.96|-53.46
+Caseara|26|-9.28|-49.96|5
+Caseiros|19|-28.27|-51.69
+Casimiro de Abreu|20|-22.48|-42.20
+Casinhas|16|-7.74|-35.72|1
+Casserengue|14|-6.78|-35.82|1
+Cássia|12|-20.58|-46.92
+Cássia dos Coqueiros|25|-21.28|-47.17
+Cassilândia|11|-19.11|-51.73|8
+Castanhal|15|-1.29|-47.93|5
+Castanheira|10|-11.13|-58.60|6
+Castanheiras|21|-11.42|-61.94|10
+Castelândia|8|-18.09|-50.22
+Castelo|6|-20.60|-41.18
+Castelo do Piauí|17|-5.32|-41.55|1
+Castelo dos Sonhos|15|-8.32|-55.10|11
+Castilho|25|-20.87|-51.49
+Castro|13|-24.79|-50.01
+Castro Alves|4|-12.77|-39.43|2
+Cataguases|12|-21.39|-42.70
+Catalão|8|-18.17|-47.95
+Catanduva|25|-21.14|-48.97
+Catanduvas|13|-25.20|-53.16
+Catanduvas|23|-27.07|-51.66
+Catarina|5|-6.13|-39.88|1
+Catas Altas|12|-20.07|-43.41
+Catas Altas da Noruega|12|-20.69|-43.50
+Catende|16|-8.67|-35.72|3
+Catete|20|-22.93|-43.18
+Catiguá|25|-21.05|-49.06
+Catingueira|14|-7.13|-37.61|1
+Catolândia|4|-12.32|-44.86|2
+Catolé do Rocha|14|-6.34|-37.75|1
+Catu|4|-12.35|-38.38|2
+Catuípe|19|-28.25|-54.01
+Catuji|12|-17.30|-41.52
+Catunda|5|-4.65|-40.20|1
+Caturaí|8|-16.45|-49.49
+Caturama|4|-13.33|-42.29|2
+Caturité|14|-7.42|-36.03|1
+Catuti|12|-15.36|-42.96
+Caucaia|5|-3.74|-38.65|1
+Cavalcante|8|-13.80|-47.46
+Caxambu|12|-21.98|-44.93
+Caxambu do Sul|23|-27.16|-52.88
+Caxias|9|-4.86|-43.36|1
+Caxias do Sul|19|-29.17|-51.18
+Caxingó|17|-3.42|-41.90|1
+Ceará-Mirim|18|-5.63|-35.43|1
+Cedral|9|-2.00|-44.54|1
+Cedral|25|-20.90|-49.27
+Cedro|5|-6.61|-39.06|1
+Cedro|16|-7.72|-39.24|3
+Cedro de São João|24|-10.25|-36.88|4
+Cedro do Abaeté|12|-19.15|-45.71
+Ceilândia|7|-15.81|-48.13
+Celso Ramos|23|-27.63|-51.34
+Centenário|19|-27.76|-52.00
+Centenário|26|-8.95|-47.34|7
+Centenário do Sul|13|-22.82|-51.60
+Central|4|-11.14|-42.11|2
+Central de Minas|12|-18.76|-41.31
+Central do Maranhão|9|-2.20|-44.83|1
+Centralina|12|-18.58|-49.20
+Centro do Guilherme|9|-2.45|-46.04|1
+Centro Novo do Maranhão|9|-2.14|-46.12|1
+Cerejeiras|21|-13.19|-60.81|15
+Ceres|8|-15.31|-49.60
+Cerqueira César|25|-23.04|-49.17
+Cerquilho|25|-23.16|-47.74
+Cerrito|19|-31.86|-52.81
+Cerro Azul|13|-24.82|-49.26
+Cerro Branco|19|-29.65|-52.93
+Cerro Corá|18|-6.05|-36.35|1
+Cerro Grande|19|-27.61|-53.17
+Cerro Grande do Sul|19|-30.60|-51.75
+Cerro Largo|19|-28.15|-54.74
+Cerro Negro|23|-27.80|-50.88
+Cesário Lange|25|-23.23|-47.95
+Céu Azul|13|-25.15|-53.85
+Cezarina|8|-16.97|-49.78
+Chácara|12|-21.67|-43.22
+Chã de Alegria|16|-8.00|-35.21|3
+Chã Grande|16|-8.24|-35.46|3
+Chalé|12|-20.04|-41.69
+Chapada|19|-28.06|-53.07
+Chapada da Natividade|26|-11.61|-47.75|7
+Chapada de Areia|26|-10.14|-49.18|7
+Chapada do Norte|12|-17.09|-42.54
+Chapada dos Guimarães|10|-15.46|-55.75|6
+Chapada Gaúcha|12|-15.31|-45.62
+Chapadão do Céu|8|-18.39|-52.67|8
+Chapadão do Lageado|23|-27.59|-49.55
+Chapadão do Sul|11|-18.79|-52.62|8
+Chapadinha|9|-3.74|-43.36|1
+Chapecó|23|-27.10|-52.62
+Chã Preta|1|-9.26|-36.30|3
+Charqueada|25|-22.51|-47.78
+Charqueadas|19|-29.95|-51.63
+Charrua|19|-27.95|-52.02
+Chaval|5|-3.03|-41.24|1
+Chavantes|25|-23.04|-49.71
+Chaves|15|-0.16|-49.99|5
+Chiador|12|-22.00|-43.06
+Chiapetta|19|-27.92|-53.94
+Chopinzinho|13|-25.86|-52.52
+Choró|5|-4.84|-39.14|1
+Chorozinho|5|-4.30|-38.50|1
+Chorrochó|4|-8.98|-39.10|2
+Chuí|19|-33.69|-53.46|21
+Chupinguaia|21|-12.55|-60.90|10
+Chuvisca|19|-30.76|-51.98
+Cianorte|13|-23.66|-52.60
+Cícero Dantas|4|-10.60|-38.38|4
+Cidade Ademar|25|-23.67|-46.66
+Cidade Dutra|25|-23.73|-46.70
+Cidade Gaúcha|13|-23.38|-52.94
+Cidade Lider|25|-23.56|-46.49
+Cidade Nova|20|-22.91|-43.20
+Cidade Ocidental|8|-16.11|-47.93
+Cidade Tiradentes|25|-23.58|-46.40
+Cidelândia|9|-5.17|-47.78|1
+Cidreira|19|-30.18|-50.21
+Cipó|4|-11.10|-38.51|2
+Cipotânea|12|-20.91|-43.37
+Ciríaco|19|-28.34|-51.88
+Claraval|12|-20.40|-47.28
+Claro dos Poções|12|-17.08|-44.21
+Cláudia|10|-11.52|-54.89|6
+Cláudio|12|-20.44|-44.77
+Clementina|25|-21.56|-50.45
+Clevelândia|13|-26.40|-52.35
+Coaraci|4|-14.64|-39.55|2
+Coari|3|-4.08|-63.14|9
+Cocal|17|-3.47|-41.56|1
+Cocal de Telha|17|-4.56|-41.97|1
+Cocal dos Alves|17|-3.60|-41.44|1
+Cocal do Sul|23|-28.60|-49.32
+Cocalinho|10|-14.40|-51.00|6
+Cocalzinho de Goiás|8|-15.79|-48.78
+Cocos|4|-14.18|-44.53|2
+Codajás|3|-3.84|-62.06|9
+Codó|9|-4.46|-43.89|1
+Coelho Neto|9|-4.26|-43.01|1
+Coimbra|12|-20.86|-42.80
+Coité do Nóia|1|-9.63|-36.58|4
+Coivaras|17|-5.09|-42.20|1
+Colares|15|-0.94|-48.28|5
+Colatina|6|-19.54|-40.63
+Colíder|10|-10.82|-55.45|6
+Colina|25|-20.71|-48.54
+Colinas|9|-6.03|-44.25|1
+Colinas|19|-29.39|-51.87
+Colinas do Sul|8|-14.15|-48.07
+Colinas do Tocantins|26|-8.06|-48.48|7
+Colméia|26|-8.73|-48.76|5
+Colniza (Colniza)|10|-9.41|-59.02|6
+Colômbia|25|-20.18|-48.69
+Colombo|13|-25.29|-49.22
+Colônia Boa Vista|3|-3.30|-60.44|9
+Colônia do Gurguéia|17|-8.18|-43.79|1
+Colônia do Piauí|17|-7.23|-42.18|1
+Colônia Leopoldina|16|-8.92|-35.72|4
+Colorado|13|-22.84|-51.97
+Colorado|19|-28.52|-52.99
+Colorado do Oeste|21|-13.12|-60.54|10
+Coluna|12|-18.23|-42.84
+Combinado (Combinado)|26|-12.79|-46.54|7
+Comendador Gomes|12|-19.70|-49.08
+Comendador Levy Gasparian|20|-22.03|-43.20
+Comercinho|12|-16.30|-41.79
+Comodoro|10|-13.66|-59.79|6
+Conceição|14|-7.56|-38.51|3
+Conceição da Aparecida|12|-21.09|-46.20
+Conceição da Barra|6|-18.59|-39.73
+Conceição da Barra de Minas|12|-21.13|-44.47
+Conceição da Feira|4|-12.51|-39.00|2
+Conceição das Alagoas|12|-19.91|-48.39
+Conceição das Pedras|12|-22.16|-45.45
+Conceição de Ipanema|12|-19.93|-41.69
+Conceição de Macabu|20|-22.09|-41.87
+Conceição do Almeida|4|-12.78|-39.17|2
+Conceição do Araguaia|15|-8.26|-49.27|5
+Conceição do Canindé|17|-7.88|-41.60|1
+Conceição do Castelo|6|-20.37|-41.24
+Conceição do Coité|4|-11.56|-39.28|2
+Conceição do Jacuípe|4|-12.32|-38.77|2
+Conceição do Lago-Açu|9|-3.83|-44.89|1
+Conceição do Mato Dentro|12|-19.04|-43.42
+Conceição do Pará|12|-19.75|-44.90
+Conceição do Rio Verde|12|-21.88|-45.09
+Conceição dos Ouros|12|-22.41|-45.80
+Conceição do Tocantins|26|-12.22|-47.30|7
+Conchal|25|-22.33|-47.17
+Conchas|25|-23.02|-48.01
+Concórdia|23|-27.23|-52.03
+Concórdia do Pará|15|-2.00|-47.95|5
+Condado|14|-6.91|-37.60|1
+Condado|16|-7.59|-35.11|3
+Conde|4|-11.81|-37.61|2
+Conde|14|-7.26|-34.91|1
+Condeúba|4|-14.90|-41.97|2
+Condor|19|-28.21|-53.49
+Cônego Marinho|12|-15.29|-44.42
+Confins|12|-19.63|-43.98
+Confresa|10|-10.64|-51.57|6
+Congo|14|-7.80|-36.66|1
+Congonhal|12|-22.15|-46.04
+Congonhas|12|-20.51|-43.86
+Congonhas do Norte|12|-18.81|-43.68
+Congonhinhas|13|-23.55|-50.55
+Conquista|12|-19.94|-47.54
+Conquista d'Oeste|10|-14.54|-59.54|6
+Conselheiro Lafaiete|12|-20.66|-43.79
+Conselheiro Mairinck|13|-23.63|-50.17
+Conselheiro Pena|12|-19.17|-41.47
+Consolação|12|-22.55|-45.92
+Consolação|25|-23.55|-46.66
+Constantina|19|-27.73|-52.99
+Contagem|12|-19.93|-44.05
+Contenda|13|-25.68|-49.54
+Contendas do Sincorá|4|-13.76|-41.04|2
+Copacabana|20|-22.97|-43.19
+Coqueiral|12|-21.19|-45.44
+Coqueiro Baixo|19|-29.18|-52.09
+Coqueiros do Sul|19|-28.12|-52.78
+Coqueiro Seco|1|-9.64|-35.80|4
+Coração de Jesus|12|-16.69|-44.37
+Coração de Maria|4|-12.23|-38.75|2
+Corbélia|13|-24.80|-53.31
+Cordeiro|20|-22.03|-42.36
+Cordeirópolis|25|-22.48|-47.46
+Cordeiros|4|-15.04|-41.93
+Cordilheira Alta|23|-26.98|-52.60
+Cordisburgo|12|-19.12|-44.32
+Cordislândia|12|-21.79|-45.70
+Cordovil|20|-22.83|-43.30
+Coreaú|5|-3.55|-40.66|1
+Coremas|14|-7.01|-37.95|1
+Corguinho|11|-19.83|-54.83|8
+Coribe|4|-13.83|-44.45|2
+Corinto|12|-18.38|-44.46
+Cornélio Procópio|13|-23.18|-50.65
+Coroaci|12|-18.62|-42.29
+Coroados|25|-21.35|-50.28
+Coroatá|9|-4.13|-44.12|1
+Coromandel|12|-18.47|-47.20
+Coronel Barros|19|-28.38|-54.07
+Coronel Bicaco|19|-27.72|-53.70
+Coronel Domingos Soares|13|-26.23|-52.03
+Coronel Ezequiel|18|-6.38|-36.21|1
+Coronel Fabriciano|12|-19.52|-42.63
+Coronel Freitas|23|-26.91|-52.70
+Coronel João Pessoa|18|-6.26|-38.44|1
+Coronel João Sá|4|-10.28|-37.93|4
+Coronel José Dias|17|-8.83|-42.48|1
+Coronel Macedo|25|-23.63|-49.31
+Coronel Martins|23|-26.51|-52.67
+Coronel Murta|12|-16.62|-42.18
+Coronel Pacheco|12|-21.59|-43.27
+Coronel Pilar|19|-29.27|-51.69
+Coronel Sapucaia|11|-23.27|-55.53|8
+Coronel Vivida|13|-25.98|-52.57
+Coronel Xavier Chaves|12|-21.02|-44.22
+Córrego Danta|12|-19.82|-45.90
+Córrego do Bom Jesus|12|-22.63|-46.02
+Córrego do Ouro|8|-16.29|-50.55
+Córrego Fundo|12|-20.45|-45.55
+Corrego Grande|23|-27.60|-48.51
+Córrego Novo|12|-19.83|-42.40
+Correia Pinto|23|-27.58|-50.36
+Corrente|17|-10.44|-45.16|1
+Correntes|16|-9.13|-36.33|3
+Correntina|4|-13.34|-44.64|2
+Cortês|16|-8.47|-35.54|3
+Corumbá|11|-19.01|-57.65|8
+Corumbá de Goiás|8|-15.92|-48.81
+Corumbaíba|8|-18.14|-48.56
+Corumbataí|25|-22.22|-47.63
+Corumbataí do Sul|13|-24.10|-52.12
+Corumbiara (Corumbiara)|21|-12.96|-60.89|10
+Corupá|23|-26.43|-49.24
+Coruripe|1|-10.13|-36.18|4
+Cosmópolis|25|-22.65|-47.20
+Cosmorama|25|-20.48|-49.78
+Costa Marques|21|-12.45|-64.23|15
+Costa Rica (Costa Rica)|11|-18.54|-53.13|8
+Costa Rica (Iguatemi)|11|-23.42|-54.65|8
+Costeira do Pirajubae|23|-27.64|-48.52
+Cotegipe|4|-12.03|-44.26|2
+Cotia|25|-23.60|-46.92
+Cotiporã|19|-28.99|-51.70
+Cotriguaçu|10|-9.90|-58.57|6
+Couto de Magalhães de Minas|12|-18.07|-43.47
+Couto Magalhães|26|-8.36|-49.18|5
+Coxilha|19|-28.13|-52.30
+Coxim|11|-18.51|-54.76|8
+Coxixola|14|-7.63|-36.61|1
+Craíbas|1|-9.62|-36.77|4
+Crateús|5|-5.18|-40.67|1
+Crato|5|-7.23|-39.41|1
+Cravinhos|25|-21.34|-47.73
+Cravolândia|4|-13.36|-39.81|2
+Criciúma|23|-28.68|-49.37
+Crisólita|12|-17.24|-40.91
+Crisópolis|4|-11.51|-38.15|2
+Crissiumal|19|-27.50|-54.10
+Cristais|12|-20.88|-45.52
+Cristais Paulista|25|-20.40|-47.42
+Cristal|19|-31.00|-52.05
+Cristalândia|26|-10.60|-49.19|7
+Cristalândia do Piauí|17|-10.65|-45.19|1
+Cristal do Sul|19|-27.45|-53.25
+Cristália|12|-16.72|-42.87
+Cristalina|8|-16.77|-47.62
+Cristiano Otoni|12|-20.83|-43.81
+Cristianópolis|8|-17.20|-48.71
+Cristina|12|-22.21|-45.26
+Cristinápolis|24|-11.48|-37.76|4
+Cristino Castro|17|-8.82|-44.22|1
+Cristópolis|4|-12.24|-44.42|2
+Crixás|8|-14.55|-49.97
+Crixás do Tocantins|26|-11.10|-48.92|7
+Croatá|5|-4.42|-40.90|1
+Cromínia|8|-17.29|-49.38
+Crucilândia|12|-20.38|-44.34
+Cruz|5|-2.92|-40.18|1
+Cruzália|25|-22.74|-50.79
+Cruz Alta|19|-28.64|-53.61
+Cruzaltense|19|-27.67|-52.65
+Cruz das Almas|4|-12.67|-39.10|2
+Cruz do Espírito Santo|14|-7.14|-35.09|1
+Cruzeiro|7|-15.79|-47.94
+Cruzeiro|25|-22.57|-44.97
+Cruzeiro da Fortaleza|12|-18.95|-46.67
+Cruzeiro do Iguaçu|13|-25.62|-53.13
+Cruzeiro do Oeste|13|-23.79|-53.07
+Cruzeiro do Sul||-7.63|-72.68|13
+Cruzeiro do Sul|13|-22.96|-52.16
+Cruzeiro do Sul|19|-29.51|-51.99
+Cruzeta|18|-6.41|-36.79|1
+Cruzília|12|-21.84|-44.81
+Cruz Machado|13|-26.02|-51.35
+Cruzmaltina|13|-23.99|-51.44
+Cubatão|25|-23.89|-46.43
+Cubati|14|-6.87|-36.35|1
+Cuiabá|10|-15.60|-56.10|6
+Cuité|14|-6.48|-36.15|1
+Cuité de Mamanguape|14|-6.91|-35.25|1
+Cuitegi|14|-6.89|-35.52|1
+Cujubim|21|-9.36|-62.59|10
+Cumari|8|-18.26|-48.15
+Cumaru|16|-8.01|-35.70|3
+Cumaru do Norte|15|-7.83|-50.77|5
+Cumbe|24|-10.36|-37.18|4
+Cunha|25|-23.07|-44.96
+Cunha Porã|23|-26.89|-53.17
+Cunhataí|23|-26.97|-53.09
+Cuparaque|12|-18.97|-41.10
+Cupira|16|-8.62|-35.95|3
+Curaçá|4|-8.99|-39.91|2
+Curimatá|17|-10.04|-44.31|2
+Curionópolis|15|-6.10|-49.60|5
+Curitiba|13|-25.43|-49.27
+Curitibanos|23|-27.28|-50.58
+Curiúva|13|-24.03|-50.46
+Currais|17|-9.01|-44.40|1
+Currais Novos|18|-6.26|-36.52|1
+Curral de Cima|14|-6.72|-35.27|1
+Curral de Dentro|12|-15.94|-41.84
+Curralinho|15|-1.81|-49.80|5
+Curralinhos|17|-5.62|-42.83|1
+Curral Novo do Piauí|17|-7.83|-40.90|1
+Curral Velho|14|-7.58|-38.20|3
+Cursino|25|-23.63|-46.62
+Curuá|15|-1.89|-55.12|11
+Curuçá|15|-0.73|-47.85|5
+Cururupu|9|-1.83|-44.87|1
+Curvelândia|10|-15.60|-57.92|6
+Curvelo|12|-18.76|-44.43
+Custódia|16|-8.09|-37.64|3
+Cutias|2|0.99|-50.80|5
+Damianópolis|8|-14.56|-46.18|2
+Damião (Damião)|14|-6.60|-35.94|1
+Damolândia|8|-16.25|-49.37
+Darcinópolis|26|-6.71|-47.75|1
+Dário Meira|4|-14.44|-39.91|2
+Datas|12|-18.45|-43.66
+David Canabarro|19|-28.39|-51.85
+Davinópolis|8|-18.15|-47.56
+Davinópolis|9|-5.53|-47.39|1
+Delfim Moreira|12|-22.51|-45.28
+Delfinópolis|12|-20.34|-46.85
+Delmiro Gouveia|1|-9.39|-38.00|4
+Delta|12|-19.98|-47.77
+Demerval Lobão|17|-5.36|-42.68|1
+Denise|10|-14.74|-57.05|6
+Deodápolis|11|-22.28|-54.16|8
+Deputado Irapuan Pinheiro|5|-5.92|-39.27|1
+Derrubadas|19|-27.26|-53.86
+Descalvado|25|-21.90|-47.62
+Descanso|23|-26.83|-53.50|12
+Descoberto|12|-21.46|-42.97
+Desterro|14|-7.29|-37.09|1
+Desterro de Entre Rios|12|-20.66|-44.33
+Desterro do Melo|12|-21.15|-43.52
+Dezesseis de Novembro|19|-28.23|-55.05
+Diadema|25|-23.69|-46.62
+Diamante|14|-7.43|-38.26|1
+Diamante d’Oeste|13|-24.94|-54.10
+Diamante do Norte|13|-22.66|-52.86
+Diamante do Sul|13|-25.04|-52.68
+Diamantina|12|-18.25|-43.60
+Diamantino|10|-14.41|-56.45|6
+Dianópolis|26|-11.63|-46.82|7
+Dias d'Ávila|4|-12.61|-38.30|2
+Dilermano de Aguiar|19|-29.71|-54.21
+Diogo de Vasconcelos|12|-20.49|-43.20
+Dionísio|12|-19.84|-42.78
+Dionísio Cerqueira|23|-26.25|-53.64|12
+Diorama|8|-16.23|-51.26
+Dirce Reis|25|-20.47|-50.61
+Dirceu Arcoverde|17|-9.34|-42.43|1
+Divina Pastora|24|-10.69|-37.15|4
+Divinésia|12|-20.99|-43.00
+Divino|12|-20.61|-42.15
+Divino das Laranjeiras|12|-18.78|-41.48
+Divino de São Lourenço|6|-20.62|-41.68
+Divinolândia|25|-21.66|-46.74
+Divinolândia de Minas|12|-18.80|-42.61
+Divinópolis|12|-20.14|-44.89
+Divinópolis de Goiás|8|-13.29|-46.40|2
+Divinópolis do Tocantins|26|-9.80|-49.21|7
+Divisa Alegre|12|-15.72|-41.34
+Divisa Nova|12|-21.51|-46.20
+Divisópolis|12|-15.73|-41.00|2
+Dobrada|25|-21.52|-48.39
+Dois Córregos|25|-22.37|-48.38
+Dois Irmãos|19|-29.58|-51.09
+Dois Irmãos das Missões|19|-27.66|-53.53
+Dois Irmãos do Buriti|11|-20.68|-55.30|8
+Dois Irmãos do Tocantins|26|-9.26|-49.06|5
+Dois Lajeados|19|-28.98|-51.84
+Dois Riachos|1|-9.39|-37.10|4
+Dois Vizinhos|13|-25.73|-53.06
+Dolcinópolis|25|-20.12|-50.51
+Dom Aquino|10|-15.81|-54.92|6
+Dom Basílio|4|-13.76|-41.77|2
+Dom Bosco|12|-16.65|-46.27
+Dom Cavati|12|-19.37|-42.11
+Dom Eliseu (Dom Eliseu)|15|-4.29|-47.51|1
+Dom Expedito Lopes|17|-6.96|-41.64|1
+Dom Feliciano|19|-30.70|-52.11
+Domingos Martins|6|-20.36|-40.66
+Domingos Mourão|17|-4.25|-41.27|1
+Dom Inocêncio|17|-9.01|-41.97|1
+Dom Joaquim|12|-18.97|-43.26
+Dom Macedo Costa|4|-12.90|-39.19|2
+Dom Pedrito|19|-30.98|-54.67
+Dom Pedro|9|-5.04|-44.44|1
+Dom Pedro de Alcântara|19|-29.37|-49.85
+Dom Silvério|12|-20.16|-42.97
+Dom Viçoso|12|-22.25|-45.16
+Dona Emma|23|-26.99|-49.72
+Dona Euzébia|12|-21.32|-42.81
+Dona Francisca|19|-29.62|-53.36
+Dona Inês|14|-6.60|-35.63|1
+Dores de Campos|12|-21.11|-44.02
+Dores de Guanhães|12|-19.06|-42.93
+Dores do Indaiá|12|-19.46|-45.60
+Dores do Rio Preto|6|-20.69|-41.85
+Dores do Turvo|12|-20.98|-43.19
+Doresópolis|12|-20.29|-45.90
+Dormentes|16|-8.45|-40.77|3
+Douradina|11|-22.04|-54.61|8
+Douradina|13|-23.38|-53.29
+Dourado|25|-22.10|-48.32
+Douradoquara|12|-18.43|-47.61
+Dourados|11|-22.22|-54.81|8
+Doutor Camargo|13|-23.56|-52.22
+Doutor Maurício Cardoso|19|-27.51|-54.36
+Doutor Pedrinho|23|-26.71|-49.48
+Doutor Ricardo|19|-29.09|-51.99
+Doutor Severiano|18|-6.09|-38.37|1
+Doutor Ulysses|13|-24.57|-49.42
+Doverlândia|8|-16.72|-52.32
+Dracena|25|-21.48|-51.53
+Duartina|25|-22.41|-49.40
+Duas Barras|20|-22.05|-42.52
+Duas Estradas|14|-6.69|-35.42|1
+Dueré|26|-11.34|-49.27|7
+Dumont|25|-21.24|-47.97
+Duque Bacelar|9|-4.16|-42.94|1
+Duque de Caxias|20|-22.79|-43.31
+Durandé|12|-20.20|-41.80
+Echaporã|25|-22.43|-50.20
+Ecoporanga|6|-18.37|-40.83
+Edealina|8|-17.42|-49.66
+Edéia|8|-17.34|-49.93
+Eirunepé|3|-6.66|-69.87|16
+Eldorado|11|-23.79|-54.28
+Eldorado|25|-24.52|-48.11
+Eldorado dos Carajás|15|-6.10|-49.36|5
+Eldorado do Sul (Eldorado do Sul)|19|-30.08|-51.62
+Elesbão Veloso|17|-6.20|-42.14|1
+Elias Fausto|25|-23.04|-47.37
+Eliseu Martins|17|-8.10|-43.66|1
+Elisiário|25|-21.17|-49.11
+Elísio Medrado|4|-12.95|-39.52|2
+Elói Mendes|12|-21.61|-45.57
+Emas|14|-7.11|-37.72|1
+Embaúba|25|-20.98|-48.84
+Embu das Artes|25|-23.65|-46.85
+Embu-Guaçu|25|-23.83|-46.81
+Emilianópolis|25|-21.83|-51.48
+Encantado|19|-29.24|-51.87
+Encanto|18|-6.11|-38.31|1
+Encruzilhada|4|-15.53|-40.91|2
+Encruzilhada do Sul|19|-30.54|-52.52
+Enéas Marques|13|-25.94|-53.16
+Engenheiro Beltrão|13|-23.80|-52.27
+Engenheiro Caldas|12|-19.20|-42.05
+Engenheiro Coelho|25|-22.49|-47.21
+Engenheiro Navarro|12|-17.28|-43.95
+Engenheiro Paulo de Frontin|20|-22.55|-43.68
+Engenho Velho|19|-27.71|-52.91
+Entre Folhas|12|-19.63|-42.23
+Entre-Ijuís|19|-28.36|-54.27
+Entre Rios|4|-11.94|-38.08|2
+Entre Rios|23|-26.72|-52.56
+Entre Rios de Minas|12|-20.67|-44.07
+Entre Rios do Oeste|13|-24.71|-54.25
+Entre Rios do Sul|19|-27.53|-52.73
+Envira|3|-7.44|-70.02|16
+Epitaciolândia||-11.03|-68.74|13
+Equador|18|-6.95|-36.72|1
+Erebango|19|-27.86|-52.30
+Erechim|19|-27.63|-52.28
+Ereré|5|-6.03|-38.35|1
+Érico Cardoso|4|-13.42|-42.14|2
+Ermelino Matarazzo|25|-23.49|-46.47
+Ermo|23|-28.98|-49.64
+Ernestina|19|-28.50|-52.57
+Erval Grande|19|-27.39|-52.57
+Ervália|12|-20.84|-42.66
+Erval Seco|19|-27.55|-53.50
+Erval Velho|23|-27.28|-51.44
+Escada|16|-8.36|-35.22|3
+Esmeralda|19|-28.05|-51.19
+Esmeraldas|12|-19.76|-44.31
+Espera Feliz|12|-20.65|-41.91
+Esperança|14|-7.03|-35.86|1
+Esperança do Sul|19|-27.36|-53.99
+Esperança Nova|13|-23.72|-53.81
+Esperantina|17|-3.90|-42.23|1
+Esperantina|26|-5.34|-48.51|5
+Esperantinópolis|9|-4.88|-44.88|1
+Espigão Alto do Iguaçu|13|-25.43|-52.84
+Espigão dOeste|21|-11.52|-61.01|10
+Espinosa|12|-14.93|-42.82|2
+Espírito Santo|18|-6.33|-35.31|1
+Espírito Santo do Dourado|12|-22.05|-45.95
+Espírito Santo do Pinhal|25|-22.20|-46.75
+Espírito Santo do Turvo|25|-22.69|-49.43
+Esplanada|4|-11.80|-37.95|2
+Espumoso|19|-28.72|-52.85
+Estação|19|-27.91|-52.26
+Estácio|20|-22.92|-43.20
+Estância|24|-11.27|-37.44|2
+Estância Velha|19|-29.65|-51.17
+Esteio|19|-29.86|-51.18
+Estiva|12|-22.46|-46.02
+Estiva Gerbi|25|-22.27|-46.94
+Estreito (Estreito)|9|-6.56|-47.44|1
+Estreito (Parnarama)|9|-5.78|-43.25|1
+Estrela (Estrela)|19|-29.50|-51.97
+Estrela (Vacaria)|19|-28.06|-50.94
+Estrela Dalva|12|-21.74|-42.46
+Estrela de Alagoas|1|-9.39|-36.76|4
+Estrela d'Oeste|25|-20.29|-50.40
+Estrela do Indaiá|12|-19.52|-45.79
+Estrela do Norte|8|-13.87|-49.07
+Estrela do Norte|25|-22.49|-51.66
+Estrela do Sul|12|-18.75|-47.69
+Estrela Velha|19|-29.18|-53.16
+Euclides da Cunha|4|-10.51|-39.02|2
+Euclides da Cunha Paulista|25|-22.56|-52.59
+Eugênio de Castro|19|-28.53|-54.15
+Eugenópolis|12|-21.10|-42.19
+Eunápolis|4|-16.38|-39.58|2
+Eusébio|5|-3.89|-38.45|1
+Ewbank da Câmara|12|-21.55|-43.51
+Extrema|12|-22.85|-46.32
+Extrema|21|-9.77|-66.36|15
+Extremoz|18|-5.71|-35.31|1
+Exu|16|-7.51|-39.72|3
+Fagundes|14|-7.36|-35.77|1
+Fagundes Varela|19|-28.88|-51.70
+Faina|8|-15.45|-50.36
+Fama|12|-21.41|-45.83
+Faria Lemos|12|-20.81|-42.01
+Farias Brito|5|-6.93|-39.57|1
+Faro|15|-2.17|-56.74|9
+Farol|13|-24.10|-52.62
+Farroupilha|19|-29.23|-51.35
+Fartura|25|-23.39|-49.51
+Fartura do Piauí|17|-9.48|-42.79|2
+Fátima|4|-10.60|-38.22|4
+Fátima|26|-10.76|-48.91|7
+Fátima do Sul|11|-22.37|-54.51|8
+Faxinal|13|-24.00|-51.32
+Faxinal dos Guedes|23|-26.85|-52.26
+Faxinal do Soturno|19|-29.57|-53.44
+Faxinalzinho|19|-27.42|-52.67
+Fazenda Nova|8|-16.18|-50.78
+Fazenda Rio Grande|13|-25.66|-49.31
+Fazenda Vilanova|19|-29.59|-51.83
+Feijó||-8.17|-70.35|13
+Feira da Mata|4|-14.21|-44.28|2
+Feira de Santana|4|-12.27|-38.97|2
+Feira Grande|1|-9.90|-36.68|4
+Feira Nova|16|-7.95|-35.39|3
+Feira Nova|24|-10.26|-37.31|4
+Feira Nova do Maranhão|9|-6.96|-46.69|1
+Felício dos Santos|12|-18.08|-43.25
+Felipe Guerra|18|-5.60|-37.70|1
+Felisburgo|12|-16.64|-40.76
+Felixlândia|12|-18.76|-44.90
+Feliz|19|-29.45|-51.31
+Feliz Deserto|1|-10.29|-36.31|4
+Feliz Natal|10|-12.39|-54.92|6
+Fênix|13|-23.92|-51.98
+Fercal|7|-15.59|-47.88
+Fernandes Pinheiro|13|-25.41|-50.55
+Fernandes Tourinho|12|-19.15|-42.08
+Fernando de Noronha (Distrito Estadual)|16|-3.84|-32.41|17
+Fernando Falcão|9|-6.15|-44.90|1
+Fernando Pedroza|18|-5.70|-36.53|1
+Fernandópolis|25|-20.28|-50.25
+Fernando Prestes|25|-21.26|-48.69
+Fernão|25|-22.36|-49.52
+Ferraz de Vasconcelos|25|-23.54|-46.37
+Ferreira Gomes|2|0.86|-51.18|5
+Ferreiros|16|-7.45|-35.24|1
+Ferros|12|-19.23|-43.02
+Fervedouro|12|-20.73|-42.28
+Figueira|13|-23.85|-50.40
+Figueirão|11|-18.68|-53.64|8
+Figueirópolis|26|-12.13|-49.17|7
+Figueirópolis dOeste|10|-15.45|-58.74|6
+Filadélfia|4|-10.74|-40.13|2
+Filadélfia|26|-7.34|-47.49|1
+Firmino Alves|4|-14.99|-39.92|2
+Firminópolis|8|-16.58|-50.30
+Flexeiras (Feliz Deserto)|1|-10.33|-36.31|4
+Flexeiras (Flexeiras)|1|-9.20|-35.78|4
+Floraí|13|-23.32|-52.30
+Florânia|18|-6.13|-36.82|1
+Flora Rica|25|-21.68|-51.38
+Flor da Serra do Sul|13|-26.26|-53.30
+Flor do Sertão|23|-26.78|-53.35
+Floreal|25|-20.68|-50.15
+Flores|16|-7.87|-37.97|3
+Flores da Cunha|19|-29.03|-51.18
+Flores de Goiás|8|-14.46|-47.04
+Flores do Piauí|17|-7.79|-42.93|1
+Floresta|13|-23.61|-52.08
+Floresta|16|-8.60|-38.57|2
+Floresta Azul|4|-14.86|-39.66|2
+Floresta do Araguaia|15|-7.55|-49.71|5
+Floresta do Piauí|17|-7.47|-41.80|1
+Florestal|12|-19.89|-44.43
+Florestópolis|13|-22.86|-51.39
+Floriano|17|-6.77|-43.02|1
+Floriano Peixoto|19|-27.86|-52.08
+Florianópolis|23|-27.60|-48.55
+Flórida|13|-23.09|-51.95
+Flórida Paulista|25|-21.61|-51.17
+Florínea|25|-22.90|-50.74
+Fonte Boa|3|-2.51|-66.09|9
+Fontoura Xavier|19|-28.98|-52.35
+Fordlândia|15|-3.83|-55.50|11
+Formiga|12|-20.46|-45.43
+Formigueiro|19|-30.00|-53.50
+Formosa|8|-15.54|-47.33
+Formosa da Serra Negra|9|-6.44|-46.19|1
+Formosa do Oeste|13|-24.29|-53.31
+Formosa do Rio Preto|4|-11.05|-45.19|1
+Formosa do Sul|23|-26.65|-52.79
+Formoso|8|-13.65|-48.88
+Formoso|12|-14.95|-46.23|2
+Formoso do Araguaia|26|-11.80|-49.53|7
+Forquetinha|19|-29.38|-52.09
+Forquilha|5|-3.80|-40.26|1
+Forquilhinha|23|-28.75|-49.47
+Fortaleza|5|-3.72|-38.54|1
+Fortaleza de Minas|12|-20.85|-46.72
+Fortaleza dos Nogueiras|9|-6.96|-46.18|1
+Fortaleza dos Valos|19|-28.80|-53.22
+Fortaleza do Tabocão|26|-9.06|-48.52|7
+Fortim|5|-4.45|-37.80|1
+Fortuna|9|-5.73|-44.16|1
+Fortuna de Minas|12|-19.56|-44.45
+Foz do Iguaçu|13|-25.55|-54.59
+Foz do Jordão|13|-25.74|-52.12
+Fraiburgo|23|-27.03|-50.92
+Franca|25|-20.54|-47.40
+Francinópolis|17|-6.40|-42.26|1
+Francisco Alves|13|-24.07|-53.85
+Francisco Ayres|17|-6.62|-42.69|1
+Francisco Badaró|12|-16.99|-42.35
+Francisco Beltrão|13|-26.08|-53.05
+Francisco Dantas|18|-6.09|-38.12|1
+Francisco Dumont|12|-17.32|-44.23
+Francisco Macedo|17|-7.33|-40.79|1
+Francisco Morato|25|-23.28|-46.75
+Franciscópolis|12|-17.96|-42.01
+Francisco Sá|12|-16.48|-43.49
+Francisco Santos|17|-6.99|-41.14|1
+Franco da Rocha|25|-23.32|-46.73
+Frecheirinha|5|-3.76|-40.82|1
+Frederico Westphalen|19|-27.36|-53.39
+Freguesia|20|-22.79|-43.17
+Freguesia do Ó|25|-23.50|-46.70
+Freguesia do Ribeirao da Ilha|23|-27.72|-48.56
+Frei Gaspar|12|-18.07|-41.43
+Frei Inocêncio|12|-18.56|-41.91
+Frei Lagonegro|12|-18.17|-42.77
+Frei Martinho|14|-6.40|-36.46|1
+Frei Miguelinho|16|-7.94|-35.91|1
+Frei Paulo|24|-10.55|-37.53|4
+Frei Rogério|23|-27.17|-50.80
+Fronteira|12|-20.27|-49.20
+Fronteira dos Vales|12|-16.89|-40.93
+Fronteiras|17|-7.09|-40.62|1
+Fruta de Leite|12|-16.12|-42.53
+Frutal|12|-20.02|-48.94
+Frutuoso Gomes|18|-6.16|-37.84|1
+Fundão|6|-19.93|-40.40
+Funilândia|12|-19.37|-44.06
+Gabriel Monteiro|25|-21.53|-50.55
+Gado Bravo|14|-7.58|-35.79|1
+Gália|25|-22.29|-49.55
+Galiléia|12|-19.00|-41.54
+Galinhos|18|-5.09|-36.28|1
+Galvão|23|-26.45|-52.69
+Gama|7|-16.03|-48.07
+Gamboa|20|-22.90|-43.19
+Gameleira|16|-8.58|-35.39|3
+Gameleira de Goiás|8|-16.49|-48.65
+Gameleiras|12|-15.08|-43.12
+Gandu|4|-13.74|-39.49|2
+Garanhuns|16|-8.88|-36.50|3
+Gararu|24|-9.97|-37.08|4
+Garça|25|-22.21|-49.66
+Garibaldi|19|-29.26|-51.53
+Garopaba|23|-28.02|-48.61
+Garrafão do Norte|15|-1.93|-47.05|5
+Garruchos|19|-28.18|-55.64
+Garuva|23|-26.03|-48.85
+Gaspar|23|-26.93|-48.96
+Gastão Vidigal|25|-20.80|-50.19
+Gaúcha do Norte (Gaúcha do Norte)|10|-13.24|-53.08|6
+Gaurama|19|-27.58|-52.09
+Gavião|4|-11.47|-39.78|2
+Gavião Peixoto|25|-21.84|-48.49
+Geminiano|17|-7.16|-41.36|1
+General Câmara|19|-29.91|-51.76
+General Carneiro|10|-15.71|-52.76|6
+General Carneiro|13|-26.43|-51.32
+General Maynard|24|-10.69|-36.98|4
+General Salgado|25|-20.65|-50.36
+General Sampaio|5|-4.05|-39.45|1
+Gentil|19|-28.43|-52.04
+Gentio do Ouro|4|-11.43|-42.50|2
+Getulina|25|-21.80|-49.93
+Getúlio Vargas|19|-27.89|-52.23
+Gilbués|17|-9.83|-45.34|1
+Girau do Ponciano|1|-9.88|-36.83|4
+Giruá|19|-28.03|-54.35
+Glaucilândia|12|-16.85|-43.70
+Glicério|25|-21.38|-50.21
+Glória|4|-9.34|-38.25|2
+Glória de Dourados|11|-22.42|-54.23|8
+Glória d’Oeste|10|-15.77|-58.31|6
+Glória do Goitá|16|-8.00|-35.29|3
+Glorinha|19|-29.88|-50.78
+Godofredo Viana|9|-1.42|-45.77|1
+Godoy Moreira|13|-24.19|-51.92
+Goiabeira|12|-18.98|-41.22
+Goianá|12|-21.54|-43.20
+Goiana|16|-7.56|-35.00|3
+Goianápolis|8|-16.51|-49.02
+Goiandira|8|-18.13|-48.09
+Goianésia|8|-15.32|-49.12
+Goianésia do Pará|15|-3.84|-49.10|5
+Goiânia|8|-16.68|-49.25
+Goianinha|18|-6.27|-35.21|1
+Goianira|8|-16.50|-49.43
+Goianorte|26|-8.78|-48.93|5
+Goiás|8|-15.93|-50.14
+Goiatins|26|-7.71|-47.31|7
+Goiatuba|8|-18.01|-49.35
+Goioerê|13|-24.18|-53.03
+Goioxim|13|-25.19|-51.99
+Gonçalves|12|-22.66|-45.86
+Gonçalves Dias|9|-5.15|-44.30|1
+Gongogi|4|-14.33|-39.47|2
+Gonzaga|12|-18.82|-42.48
+Gouveia|12|-18.45|-43.74
+Gouvelândia|8|-18.44|-50.14
+Governador Archer|9|-5.02|-44.27|1
+Governador Celso Ramos|23|-27.31|-48.56
+Governador Dix-Sept Rosado|18|-5.46|-37.52|1
+Governador Edison Lobão|9|-5.75|-47.36|1
+Governador Eugênio Barros|9|-5.32|-44.25|1
+Governador Jorge Teixeira (Governador Jorge Teixeira)|21|-10.53|-62.64|10
+Governador Lindenberg|6|-19.25|-40.46
+Governador Luiz Rocha|9|-5.47|-44.07|1
+Governador Mangabeira|4|-12.60|-39.04|2
+Governador Newton Bello|9|-3.43|-45.68|1
+Governador Nunes Freire|9|-2.13|-45.89|1
+Governador Valadares|12|-18.85|-41.95
+Graça|5|-4.05|-40.75|1
+Gracho Cardoso|24|-10.23|-37.20|4
+Grajaú|9|-5.82|-46.14|1
+Grajaú|25|-23.77|-46.67
+Gramado|19|-29.38|-50.87
+Gramado dos Loureiros|19|-27.44|-52.92
+Gramado Xavier|19|-29.27|-52.58
+Grandes Rios|13|-24.15|-51.51
+Granito|16|-7.72|-39.61|3
+Granja|5|-3.12|-40.83|1
+Granjeiro|5|-6.89|-39.22|1
+Grão Mogol|12|-16.57|-42.89
+Grão-Pará|23|-28.18|-49.21
+Gravatá|16|-8.20|-35.56|3
+Gravataí|19|-29.94|-50.99
+Gravatal|23|-28.33|-49.04
+Groaíras|5|-3.91|-40.38|1
+Grossos|18|-4.98|-37.15|1
+Grupiara|12|-18.49|-47.72
+Guabiju|19|-28.54|-51.69
+Guabiruba|23|-27.09|-48.97
+Guaçuí|6|-20.78|-41.68
+Guadalupe|17|-6.79|-43.57|1
+Guaianases|25|-23.54|-46.41
+Guaíba|19|-30.11|-51.33
+Guaiçara|25|-21.62|-49.80
+Guaimbê|25|-21.91|-49.90
+Guaíra|13|-24.08|-54.25
+Guaíra|25|-20.32|-48.31
+Guairaçá|13|-22.93|-52.69
+Guaiúba|5|-4.04|-38.64|1
+Guajará (Boa Vista do Ramos)|3|-2.97|-57.67|9
+Guajará (Guajará)|3|-7.55|-72.58|13
+Guajará Mirim|21|-10.78|-65.34|10
+Guajeru|4|-14.55|-41.94|2
+Guamaré|18|-5.11|-36.32|1
+Guamiranga|13|-25.19|-50.80
+Guanambi|4|-14.22|-42.78|2
+Guanhães|12|-18.77|-42.93
+Guapé|12|-20.76|-45.92
+Guapiaçu|25|-20.80|-49.22
+Guapiara|25|-24.18|-48.53
+Guapimirim|20|-22.54|-42.98
+Guapirama|13|-23.52|-50.04
+Guapó|8|-16.83|-49.53
+Guaporé|19|-28.85|-51.89
+Guaporema|13|-23.34|-52.78
+Guará|7|-15.81|-47.97
+Guará|25|-20.43|-47.82
+Guarabira|14|-6.85|-35.49|1
+Guaraçaí|25|-21.03|-51.21
+Guaraci|13|-22.97|-51.65
+Guaraci|25|-20.50|-48.94
+Guaraciaba|12|-20.57|-43.01
+Guaraciaba|23|-26.60|-53.52|12
+Guaraciaba do Norte|5|-4.17|-40.75|1
+Guaraciama|12|-17.01|-43.67
+Guaraí|26|-8.83|-48.51|7
+Guaraíta|8|-15.61|-50.02
+Guaramiranga|5|-4.26|-38.93|1
+Guaramirim|23|-26.47|-49.00
+Guaranésia|12|-21.30|-46.80
+Guarani|12|-21.35|-43.05
+Guaraniaçu|13|-25.10|-52.88
+Guarani das Missões|19|-28.14|-54.56
+Guarani de Goiás|8|-13.94|-46.48|2
+Guarani d'Oeste|25|-20.07|-50.34
+Guarantã|25|-21.89|-49.59
+Guarantã do Norte|10|-9.95|-54.91|6
+Guarapari|6|-20.67|-40.50
+Guarapuava|13|-25.39|-51.47
+Guaraqueçaba|13|-25.31|-48.33
+Guarará|12|-21.73|-43.04
+Guararapes|25|-21.26|-50.64
+Guararema|25|-23.41|-46.03
+Guaratinga|4|-16.58|-39.78|2
+Guaratinguetá|25|-22.82|-45.19
+Guaratuba|13|-25.88|-48.57
+Guarda-Mor|12|-17.77|-47.10
+Guareí|25|-23.37|-48.18
+Guariba|25|-21.36|-48.23
+Guaribas|17|-9.40|-43.69|2
+Guarinos|8|-14.73|-49.70
+Guarujá|25|-23.99|-46.26
+Guarujá do Sul|23|-26.38|-53.53|12
+Guarulhos|25|-23.46|-46.53
+Guatambú|23|-27.13|-52.79
+Guatapará|25|-21.50|-48.03
+Guaxupé|12|-21.31|-46.71
+Guia Lopes da Laguna|11|-21.46|-56.11|8
+Guidoval|12|-21.15|-42.80
+Guimarães|9|-2.13|-44.60|1
+Guimarânia|12|-18.84|-46.79
+Guiratinga|10|-16.35|-53.76|6
+Guiricema|12|-21.01|-42.72
+Gurinhatã|12|-19.21|-49.79
+Gurinhém|14|-7.12|-35.42|1
+Gurjão|14|-7.25|-36.49|1
+Gurupá|15|-1.41|-51.64|5
+Gurupi|26|-11.73|-49.07|7
+Guzolândia|25|-20.65|-50.66
+Harmonia|19|-29.55|-51.43
+Heitoraí|8|-15.72|-49.83
+Heliodora|12|-22.07|-45.54
+Heliópolis|4|-10.68|-38.29|4
+Herculândia|25|-22.00|-50.39
+Herval|19|-32.02|-53.40
+Herval dOeste|23|-27.19|-51.49
+Herval d’Oeste|23|-27.18|-51.49
+Herveiras|19|-29.41|-52.65
+Hidrolândia|5|-4.41|-40.40|1
+Hidrolândia|8|-16.96|-49.23
+Hidrolina|8|-14.72|-49.47
+Holambra|25|-22.63|-47.06
+Honório Serpa|13|-26.14|-52.39
+Horizonte|5|-4.10|-38.49|1
+Horizontina|19|-27.63|-54.31
+Hortolândia|25|-22.86|-47.22
+Hugo Napoleão|17|-5.99|-42.56|1
+Hulha Negra|19|-31.40|-53.87
+Humaitá|3|-7.52|-63.03|10
+Humaitá|19|-27.56|-53.97
+Humberto de Campos|9|-2.60|-43.46|1
+Iacanga|25|-21.89|-49.02
+Iaciara|8|-14.10|-46.63|2
+Iacri|25|-21.86|-50.69
+Iaçu|4|-12.77|-40.21|2
+Iapu|12|-19.44|-42.22
+Iaras|25|-22.87|-49.16
+Iati|16|-9.05|-36.85|3
+Ibaiti|13|-23.85|-50.19
+Ibarama|19|-29.42|-53.13
+Ibaretama|5|-4.82|-38.82|1
+Ibaté|25|-21.95|-48.00
+Ibateguara|1|-8.97|-35.94|4
+Ibatiba|6|-20.23|-41.51
+Ibema|13|-25.12|-53.01
+Ibertioga|12|-21.43|-43.96
+Ibiá|12|-19.48|-46.54
+Ibiaçá|19|-28.06|-51.85
+Ibiaí|12|-16.86|-44.91
+Ibiam|23|-27.18|-51.24
+Ibiapina|5|-3.92|-40.89|1
+Ibiara|14|-7.50|-38.40|3
+Ibiassucê|4|-14.26|-42.26|2
+Ibicaraí|4|-14.87|-39.59|2
+Ibicaré|23|-27.09|-51.37
+Ibicoara|4|-13.41|-41.29|2
+Ibicuí|4|-14.84|-39.99|2
+Ibicuitinga|5|-4.97|-38.64|1
+Ibimirim|16|-8.54|-37.69|3
+Ibipeba|4|-11.64|-42.01|2
+Ibipitanga|4|-12.88|-42.49|2
+Ibiporã|13|-23.27|-51.05
+Ibiquera|4|-12.65|-40.93|2
+Ibirá|25|-21.08|-49.24
+Ibiracatu|12|-15.66|-44.16
+Ibiraci|12|-20.46|-47.12
+Ibiraçu|6|-19.83|-40.37
+Ibiraiaras|19|-28.37|-51.64
+Ibirajuba|16|-8.58|-36.18|3
+Ibirama|23|-27.06|-49.52
+Ibirapitanga|4|-14.16|-39.37|2
+Ibirapuã|4|-17.69|-40.11|2
+Ibirapuitã|19|-28.62|-52.51
+Ibirarema|25|-22.82|-50.07
+Ibirataia|4|-14.07|-39.64|2
+Ibirité|12|-20.02|-44.06
+Ibirubá|19|-28.63|-53.09
+Ibitiara|4|-12.65|-42.22|2
+Ibitinga|25|-21.76|-48.83
+Ibitirama|6|-20.54|-41.67
+Ibititá|4|-11.55|-41.98|2
+Ibitiúra de Minas|12|-22.06|-46.44
+Ibituruna|12|-21.15|-44.75
+Ibiúna|25|-23.66|-47.22
+Ibotirama|4|-12.19|-43.22|2
+Icapuí|5|-4.71|-37.36|1
+Içara|23|-28.71|-49.30
+Icaraí de Minas|12|-16.22|-44.90
+Icaraíma|13|-23.40|-53.61|8
+Icatu|9|-2.78|-44.07|1
+Icém|25|-20.34|-49.20
+Ichu|4|-11.75|-39.19|2
+Icó|5|-6.40|-38.86|1
+Iconha|6|-20.79|-40.81
+Ielmo Marinho|18|-5.82|-35.55|1
+Iepê|25|-22.66|-51.08
+Igaci|1|-9.54|-36.63|4
+Igaporã|4|-13.77|-42.71|2
+Igaraçu do Tietê|25|-22.51|-48.56
+Igaracy|14|-7.18|-38.15|1
+Igarapava|25|-20.04|-47.75
+Igarapé|12|-20.07|-44.30
+Igarapé-Açu|15|-1.13|-47.62|5
+Igarapé do Meio|9|-3.64|-45.19|1
+Igarapé Grande|9|-4.66|-44.86|1
+Igarapé Miri|15|-1.98|-48.96|5
+Igarassu|16|-7.83|-34.91|3
+Igaratá|25|-23.20|-46.16
+Igaratinga|12|-19.96|-44.71
+Igrapiúna|4|-13.83|-39.14|2
+Igreja Nova|1|-10.13|-36.66|4
+Igrejinha|19|-29.57|-50.79
+Iguaba|4|-10.29|-37.93|4
+Iguaba Grande|20|-22.84|-42.23
+Iguaí|4|-14.76|-40.09|2
+Iguape|25|-24.71|-47.56
+Iguaraci|16|-7.84|-37.52|3
+Iguaraçu|13|-23.20|-51.83
+Iguatama|12|-20.17|-45.71
+Iguatemi|11|-23.68|-54.56|8
+Iguatemi|25|-23.61|-46.43
+Iguatu|5|-6.36|-39.30|1
+Iguatu|13|-24.72|-53.08
+Ijaci|12|-21.17|-44.93
+Ijuí|19|-28.39|-53.91
+Ilhabela|25|-23.78|-45.36
+Ilha Comprida|25|-24.74|-47.54
+Ilha das Flores|24|-10.44|-36.54|4
+Ilha de Itamaracá|16|-7.75|-34.83|3
+Ilha Grande|17|-2.85|-41.82|1
+Ilha Solteira|25|-20.43|-51.34
+Ilhéus|4|-14.80|-39.03|2
+Ilhota|23|-26.90|-48.83
+Ilicínea|12|-20.94|-45.83
+Ilópolis|19|-28.93|-52.12
+Imaculada|14|-7.39|-37.51|1
+Imaruí|23|-28.34|-48.82
+Imbaú|13|-24.45|-50.76
+Imbé (Imbé)|19|-29.98|-50.13
+Imbé de Minas|12|-19.60|-41.97
+Imbituba|23|-28.24|-48.67
+Imbituva|13|-25.23|-50.60
+Imbuia|23|-27.49|-49.42
+Imigrante|19|-29.35|-51.78
+Imperatriz|9|-5.53|-47.49|1
+Inaciolândia|8|-18.49|-49.99
+Inácio Martins|13|-25.57|-51.08
+Inajá|13|-22.75|-52.20
+Inajá|16|-8.90|-37.82|3
+Inconfidentes|12|-22.32|-46.33
+Indaiabira|12|-15.49|-42.20
+Indaial|23|-26.90|-49.23
+Indaiatuba|25|-23.09|-47.21
+Independência|5|-5.40|-40.31|1
+Independência|19|-27.83|-54.19
+Indiana|25|-22.17|-51.25
+Indianópolis|12|-19.04|-47.92
+Indianópolis|13|-23.48|-52.70
+Indiaporã|25|-19.98|-50.29
+Indiara|8|-17.14|-49.99
+Indiaroba|24|-11.52|-37.51|4
+Indiavaí|10|-15.49|-58.57|6
+Ingá|14|-7.28|-35.60|1
+Ingaí|12|-21.40|-44.92
+Ingazeira|16|-8.63|-38.65|2
+Inhacorá|19|-27.88|-54.02
+Inhambupe|4|-11.78|-38.35|2
+Inhangapi|15|-1.43|-47.92|5
+Inhapi|1|-9.22|-37.75|4
+Inhapim|12|-19.55|-42.12
+Inhaúma|12|-19.49|-44.39
+Inhuma|17|-6.67|-41.71|1
+Inhumas|8|-16.36|-49.50
+Inimutaba|12|-18.73|-44.36
+Inocência|11|-19.73|-51.93|8
+Instituto de Biociências|25|-23.56|-46.73
+Inúbia Paulista|25|-21.77|-50.96
+Iomerê|23|-27.00|-51.24
+Ipaba|12|-19.41|-42.42
+Ipameri|8|-17.72|-48.16
+Ipanema|12|-19.80|-41.71
+Ipanema|20|-22.98|-43.20
+Ipanguaçu|18|-5.51|-36.86|1
+Ipaporanga|5|-4.90|-40.76|1
+Ipatinga|12|-19.47|-42.54
+Ipaumirim|5|-6.79|-38.72|1
+Ipaussu|25|-23.06|-49.63
+Ipê|19|-28.82|-51.28
+Ipecaetá|4|-12.32|-39.31|2
+Iperó|25|-23.35|-47.69
+Ipeúna|25|-22.44|-47.72
+Ipiaçu|12|-18.69|-49.94
+Ipiaú|4|-14.13|-39.74|2
+Ipiguá|25|-20.66|-49.39
+Ipirá|4|-12.16|-39.74|2
+Ipira|23|-27.40|-51.77
+Ipiranga|13|-25.02|-50.58
+Ipiranga|25|-23.60|-46.62
+Ipiranga de Goiás|8|-15.17|-49.67
+Ipiranga do Norte|10|-12.24|-56.15|6
+Ipiranga do Piauí|17|-6.83|-41.74|1
+Ipiranga do Sul|19|-27.94|-52.43
+Ipixuna|3|-7.05|-71.69|16
+Ipixuna do Pará|15|-2.56|-47.49|5
+Ipojuca|16|-8.40|-35.06|3
+Iporá|8|-16.44|-51.12
+Iporã|13|-24.00|-53.70
+Iporã do Oeste|23|-26.99|-53.53|12
+Iporanga|25|-24.59|-48.59
+Ipu|5|-4.32|-40.71|1
+Ipuã|25|-20.44|-48.01
+Ipuaçu|23|-26.63|-52.45
+Ipubi|16|-7.65|-40.15|3
+Ipueira|18|-6.81|-37.20|1
+Ipueiras|5|-4.54|-40.72|1
+Ipueiras|17|-7.03|-40.45|1
+Ipueiras|26|-11.24|-48.46|7
+Ipuiúna|12|-22.10|-46.19
+Ipumirim|23|-27.08|-52.14
+Ipupiara|4|-11.82|-42.61|2
+Iracema|5|-5.81|-38.31|1
+Iracema|22|2.18|-61.04|14
+Iracema do Oeste|13|-24.43|-53.35
+Iracemápolis|25|-22.58|-47.52
+Iraceminha|23|-26.82|-53.27
+Iraí|19|-27.19|-53.25
+Iraí de Minas|12|-18.98|-47.46
+Irajuba|4|-13.25|-40.08|2
+Iramaia|4|-13.29|-40.95|2
+Iranduba|3|-3.28|-60.19|9
+Irani|23|-27.02|-51.90
+Irapuã|25|-21.28|-49.41
+Irapuru|25|-21.57|-51.34
+Iraquara|4|-12.25|-41.62|2
+Irará|4|-12.05|-38.77|2
+Irati|13|-25.47|-50.65
+Irati|23|-26.66|-52.89
+Irauçuba|5|-3.75|-39.78|1
+Irecê|4|-11.30|-41.86|2
+Iretama|13|-24.42|-52.11
+Irineópolis|23|-26.24|-50.80
+Irituia|15|-1.77|-47.44|5
+Irupi|6|-20.35|-41.64
+Isaías Coelho|17|-7.74|-41.68|1
+Israelândia|8|-16.32|-50.91
+Itá|23|-27.28|-52.33
+Itaara|19|-29.61|-53.76
+Itabaiana|14|-7.33|-35.33|1
+Itabaiana|24|-10.69|-37.43|4
+Itabaianinha|24|-11.27|-37.79|4
+Itabela|4|-16.57|-39.55|2
+Itaberá|25|-23.86|-49.14
+Itaberaba|4|-12.53|-40.31|2
+Itaberaí|8|-16.02|-49.81
+Itabi|24|-10.13|-37.10|4
+Itabira|12|-19.62|-43.23
+Itabirinha|12|-18.57|-41.23
+Itabirito|12|-20.25|-43.80
+Itaboraí|20|-22.74|-42.86
+Itabuna|4|-14.79|-39.28|2
+Itacajá|26|-8.39|-47.77|7
+Itacambira|12|-17.06|-43.31
+Itacarambi|12|-15.10|-44.09
+Itacaré|4|-14.28|-39.00|2
+Itacoatiara|3|-3.14|-58.44|9
+Itacorubi|23|-27.58|-48.50
+Itacuruba|16|-8.73|-38.68|2
+Itacurubi|19|-28.80|-55.24
+Itaeté|4|-12.99|-40.97|2
+Itagi|4|-14.16|-40.01|2
+Itagibá|4|-14.28|-39.84|2
+Itagimirim|4|-16.09|-39.62|2
+Itaguaçu|6|-19.80|-40.86
+Itaguaçu da Bahia|4|-11.01|-42.40|2
+Itaguaí|20|-22.85|-43.78
+Itaguajé|13|-22.62|-51.97
+Itaguara|12|-20.39|-44.49
+Itaguari|8|-15.92|-49.60
+Itaguaru|8|-15.76|-49.63
+Itaguatins|26|-5.77|-47.48|1
+Itaí|25|-23.42|-49.09
+Itaíba|16|-8.95|-37.42|3
+Itaiçaba|5|-4.67|-37.82|1
+Itaim Bibi|25|-23.59|-46.68
+Itaim Paulista|25|-23.50|-46.39
+Itainópolis|17|-7.45|-41.48|1
+Itaiópolis|23|-26.34|-49.91
+Itaipava do Grajaú|9|-5.14|-45.79|1
+Itaipé|12|-17.40|-41.67
+Itaipulândia|13|-25.14|-54.30
+Itaitinga|5|-3.97|-38.53|1
+Itaituba|15|-4.28|-55.98|11
+Itajá|8|-19.07|-51.54
+Itajá|18|-5.64|-36.87|1
+Itajaí|23|-26.91|-48.66
+Itajobi|25|-21.32|-49.05
+Itaju|25|-21.98|-48.80
+Itajubá|12|-22.43|-45.45
+Itaju do Colônia|4|-15.14|-39.72|2
+Itajuípe|4|-14.68|-39.38|2
+Italva|20|-21.42|-41.69
+Itamaraju|4|-17.04|-39.53|2
+Itamarandiba|12|-17.86|-42.86
+Itamarati|3|-6.42|-68.25|9
+Itamarati de Minas|12|-21.42|-42.82
+Itamari|4|-13.78|-39.68|2
+Itambacuri|12|-18.03|-41.69
+Itambaracá|13|-23.02|-50.41
+Itambé|4|-15.24|-40.62|2
+Itambé|13|-23.66|-51.99
+Itambé|16|-7.41|-35.11|1
+Itambé do Mato Dentro|12|-19.41|-43.32
+Itamogi|12|-21.08|-47.05
+Itamonte|12|-22.28|-44.87
+Itanagra|4|-12.26|-38.04|2
+Itanhaém|25|-24.18|-46.79
+Itanhandu|12|-22.30|-44.93
+Itanhangá|10|-12.24|-56.65|6
+Itanhém|4|-17.17|-40.33
+Itanhomi|12|-19.17|-41.87
+Itaobim|12|-16.56|-41.50
+Itaoca|25|-24.64|-48.84
+Itaocara|20|-21.67|-42.08
+Itapaci|8|-14.95|-49.55
+Itapagé|5|-3.69|-39.59|1
+Itapagipe|12|-19.91|-49.38
+Itaparica|4|-12.89|-38.68|2
+Itapé|4|-14.90|-39.42|2
+Itapebi|4|-15.97|-39.53|2
+Itapecerica|12|-20.47|-45.13
+Itapecerica da Serra|25|-23.72|-46.85
+Itapecuru Mirim|9|-3.39|-44.36|1
+Itapejara d’Oeste|13|-25.97|-52.82
+Itapema|23|-27.09|-48.61
+Itapemirim|6|-21.01|-40.83
+Itaperuçu|13|-25.22|-49.35
+Itaperuna|20|-21.20|-41.89
+Itapetim|16|-7.38|-37.19|1
+Itapetinga|4|-15.25|-40.25|2
+Itapetininga|25|-23.59|-48.05
+Itapeva|12|-22.77|-46.22
+Itapeva|25|-23.98|-48.88
+Itapevi|25|-23.55|-46.93
+Itapicuru|4|-11.32|-38.23|2
+Itapipoca|5|-3.49|-39.58|1
+Itapira|25|-22.44|-46.82
+Itapiranga|3|-2.75|-58.02|9
+Itapiranga|23|-27.17|-53.71|12
+Itapirapuã|8|-15.82|-50.61
+Itapirapuã Paulista|25|-24.57|-49.17
+Itapiratins|26|-8.38|-48.11|7
+Itapissuma|16|-7.78|-34.89|3
+Itapitanga|4|-14.42|-39.56|2
+Itapiúna|5|-4.56|-38.92|1
+Itapoã|7|-15.75|-47.77
+Itapoá (Itapoá)|23|-26.12|-48.62
+Itápolis|25|-21.60|-48.81
+Itaporã|11|-22.08|-54.79|8
+Itaporã do Tocantins|26|-8.57|-48.69|7
+Itaporanga|14|-7.30|-38.15|1
+Itaporanga|25|-23.71|-49.49
+Itaporanga d'Ajuda|24|-11.00|-37.31|4
+Itapororoca|14|-6.83|-35.25|1
+Itapuã do Oeste|21|-9.19|-63.19|10
+Itapuca|19|-28.78|-52.17
+Itapuí|25|-22.23|-48.72
+Itapura|25|-20.65|-51.51
+Itapuranga|8|-15.56|-49.95
+Itaquaquecetuba|25|-23.49|-46.35
+Itaquara|4|-13.45|-39.94|2
+Itaquera|25|-23.53|-46.44
+Itaqui|19|-29.13|-56.55
+Itaquiraí|11|-23.47|-54.19
+Itaquitinga|16|-7.67|-35.10|3
+Itarana|6|-19.87|-40.88
+Itarantim|4|-15.66|-40.07|2
+Itararé|25|-24.11|-49.33
+Itarema|5|-2.92|-39.91|1
+Itariri|25|-24.29|-47.17
+Itarumã|8|-18.77|-51.35
+Itati|19|-29.49|-50.10
+Itatiaia|20|-22.50|-44.56
+Itatiaiuçu|12|-20.20|-44.42
+Itatiba|25|-23.01|-46.84
+Itatiba do Sul|19|-27.39|-52.46
+Itatim|4|-12.71|-39.70|2
+Itatinga|25|-23.10|-48.62
+Itatira|5|-4.53|-39.62|1
+Itatuba|14|-7.38|-35.63|1
+Itaú|18|-5.84|-37.99|1
+Itaúba|10|-11.01|-55.24|6
+Itaubal|2|0.71|-50.80|5
+Itauçu|8|-16.20|-49.61
+Itaú de Minas|12|-20.74|-46.75
+Itaueira|17|-7.60|-43.03|1
+Itaúna|12|-20.08|-44.58
+Itaúna do Sul|13|-22.73|-52.89
+Itaverava|12|-20.68|-43.61
+Itinga|12|-16.61|-41.77
+Itinga do Maranhão|9|-4.45|-47.53|1
+Itingá do Pará|15|-4.44|-47.54|1
+Itiquira|10|-17.21|-54.15|8
+Itirapina|25|-22.25|-47.82
+Itirapuã|25|-20.64|-47.22
+Itiruçu|4|-13.53|-40.15|2
+Itiúba|4|-10.69|-39.85|2
+Itobi|25|-21.74|-46.98
+Itororó|4|-15.12|-40.07|2
+Itu|25|-23.26|-47.30
+Ituaçu|4|-13.81|-41.30|2
+Ituberá|4|-13.74|-39.15|2
+Itueta|12|-19.40|-41.23
+Ituiutaba|12|-18.97|-49.46
+Itumbiara|8|-18.42|-49.22
+Itumirim|12|-21.32|-44.87
+Itupeva|25|-23.15|-47.06
+Itupiranga|15|-5.13|-49.33|5
+Ituporanga|23|-27.41|-49.60
+Iturama|12|-19.73|-50.20
+Itutinga|12|-21.30|-44.66
+Ituverava|25|-20.34|-47.78
+Iuiu|4|-14.41|-43.55|2
+Iúna|6|-20.35|-41.54
+Ivaí|13|-25.01|-50.86
+Ivaiporã|13|-24.25|-51.68
+Ivaté|13|-23.41|-53.37
+Ivatuba|13|-23.62|-52.22
+Ivinhema|11|-22.30|-53.83|8
+Ivolândia|8|-16.60|-50.79
+Ivorá|19|-29.52|-53.58
+Ivoti|19|-29.59|-51.16
+Jabaquara|25|-23.65|-46.65
+Jaboatão dos Guararapes|16|-8.11|-35.01|3
+Jaborá|23|-27.18|-51.73
+Jaborandi|4|-13.62|-44.47|2
+Jaborandi|25|-20.69|-48.41
+Jaboti|13|-23.74|-50.08
+Jaboticaba|19|-27.63|-53.28
+Jaboticabal|25|-21.25|-48.32
+Jaboticatubas|12|-19.51|-43.74
+Jaçanã|18|-6.43|-36.20|1
+Jaçanã|25|-23.46|-46.57
+Jacaraci|4|-14.85|-42.43|2
+Jacaraú|14|-6.61|-35.29|1
+Jacareacanga|15|-6.22|-57.75|11
+Jacaré dos Homens|1|-9.64|-37.20|4
+Jacareí|25|-23.31|-45.97
+Jacarezinho|13|-23.16|-49.97
+Jaci|25|-20.88|-49.57
+Jaciara|10|-15.97|-54.97|6
+Jacinto|12|-16.14|-40.29
+Jacinto Machado|23|-29.00|-49.76
+Jacobina|4|-11.18|-40.51|2
+Jacobina do Piauí|17|-7.94|-41.21|1
+Jacuí|12|-21.02|-46.74
+Jacuípe|1|-8.84|-35.46|4
+Jacuizinho|19|-29.03|-53.06
+Jacundá|15|-4.45|-49.12|5
+Jacupiranga|25|-24.69|-48.00
+Jacutinga|12|-22.29|-46.61
+Jacutinga|19|-27.73|-52.53
+Jaguapitã|13|-23.11|-51.53
+Jaguaquara|4|-13.53|-39.97|2
+Jaguara|25|-23.51|-46.75
+Jaguaraçu|12|-19.65|-42.75
+Jaguarão|19|-32.57|-53.38
+Jaguarari|4|-10.26|-40.20|2
+Jaguaré|6|-18.91|-40.08
+Jaguare|25|-23.54|-46.75
+Jaguaretama|5|-5.61|-38.77|1
+Jaguari|19|-29.50|-54.69
+Jaguariaíva|13|-24.24|-49.71
+Jaguaribara|5|-5.46|-38.46|1
+Jaguaribe|5|-5.89|-38.62|1
+Jaguaripe|4|-13.11|-38.90|2
+Jaguariúna|25|-22.71|-46.99
+Jaguaruana|5|-4.83|-37.78|1
+Jaguaruna|23|-28.62|-49.03
+Jaíba|12|-15.34|-43.67
+Jaicós|17|-7.36|-41.14|1
+Jales|25|-20.27|-50.55
+Jambeiro|25|-23.25|-45.69
+Jampruca|12|-18.46|-41.80
+Janaúba|12|-15.80|-43.31
+Jandaia|8|-17.05|-50.15
+Jandaia do Sul|13|-23.60|-51.64
+Jandaíra|4|-11.56|-37.78|4
+Jandaíra|18|-5.36|-36.13|1
+Jandira|25|-23.53|-46.90
+Janduís|18|-6.02|-37.41|1
+Jangada|10|-15.24|-56.49|6
+Janiópolis|13|-24.14|-52.78
+Januária|12|-15.48|-44.37
+Japaraíba|12|-20.14|-45.50
+Japaratinga|1|-9.09|-35.26|4
+Japaratuba|24|-10.59|-36.94|4
+Japeri|20|-22.64|-43.65
+Japi|18|-6.46|-35.95|1
+Japira|13|-23.81|-50.14
+Japoatã|24|-10.35|-36.80|4
+Japonvar|12|-15.99|-44.27
+Japorã|11|-23.89|-54.40|8
+Japurá|3|-1.83|-66.60|9
+Japurá|13|-23.47|-52.55
+Jaqueira|16|-8.73|-35.79|3
+Jaquirana|19|-28.88|-50.36
+Jaraguá|8|-15.76|-49.33
+Jaraguá|25|-23.44|-46.74
+Jaraguá do Sul|23|-26.49|-49.07
+Jaraguari|11|-20.14|-54.40|8
+Jaramataia|1|-9.66|-37.00|4
+Jardim (Jardim)|5|-7.58|-39.28|3
+Jardim (Paracuru)|5|-3.46|-39.06|1
+Jardim|11|-21.48|-56.14|8
+Jardim Alegre|13|-24.18|-51.69
+Jardim Angela|25|-23.72|-46.77
+Jardim Botânico|7|-15.87|-47.81
+Jardim de Angicos|18|-5.65|-35.97|1
+Jardim de Piranhas|18|-6.38|-37.35|1
+Jardim do Mulato|17|-6.10|-42.63|1
+Jardim do Seridó|18|-6.58|-36.77|1
+Jardim Helena|25|-23.48|-46.41
+Jardim Olinda|13|-22.55|-52.04
+Jardim Paulista|25|-23.57|-46.66
+Jardim Presidente Dutra|25|-23.43|-46.43
+Jardim Sao Luis|25|-23.68|-46.74
+Jardinópolis|23|-26.72|-52.86
+Jardinópolis|25|-21.02|-47.76
+Jari|19|-29.29|-54.22
+Jarinu|25|-23.10|-46.73
+Jaru|21|-10.44|-62.47|10
+Jataí|8|-17.88|-51.72
+Jataizinho|13|-23.25|-50.98
+Jataúba|16|-7.99|-36.50|3
+Jateí|11|-22.48|-54.30|8
+Jati|5|-7.69|-39.01|3
+Jatobá|9|-5.82|-44.22|1
+Jatobá|16|-9.18|-38.27|3
+Jatobá do Piauí|17|-4.77|-41.82|1
+Jaú|25|-22.30|-48.56
+Jaú do Tocantins|26|-12.65|-48.59|7
+Jaupaci|8|-16.18|-50.95
+Jauru|10|-15.34|-58.87|6
+Jeceaba|12|-20.53|-43.99
+Jenipapo de Minas|12|-17.08|-42.26
+Jenipapo dos Vieiras|9|-5.37|-45.64|1
+Jequeri|12|-20.46|-42.67
+Jequiá da Praia|1|-10.01|-36.03|4
+Jequié|4|-13.86|-40.09|2
+Jequitaí|12|-17.24|-44.45
+Jequitibá|12|-19.24|-44.03
+Jequitinhonha|12|-16.43|-41.00
+Jeremoabo|4|-10.08|-38.35|2
+Jericó|14|-6.55|-37.81|1
+Jeriquara|25|-20.31|-47.59
+Jerônimo Monteiro|6|-20.79|-41.40
+Jerumenha|17|-7.09|-43.51|1
+Jesuânia|12|-22.00|-45.29
+Jesuítas|13|-24.39|-53.39
+Jesúpolis|8|-15.95|-49.37
+Jetibá|6|-20.02|-40.68
+Jijoca de Jericoacoara|5|-2.90|-40.45|1
+Ji Paraná|21|-10.89|-61.95|10
+Jiquiriça|4|-13.26|-39.57|2
+Jitaúna|4|-14.01|-39.90|2
+Joaçaba|23|-27.18|-51.50
+Joaíma|12|-16.65|-41.03
+Joanésia|12|-19.17|-42.68
+Joanópolis|25|-22.93|-46.28
+João Alfredo|16|-7.86|-35.59|3
+João Câmara|18|-5.54|-35.82|1
+João Costa|17|-8.49|-42.42|1
+João Dias|18|-6.27|-37.80|1
+João Dourado|4|-11.34|-41.66|2
+João Lisboa|9|-5.45|-47.40|1
+João Monlevade|12|-19.81|-43.17
+João Neiva|6|-19.76|-40.39
+João Pessoa|14|-7.12|-34.86|1
+João Pinheiro|12|-17.74|-46.17
+João Ramalho|25|-22.25|-50.77
+Joaquim Egídio|25|-22.89|-46.94
+Joaquim Felício|12|-17.76|-44.17
+Joaquim Gomes|1|-9.13|-35.75|4
+Joaquim Nabuco|16|-8.62|-35.53|3
+Joaquim Pires|17|-3.51|-42.20|1
+Joaquim Távora|13|-23.50|-49.93
+Joca Marques|17|-3.50|-42.43|1
+Jóia|19|-28.65|-54.12
+Joinville|23|-26.30|-48.85
+Jordânia|12|-15.90|-40.18|2
+Jordão (Jordão)||-9.43|-71.88|22
+José Boiteux|23|-26.96|-49.63
+José Bonifácio|25|-21.05|-49.69
+Jose Bonifacio|25|-23.57|-46.43
+José da Penha|18|-6.32|-38.28|1
+José de Freitas|17|-4.76|-42.58|1
+José Gonçalves de Minas|12|-16.91|-42.60
+Joselândia|9|-4.99|-44.70|1
+Josenópolis|12|-16.55|-42.52
+José Raydan|12|-18.22|-42.50
+Joviânia|8|-17.81|-49.61
+Juá dos Vieiras|5|-3.53|-41.30|1
+Juara|10|-11.26|-57.52|6
+Juarez Távora|14|-7.17|-35.58|1
+Juarina|26|-8.12|-49.06|5
+Juatuba|12|-19.95|-44.34
+Juazeiro|4|-9.41|-40.50|2
+Juazeiro do Norte|5|-7.21|-39.32|1
+Juazeiro do Piauí|17|-5.17|-41.71|1
+Jucás|5|-6.53|-39.53|1
+Jucati|16|-8.71|-36.49|3
+Jucuruçu|4|-16.84|-40.16|2
+Jucurutu|18|-6.03|-37.02|1
+Juína|10|-11.42|-58.75|6
+Juiz de Fora|12|-21.76|-43.35
+Júlio Borges|17|-10.33|-44.24|2
+Júlio de Castilhos|19|-29.23|-53.68
+Júlio Mesquita|25|-22.01|-49.79
+Jumirim|25|-23.09|-47.78
+Junco do Maranhão|9|-1.88|-46.07|1
+Junco do Seridó|14|-7.00|-36.71|1
+Jundiá|1|-8.93|-35.57|4
+Jundiá|18|-6.27|-35.33|1
+Jundiaí|25|-23.19|-46.88
+Jundiaí do Sul|13|-23.44|-50.25
+Junqueiro|1|-9.93|-36.48|4
+Junqueirópolis|25|-21.51|-51.43
+Jupi|16|-8.71|-36.41|3
+Jupiá|23|-26.40|-52.73
+Juquiá|25|-24.32|-47.63
+Juquitiba|25|-23.93|-47.07
+Juramento|12|-16.85|-43.59
+Juranda|13|-24.42|-52.84
+Jurema|16|-8.72|-36.14|3
+Jurema|17|-9.22|-43.13|1
+Juripiranga|14|-7.37|-35.24|1
+Juru|14|-7.54|-37.82|3
+Juruá|3|-3.48|-66.07|9
+Juruaia|12|-21.25|-46.58
+Juruena (Juruena)|10|-10.32|-58.36|6
+Juruti|15|-2.15|-56.09|11
+Juscimeira|10|-16.05|-54.88|6
+Jussara|4|-11.04|-41.97|2
+Jussara|8|-15.87|-50.87
+Jussara|13|-23.62|-52.47
+Jussari|4|-15.19|-39.50|2
+Jussiape|4|-13.52|-41.59|2
+Jutaí (Jutaí)|3|-5.18|-68.90|9
+Juti|11|-22.86|-54.60|8
+Juvenília|12|-14.26|-44.16|2
+Kaloré|13|-23.82|-51.67
+Lábrea|3|-7.26|-64.80|9
+Lacerdópolis|23|-27.26|-51.56
+Ladainha|12|-17.63|-41.74
+Ladário|11|-19.00|-57.60|8
+Lafaiete Coutinho|4|-13.66|-40.21|2
+Lagamar|12|-18.18|-46.81
+Lagarto|24|-10.92|-37.65|4
+Lages|23|-27.82|-50.33
+Lagoa|14|-6.57|-37.92|1
+Lagoa|23|-27.60|-48.47
+Lagoa Alegre|17|-4.52|-42.62|1
+Lagoa Bonita do Sul|19|-29.49|-53.01
+Lagoa da Canoa|1|-9.83|-36.74|4
+Lagoa da Confusão|26|-10.79|-49.62|7
+Lagoa d'Anta|18|-6.39|-35.60|1
+Lagoa da Prata|12|-20.02|-45.54
+Lagoa de Dentro|14|-6.67|-35.38|1
+Lagoa de Pedras|18|-6.15|-35.44|1
+Lagoa de São Francisco|17|-4.39|-41.60|1
+Lagoa de Velhos|18|-6.00|-35.87|1
+Lagoa do Barro do Piauí|17|-8.48|-41.53|1
+Lagoa do Carro|16|-7.84|-35.32|3
+Lagoa do Itaenga|16|-7.94|-35.29|3
+Lagoa do Mato|9|-6.05|-43.53|1
+Lagoa do Ouro|16|-9.13|-36.46|3
+Lagoa do Piauí|17|-5.42|-42.64|1
+Lagoa do Sal|18|-5.15|-35.54|1
+Lagoa dos Gatos|16|-8.66|-35.90|3
+Lagoa do Sítio|17|-6.51|-41.58|1
+Lagoa dos Patos|12|-16.98|-44.58
+Lagoa dos Três Cantos|19|-28.57|-52.86
+Lagoa do Tocantins|26|-10.38|-47.55|7
+Lagoa Dourada|12|-20.91|-44.08
+Lagoa Formosa|12|-18.78|-46.41
+Lagoa Grande|12|-17.84|-46.51
+Lagoa Grande|16|-9.00|-40.27|2
+Lagoa Grande do Maranhão|9|-4.99|-45.39|1
+Lagoa Nova|18|-6.09|-36.47|1
+Lagoão|19|-29.23|-52.80
+Lagoa Real|4|-14.03|-42.14|2
+Lagoa Salgada|18|-6.12|-35.48|1
+Lagoa Santa|8|-19.18|-51.40
+Lagoa Santa|12|-19.63|-43.90
+Lagoa Seca|14|-7.17|-35.85|1
+Lagoa Vermelha|19|-28.21|-51.53
+Lago da Pedra|9|-4.56|-45.13|1
+Lago da Vaca|2|0.09|-51.06|5
+Lago do Junco|9|-4.61|-45.05|1
+Lago dos Rodrigues|9|-4.61|-44.98|1
+Lagoinha|25|-23.09|-45.19
+Lagoinha do Piauí|17|-5.83|-42.63|1
+Lago Norte|7|-15.74|-47.86
+Lago Sul|7|-15.85|-47.88
+Lago Verde|9|-4.04|-44.93|1
+Laguna|23|-28.48|-48.78
+Laguna Carapã|11|-22.55|-55.15|8
+Laje (Campo Formoso)|4|-10.18|-40.96|2
+Laje (Laje)|4|-13.18|-39.42|2
+Lajeado|19|-29.47|-51.96
+Lajeado|25|-23.53|-46.41
+Lajeado|26|-9.75|-48.36|7
+Lajeado do Bugre|19|-27.69|-53.18
+Lajeado Grande|23|-26.86|-52.57
+Lajeado Novo|9|-6.19|-47.04|1
+Lajedão|4|-17.61|-40.34
+Lajedinho|4|-12.36|-40.91|2
+Lajedo|16|-8.66|-36.32|3
+Lajedo do Tabocal|4|-13.47|-40.22|2
+Laje do Muriaé|20|-21.21|-42.12
+Lajes|18|-5.70|-36.24|1
+Lajes Pintadas|18|-6.15|-36.12|1
+Lajinha|12|-20.15|-41.62
+Lamarão|4|-11.79|-38.88|2
+Lambari|12|-21.98|-45.35
+Lambari d'Oeste|10|-15.32|-58.00|6
+Lamim|12|-20.79|-43.47
+Landri Sales|17|-7.27|-43.93|1
+Lapa|13|-25.77|-49.72
+Lapa|25|-23.52|-46.71
+Lapão|4|-11.38|-41.83|2
+Laranja da Terra|6|-19.90|-41.06
+Laranjal|12|-21.37|-42.48
+Laranjal|13|-24.89|-52.47
+Laranjal do Jari|2|-0.83|-52.51|11
+Laranjal Paulista|25|-23.05|-47.84
+Laranjeiras|24|-10.81|-37.17|4
+Laranjeiras do Sul|13|-25.41|-52.42
+Lassance|12|-17.89|-44.58
+Lastro|14|-6.52|-38.18|1
+Laurentino|23|-27.22|-49.73
+Lauro de Freitas|4|-12.89|-38.33|2
+Lauro Müller|23|-28.39|-49.40
+Lavandeira|26|-12.79|-46.51|7
+Lavínia|25|-21.17|-51.04
+Lavras|12|-21.25|-45.00
+Lavras da Mangabeira|5|-6.75|-38.96|1
+Lavras do Sul|19|-30.81|-53.90
+Lavrinhas|25|-22.57|-44.90
+Leandro Ferreira|12|-19.72|-45.02
+Leblon|20|-22.98|-43.22
+Lebon Régis|23|-26.93|-50.70
+Leme|20|-22.96|-43.17
+Leme|25|-22.19|-47.39
+Leme do Prado|12|-17.08|-42.69
+Lençóis|4|-12.56|-41.39|2
+Lençóis Paulista|25|-22.60|-48.80
+Leoberto Leal|23|-27.51|-49.29
+Leopoldina|12|-21.53|-42.64
+Leopoldo de Bulhões|8|-16.62|-48.74
+Leópolis|13|-23.08|-50.75
+Liberato Salzano|19|-27.60|-53.07
+Liberdade|12|-22.03|-44.32
+Liberdade|25|-23.56|-46.63
+Licínio de Almeida|4|-14.68|-42.51|2
+Lidianópolis|13|-24.11|-51.65
+Lima Campos|9|-4.52|-44.47|1
+Lima Duarte|12|-21.84|-43.79
+Limão|25|-23.49|-46.67
+Limeira|25|-22.56|-47.40
+Limeira do Oeste|12|-19.55|-50.58
+Limoeiro|16|-7.87|-35.45|3
+Limoeiro de Anadia|1|-9.74|-36.50|4
+Limoeiro do Ajuru|15|-1.90|-49.38|5
+Limoeiro do Norte|5|-5.15|-38.10|1
+Lindoeste|13|-25.26|-53.58
+Lindóia|25|-22.52|-46.65
+Lindóia do Sul|23|-27.05|-52.07
+Lindolfo Collor|19|-29.60|-51.21
+Linha Nova|19|-29.47|-51.20
+Linhares|6|-19.39|-40.07
+Lins|25|-21.68|-49.74
+Livramento|14|-7.37|-36.95|1
+Livramento de Nossa Senhora|4|-13.64|-41.84|2
+Livramento do Brumado|4|-13.65|-41.85|2
+Lizarda|26|-9.59|-46.67|1
+Loanda|13|-22.92|-53.14
+Lobato|13|-23.01|-51.95
+Logradouro|14|-6.62|-35.44|1
+Londrina|13|-23.31|-51.16
+Lontra|12|-15.90|-44.30
+Lontras|23|-27.17|-49.54
+Lorena|25|-22.73|-45.12
+Loreto|9|-7.08|-45.14|1
+Lourdes|25|-20.97|-50.22
+Louveira|25|-23.09|-46.95
+Lucas|10|-16.33|-55.93|6
+Lucas do Rio Verde|10|-13.07|-55.91|6
+Lucélia|25|-21.72|-51.02
+Lucena|14|-6.90|-34.87|1
+Lucianópolis|25|-22.43|-49.52
+Luciara|10|-11.22|-50.67|6
+Lucrécia|18|-6.12|-37.82|1
+Luís Antônio|25|-21.55|-47.70
+Luisburgo|12|-20.44|-42.10
+Luís Correia|17|-2.88|-41.67|1
+Luís Domingues|9|-1.33|-45.90|1
+Luis Eduardo Magalhães|4|-12.09|-45.79|2
+Luís Gomes|18|-6.41|-38.39|1
+Luislândia|12|-16.12|-44.59
+Luiz Alves|23|-26.72|-48.93
+Luiziana|13|-24.29|-52.28
+Luiziânia|25|-21.68|-50.33
+Luminárias|12|-21.51|-44.90
+Lunardelli|13|-24.08|-51.74
+Lupércio|25|-22.41|-49.82
+Lupionópolis|13|-22.76|-51.66
+Lutécia|25|-22.34|-50.39
+Luz|12|-19.80|-45.69
+Luzerna|23|-27.13|-51.47
+Luziânia|8|-16.25|-47.95
+Luzilândia|17|-3.46|-42.37|1
+Luzinópolis|26|-6.18|-47.86|7
+Macaé|20|-22.38|-41.78
+Macaíba|18|-5.86|-35.35|1
+Macajuba|4|-12.14|-40.36|2
+Maçambara|19|-29.14|-56.06
+Macambira|24|-10.67|-37.54|4
+Macapá|2|0.04|-51.07|5
+Macaparana|16|-7.55|-35.45|3
+Macarani|4|-15.57|-40.42|2
+Macatuba|25|-22.50|-48.71
+Macau|18|-5.12|-36.63|1
+Macaubal|25|-20.81|-49.96
+Macaúbas|4|-13.02|-42.70|2
+Macedônia|25|-20.15|-50.19
+Maceió|1|-9.67|-35.74|4
+Machacalis|12|-17.08|-40.72
+Machadinho|19|-27.57|-51.67
+Machadinho d'Oeste|21|-9.44|-61.98|10
+Machadinho d’Oeste|21|-9.43|-62.00|10
+Machado|12|-21.67|-45.92
+Machados|16|-7.68|-35.52|3
+Macieira|23|-26.86|-51.38
+Macuco|20|-21.98|-42.25
+Macururé|4|-9.17|-39.06|2
+Madalena|5|-4.86|-39.58|1
+Madeiro|17|-3.48|-42.50|1
+Madre de Deus|4|-12.74|-38.62|2
+Madre de Deus de Minas|12|-21.48|-44.33
+Mãe d'Água|14|-7.26|-37.43|1
+Mãe do Rio|15|-2.05|-47.55|5
+Maetinga|4|-14.66|-41.49|2
+Mafra|23|-26.11|-49.81
+Magalhães Barata|15|-0.79|-47.60|5
+Magalhães de Almeida|9|-3.40|-42.20|1
+Magda|25|-20.64|-50.23
+Magé|20|-22.65|-43.04
+Maiquinique|4|-15.62|-40.27|2
+Mairi|4|-11.71|-40.15|2
+Mairinque|25|-23.55|-47.18
+Mairiporã|25|-23.32|-46.59
+Mairipotaba|8|-17.30|-49.49
+Major Gercino|23|-27.42|-48.95
+Major Isidoro|1|-9.53|-36.98|4
+Major Sales|18|-6.41|-38.32|1
+Major Vieira|23|-26.37|-50.33
+Malacacheta|12|-17.84|-42.08
+Malhada|4|-14.34|-43.77|2
+Malhada de Pedras|4|-14.39|-41.88|2
+Malhada dos Bois|24|-10.35|-36.92|4
+Malhador|24|-10.66|-37.30|4
+Mallet|13|-25.88|-50.82
+Malta|14|-6.90|-37.52|1
+Mamanguape|14|-6.84|-35.13|1
+Mambaí|8|-14.49|-46.11|2
+Mamborê|13|-24.32|-52.53
+Mamonas|12|-15.05|-42.95
+Mampituba|19|-29.21|-49.93
+Manacapuru|3|-3.30|-60.62|9
+Manaíra|14|-7.71|-38.15|3
+Manaquiri (Manaquiri)|3|-3.32|-60.35|9
+Manari|16|-8.96|-37.63|4
+Manaus|3|-3.10|-60.02|9
+Mâncio Lima||-7.61|-72.90|13
+Mandaguaçu|13|-23.35|-52.10
+Mandaguari|13|-23.52|-51.68
+Mandaqui|25|-23.46|-46.64
+Mandirituba|13|-25.78|-49.33
+Manduri|25|-23.00|-49.32
+Manfrinópolis|13|-26.14|-53.31
+Manga|12|-14.76|-43.93|2
+Mangaratiba|20|-22.96|-44.04
+Mangueirinha|13|-25.94|-52.18
+Manhuaçu|12|-20.26|-42.03
+Manhumirim|12|-20.36|-41.96
+Manicoré|3|-5.81|-61.30|9
+Manoel Emídio|17|-8.01|-43.87|1
+Manoel Ribas|13|-24.52|-51.67
+Manoel Urbano||-8.84|-69.26|16
+Manoel Viana|19|-29.59|-55.48
+Manoel Vitorino|4|-14.15|-40.24|2
+Mansidão|4|-10.72|-44.03|2
+Mantena|12|-18.78|-40.98
+Mantenópolis|6|-18.86|-41.12
+Maquiné|19|-29.68|-50.21
+Maraã (Maraã)|3|-1.82|-65.36|9
+Marabá|15|-5.38|-49.13|5
+Marabá Paulista|25|-22.11|-51.96
+Maracaçumé|9|-2.04|-45.96|1
+Maracaí|25|-22.61|-50.67
+Maracajá|23|-28.85|-49.46
+Maracaju|11|-21.61|-55.17|8
+Maracanã|15|-0.77|-47.45|5
+Maracanaú|5|-3.88|-38.63|1
+Maracás|4|-13.44|-40.43|2
+Maragogi|1|-9.01|-35.22|4
+Maragogipe|4|-12.78|-38.92|2
+Maraial|16|-8.78|-35.81|3
+Marajá do Sena|9|-4.62|-45.45|1
+Maranguape|5|-3.89|-38.69|1
+Maranhão|25|-23.55|-46.56
+Maranhãozinho|9|-2.24|-45.86|1
+Marapanim|15|-0.72|-47.70|5
+Marapoama|25|-21.26|-49.13
+Mara Rosa|8|-14.02|-49.18
+Maratá|19|-29.55|-51.55
+Marataizes|6|-21.04|-40.82
+Maraú|4|-14.10|-39.01|2
+Marau|19|-28.45|-52.20
+Maravilha|1|-9.24|-37.35|4
+Maravilha|23|-26.76|-53.17
+Maravilhas|12|-19.52|-44.68
+Marcação|14|-6.77|-35.01|1
+Marcelândia (Marcelândia)|10|-11.09|-54.45|6
+Marcelino Ramos|19|-27.46|-51.91
+Marcelino Vieira|18|-6.29|-38.17|1
+Marcionílio Souza|4|-13.00|-40.53|2
+Marco|5|-3.12|-40.15|1
+Marcolândia|17|-7.44|-40.66|1
+Marcos Parente|17|-7.12|-43.89|1
+Mar de Espanha|12|-21.87|-43.01
+Marechal Cândido Rondon|13|-24.56|-54.06
+Marechal Deodoro|1|-9.71|-35.90|4
+Marechal Floriano|6|-20.41|-40.68
+Marechal Thaumaturgo||-8.94|-72.79|13
+Marema|23|-26.80|-52.63
+Mari|14|-7.06|-35.32|1
+Maria da Fé|12|-22.31|-45.38
+Maria Helena|13|-23.62|-53.20
+Marialva|13|-23.48|-51.79
+Mariana|12|-20.38|-43.42
+Mariana Pimentel|19|-30.35|-51.58
+Mariano Moro|19|-27.35|-52.15
+Marianópolis do Tocantins|26|-9.80|-49.65|7
+Mariápolis|25|-21.80|-51.18
+Maribondo|1|-9.58|-36.31|4
+Maricá|20|-22.92|-42.82
+Marilac|12|-18.51|-42.08
+Marilândia|6|-19.41|-40.54
+Marilândia do Sul|13|-23.74|-51.31
+Marilena|13|-22.74|-53.04
+Marília|25|-22.21|-49.95
+Mariluz|13|-24.00|-53.15
+Maringá|13|-23.43|-51.94
+Marinópolis|25|-20.44|-50.82
+Mário Campos|12|-20.06|-44.19
+Mariópolis|13|-26.35|-52.56
+Maripá|13|-24.42|-53.83
+Maripá de Minas|12|-21.70|-42.96
+Marituba|15|-1.36|-48.34|5
+Marizópolis|14|-6.84|-38.35|1
+Marliéria|12|-19.71|-42.73
+Marmeleiro|13|-26.15|-53.03
+Marmelópolis|12|-22.45|-45.16
+Marques de Souza|19|-29.33|-52.09
+Marquinho|13|-25.11|-52.25
+Martinho Campos|12|-19.33|-45.24
+Martinópole|5|-3.23|-40.70|1
+Martinópolis|25|-22.15|-51.17
+Martins|18|-6.09|-37.91|1
+Martins Soares|12|-20.26|-41.88
+Maruim|24|-10.74|-37.08|4
+Marumbi|13|-23.71|-51.64
+Mar Vermelho|1|-9.45|-36.39|4
+Marzagão|8|-17.98|-48.64
+Mascote|4|-15.56|-39.30|2
+Massapê|5|-3.52|-40.34|1
+Massapê do Piauí|17|-7.46|-41.13|1
+Massaranduba|14|-7.20|-35.79|1
+Massaranduba|23|-26.61|-49.01
+Mata|19|-29.57|-54.46
+Mata de São João|4|-12.53|-38.30|2
+Mata Grande|1|-9.12|-37.73|4
+Matão|25|-21.60|-48.37
+Mataraca|14|-6.60|-35.05|1
+Mata Roma|9|-3.62|-43.11|1
+Mata Verde|12|-15.69|-40.74|2
+Mateiros|26|-10.55|-46.42|1
+Matelândia|13|-25.24|-53.98
+Materlândia|12|-18.47|-43.06
+Mateus Leme|12|-19.99|-44.43
+Mathias Lobato|12|-18.58|-41.91
+Matias Barbosa|12|-21.87|-43.32
+Matias Cardoso|12|-14.85|-43.92|2
+Matias Olímpio|17|-3.72|-42.56|1
+Matina|4|-13.91|-42.85|2
+Matinha|9|-3.10|-45.03|1
+Matinhas|14|-7.12|-35.77|1
+Matinhos|13|-25.83|-48.54
+Matipó|12|-20.28|-42.34
+Mato Castelhano|19|-28.28|-52.19
+Matões|9|-5.52|-43.20|1
+Matões do Norte|9|-3.63|-44.56|1
+Mato Grosso|14|-6.54|-37.72|1
+Mato Leitão|19|-29.52|-52.13
+Mato Queimado|19|-28.26|-54.62
+Mato Rico|13|-24.71|-52.15
+Matos Costa|23|-26.47|-51.15
+Mato Verde|12|-15.40|-42.87
+Matozinhos|12|-19.56|-44.08
+Matrinchã|8|-15.44|-50.75
+Matriz de Camaragibe|1|-9.15|-35.53|4
+Matupá|10|-10.17|-54.93|6
+Maturéia|14|-7.27|-37.35|1
+Matutina|12|-19.22|-45.97
+Mauá|25|-23.67|-46.46
+Mauá da Serra|13|-23.90|-51.23
+Maués|3|-3.38|-57.72|9
+Maurilândia|8|-17.97|-50.34
+Maurilândia do Tocantins|26|-5.95|-47.51|1
+Mauriti|5|-7.39|-38.77|1
+Maxaranguape|18|-5.52|-35.26|1
+Maximiliano de Almeida|19|-27.63|-51.80
+Mazagão|2|-0.12|-51.29|5
+Medeiros|12|-20.00|-46.23
+Medeiros Neto|4|-17.37|-40.22|2
+Medianeira|13|-25.30|-54.09
+Medicilândia|15|-3.45|-52.89|11
+Medina|12|-16.22|-41.48
+Meleiro|23|-28.83|-49.64
+Melgaço|15|-1.80|-50.71|5
+Mendes|20|-22.53|-43.73
+Mendes Pimentel|12|-18.66|-41.40
+Mendonça|25|-21.18|-49.58
+Mercedes|13|-24.45|-54.16
+Mercês|12|-21.19|-43.34
+Meridiano|25|-20.36|-50.17
+Meruoca|5|-3.54|-40.45|1
+Mesópolis|25|-19.97|-50.64
+Mesquita|12|-19.22|-42.61
+Messias|1|-9.38|-35.84|4
+Messias Targino|18|-6.08|-37.51|1
+Miguel Alves|17|-4.17|-42.90|1
+Miguel Calmon|4|-11.43|-40.59|2
+Miguel Leão|17|-5.68|-42.74|1
+Miguelópolis|25|-20.18|-48.03
+Miguel Pereira|20|-22.45|-43.47
+Milagres|4|-12.87|-39.86|2
+Milagres|5|-7.31|-38.95|1
+Milagres do Maranhão|9|-3.58|-42.61|1
+Milhã|5|-5.67|-39.19|1
+Milton Brandão|17|-4.70|-41.45|1
+Mimoso de Goiás|8|-15.06|-48.16
+Mimoso do Sul|6|-21.06|-41.37
+Minaçu|8|-13.53|-48.22
+Minador do Negrão|1|-9.31|-36.86|3
+Minas do Leão|19|-30.14|-52.05
+Minas Novas|12|-17.22|-42.59
+Minduri|12|-21.68|-44.60
+Mineiros|8|-17.57|-52.55|8
+Mineiros do Tietê|25|-22.41|-48.45
+Ministro Andreazza|21|-11.07|-61.52|6
+Mirabela|12|-16.26|-44.16
+Miracatu|25|-24.28|-47.46
+Miracema|20|-21.41|-42.20
+Miracema do Tocantins|26|-9.57|-48.39|7
+Mirador|9|-6.37|-44.36|1
+Mirador|13|-23.26|-52.78
+Miradouro|12|-20.89|-42.34
+Mira Estrela|25|-19.98|-50.14
+Miraguaí|19|-27.49|-53.69
+Miraí|12|-21.20|-42.61
+Miraíma|5|-3.57|-39.97|1
+Miranda|11|-20.24|-56.38|8
+Miranda do Norte|9|-3.57|-44.58|1
+Mirandiba|16|-8.12|-38.73|3
+Mirandópolis|25|-21.13|-51.10
+Mirangaba|4|-10.95|-40.58|2
+Miranorte|26|-9.53|-48.59|7
+Mirante|4|-14.24|-40.78|2
+Mirante da Serra|21|-11.03|-62.67|10
+Mirante do Paranapanema|25|-22.29|-51.91
+Miraselva|13|-22.97|-51.48
+Mirassol|25|-20.82|-49.52
+Mirassolândia|25|-20.62|-49.46
+Mirassol d'Oeste|10|-15.68|-58.09|6
+Miravânia|12|-14.74|-44.40|2
+Mirim Doce|23|-27.20|-50.08
+Mirinzal|9|-2.06|-44.78|1
+Missal|13|-25.09|-54.25
+Missão Velha|5|-7.25|-39.14|1
+Mocajuba|15|-2.58|-49.51|5
+Mococa|25|-21.47|-47.00
+Modelo|23|-26.78|-53.05
+Moeda|12|-20.33|-44.05
+Moema|12|-19.84|-45.41
+Moema|25|-23.60|-46.66
+Mogeiro|14|-7.30|-35.48|1
+Mogi das Cruzes|25|-23.52|-46.19
+Mogi Guaçu|25|-22.37|-46.95
+Mogi Mirim|25|-22.43|-46.96
+Moiporá|8|-16.55|-50.74
+Moita Bonita|24|-10.58|-37.34|4
+Moju|15|-1.88|-48.77|5
+Mojuí dos Campos|15|-2.68|-54.64|11
+Mombaça|5|-5.74|-39.63|1
+Mombuca|25|-22.93|-47.57
+Monção|9|-3.49|-45.25|1
+Monções|25|-20.85|-50.09
+Mondaí|23|-27.10|-53.40
+Moneró|20|-22.80|-43.20
+Mongaguá|25|-24.09|-46.62
+Monjolos|12|-18.33|-44.12
+Monsenhor Gil|17|-5.56|-42.61|1
+Monsenhor Hipólito|17|-7.00|-41.03|1
+Monsenhor Paulo|12|-21.76|-45.54
+Monsenhor Tabosa|5|-4.79|-40.06|1
+Montadas|14|-7.09|-35.96|1
+Montalvânia|12|-14.42|-44.37|2
+Montanha|6|-18.13|-40.36
+Montanhas|18|-6.49|-35.29|1
+Montauri|19|-28.65|-52.07
+Monte Alegre|15|-2.00|-54.08|11
+Monte Alegre (Cerro Corá)|18|-5.89|-36.30|1
+Monte Alegre (Monte Alegre)|18|-6.07|-35.33|1
+Monte Alegre de Goiás|8|-13.26|-46.89
+Monte Alegre de Minas|12|-18.87|-48.88
+Monte Alegre de Sergipe|24|-10.03|-37.56|4
+Monte Alegre do Piauí|17|-9.75|-45.30|1
+Monte Alegre dos Campos|19|-28.68|-50.78
+Monte Alegre do Sul|25|-22.68|-46.68
+Monte Alto|25|-21.26|-48.50
+Monte Aprazível|25|-20.77|-49.71
+Monte Azul|12|-15.15|-42.87
+Monte Azul Paulista|25|-20.91|-48.64
+Monte Belo|12|-21.33|-46.37
+Monte Belo do Sul|19|-29.16|-51.63
+Monte-Carlo|23|-27.22|-50.98
+Monte Carmelo|12|-18.72|-47.50
+Monte Castelo|23|-26.46|-50.23
+Monte Castelo|25|-21.30|-51.57
+Monte das Gameleiras|18|-6.44|-35.79|1
+Monte do Carmo|26|-10.76|-48.11|7
+Monte Formoso|12|-16.87|-41.25
+Monte Horebe|14|-7.20|-38.59|1
+Monteiro|14|-7.89|-37.12|3
+Monteiro Lobato|25|-22.96|-45.84
+Monteirópolis|1|-9.60|-37.25|4
+Monte Mor|25|-22.95|-47.32
+Montenegro|19|-29.69|-51.46
+Monte Negro (Monte Negro)|21|-10.29|-63.33|10
+Montes Altos|9|-5.83|-47.07|1
+Monte Santo|4|-10.44|-39.33|2
+Monte Santo de Minas|12|-21.19|-46.98
+Monte Santo do Tocantins|26|-10.01|-48.99|7
+Montes Claros|12|-16.73|-43.86
+Montes Claros de Goiás|8|-16.01|-51.40
+Monte Sião|12|-22.43|-46.57
+Monte Verde|12|-22.86|-46.03
+Montezuma|12|-15.17|-42.50
+Montividiu|8|-17.44|-51.17
+Montividiu do Norte|8|-13.35|-48.69
+Mooca|25|-23.56|-46.60
+Morada Nova|5|-5.11|-38.37|1
+Morada Nova de Minas|12|-18.60|-45.36
+Moraújo|5|-3.47|-40.68|1
+Moreilândia|16|-7.63|-39.55|3
+Moreira Sales|13|-24.05|-53.01
+Moreno|16|-8.12|-35.09|3
+Mormaço|19|-28.69|-52.69
+Morpará|4|-11.56|-43.28|2
+Morretes|13|-25.48|-48.83
+Morrinhos|5|-3.23|-40.12|1
+Morrinhos|8|-17.73|-49.10
+Morrinhos do Sul|19|-29.36|-49.93
+Morro Agudo|25|-20.73|-48.06
+Morro Agudo de Goiás|8|-15.32|-50.06
+Morro Cabeça no Tempo|17|-9.73|-43.91|2
+Morro da Cruz|23|-27.58|-48.54
+Morro da Fumaça|23|-28.65|-49.21
+Morro da Garça|12|-18.55|-44.60
+Morro do Chapéu|4|-11.55|-41.16|2
+Morro do Chapéu do Piauí|17|-3.74|-42.31|1
+Morro do Pilar|12|-19.22|-43.38
+Morro Grande|23|-28.80|-49.72
+Morro Redondo|19|-31.59|-52.63
+Morro Reuter|19|-29.54|-51.08
+Morros (Alto Parnaíba)|9|-9.45|-46.30|1
+Morros (Morros)|9|-2.86|-44.04|1
+Mortugaba|4|-15.02|-42.37
+Morumbi|25|-23.60|-46.71
+Morungaba|25|-22.88|-46.80
+Mossâmedes|8|-16.13|-50.22
+Mossoró|18|-5.19|-37.34|1
+Mostardas|19|-31.11|-50.92
+Motuca|25|-21.51|-48.15
+Mozarlândia|8|-14.74|-50.57
+Muaná|15|-1.53|-49.22|5
+Mucajaí|22|2.44|-60.91|14
+Mucambo|5|-3.91|-40.75|1
+Mucugê|4|-13.01|-41.37|2
+Muçum|19|-29.16|-51.87
+Mucuri|4|-18.09|-39.55
+Mucurici|6|-18.09|-40.52
+Muitos Capões|19|-28.31|-51.18
+Muliterno|19|-28.33|-51.77
+Mulungu|5|-4.31|-39.00|1
+Mulungu|14|-7.02|-35.46|1
+Mulungu do Morro|4|-11.97|-41.64|2
+Mundo Novo|4|-11.86|-40.47|2
+Mundo Novo|8|-13.78|-50.28
+Munhoz|12|-22.61|-46.36
+Munhoz de Melo|13|-23.15|-51.77
+Muniz Ferreira|4|-13.00|-39.11|2
+Muniz Freire|6|-20.46|-41.41
+Muquém do São Francisco|4|-12.07|-43.55|2
+Muqui|6|-20.95|-41.35
+Muriaé|12|-21.13|-42.37
+Muribeca|24|-10.43|-36.96|4
+Murici|1|-9.31|-35.94|4
+Murici dos Portelas|17|-3.32|-42.09|1
+Muricilândia|26|-7.15|-48.61|7
+Muritiba (Conceição do Almeida)|4|-12.92|-39.25|2
+Muritiba (Muritiba)|4|-12.63|-38.99|2
+Murutinga do Sul|25|-20.99|-51.28
+Mutuípe|4|-13.23|-39.50|2
+Mutum|12|-19.80|-41.44
+Mutunópolis|8|-13.73|-49.27
+Muzambinho|12|-21.38|-46.53
+Nacip Raydan|12|-18.46|-42.25
+Nantes|25|-22.62|-51.24
+Nanuque|12|-17.84|-40.35
+Não-Me-Toque|19|-28.46|-52.82
+Naque|12|-19.23|-42.33
+Narandiba|25|-22.41|-51.52
+Natal|18|-5.79|-35.21|1
+Natalândia|12|-16.50|-46.49
+Natércia|12|-22.12|-45.51
+Natividade|20|-21.04|-41.97
+Natividade|26|-11.71|-47.73|7
+Natividade da Serra|25|-23.38|-45.44
+Natuba|14|-7.64|-35.55|3
+Navegantes|23|-26.90|-48.65
+Naviraí|11|-23.07|-54.19|8
+Nazaré|4|-13.04|-39.01|2
+Nazaré|26|-6.37|-47.66|1
+Nazaré da Mata|16|-7.74|-35.23|3
+Nazaré do Piauí|17|-6.97|-42.67|1
+Nazareno|12|-21.22|-44.61
+Nazaré Paulista|25|-23.18|-46.40
+Nazarezinho|14|-6.92|-38.32|1
+Nazária|17|-5.35|-42.82|1
+Nazário|8|-16.58|-49.88
+Neópolis|24|-10.32|-36.58|4
+Nepomuceno|12|-21.23|-45.23
+Nerópolis|8|-16.41|-49.22
+Neves Paulista|25|-20.85|-49.63
+Nhamundá|3|-2.19|-56.71|9
+Nhandeara|25|-20.69|-50.04
+Nicolau Vergueiro|19|-28.54|-52.46
+Nilo Peçanha|4|-13.60|-39.11|2
+Nilópolis|20|-22.81|-43.41
+Nina Rodrigues|9|-3.47|-43.91|1
+Ninheira|12|-15.32|-41.75
+Nioaque|11|-21.14|-55.83|8
+Nipoã|25|-20.91|-49.78
+Niquelândia|8|-14.47|-48.46
+Nísia Floresta|18|-6.09|-35.21|1
+Niterói|20|-22.88|-43.10
+Nobres|10|-14.72|-56.33|6
+Nonoai|19|-27.36|-52.77
+Nordestina|4|-10.82|-39.43|2
+Normandia|22|3.88|-59.62|19
+Nortelândia|10|-14.45|-56.80|6
+Nossa Senhora Aparecida (Nossa Senhora Aparecida)|24|-10.44|-37.49|4
+Nossa Senhora da Glória|24|-10.22|-37.42|4
+Nossa Senhora das Dores|24|-10.49|-37.19|4
+Nossa Senhora das Graças|13|-22.91|-51.79
+Nossa Senhora de Lourdes|24|-10.08|-37.06|4
+Nossa Senhora de Nazaré|17|-4.63|-42.17|1
+Nossa Senhora do Livramento|10|-15.78|-56.35|6
+Nossa Senhora do Socorro|24|-10.86|-37.13|4
+Nossa Senhora dos Remédios|17|-3.98|-42.62|1
+Nova Aliança|25|-21.02|-49.50
+Nova Aliança do Ivaí|13|-23.18|-52.60
+Nova Alvorada|19|-28.68|-52.17
+Nova Alvorada do Sul|11|-21.47|-54.38|8
+Nova América|8|-15.02|-49.90
+Nova América da Colina|13|-23.33|-50.72
+Nova Andradina|11|-22.23|-53.34|8
+Nova Araçá|19|-28.66|-51.74
+Nova Aurora|8|-18.06|-48.25
+Nova Aurora|13|-24.53|-53.26
+Nova Bandeirantes|10|-9.85|-57.81|6
+Nova Bassano|19|-28.72|-51.70
+Nova Belém (Nova Belém)|12|-18.48|-41.02
+Nova Boa Vista|19|-27.99|-52.98
+Nova Brasilândia (Nova Brasilândia)|10|-14.96|-54.97|6
+Nova Bréscia|19|-29.21|-52.03
+Nova Campina|25|-24.12|-48.90
+Nova Canaã|4|-14.79|-40.14|2
+Nova Canaã do Norte|10|-10.64|-55.71|6
+Nova Canaã Paulista|25|-20.39|-50.95
+Nova Candelária|19|-27.61|-54.11
+Nova Cantu|13|-24.67|-52.57
+Nova Castilho|25|-20.76|-50.34
+Nova Colinas|9|-7.12|-46.26|1
+Nova Crixás|8|-14.10|-50.33
+Nova Cruz|18|-6.48|-35.43|1
+Nova Era|12|-19.75|-43.04
+Nova Erechim|23|-26.90|-52.91
+Nova Esperança|13|-23.18|-52.20
+Nova Esperança do Piriá|15|-2.27|-46.97|5
+Nova Esperança do Sudoeste|13|-25.91|-53.26
+Nova Esperança do Sul|19|-29.41|-54.83
+Nova Europa|25|-21.78|-48.56
+Nova Fátima|4|-11.61|-39.63|2
+Nova Fátima|13|-23.43|-50.56
+Nova Floresta|14|-6.46|-36.20|1
+Nova Friburgo|20|-22.28|-42.53
+Nova Glória|8|-15.14|-49.57
+Nova Granada|25|-20.53|-49.31
+Nova Guarita|10|-10.31|-55.41|6
+Nova Guataporanga|25|-21.33|-51.64
+Nova Hartz|19|-29.58|-50.90
+Nova Ibiá|4|-13.81|-39.63|2
+Nova Iguaçu|20|-22.76|-43.45
+Nova Iguaçu de Goiás|8|-14.29|-49.39
+Nova Independência|25|-21.10|-51.49
+Nova Iorque|9|-6.73|-44.04|1
+Nova Ipixuna|15|-4.92|-49.08|5
+Novais|25|-20.99|-48.92
+Nova Itaberaba|23|-26.94|-52.81
+Nova Itarana|4|-13.03|-40.07|2
+Nova Lacerda (Nova Lacerda)|10|-14.48|-59.61|6
+Nova Laranjeiras|13|-25.31|-52.54
+Nova Lima|12|-19.99|-43.85
+Nova Londrina|13|-22.77|-52.98
+Nova Luzitânia|25|-20.86|-50.26
+Nova Mamoré|21|-10.40|-65.33|10
+Nova Marilândia|10|-14.37|-56.97|6
+Nova Maringá|10|-13.03|-57.07|6
+Nova Módica|12|-18.44|-41.50
+Nova Monte Verde (Nova Monte Verde)|10|-9.98|-57.53|6
+Nova Mutum|10|-13.83|-56.08|6
+Nova Nazaré|10|-13.99|-51.80|6
+Nova Odessa|25|-22.78|-47.30
+Nova Olímpia|10|-14.80|-57.29|6
+Nova Olímpia|13|-23.47|-53.09
+Nova Olina do Marnhao|9|-2.84|-45.70|1
+Nova Olinda|5|-7.09|-39.68|1
+Nova Olinda|14|-7.48|-38.04|1
+Nova Olinda|26|-7.63|-48.42|7
+Nova Olinda do Maranhão|9|-2.81|-45.70|1
+Nova Olinda do Norte|3|-3.89|-59.10|9
+Nova Pádua|19|-29.03|-51.31
+Nova Palma|19|-29.47|-53.47
+Nova Palmeira|14|-6.68|-36.42|1
+Nova Petrópolis|19|-29.38|-51.11
+Nova Ponte|12|-19.15|-47.67
+Nova Porteirinha|12|-15.80|-43.30
+Nova Prata|19|-28.78|-51.61
+Nova Prata do Iguaçu|13|-25.63|-53.35
+Nova Ramada|19|-28.07|-53.70
+Nova Redenção|4|-12.82|-41.07|2
+Nova Resende|12|-21.13|-46.42
+Nova Roma|8|-13.74|-46.88
+Nova Roma do Sul|19|-28.99|-51.41
+Nova Rosalândia|26|-10.57|-48.91|7
+Nova Russas|5|-4.71|-40.56|1
+Nova Santa Bárbara|13|-23.59|-50.76
+Nova Santa Helena|10|-10.85|-55.18|6
+Nova Santa Rita|17|-8.07|-42.05|1
+Nova Santa Rita|19|-29.85|-51.28
+Nova Santa Rosa|13|-24.47|-53.95
+Nova Serrana|12|-19.88|-44.98
+Nova Soure|4|-11.23|-38.48|2
+Nova Tebas|13|-24.44|-51.95
+Nova Timboteua|15|-1.21|-47.39|5
+Nova Trento|23|-27.29|-48.93
+Nova Ubiratã|10|-13.03|-55.25|6
+Nova União|12|-19.69|-43.58
+Nova União|21|-10.90|-62.56|10
+Nova Venécia|6|-18.71|-40.40
+Nova Veneza|8|-16.37|-49.32
+Nova Veneza|23|-28.64|-49.50
+Nova Viçosa|4|-17.89|-39.37|2
+Nova Xavantina|10|-14.66|-52.36|6
+Novo Acordo|26|-9.96|-47.68|7
+Novo Airão|3|-2.62|-60.94|9
+Novo Alegre|26|-12.93|-46.57|7
+Novo Aripuanã|3|-5.12|-60.38|9
+Novo Barreiro|19|-27.91|-53.11
+Novo Brasil|8|-16.03|-50.71
+Novo Cabrais|19|-29.74|-52.95
+Novo Cruzeiro|12|-17.47|-41.88
+Novo Gama|8|-16.06|-48.04
+Novo Hamburgo|19|-29.68|-51.13
+Novo Horizonte|4|-12.81|-42.17|2
+Novo Horizonte|23|-26.44|-52.83
+Novo Horizonte|25|-21.47|-49.22
+Novo Horizonte do Norte (Novo Horizonte do Norte)|10|-11.41|-57.35|6
+Novo Horizonte do Oeste|21|-11.71|-62.00|10
+Novo Horizonte do Sul|11|-22.67|-53.86|8
+Novo Itacolomi|13|-23.76|-51.51
+Novo Jardim|26|-11.82|-46.63|7
+Novo Lino|1|-8.91|-35.65|4
+Novo Machado|19|-27.57|-54.51|12
+Novo Mundo (Novo Mundo)|10|-9.95|-55.20|6
+Novo Oriente|5|-5.53|-40.77|1
+Novo Oriente de Minas|12|-17.42|-41.22
+Novo Oriente do Piauí|17|-6.45|-41.93|1
+Novo Planalto|8|-13.24|-49.50
+Novo Progresso (Novo Progresso)|15|-7.15|-55.38|11
+Novo Repartimento (Novo Repartimento)|15|-4.33|-49.80|5
+Novorizonte|12|-16.02|-42.41
+Novo Santo Antônio|10|-12.29|-50.97|6
+Novo Santo Antônio|17|-5.29|-41.93|1
+Novo São Joaquim|10|-14.91|-53.02|6
+Novo Tiradentes|19|-27.56|-53.18
+Novo Triunfo|4|-10.34|-38.42|4
+Novo Xingu|19|-27.75|-53.06
+Núcleo Bandeirante|7|-15.87|-47.97
+Nuporanga|25|-20.73|-47.75
+Óbidos|15|-1.92|-55.52|11
+Ocara|5|-4.49|-38.60|1
+Ocauçu|25|-22.44|-49.92
+Oeiras|17|-7.03|-42.13|1
+Oeiras do Pará|15|-2.00|-49.85|5
+Oiapoque|2|3.84|-51.84|20
+Olaria|12|-21.86|-43.94
+Óleo|25|-22.94|-49.34
+Olho d'Água|14|-7.23|-37.75|1
+Olho d’Água das Cunhãs|9|-4.14|-45.12|1
+Olho d'Água das Flores|1|-9.54|-37.29|4
+Olho d'Água do Borges|18|-5.96|-37.71|1
+Olho d'Água do Casado|1|-9.50|-37.83|4
+Olho d'Água do Piauí|17|-5.84|-42.58|1
+Olho d'Água Grande|1|-10.06|-36.82|4
+Olhos d'Água|12|-17.40|-43.57
+Olímpia|25|-20.74|-48.91
+Olímpio Noronha|12|-22.07|-45.26
+Olinda|16|-8.01|-34.86|3
+Olinda Nova do Maranhão|9|-3.00|-45.00|1
+Olindina|4|-11.37|-38.33|2
+Olivedos|14|-6.99|-36.24|1
+Oliveira|12|-20.70|-44.83
+Oliveira de Fátima|26|-10.71|-48.91|7
+Oliveira dos Brejinhos|4|-12.32|-42.90|2
+Oliveira Fortes|12|-21.34|-43.46
+Olivença|1|-9.52|-37.19|4
+Onça|12|-19.73|-44.81
+Onça de Pitangui|12|-19.73|-44.81
+Onda Verde|25|-20.61|-49.29
+Oratórios|12|-20.43|-42.81
+Oriente|25|-22.15|-50.09
+Orindiúva|25|-20.18|-49.35
+Oriximiná|15|-1.77|-55.87|11
+Orizânia|12|-20.51|-42.21
+Orizona|8|-17.03|-48.30
+Orlândia|25|-20.72|-47.89
+Orleans|23|-28.36|-49.29
+Orobó|16|-7.75|-35.60|3
+Orocó|16|-8.62|-39.60|2
+Orós|5|-6.24|-38.91|1
+Ortigueira|13|-24.21|-50.95
+Osasco|25|-23.53|-46.79
+Oscar Bressane|25|-22.32|-50.28
+Osório|19|-29.89|-50.27
+Osvaldo Cruz|25|-21.80|-50.88
+Otacílio Costa|23|-27.48|-50.12
+Ourém|15|-1.55|-47.11|5
+Ouriçangas|4|-12.01|-38.63|2
+Ouricuri|16|-7.88|-40.08|3
+Ourilândia do Norte|15|-6.75|-51.08|5
+Ourinhos|25|-22.98|-49.87
+Ourizona|13|-23.41|-52.20
+Ouro|23|-27.34|-51.62
+Ouro Branco|1|-9.17|-37.36|4
+Ouro Branco|12|-20.52|-43.69
+Ouro Branco|18|-6.70|-36.95|1
+Ouroeste|25|-20.00|-50.37
+Ouro Fino|12|-22.28|-46.37
+Ourolândia|4|-10.97|-41.08|2
+Ouro Preto|12|-20.39|-43.51
+Ouro Preto do Oeste|21|-10.75|-62.22|10
+Ouro Velho|14|-7.62|-37.15|3
+Ouro Verde|23|-26.69|-52.31
+Ouro Verde|25|-21.49|-51.70
+Ouro Verde de Goiás|8|-16.22|-49.19
+Ouro Verde de Minas|12|-18.07|-41.27
+Ouro Verde do Oeste|13|-24.77|-53.90
+Ouvidor|8|-18.23|-47.84
+Pacaembu|25|-21.56|-51.26
+Pacajá|15|-3.84|-50.64|5
+Pacajus|5|-4.17|-38.46|1
+Pacaraima (Pacaraima)|22|4.43|-61.15|14
+Pacatuba|5|-3.98|-38.62|1
+Pacatuba|24|-10.45|-36.65|4
+Paço do Lumiar|9|-2.53|-44.11|1
+Pacoti|5|-4.22|-38.92|1
+Pacujá|5|-3.98|-40.70|1
+Padre Bernardo|8|-15.17|-48.28
+Padre Carvalho|12|-16.36|-42.52
+Padre Marcos|17|-7.36|-40.90|1
+Padre Paraíso|12|-17.07|-41.48
+Paes Landim|17|-7.78|-42.26|1
+Paial|23|-27.25|-52.50
+Paiçandu|13|-23.46|-52.05
+Paim Filho|19|-27.71|-51.76
+Paineiras|12|-18.90|-45.53
+Painel|23|-27.93|-50.10
+Pains|12|-20.37|-45.66
+Pai Pedro|12|-15.52|-43.07
+Paiva|12|-21.29|-43.42
+Pajeú do Piauí|17|-7.86|-42.82|1
+Palestina|1|-9.67|-37.33|4
+Palestina|25|-20.39|-49.43
+Palestina de Goiás|8|-16.73|-51.53
+Palestina do Pará|15|-5.74|-48.32|7
+Palhano|5|-4.75|-37.96|1
+Palhoça|23|-27.65|-48.67
+Palma|12|-21.38|-42.31
+Palmácia|5|-4.15|-38.85|1
+Palmares|16|-8.68|-35.59|3
+Palmares do Sul|19|-30.26|-50.51
+Palmares Paulista|25|-21.08|-48.80
+Palmas|13|-26.48|-51.99
+Palmas|26|-10.17|-48.33|7
+Palmas de Monte Alto|4|-14.27|-43.16|2
+Palma Sola|23|-26.35|-53.28
+Palmeira|13|-25.43|-50.01
+Palmeira|23|-27.58|-50.16
+Palmeira das Missões|19|-27.90|-53.31
+Palmeira d'Oeste|25|-20.42|-50.76
+Palmeira do Piauí|17|-8.73|-44.24|1
+Palmeirais|17|-5.98|-43.06|1
+Palmeirândia|9|-2.65|-44.90|1
+Palmeirante|26|-7.86|-47.93|7
+Palmeiras|4|-12.53|-41.56|2
+Palmeiras de Goiás|8|-16.80|-49.93
+Palmeiras do Tocantins|26|-6.61|-47.55|1
+Palmeirina|16|-9.00|-36.33|3
+Palmeirópolis|26|-13.04|-48.40|7
+Palmelo|8|-17.32|-48.42
+Palminópolis|8|-16.80|-50.16
+Palmital|13|-24.89|-52.20
+Palmital|25|-22.79|-50.22
+Palmitinho|19|-27.36|-53.55
+Palmitos|23|-27.07|-53.16
+Palmópolis|12|-16.73|-40.42
+Palotina|13|-24.28|-53.84
+Panamá|8|-18.18|-49.35
+Panambi|19|-28.29|-53.50
+Pancas|6|-19.23|-40.85
+Panelas|16|-8.66|-36.01|3
+Panorama|25|-21.36|-51.86
+Pantanal|23|-27.61|-48.52
+Pantano do Sul|23|-27.78|-48.51
+Pantano Grande|19|-30.19|-52.37
+Pão de Açúcar|1|-9.75|-37.44|4
+Papagaios|12|-19.45|-44.75
+Papanduva|23|-26.37|-50.14
+Paquetá|17|-7.10|-41.70|1
+Paracambi|20|-22.61|-43.71
+Paracatu|12|-17.22|-46.87
+Paracuru|5|-3.41|-39.03|1
+Pará de Minas|12|-19.86|-44.61
+Paragominas|15|-3.00|-47.35|5
+Paraguaçu|12|-21.55|-45.74
+Paraguaçu Paulista|25|-22.41|-50.58
+Paraí|19|-28.60|-51.79
+Paraíba do Sul|20|-22.16|-43.29
+Paraibano|9|-6.43|-43.98|1
+Paraibuna|25|-23.39|-45.66
+Paraipaba|5|-3.44|-39.15|1
+Paraíso|23|-26.61|-53.67|12
+Paraíso (Paraíso)|25|-21.02|-48.77
+Paraíso (São Paulo)|25|-23.58|-46.65
+Paraíso das Águas|11|-19.02|-53.01|8
+Paraíso do Norte|13|-23.28|-52.60
+Paraíso do Sul|19|-29.67|-53.15
+Paraíso do Tocantins|26|-10.18|-48.87|7
+Paraisópolis|12|-22.55|-45.78
+Parambu|5|-6.21|-40.69|1
+Paramirim|4|-13.44|-42.24|2
+Paramoti|5|-4.10|-39.24|1
+Paraná|18|-6.49|-38.31|1
+Paranã|26|-12.62|-47.88|7
+Paranacity|13|-22.93|-52.15
+Paranaguá|13|-25.52|-48.53
+Paranaíba|11|-19.68|-51.19
+Paranaiguara|8|-18.92|-50.65
+Paranaíta|10|-9.66|-56.48|6
+Paranapanema|25|-23.39|-48.72
+Paranapoema|13|-22.66|-52.09
+Paranapuã|25|-20.10|-50.59
+Paranatama|16|-8.92|-36.66|3
+Paranatinga|10|-14.43|-54.05|6
+Paranavaí|13|-23.07|-52.47
+Paranhos|11|-23.89|-55.43|18
+Paranoá|7|-15.78|-47.78
+Paraopeba|12|-19.27|-44.40
+Parapuã|25|-21.78|-50.79
+Parari|14|-7.32|-36.66|1
+Paratinga|4|-12.69|-43.18|2
+Paraty|20|-23.22|-44.71
+Paraú|18|-5.77|-37.10|1
+Parauapebas|15|-6.07|-49.90|5
+Paraúna|8|-16.95|-50.45
+Parazinho|18|-5.22|-35.84|1
+Pardinho|25|-23.08|-48.37
+Pareci Novo|19|-29.64|-51.40
+Parecis|21|-12.20|-61.60|10
+Parelhas|18|-6.69|-36.66|1
+Parelheiros|25|-23.83|-46.73
+Pari|25|-23.53|-46.62
+Pariconha|1|-9.25|-38.00|4
+Parintins|3|-2.63|-56.74|9
+Paripiranga|4|-10.69|-37.86|4
+Paripueira|1|-9.46|-35.55|4
+Pariquera-Açu|25|-24.71|-47.88
+Parisi|25|-20.30|-50.01
+Park Way|7|-15.91|-47.94
+Parnaguá|17|-10.23|-44.64|2
+Parnaíba|17|-2.90|-41.78|1
+Parnamirim|16|-8.09|-39.58|3
+Parnamirim|18|-5.92|-35.26|1
+Parnarama|9|-5.68|-43.09|1
+Parobé|19|-29.63|-50.83
+Parque Do Carmo|25|-23.58|-46.46
+Passabém|12|-19.35|-43.14
+Passa e Fica|18|-6.44|-35.64|1
+Passagem|14|-7.14|-37.05|1
+Passagem|18|-6.28|-35.38|1
+Passagem Franca|9|-6.18|-43.78|1
+Passagem Franca do Piauí|17|-5.86|-42.44|1
+Passa Quatro|12|-22.39|-44.97
+Passa Sete|19|-29.45|-52.96
+Passa Tempo|12|-20.65|-44.50
+Passa Vinte|12|-22.21|-44.23
+Passira|16|-8.00|-35.58|3
+Passo de Camaragibe|1|-9.24|-35.49|4
+Passo de Torres|23|-29.32|-49.72
+Passo do Sobrado|19|-29.75|-52.27
+Passo Fundo|19|-28.26|-52.41
+Passos|12|-20.72|-46.61
+Passos Maia|23|-26.78|-52.06
+Pastos Bons|9|-6.60|-44.08|1
+Patis|12|-16.08|-44.08
+Pato Bragado|13|-24.63|-54.22
+Pato Branco|13|-26.23|-52.67
+Patos|14|-7.02|-37.28|1
+Patos de Minas|12|-18.58|-46.52
+Patos do Piauí|17|-7.68|-41.25|1
+Patrocínio|12|-18.94|-46.99
+Patrocínio do Muriaé|12|-21.15|-42.21
+Patrocínio Paulista|25|-20.64|-47.28
+Patu|18|-6.11|-37.64|1
+Paty do Alferes|20|-22.43|-43.42
+Pau Brasil|4|-15.46|-39.65|2
+Paudalho|16|-7.90|-35.18|3
+Pau d'Arco|15|-7.83|-50.04|5
+Pau d'Arco|26|-7.54|-49.37|5
+Pau d’Arco do Piauí|17|-5.25|-42.39|1
+Pau dos Ferros|18|-6.11|-38.20|1
+Pauini|3|-7.71|-66.98|9
+Paula Cândido|12|-20.87|-42.98
+Paula Freitas|13|-26.21|-50.94
+Paulicéia|25|-21.32|-51.83
+Paulínia|25|-22.76|-47.15
+Paulino Neves|9|-2.72|-42.53|1
+Paulista|14|-6.59|-37.62|1
+Paulista|16|-7.94|-34.87|3
+Paulistana|17|-8.14|-41.15|1
+Paulistânia|25|-22.58|-49.40
+Paulistas|12|-18.43|-42.87
+Paulo Afonso|4|-9.41|-38.21|2
+Paulo Bento|19|-27.70|-52.42
+Paulo de Faria|25|-20.03|-49.41
+Paulo Frontin|13|-26.04|-50.84
+Paulo Jacinto|1|-9.37|-36.37|3
+Paulo Lopes|23|-27.96|-48.68
+Paulo Ramos|9|-4.45|-45.24|1
+Pavão|12|-17.43|-41.00
+Paverama|19|-29.55|-51.73
+Pavussu|17|-7.97|-43.22|1
+Peabiru|13|-23.91|-52.34
+Peçanha|12|-18.55|-42.56
+Pederneiras|25|-22.35|-48.77
+Pé de Serra|4|-11.83|-39.61|2
+Pedra|16|-8.50|-36.94|3
+Pedra Azul|12|-16.01|-41.30
+Pedra Bela|25|-22.79|-46.44
+Pedra Bonita|12|-20.52|-42.33
+Pedra Branca|5|-5.45|-39.72|1
+Pedra Branca|14|-7.43|-38.07|1
+Pedra Branca do Amapari|2|0.78|-51.94|5
+Pedra do Anta|12|-20.60|-42.71
+Pedra do Indaiá|12|-20.26|-45.21
+Pedra Dourada|12|-20.83|-42.15
+Pedra Grande|18|-5.15|-35.88|1
+Pedra Lavrada|14|-6.76|-36.47|1
+Pedralva|12|-22.24|-45.47
+Pedra Mole|24|-10.62|-37.69|4
+Pedranópolis|25|-20.25|-50.11
+Pedrão|4|-12.15|-38.64|2
+Pedra Preta|10|-16.62|-54.47|6
+Pedra Preta|18|-5.58|-36.10|1
+Pedras Altas|19|-31.72|-53.59
+Pedras de Fogo|14|-7.40|-35.12|1
+Pedras de Maria da Cruz|12|-15.61|-44.39
+Pedras Grandes|23|-28.44|-49.19
+Pedregulho|25|-20.26|-47.48
+Pedreira (Pedreira)|25|-22.74|-46.90
+Pedreira (São Paulo)|25|-23.71|-46.65
+Pedreiras|9|-4.57|-44.59|1
+Pedrinhas|24|-11.19|-37.67|4
+Pedrinhas Paulista|25|-22.82|-50.79
+Pedrinópolis|12|-19.23|-47.46
+Pedro Afonso|26|-8.97|-48.17|7
+Pedro Alexandre|4|-10.01|-37.89|4
+Pedro Avelino|18|-5.52|-36.39|1
+Pedro Canário (Conceição da Barra)|6|-18.30|-39.95
+Pedro Canário (Pedro Canário)|6|-18.03|-40.15
+Pedro de Toledo|25|-24.27|-47.23
+Pedro do Rosário|9|-2.97|-45.35|1
+Pedro Gomes|11|-18.10|-54.55|8
+Pedro II|17|-4.42|-41.46|1
+Pedro Laurentino|17|-8.07|-42.28|1
+Pedro Leopoldo|12|-19.62|-44.04
+Pedro Osório|19|-31.87|-52.83
+Pedro Régis|14|-6.64|-35.28|1
+Pedro Teixeira|12|-21.71|-43.75
+Pedro Velho|18|-6.44|-35.22|1
+Peixe|26|-12.03|-48.54|7
+Peixe-Boi|15|-1.19|-47.31|5
+Peixoto de Azevedo (Peixoto de Azevedo)|10|-10.22|-54.98|6
+Pejuçara|19|-28.42|-53.66
+Pelotas|19|-31.77|-52.34
+Penaforte|5|-7.83|-39.08|3
+Penalva|9|-3.29|-45.17|1
+Penápolis|25|-21.42|-50.08
+Pendências|18|-5.26|-36.72|1
+Penedo|1|-10.29|-36.59|4
+Penha|23|-26.77|-48.65
+Pentecoste|5|-3.79|-39.27|1
+Pequeri|12|-21.83|-43.12
+Pequi|12|-19.63|-44.66
+Pequizeiro|26|-8.59|-48.93|5
+Perdigão|12|-19.95|-45.08
+Perdizes|12|-19.35|-47.29
+Perdizes|25|-23.54|-46.68
+Perdões|12|-21.09|-45.09
+Pereira Barreto|25|-20.64|-51.11
+Pereiras|25|-23.08|-47.98
+Pereiro|5|-6.04|-38.46|1
+Peri Mirim|9|-2.58|-44.85|1
+Periquito|12|-19.16|-42.24
+Peritiba|23|-27.37|-51.90
+Peritoró|9|-4.38|-44.33|1
+Perobal|13|-23.90|-53.41
+Pérola|13|-23.80|-53.68
+Pérola d'Oeste|13|-25.83|-53.74
+Perolândia|8|-17.53|-52.06
+Peruíbe|25|-24.32|-47.00
+Perus|25|-23.40|-46.75
+Pescador|12|-18.36|-41.60
+Pescaria Brava|23|-28.37|-48.88
+Pesqueira|16|-8.36|-36.70|3
+Petrolândia|16|-8.98|-38.22|3
+Petrolândia|23|-27.54|-49.70
+Petrolina|16|-9.40|-40.50|3
+Petrolina de Goiás|8|-16.09|-49.34
+Petrópolis|20|-22.50|-43.18
+Piaçabuçu|1|-10.41|-36.43|4
+Piacatu|25|-21.59|-50.60
+Piancó|14|-7.20|-37.93|1
+Piatã|4|-13.15|-41.77|2
+Piau|12|-21.51|-43.32
+Picada Café|19|-29.45|-51.13
+Piçarra|15|-6.44|-48.87|5
+Picos|17|-7.08|-41.47|1
+Picuí|14|-6.51|-36.35|1
+Piedade|25|-23.71|-47.43
+Piedade de Caratinga|12|-19.76|-42.08
+Piedade de Ponte Nova|12|-20.25|-42.73
+Piedade do Rio Grande|12|-21.47|-44.20
+Piedade dos Gerais|12|-20.47|-44.23
+Piên|13|-26.10|-49.43
+Pilão Arcado|4|-10.00|-42.48|2
+Pilar|1|-9.60|-35.96|4
+Pilar|14|-7.27|-35.26|1
+Pilar de Goiás|8|-14.76|-49.58
+Pilar do Sul|25|-23.81|-47.72
+Pilões|14|-6.87|-35.61|1
+Pilõezinhos|14|-6.84|-35.53|1
+Pimenta|12|-20.48|-45.80
+Pimenta Bueno|21|-11.67|-61.19|10
+Pimenteiras|17|-6.25|-41.42|1
+Pimenteiras do Oeste|21|-13.48|-61.05|15
+Pindaí|4|-14.49|-42.69|2
+Pindamonhangaba|25|-22.92|-45.46
+Pindaré-Mirim|9|-3.61|-45.34|1
+Pindoba|1|-9.48|-36.29|4
+Pindobaçu|4|-10.74|-40.36|2
+Pindorama|25|-21.19|-48.91
+Pindorama do Tocantins|26|-11.14|-47.58|7
+Pindoretama|5|-4.03|-38.30|1
+Pingo-d’Água|12|-19.73|-42.41
+Pinhais (Pinhais)|13|-25.44|-49.19
+Pinhal|19|-27.51|-53.22
+Pinhalão|13|-23.79|-50.06
+Pinhal da Serra|19|-27.88|-51.17
+Pinhal de São Bento|13|-26.03|-53.48
+Pinhal Grande|19|-29.35|-53.31
+Pinhalzinho|23|-26.85|-52.99
+Pinhalzinho|25|-22.78|-46.59
+Pinhão|13|-25.70|-51.66
+Pinhão|24|-10.57|-37.72|4
+Pinheiral|20|-22.51|-44.00
+Pinheirinho do Vale|19|-27.21|-53.61
+Pinheiro|9|-2.52|-45.08|1
+Pinheiro|19|-29.79|-52.74
+Pinheiro Machado|19|-31.58|-53.38
+Pinheiro Preto|23|-27.05|-51.23
+Pinheiros (Pinheiros)|6|-18.41|-40.21
+Pinheiros|25|-23.57|-46.69
+Pintadas|4|-11.81|-39.91|2
+Pinto Bandeira|19|-29.10|-51.45
+Pintópolis|12|-16.06|-45.16
+Pio IX|17|-6.84|-40.61|1
+Pio XII|9|-3.83|-45.15|1
+Piquerobi|25|-21.89|-51.73
+Piquet Carneiro|5|-5.80|-39.42|1
+Piquete|25|-22.61|-45.18
+Piracaia|25|-23.05|-46.36
+Piracanjuba|8|-17.30|-49.02
+Piracema|12|-20.51|-44.48
+Piracicaba|25|-22.73|-47.65
+Piracuruca|17|-3.93|-41.71|1
+Piraí|20|-22.63|-43.90
+Piraí do Norte|4|-13.76|-39.38|2
+Piraí do Sul|13|-24.53|-49.95
+Piraju|25|-23.19|-49.38
+Pirajuba|12|-19.91|-48.70
+Pirajuí|25|-22.00|-49.46
+Pirambu|24|-10.74|-36.86|4
+Piranga|12|-20.68|-43.30
+Pirangi|25|-21.09|-48.66
+Piranguçu|12|-22.53|-45.50
+Piranguinho|12|-22.40|-45.53
+Piranhas|1|-9.62|-37.76|4
+Piranhas|8|-16.43|-51.82
+Pirapemas|9|-3.73|-44.22|1
+Pirapetinga|3|-7.03|-62.87|9
+Pirapó|19|-28.04|-55.20
+Pirapora|12|-17.34|-44.94
+Pirapora do Bom Jesus|25|-23.40|-47.00
+Pirapozinho|25|-22.28|-51.50
+Piraquara|13|-25.44|-49.07
+Piraquê|26|-6.77|-48.30|7
+Pirassununga|25|-22.00|-47.43
+Piratini|19|-31.45|-53.10
+Piratininga|25|-22.41|-49.13
+Piratuba|23|-27.42|-51.77
+Piraúba|12|-21.28|-43.03
+Pirenópolis|8|-15.85|-48.96
+Pires do Rio|8|-17.30|-48.28
+Pires Ferreira|5|-4.25|-40.65|1
+Piripá|4|-14.94|-41.72|2
+Piripiri|17|-4.27|-41.78|1
+Piritiba|4|-11.73|-40.56|2
+Pirituba|25|-23.49|-46.73
+Pirpirituba|14|-6.78|-35.50|1
+Pitanga|13|-24.76|-51.76
+Pitangueiras|13|-23.23|-51.59
+Pitangueiras|25|-21.01|-48.22
+Pitangui|12|-19.68|-44.89
+Pitimbu|14|-7.47|-34.81|1
+Pium|26|-10.44|-49.18|7
+Piúma|6|-20.84|-40.72
+Piumhi|12|-20.47|-45.96
+Placas|15|-3.87|-54.22|11
+Plácido de Castro||-10.34|-67.19|15
+Planaltina|7|-15.62|-47.65
+Planaltina|8|-15.45|-47.61
+Planaltina do Paraná|13|-23.02|-52.92
+Planaltino|4|-13.26|-40.37|2
+Planalto|4|-14.67|-40.47|2
+Planalto|13|-25.72|-53.77
+Planalto|19|-27.33|-53.06
+Planalto|25|-21.03|-49.93
+Planalto Alegre|23|-27.07|-52.87
+Planalto da Serra|10|-14.66|-54.78|6
+Plano Piloto|7|-15.79|-47.88
+Planura|12|-20.14|-48.70
+Platina|25|-22.64|-50.20
+Poá|25|-23.53|-46.34
+Poção|16|-8.19|-36.70|3
+Poção de Pedras|9|-4.75|-44.94|1
+Pocinhos|14|-7.08|-36.06|1
+Poço Branco|18|-5.62|-35.66|1
+Poço Dantas|14|-6.41|-38.50|1
+Poço das Antas|19|-29.45|-51.67
+Poço das Trincheiras|1|-9.31|-37.29|4
+Poço de José de Moura|14|-6.58|-38.51|1
+Poções|4|-14.53|-40.37|2
+Poço Fundo|12|-21.78|-45.97
+Poconé|10|-16.26|-56.62|6
+Poço Redondo|24|-9.80|-37.68|4
+Poços de Caldas|12|-21.79|-46.56
+Poço Verde|24|-10.71|-38.18|4
+Pocrane|12|-19.62|-41.64
+Pojuca|4|-12.43|-38.33|2
+Poloni|25|-20.79|-49.82
+Pombal|14|-6.77|-37.80|1
+Pombos|16|-8.14|-35.40|3
+Pomerode|23|-26.74|-49.18
+Pompéia|25|-22.11|-50.17
+Pompéu (Pompéu)|12|-19.22|-44.94
+Pongaí|25|-21.74|-49.37
+Ponta de Pedras|15|-1.39|-48.87|5
+Ponta Grossa|13|-25.09|-50.16
+Pontal|25|-21.02|-48.04
+Pontal do Araguaia|10|-15.91|-52.26|6
+Pontal do Paraná|13|-25.67|-48.51
+Pontalina|8|-17.52|-49.45
+Pontalinda|25|-20.44|-50.52
+Pontão|19|-28.06|-52.68
+Ponta Porã|11|-22.54|-55.73|8
+Ponte Alta|23|-27.48|-50.38
+Ponte Alta do Bom Jesus|26|-12.09|-46.48|7
+Ponte Alta do Norte|23|-27.16|-50.46
+Ponte Alta do Tocantins|26|-10.74|-47.54|7
+Ponte Branca|10|-16.76|-52.83|6
+Ponte Nova|12|-20.42|-42.91
+Ponte Preta|19|-27.65|-52.49
+Ponte Rasa|25|-23.52|-46.49
+Pontes e Lacerda|10|-15.23|-59.34|6
+Ponte Serrada|23|-26.87|-52.02
+Pontes Gestal|25|-20.17|-49.70
+Ponto Belo|6|-18.12|-40.54
+Ponto Chique|12|-16.63|-45.07
+Ponto dos Volantes|12|-16.75|-41.50
+Ponto Novo|4|-10.86|-40.13|2
+Populina|25|-19.93|-50.54
+Poranga|5|-4.74|-40.93|1
+Porangaba|25|-23.18|-48.12
+Porangatu|8|-13.44|-49.15
+Porciúncula|20|-20.96|-42.04
+Pôr do Sol|7|-15.86|-48.12
+Porecatu|13|-22.76|-51.38
+Portalegre|18|-6.02|-37.99|1
+Portão|19|-29.70|-51.24
+Porteirão|8|-17.82|-50.16
+Porteiras|5|-7.53|-39.12|3
+Porteirinha|12|-15.74|-43.03
+Portel|15|-1.94|-50.82|5
+Portelândia|8|-17.35|-52.68|8
+Porto|17|-3.89|-42.71|1
+Porto Acre||-9.59|-67.53|13
+Porto Alegre|19|-30.03|-51.23
+Porto Alegre do Norte|10|-10.88|-51.63|6
+Porto Alegre do Piauí|17|-6.97|-44.20|1
+Porto Alegre do Tocantins|26|-11.61|-47.05|7
+Porto Amazonas|13|-25.54|-49.89
+Pôrto Barra do Ivinheima|11|-22.97|-53.67|8
+Porto Barreiro|13|-25.55|-52.41
+Porto Belo|23|-27.16|-48.55
+Porto Calvo|1|-9.04|-35.40|4
+Porto da Folha|24|-9.92|-37.28|4
+Porto de Moz|15|-1.75|-52.24|5
+Porto de Pedras|1|-9.16|-35.30|4
+Porto do Mangue|18|-5.07|-36.78|1
+Porto dos Gaúchos|10|-11.54|-57.41|6
+Porto Esperidião|10|-15.85|-58.46|6
+Porto Estrela|10|-15.32|-57.23|6
+Porto Feliz|25|-23.21|-47.52
+Porto Ferreira|25|-21.85|-47.48
+Porto Firme|12|-20.67|-43.08
+Porto Franco|9|-6.34|-47.40|1
+Porto Grande|2|0.71|-51.41|5
+Porto Lucena|19|-27.86|-55.02
+Porto Mauá|19|-27.58|-54.67|12
+Porto Murtinho|11|-21.70|-57.88|8
+Porto Nacional|26|-10.71|-48.42|7
+Porto Real|20|-22.42|-44.29
+Porto Real do Colégio|1|-10.19|-36.84|4
+Porto Rico|13|-22.77|-53.27
+Porto Rico do Maranhão|9|-1.86|-44.59|1
+Porto Seguro|4|-16.45|-39.06|2
+Porto União|23|-26.24|-51.08
+Porto Velho|21|-8.76|-63.90|10
+Porto Vera Cruz|19|-27.74|-54.90
+Porto Vitória|13|-26.16|-51.23
+Porto Walter||-8.27|-72.74|13
+Porto Xavier|19|-27.91|-55.14
+Portuário do Igarapé da Fortaleza|2|0.05|-51.13|5
+Posse|8|-14.09|-46.37|2
+Posto da Mata|4|-17.89|-39.86
+Poté|12|-17.81|-41.79
+Potengi|5|-7.09|-40.03|1
+Potim|25|-22.84|-45.25
+Potiraguá|4|-15.59|-39.88|2
+Potirendaba|25|-21.04|-49.38
+Potiretama|5|-5.72|-38.16|1
+Pouso Alegre|12|-22.23|-45.94
+Pouso Alto|12|-22.19|-44.97
+Pouso Novo|19|-29.17|-52.21
+Pouso Redondo|23|-27.26|-49.93
+Poxoréu|10|-15.84|-54.39|6
+Pracinha|25|-21.85|-51.09
+Pracuúba|2|1.74|-50.79|5
+Prado|4|-17.34|-39.22|2
+Prado Ferreira|13|-23.04|-51.44
+Pradópolis|25|-21.36|-48.07
+Prados|12|-21.06|-44.08
+Praia Grande|23|-29.20|-49.95
+Praia Grande|25|-24.01|-46.40
+Praia Norte|26|-5.39|-47.81|7
+Prainha|15|-1.80|-53.48|11
+Pranchita|13|-26.02|-53.74
+Prata|12|-19.31|-48.92
+Prata|14|-7.69|-37.08|3
+Prata do Piauí|17|-5.67|-42.21|1
+Pratânia|25|-22.81|-48.67
+Pratápolis|12|-20.74|-46.86
+Pratinha|12|-19.75|-46.38
+Presidente Alves|25|-22.10|-49.44
+Presidente Bernardes|12|-20.77|-43.19
+Presidente Bernardes|25|-22.01|-51.55
+Presidente Castelo Branco|13|-23.28|-52.15
+Presidente Castelo Branco|23|-27.22|-51.81
+Presidente Dutra|4|-11.30|-41.99|2
+Presidente Dutra|9|-5.29|-44.49|1
+Presidente Epitácio|25|-21.76|-52.12
+Presidente Figueiredo|3|-2.03|-60.02|9
+Presidente Getúlio|23|-27.05|-49.62
+Presidente Jânio Quadros|4|-14.69|-41.68|2
+Presidente Juscelino|9|-2.93|-44.06|1
+Presidente Juscelino|12|-18.64|-44.06
+Presidente Kennedy|6|-21.10|-41.05
+Presidente Kennedy|26|-8.54|-48.51|7
+Presidente Kubitschek|12|-18.62|-43.56
+Presidente Lucena|19|-29.52|-51.18
+Presidente Médici|9|-2.39|-45.82|1
+Presidente Médici|21|-11.18|-61.90|10
+Presidente Nereu|23|-27.28|-49.39
+Presidente Olegário|12|-18.42|-46.42
+Presidente Prudente|25|-22.13|-51.39
+Presidente Sarney|9|-2.59|-45.36|1
+Presidente Tancredo Neves|4|-13.45|-39.42|2
+Presidente Vargas|9|-3.41|-44.02|1
+Presidente Venceslau|25|-21.88|-51.84
+Primavera|15|-0.94|-47.12|5
+Primavera|16|-8.33|-35.35|3
+Primavera de Rondônia|21|-11.82|-61.32|10
+Primavera do Leste|10|-15.55|-54.30|6
+Primeira Cruz|9|-2.51|-43.44|1
+Primeiro de Maio|13|-22.85|-51.03
+Princesa|23|-26.44|-53.60|12
+Princesa Isabel|14|-7.74|-37.99|3
+Professor Jamil|8|-17.25|-49.24
+Progresso|19|-29.24|-52.31
+Promissão|25|-21.54|-49.86
+Propriá|24|-10.21|-36.84|4
+Protásio Alves|19|-28.76|-51.47
+Prudente de Morais|12|-19.48|-44.16
+Prudentópolis|13|-25.21|-50.98
+Pugmil|26|-10.42|-48.90|7
+Punaú|18|-5.35|-35.42|1
+Pureza|18|-5.47|-35.56|1
+Purupuru|3|-3.38|-59.72|9
+Putinga|19|-29.00|-52.15
+Puxinanã|14|-7.16|-35.96|1
+Quadra|25|-23.30|-48.05
+Quaraí|19|-30.39|-56.45
+Quartel Geral|12|-19.27|-45.56
+Quarto Centenário|13|-24.28|-53.08
+Quatá|25|-22.25|-50.70
+Quatiguá|13|-23.57|-49.91
+Quatipuru|15|-0.90|-47.01|5
+Quatis|20|-22.41|-44.26
+Quatro Barras|13|-25.37|-49.08
+Quatro Irmãos|19|-27.83|-52.41
+Quatro Pontes|13|-24.57|-53.98
+Quebrangulo|1|-9.32|-36.47|3
+Quedas do Iguaçu|13|-25.45|-52.90
+Queimada Nova|17|-8.58|-41.42|1
+Queimadas|4|-10.98|-39.63|2
+Queimadas|14|-7.36|-35.90|1
+Queimados|20|-22.72|-43.56
+Queiroz|25|-21.80|-50.24
+Queluz|25|-22.54|-44.77
+Queluzito|12|-20.74|-43.88
+Quem-Quem|12|-16.00|-43.53
+Querência|10|-12.60|-52.20|6
+Querência do Norte|13|-23.08|-53.48|8
+Quevedos|19|-29.35|-54.07
+Quijingue|4|-10.75|-39.21|2
+Quilombo|23|-26.73|-52.72
+Quinta do Sol|13|-23.85|-52.13
+Quintana|25|-22.07|-50.31
+Quinze de Novembro|19|-28.75|-53.09
+Quipapá|16|-8.83|-36.01|3
+Quirinópolis|8|-18.45|-50.45
+Quissamã|20|-22.11|-41.47
+Quitandinha|13|-25.87|-49.50
+Quiterianópolis|5|-5.84|-40.70|1
+Quixaba|14|-7.03|-37.15|1
+Quixabá|16|-7.72|-37.85|3
+Quixabeira|4|-11.41|-40.13|2
+Quixadá|5|-4.97|-39.02|1
+Quixelô|5|-6.25|-39.20|1
+Quixeramobim|5|-5.20|-39.29|1
+Quixeré|5|-5.07|-37.99|1
+Rafael Fernandes|18|-6.19|-38.23|1
+Rafael Godeiro|18|-6.08|-37.72|1
+Rafael Jambeiro|4|-12.41|-39.50|2
+Rafard|25|-23.01|-47.53
+Ramilândia|13|-25.12|-54.03
+Rancharia|25|-22.23|-50.89
+Rancho Alegre|13|-23.07|-50.91
+Rancho Alegre d'Oeste|13|-24.31|-52.95
+Rancho Queimado|23|-27.67|-49.02
+Raposa (Pastos Bons)|9|-6.52|-44.18|1
+Raposa (Raposa)|9|-2.42|-44.10|1
+Raposos|12|-19.97|-43.80
+Raposo Tavares|25|-23.59|-46.79
+Raul Soares|12|-20.10|-42.45
+Realeza|13|-25.77|-53.53
+Rebouças|13|-25.62|-50.69
+Recanto das Emas|7|-15.91|-48.06
+Recife|16|-8.05|-34.88|3
+Recreio|12|-21.52|-42.47
+Recursolândia|26|-8.73|-47.24|7
+Redenção|5|-4.23|-38.73|1
+Redenção|15|-8.03|-50.03|5
+Redenção da Serra|25|-23.28|-45.53
+Redenção do Gurguéia|17|-9.49|-44.58|2
+Redentora|19|-27.66|-53.64
+Reduto|12|-20.22|-41.98
+Regeneração|17|-6.23|-42.69|1
+Regente Feijó|25|-22.22|-51.30
+Reginópolis|25|-21.89|-49.23
+Registro|25|-24.49|-47.84
+Relvado|19|-29.11|-52.07
+Remanso|4|-9.62|-42.08|2
+Remígio|14|-6.97|-35.80|1
+Renascença|13|-26.16|-52.97
+Republica|25|-23.54|-46.64
+Reriutaba|5|-4.14|-40.58|1
+Resende|20|-22.47|-44.45
+Resende Costa|12|-20.92|-44.24
+Reserva|13|-24.65|-50.85
+Reserva do Cabaçal|10|-15.12|-58.38|6
+Reserva do Iguaçu|13|-25.84|-52.03
+Residencia Moacir PU5BHV|23|-26.91|-49.37
+Resplendor|12|-19.33|-41.26
+Ressaca Beirol|2|0.01|-51.07|5
+Ressaca do Muca|2|0.01|-51.08|5
+Ressaca Nova Esperança|2|0.03|-51.08|5
+Ressaca Pacoval|2|0.05|-51.06|5
+Ressaquinha|12|-21.06|-43.76
+Restinga|25|-20.60|-47.48
+Restinga Sêca|19|-29.81|-53.38
+Retirolândia|4|-11.49|-39.43|2
+Riachão|9|-7.36|-46.62|1
+Riachão|14|-6.54|-35.66|1
+Riachão (Riachão)|14|-6.54|-35.63|1
+Riachão das Neves|4|-11.75|-44.91|2
+Riachão do Bacamarte|14|-7.25|-35.66|1
+Riachão do Dantas|24|-11.07|-37.73|4
+Riachão do Jacuípe|4|-11.81|-39.39|2
+Riachão do Poço|14|-7.15|-35.26|1
+Riachinho|12|-16.23|-45.99
+Riachinho|26|-6.44|-48.14|7
+Riacho da Cruz|18|-5.94|-37.95|1
+Riacho das Almas|16|-8.13|-35.86|3
+Riacho de Santana|4|-13.61|-42.94|2
+Riacho de Santana|18|-6.26|-38.32|1
+Riacho de Santo Antônio|14|-7.69|-36.16|1
+Riacho dos Cavalos|14|-6.44|-37.65|1
+Riacho dos Machados|12|-16.01|-43.05
+Riacho Frio|17|-10.13|-44.95|2
+Riacho Fundo|7|-15.88|-48.02
+Riacho Fundo II|7|-15.90|-48.05
+Riachuelo|18|-5.82|-35.83|1
+Riachuelo|24|-10.73|-37.19|4
+Rialma|8|-15.31|-49.58
+Rianápolis|8|-15.45|-49.51
+Ribamar Fiquene|9|-5.93|-47.38|1
+Ribas do Rio Pardo|11|-20.44|-53.76|8
+Ribeira|25|-24.66|-49.01
+Ribeira do Amparo|4|-11.05|-38.43|4
+Ribeira do Piauí|17|-7.69|-42.71|1
+Ribeira do Pombal|4|-10.83|-38.54|2
+Ribeirão|16|-8.51|-35.38|3
+Ribeirão Bonito|25|-22.07|-48.18
+Ribeirão Branco|25|-24.22|-48.77
+Ribeirão Cascalheira|10|-12.94|-51.82|6
+Ribeirão Claro|13|-23.19|-49.76
+Ribeirão Corrente|25|-20.46|-47.59
+Ribeirão da Ilha|23|-27.70|-48.53
+Ribeirão das Neves|12|-19.77|-44.09
+Ribeirão do Largo|4|-15.46|-40.74|2
+Ribeirão do Pinhal|13|-23.41|-50.36
+Ribeirão dos Índios|25|-21.84|-51.60
+Ribeirão do Sul|25|-22.78|-49.93
+Ribeirão Grande|25|-24.10|-48.37
+Ribeirão Pires|25|-23.71|-46.41
+Ribeirão Preto|25|-21.18|-47.81
+Ribeirão Vermelho|12|-21.19|-45.06
+Ribeirãozinho|10|-16.49|-52.69|6
+Ribeiro Gonçalves|17|-7.56|-45.24|1
+Ribeirópolis|24|-10.54|-37.42|4
+Rifaina|25|-20.08|-47.42
+Rincão|25|-21.59|-48.07
+Rinópolis|25|-21.73|-50.72
+Rio Acima|12|-20.09|-43.79
+Rio Azul|13|-25.73|-50.80
+Rio Bananal|6|-19.27|-40.33
+Rio Bom|13|-23.76|-51.41
+Rio Bonito|20|-22.71|-42.61
+Rio Bonito do Iguaçu|13|-25.49|-52.53
+Rio Branco||-9.97|-67.81|13
+Rio Branco|10|-15.24|-58.12|6
+Rio Branco do Ivaí|13|-24.32|-51.31
+Rio Branco do Sul|13|-25.19|-49.31
+Rio Brilhante|11|-21.80|-54.55|8
+Rio Casca|12|-20.23|-42.65
+Rio Claro|20|-22.72|-44.14
+Rio Claro|25|-22.41|-47.56
+Rio Crespo|21|-9.71|-62.90|10
+Rio da Conceição|26|-11.40|-46.88|7
+Rio das Antas|23|-26.90|-51.07
+Rio das Flores|20|-22.17|-43.59
+Rio das Ostras|20|-22.53|-41.95
+Rio das Pedras|25|-22.84|-47.61
+Rio de Contas|4|-13.59|-41.82|2
+Rio de Janeiro|20|-22.91|-43.18
+Rio do Antônio|4|-14.41|-42.08|2
+Rio do Campo|23|-26.95|-50.14
+Rio Doce|12|-20.24|-42.90
+Rio do Fogo|18|-5.27|-35.38|1
+Rio do Oeste|23|-27.19|-49.80
+Rio do Pires|4|-13.13|-42.29|2
+Rio do Prado|12|-16.61|-40.57
+Rio dos Bois|26|-9.35|-48.54|7
+Rio dos Cedros|23|-26.74|-49.27
+Rio dos Índios|19|-27.30|-52.84
+Rio do Sul|23|-27.21|-49.64
+Rio Espera|12|-20.86|-43.47
+Rio Formoso|16|-8.67|-35.16|3
+Rio Fortuna|23|-28.13|-49.11
+Rio Grande|19|-32.03|-52.10
+Rio Grande da Serra|25|-23.74|-46.40
+Rio Grande do Piauí|17|-7.78|-43.14|1
+Riolândia|25|-19.98|-49.68
+Rio Largo|1|-9.48|-35.85|4
+Rio Manso|12|-20.27|-44.31
+Rio Maria|15|-7.31|-50.05|5
+Rio Negrinho|23|-26.25|-49.52
+Rio Negro|11|-19.45|-54.99|8
+Rio Negro|13|-26.11|-49.80
+Rio Novo|12|-21.48|-43.13
+Rio Novo do Sul|6|-20.86|-40.94
+Rio Paranaíba|12|-19.19|-46.25
+Rio Pardo|19|-29.99|-52.38
+Rio Pardo de Minas|12|-15.61|-42.54
+Rio Pequeno|25|-23.57|-46.76
+Rio Piracicaba|12|-19.93|-43.17
+Rio Pomba|12|-21.27|-43.18
+Rio Preto|12|-22.09|-43.83
+Rio Preto da Eva|3|-2.70|-59.70|9
+Rio Quente (Rio Quente)|8|-17.77|-48.77
+Rio Real|4|-11.48|-37.93|4
+Rio Rufino|23|-27.86|-49.78
+Rio Sono|26|-9.34|-47.90|7
+Rio Tavares|23|-27.65|-48.47
+Rio Tinto|14|-6.80|-35.08|1
+Rio Verde|8|-17.80|-50.93
+Rio Verde de Mato Grosso|11|-18.92|-54.84|8
+Rio Vermelho|12|-18.29|-43.01
+Riozinho|19|-29.64|-50.45
+Riqueza|23|-27.07|-53.32
+Ritápolis|12|-21.03|-44.32
+Riversul|25|-23.83|-49.43
+Roca Sales|19|-29.28|-51.87
+Rochedo|11|-19.95|-54.89|8
+Rochedo de Minas|12|-21.63|-43.02
+Rocinha|20|-22.99|-43.25
+Rodeio|23|-26.92|-49.37
+Rodeio Bonito|19|-27.47|-53.17
+Rodeiro|12|-21.20|-42.87
+Rodelas|4|-8.85|-38.77|2
+Rodolfo Fernandes|18|-5.79|-38.06|1
+Rodrigues Alves||-7.74|-72.65|13
+Rolador|19|-28.26|-54.82
+Rolândia|13|-23.31|-51.37
+Rolante|19|-29.65|-50.58
+Rolim de Moura (Rolim de Moura)|21|-11.80|-61.80|10
+Rolim de Moura do Guaporé|21|-13.08|-62.28|10
+Romaria|12|-18.88|-47.59
+Romelândia|23|-26.68|-53.31
+Roncador|13|-24.60|-52.27
+Ronda Alta|19|-27.77|-52.80
+Rondinha|19|-27.83|-52.91
+Rondolândia|10|-10.84|-61.46|6
+Rondon|13|-23.41|-52.76
+Rondon do Pará|15|-4.78|-48.07|5
+Rondonópolis|10|-16.47|-54.64|6
+Roque Gonzales|19|-28.13|-55.03
+Rorainópolis|22|0.95|-60.42|14
+Rosana|25|-22.58|-53.06
+Rosário|9|-2.94|-44.25|1
+Rosário da Limeira|12|-20.98|-42.51
+Rosário do Catete|24|-10.70|-37.03|4
+Rosário do Ivaí|13|-24.26|-51.25
+Rosário do Sul|19|-30.26|-54.91
+Rosário Oeste|10|-14.84|-56.43|6
+Roseira|25|-22.90|-45.31
+Roteiro|1|-9.83|-35.98|4
+Rubelita|12|-16.41|-42.26
+Rubiácea|25|-21.30|-50.73
+Rubiataba|8|-15.16|-49.80
+Rubim|12|-16.37|-40.54
+Rubinéia|25|-20.18|-51.00
+Rurópolis|15|-4.10|-54.91|11
+Russas|5|-4.94|-37.98|1
+Ruy Barbosa|4|-12.28|-40.49|2
+Ruy Barbosa|18|-5.88|-35.93|1
+Sabará|12|-19.89|-43.81
+Sabáudia|13|-23.32|-51.55
+Sabino|25|-21.46|-49.58
+Sabinópolis|12|-18.67|-43.08
+Saboeiro|5|-6.54|-39.91|1
+Saco dos Limoes|23|-27.61|-48.54
+Sacomã|25|-23.63|-46.60
+Sacramento|12|-19.87|-47.44
+Sagrada Família|19|-27.71|-53.14
+Sagres|25|-21.88|-50.96
+Sairé|16|-8.33|-35.71|3
+Saldanha Marinho|19|-28.39|-53.09
+Sales|25|-21.34|-49.50
+Sales Oliveira|25|-20.77|-47.84
+Salesópolis|25|-23.53|-45.85
+Salete|23|-26.98|-50.01
+Salgadinho|14|-7.10|-36.85|1
+Salgadinho|16|-7.94|-35.63|1
+Salgado|24|-11.03|-37.48|4
+Salgado de São Félix|14|-7.36|-35.44|1
+Salgado Filho|13|-26.17|-53.36
+Salgueiro|16|-8.07|-39.12|3
+Salinas|12|-16.17|-42.29
+Salinas da Margarida|4|-12.87|-38.76|2
+Salinópolis|15|-0.62|-47.35|5
+Salitre|5|-7.28|-40.46|1
+Salmourão|25|-21.62|-50.86
+Saloá|16|-8.98|-36.69|3
+Saltinho|23|-26.61|-53.06
+Saltinho|25|-22.85|-47.68
+Salto|25|-23.20|-47.29
+Salto da Divisa|12|-16.00|-39.95
+Salto de Pirapora|25|-23.65|-47.57
+Salto do Céu|10|-15.13|-58.13|6
+Salto do Itararé|13|-23.60|-49.63
+Salto do Jacuí|19|-29.09|-53.21
+Salto do Lontra|13|-25.78|-53.31
+Salto Grande|25|-22.89|-49.99
+Salto Veloso|23|-26.91|-51.41
+Salvador|4|-12.98|-38.49|2
+Salvador das Missões|19|-28.13|-54.84
+Salvador do Sul|19|-29.44|-51.51
+Salvaterra|15|-0.75|-48.52|5
+Samambaia|7|-15.88|-48.10
+Sambaíba|9|-7.14|-45.35|1
+Sampaio|26|-5.35|-47.87|5
+Sananduva|19|-27.95|-51.81
+Sanclerlândia|8|-16.20|-50.31
+Sandolândia|26|-12.54|-49.92|7
+Sandovalina|25|-22.46|-51.76
+Sangão|23|-28.64|-49.13
+Sanharó|16|-8.36|-36.57|3
+Santa Adélia|25|-21.24|-48.80
+Santa Albertina|25|-20.03|-50.73
+Santa Amélia|13|-23.27|-50.42
+Santa Bárbara|4|-11.96|-38.98|2
+Santa Bárbara|12|-19.96|-43.42
+Santa Bárbara de Goiás|8|-16.58|-49.70
+Santa Bárbara d'Oeste|25|-22.75|-47.41
+Santa Bárbara do Leste|12|-19.98|-42.14
+Santa Bárbara do Monte Verde|12|-21.96|-43.70
+Santa Bárbara do Pará|15|-1.22|-48.29|5
+Santa Bárbara do Sul|19|-28.36|-53.25
+Santa Bárbara do Tugúrio|12|-21.25|-43.56
+Santa Branca|25|-23.40|-45.88
+Santa Brígida|4|-9.74|-38.13|2
+Santa Carmem|10|-11.97|-55.28|6
+Santa Cecília|14|-7.74|-35.88|1
+Santa Cecília|23|-26.96|-50.43
+Santa Cecilia|25|-23.53|-46.65
+Santa Cecília do Pavão|13|-23.52|-50.78
+Santa Cecília do Sul|19|-28.16|-51.93
+Santa Clara d'Oeste|25|-20.09|-50.93
+Santa Clara do Sul|19|-29.47|-52.09
+Santa Cruz|14|-6.53|-38.06|1
+Santa Cruz|16|-8.24|-40.33|1
+Santa Cruz|18|-6.23|-36.02|1
+Santa Cruz Cabrália|4|-16.28|-39.02|2
+Santa Cruz da Baixa Verde|16|-7.82|-38.15|3
+Santa Cruz da Conceição|25|-22.14|-47.45
+Santa Cruz da Esperança|25|-21.29|-47.43
+Santa Cruz das Palmeiras|25|-21.83|-47.25
+Santa Cruz da Vitória|4|-14.96|-39.81|2
+Santa Cruz de Goiás|8|-17.32|-48.48
+Santa Cruz de Minas|12|-21.12|-44.22
+Santa Cruz de Monte Castelo|13|-22.95|-53.30
+Santa Cruz de Salinas|12|-16.10|-41.75
+Santa Cruz do Arari|15|-0.66|-49.17|5
+Santa Cruz do Capibaribe|16|-7.96|-36.20|3
+Santa Cruz do Escalvado|12|-20.24|-42.81
+Santa Cruz do Piauí|17|-7.19|-41.77|1
+Santa Cruz do Rio Pardo|25|-22.90|-49.63
+Santa Cruz dos Milagres|17|-5.80|-41.96|1
+Santa Cruz do Sul|19|-29.72|-52.43
+Santa Cruz Do Xingu|10|-10.16|-52.39|6
+Santa Efigênia de Minas|12|-18.83|-42.44
+Santa Ernestina|25|-21.46|-48.39
+Santa Fé|13|-23.04|-51.81
+Santa Fé de Goiás|8|-15.77|-51.11
+Santa Fé de Minas|12|-16.69|-45.41
+Santa Fé do Araguaia|26|-7.16|-48.70|7
+Santa Fé do Sul|25|-20.21|-50.93
+Santa Filomena|16|-8.16|-40.62|1
+Santa Filomena|17|-9.11|-45.92|1
+Santa Filomena do Maranhão|9|-5.50|-44.56|1
+Santa Gertrudes|25|-22.46|-47.53
+Santa Helena|9|-2.23|-45.30|1
+Santa Helena|13|-24.86|-54.33
+Santa Helena|14|-6.72|-38.64|1
+Santa Helena|23|-26.94|-53.62|12
+Santa Helena de Goiás|8|-17.81|-50.60
+Santa Helena de Minas|12|-16.94|-40.68
+Santa Inês|4|-13.29|-39.82|2
+Santa Inês|9|-3.67|-45.38|1
+Santa Inês|13|-22.64|-51.90
+Santa Inês|14|-7.62|-38.55|3
+Santa Isabel|8|-15.30|-49.43
+Santa Isabel|25|-23.32|-46.22
+Santa Isabel do Ivaí|13|-23.00|-53.20
+Santa Isabel do Pará|15|-1.30|-48.16|5
+Santa Isabel do Rio Negro|3|-0.41|-65.02|9
+Santa Izabel do Oeste|13|-25.82|-53.48
+Santa Juliana|12|-19.31|-47.53
+Santa Leopoldina|6|-20.10|-40.53
+Santa Lúcia|13|-25.41|-53.57
+Santa Lúcia|25|-21.68|-48.08
+Santaluz|4|-11.26|-39.37|2
+Santa Luz|17|-8.95|-44.13|1
+Santa Luzia|4|-15.43|-39.33|2
+Santa Luzia (Riachão)|9|-7.64|-47.22|7
+Santa Luzia (Santa Luzia)|9|-3.96|-45.66|1
+Santa Luzia|12|-19.77|-43.85
+Santa Luzia|14|-6.87|-36.92|1
+Santa Luzia|18|-5.31|-35.48|1
+Santa Luzia d'Oeste|21|-11.91|-61.78|10
+Santa Luzia do Itanhy|24|-11.36|-37.45|2
+Santa Luzia do Norte|1|-9.60|-35.82|4
+Santa Luzia do Pará|15|-1.52|-46.90|5
+Santa Luzia do Paruá|9|-2.54|-45.78|1
+Santa Margarida|12|-20.38|-42.25
+Santa Margarida do Sul|19|-30.34|-54.08
+Santa Maria|7|-16.03|-48.03
+Santa Maria|18|-5.84|-35.70|1
+Santa Maria|19|-29.68|-53.81
+Santa Maria da Boa Vista|16|-8.81|-39.83|2
+Santa Maria das Barreiras|15|-8.87|-49.71|5
+Santa Maria da Serra|25|-22.57|-48.16
+Santa Maria da Vitória|4|-13.39|-44.20|2
+Santa Maria de Itabira|12|-19.45|-43.11
+Santa Maria de Jetibá|6|-20.03|-40.74
+Santa Maria do Cambucá|16|-7.83|-35.88|1
+Santa Maria do Herval|19|-29.50|-50.99
+Santa Maria do Oeste|13|-24.94|-51.87
+Santa Maria do Pará|15|-1.35|-47.58|5
+Santa Maria do Salto|12|-16.25|-40.15
+Santa Maria do Suaçuí|12|-18.19|-42.41
+Santa Maria do Tocantins (Itacajá)|26|-8.78|-47.75|7
+Santa Maria do Tocantins (Santa Maria do Tocantins)|26|-8.80|-47.79|7
+Santa Maria Madalena|20|-21.96|-42.01
+Santa Mariana|13|-23.15|-50.52
+Santa Mercedes|25|-21.35|-51.76
+Santa Mônica|13|-23.11|-53.11
+Santa Monica|23|-27.59|-48.51
+Santana|2|-0.04|-51.17|5
+Santana (Malhada de Pedras)|4|-14.47|-41.80|2
+Santana (Santana)|4|-12.98|-44.05|2
+Santana|25|-23.49|-46.64
+Santana da Boa Vista|19|-30.87|-53.12
+Santana da Ponte Pensa|25|-20.25|-50.80
+Santana da Vargem|12|-21.25|-45.51
+Santana de Cataguases|12|-21.29|-42.56
+Santana de Mangueira|14|-7.55|-38.33|3
+Santana de Parnaíba|25|-23.44|-46.92
+Santana de Pirapama|12|-19.01|-44.04
+Santana do Acaraú|5|-3.46|-40.21|1
+Santana do Araguaia|15|-9.34|-50.35|5
+Santana do Cariri|5|-7.19|-39.74|1
+Santana do Deserto|12|-21.95|-43.17
+Santana do Garambéu|12|-21.60|-44.10
+Santana do Ipanema|1|-9.38|-37.25|4
+Santana do Itararé|13|-23.75|-49.63
+Santana do Jacaré|12|-20.90|-45.13
+Sant'Ana do Livramento|19|-30.89|-55.53
+Santana do Manhuaçu|12|-20.11|-41.93
+Santana do Maranhão|9|-3.12|-42.41|1
+Santana do Matos|18|-5.96|-36.66|1
+Santana do Mundaú|1|-9.17|-36.22|3
+Santana do Paraíso|12|-19.36|-42.57
+Santana do Piauí|17|-6.95|-41.52|1
+Santana do Riacho|12|-19.17|-43.71
+Santana do São Francisco|24|-10.29|-36.61|4
+Santana do Seridó|18|-6.77|-36.73|1
+Santana dos Garrotes|14|-7.38|-37.99|1
+Santana dos Montes|12|-20.79|-43.69
+Santanópolis|4|-12.02|-38.87|2
+Santa Quitéria|5|-4.33|-40.16|1
+Santa Quitéria do Maranhão|9|-3.50|-42.56|1
+Santarém|15|-2.44|-54.71|11
+Santarém Novo|15|-0.93|-47.40|5
+Santa Rita (Santa Rita)|9|-3.14|-44.33|1
+Santa Rita (Vargem Grande)|9|-3.86|-43.86|1
+Santa Rita|14|-7.11|-34.98|1
+Santa Rita de Caldas|12|-22.03|-46.34
+Santa Rita de Cássia|4|-11.01|-44.52|2
+Santa Rita de Ibitipoca|12|-21.56|-43.91
+Santa Rita de Jacutinga|12|-22.15|-44.09
+Santa Rita de Minas|12|-19.87|-42.13
+Santa Rita do Araguaia|8|-17.33|-53.21|8
+Santa Rita d'Oeste|25|-20.14|-50.83
+Santa Rita do Itueto|12|-19.36|-41.38
+Santa Rita do Novo Destino|8|-15.14|-49.12
+Santa Rita do Pardo|11|-21.30|-52.83|8
+Santa Rita do Passa Quatro|25|-21.71|-47.48
+Santa Rita do Sapucaí|12|-22.25|-45.70
+Santa Rita do Tocantins|26|-10.86|-48.91|7
+Santa Rita do Trivelato|10|-13.82|-55.28|6
+Santa Rosa|19|-27.87|-54.48
+Santa Rosa da Serra|12|-19.53|-45.97
+Santa Rosa de Goiás|8|-16.09|-49.49
+Santa Rosa de Lima|23|-28.04|-49.13
+Santa Rosa de Lima|24|-10.65|-37.19|4
+Santa Rosa de Viterbo|25|-21.47|-47.36
+Santa Rosa do Piauí|17|-6.80|-42.28|1
+Santa Rosa do Purus||-9.44|-70.49|13
+Santa Rosa do Sul|23|-29.14|-49.70
+Santa Rosa do Tocantins|26|-11.45|-48.12|7
+Santa Salete|25|-20.24|-50.69
+Santa Teresa|6|-19.94|-40.60
+Santa Teresa|20|-22.92|-43.19
+Santa Teresinha|14|-7.04|-37.45|1
+Santa Tereza|19|-29.17|-51.74
+Santa Tereza de Goiás|8|-13.72|-49.02
+Santa Tereza do Oeste|13|-25.05|-53.62
+Santa Tereza do Tocantins|26|-10.28|-47.81|7
+Santa Terezinha|4|-12.77|-39.52|2
+Santa Terezinha|10|-10.47|-50.51|7
+Santa Terezinha|16|-7.38|-37.48|1
+Santa Terezinha|23|-26.78|-50.01
+Santa Terezinha de Goiás|8|-14.44|-49.71
+Santa Terezinha de Itaipu|13|-25.44|-54.40
+Santa Terezinha do Progresso|23|-26.62|-53.20
+Santa Terezinha do Tocantins|26|-6.44|-47.67|1
+Santa Vitória|12|-18.84|-50.12
+Santa Vitória do Palmar|19|-33.52|-53.37
+Santiago|19|-29.19|-54.87
+Santiago do Sul|23|-26.64|-52.68
+Santo Afonso|10|-14.50|-57.00|6
+Santo Amaro|4|-12.55|-38.71|2
+Santo Amaro|25|-23.65|-46.70
+Santo Amaro da Imperatriz|23|-27.69|-48.78
+Santo Amaro das Brotas|24|-10.79|-37.05|4
+Santo Amaro do Maranhão|9|-2.50|-43.25|1
+Santo Anastácio|25|-21.98|-51.65
+Santo André|14|-7.22|-36.63|1
+Santo André|25|-23.66|-46.54
+Santo Ângelo|19|-28.30|-54.26
+Santo Antônio|18|-6.31|-35.48|1
+Santo Antônio da Alegria|25|-21.09|-47.15
+Santo Antônio da Barra|8|-17.56|-50.63
+Santo Antônio da Patrulha|19|-29.82|-50.52
+Santo Antônio da Platina|13|-23.30|-50.08
+Santo Antônio das Missões|19|-28.51|-55.23
+Santo Antônio de Goiás|8|-16.48|-49.31
+Santo Antônio de Jesus|4|-12.97|-39.26|2
+Santo Antônio de Lisboa|17|-6.98|-41.23|1
+Santo Antônio de Pádua|20|-21.54|-42.18
+Santo Antônio de Posse|25|-22.61|-46.92
+Santo Antônio do Amparo|12|-20.95|-44.92
+Santo Antônio do Aracanguá|25|-20.94|-50.50
+Santo Antônio do Aventureiro|12|-21.76|-42.82
+Santo Antônio do Caiuá|13|-22.73|-52.34
+Santo Antônio do Descoberto|8|-15.94|-48.26
+Santo Antônio do Grama|12|-20.31|-42.61
+Santo Antônio do Içá|3|-3.10|-67.94|9
+Santo Antônio do Itambé|12|-18.47|-43.31
+Santo Antônio do Jacinto|12|-16.53|-40.18|2
+Santo Antônio do Jardim|25|-22.12|-46.68
+Santo Antônio do Leste|10|-14.80|-53.61|6
+Santo Antônio do Leverger|10|-15.87|-56.08|6
+Santo Antônio do Monte|12|-20.09|-45.29
+Santo Antônio do Palma|19|-28.50|-52.02
+Santo Antônio do Paraíso|13|-23.49|-50.65
+Santo Antônio do Pinhal|25|-22.83|-45.66
+Santo Antônio do Planalto|19|-28.40|-52.69
+Santo Antônio do Retiro|12|-15.34|-42.62
+Santo Antônio do Rio Abaixo|12|-19.23|-43.25
+Santo Antônio dos Lopes|9|-4.87|-44.37|1
+Santo Antônio dos Milagres|17|-6.05|-42.71|1
+Santo Antônio do Sudoeste|13|-26.07|-53.73
+Santo Antônio do Tauá|15|-1.15|-48.13|5
+Santo Augusto|19|-27.85|-53.78
+Santo Cristo|19|-27.82|-54.66
+Santo Cristo|20|-22.90|-43.20
+Santo Estêvão|4|-12.43|-39.25|2
+Santo Expedito|25|-21.85|-51.39
+Santo Expedito do Sul|19|-27.91|-51.64
+Santo Hipólito|12|-18.30|-44.22
+Santo Inácio|13|-22.70|-51.79
+Santo Inácio do Piauí|17|-7.42|-41.91|1
+Santópolis do Aguapeí|25|-21.64|-50.50
+Santos|25|-23.96|-46.33
+Santos Dumont|12|-21.46|-43.55
+São Benedito|5|-4.05|-40.87|1
+São Benedito do Rio Preto|9|-3.33|-43.53|1
+São Benedito do Sul|16|-8.81|-35.93|3
+São Bentinho|14|-6.89|-37.73|1
+São Bento|9|-2.70|-44.82|1
+São Bento|14|-6.28|-37.75|1
+São Bento Abade|12|-21.58|-45.07
+São Bento do Norte|18|-5.07|-36.04|1
+São Bento do Sapucaí|25|-22.69|-45.73
+São Bento do Sul|23|-26.25|-49.38
+São Bento do Tocantins|26|-6.02|-47.90|7
+São Bento do Trairi|18|-6.34|-36.09|1
+São Bento do Una|16|-8.52|-36.44|3
+São Bernardino|23|-26.47|-52.96
+São Bernardo|9|-3.36|-42.42|1
+São Bernardo do Campo|25|-23.69|-46.56
+São Bonifácio|23|-27.90|-48.93
+São Borja|19|-28.66|-56.00
+São Brás|1|-10.13|-36.90|4
+São Brás do Suaçuí|12|-20.62|-43.95
+São Braz do Piauí|17|-9.06|-43.00|1
+São Caetano de Odivelas|15|-0.75|-48.02|5
+São Caetano do Sul|25|-23.62|-46.55
+São Caitano|16|-8.33|-36.14|3
+São Carlos|23|-27.08|-53.00
+São Carlos|25|-22.02|-47.89
+São Carlos do Ivaí|13|-23.32|-52.48
+São Conrado|20|-23.00|-43.27
+São Cristóvão|24|-11.01|-37.21|4
+São Cristovão do Sul|23|-27.27|-50.44
+São Desidério|4|-12.36|-44.97|2
+São Domingos|4|-11.47|-39.53|2
+São Domingos|8|-13.40|-46.32|2
+São Domingos|14|-6.82|-37.94|1
+São Domingos|23|-26.56|-52.53
+São Domingos|24|-10.79|-37.57|4
+Sao Domingos|25|-23.49|-46.75
+São Domingos das Dores|12|-19.53|-42.01
+São Domingos do Araguaia|15|-5.54|-48.73|5
+São Domingos do Azeitão|9|-6.81|-44.64|1
+São Domingos do Capim|15|-1.67|-47.77|5
+São Domingos do Cariri|14|-7.64|-36.43|1
+São Domingos do Guaporé|21|-12.08|-64.03|15
+São Domingos do Maranhão|9|-5.58|-44.39|1
+São Domingos do Norte|6|-19.14|-40.62
+São Domingos do Prata|12|-19.86|-42.97
+São Domingos do Sul|19|-28.53|-51.89
+São Felipe (Caraíbas)|4|-14.84|-41.39|2
+São Felipe (São Felipe)|4|-12.85|-39.09|2
+São Felipe d'Oeste|21|-11.90|-61.50|10
+São Félix|4|-12.60|-38.97|2
+São Félix de Balsas|9|-7.08|-44.81|1
+São Félix de Minas|12|-18.59|-41.49
+São Félix do Araguaia|10|-11.62|-50.67|6
+São Félix do Coribe|4|-13.40|-44.19|2
+São Félix do Piauí|17|-5.93|-42.11|1
+São Félix do Tocantins|26|-10.17|-46.66|1
+São Félix do Xingu|15|-6.64|-51.99|5
+São Fernando|18|-6.38|-37.18|1
+São Fidélis|20|-21.65|-41.75
+São Francisco|12|-15.95|-44.86
+São Francisco|14|-6.62|-38.09|1
+São Francisco|24|-10.33|-36.89|4
+São Francisco|25|-20.36|-50.70
+São Francisco de Assis|19|-29.55|-55.13
+São Francisco de Assis do Piauí|17|-8.24|-41.69|1
+São Francisco de Goiás|8|-15.93|-49.26
+São Francisco de Itabapoana (São Francisco de Itabapoana)|20|-21.30|-40.96
+São Francisco de Paula|12|-20.71|-44.99
+São Francisco de Paula|19|-29.45|-50.58
+São Francisco de Sales|12|-19.86|-49.77
+São Francisco do Brejão|9|-5.12|-47.39|1
+São Francisco do Conde|4|-12.63|-38.68|2
+São Francisco do Glória|12|-20.79|-42.27
+São Francisco do Guaporé|21|-12.05|-63.57|10
+São Francisco do Maranhão|9|-6.25|-42.87|1
+São Francisco do Oeste|18|-6.00|-38.17|1
+São Francisco do Oeste (São Francisco do Oeste)|18|-5.97|-38.15|1
+São Francisco do Pará|15|-1.17|-47.80|5
+São Francisco do Piauí|17|-7.25|-42.54|1
+São Francisco do Sul|23|-26.24|-48.64
+São Gabriel|4|-11.23|-41.88|2
+São Gabriel|19|-30.34|-54.32
+São Gabriel da Cachoeira|3|-0.12|-67.09|9
+São Gabriel da Palha|6|-19.02|-40.54
+São Gabriel do Oeste|11|-19.40|-54.57|8
+São Geraldo|12|-20.92|-42.83
+São Geraldo da Piedade|12|-18.84|-42.29
+São Geraldo do Araguaia|15|-6.40|-48.55|7
+São Geraldo do Baixio|12|-18.90|-41.36
+São Gonçalo|20|-22.83|-43.05
+São Gonçalo do Abaeté|12|-18.34|-45.83
+São Gonçalo do Amarante|5|-3.61|-38.97|1
+São Gonçalo do Amarante|18|-5.79|-35.33|1
+São Gonçalo do Gurguéia|17|-10.03|-45.30|1
+São Gonçalo do Pará|12|-19.98|-44.86
+São Gonçalo do Piauí|17|-5.99|-42.70|1
+São Gonçalo do Rio Abaixo|12|-19.83|-43.36
+São Gonçalo do Rio Preto|12|-18.00|-43.38
+São Gonçalo do Sapucaí|12|-21.89|-45.60
+São Gonçalo dos Campos|4|-12.43|-38.95|2
+São Gotardo|12|-19.31|-46.05
+São Jerônimo|19|-29.96|-51.72
+São Jerônimo da Serra|13|-23.72|-50.74
+São João|13|-25.83|-52.73
+São João|16|-8.88|-36.37|3
+São João Batista|9|-2.96|-44.81|1
+São João Batista|23|-27.28|-48.85
+São João Batista do Glória|12|-20.64|-46.51
+São João da Baliza|22|0.95|-59.91|14
+São João da Barra|20|-21.64|-41.05
+São João da Boa Vista|25|-21.97|-46.80
+São João da Canabrava|17|-6.82|-41.35|1
+São João da Fronteira|17|-3.96|-41.26|1
+São João da Lagoa|12|-16.85|-44.35
+São João d'Aliança|8|-14.71|-47.52
+São João da Mata|12|-21.93|-45.93
+São João da Paraúna|8|-16.81|-50.41
+São João da Ponta|15|-0.85|-47.92|5
+São João da Ponte|12|-15.93|-44.01
+São João das Duas Pontes|25|-20.39|-50.38
+São João da Serra|17|-5.51|-41.90|1
+São João das Missões|12|-14.88|-44.08|2
+São João da Urtiga|19|-27.82|-51.83
+São João da Varjota|17|-6.92|-41.86|1
+São João de Iracema|25|-20.51|-50.35
+São João del Rei|12|-21.14|-44.26
+São João de Meriti|20|-22.80|-43.37
+São João de Pirabas|15|-0.77|-47.18|5
+São João do Araguaia|15|-5.36|-48.79|5
+São João do Arraial|17|-3.81|-42.45|1
+São João do Caiuá|13|-22.85|-52.34
+São João do Cariri|14|-7.39|-36.53|1
+São João do Carú|9|-3.55|-46.26|1
+São João do Itaperiú|23|-26.62|-48.77
+São João do Ivaí|13|-23.99|-51.82
+São João do Jaguaribe|5|-5.27|-38.27|1
+São João do Manhuaçu|12|-20.39|-42.15
+São João do Manteninha|12|-18.72|-41.16
+São João do Oeste|23|-27.10|-53.59|12
+São João do Oriente|12|-19.34|-42.16
+São João do Pacuí|12|-16.54|-44.52
+São João do Paraíso|9|-6.46|-47.06|1
+São João do Paraíso|12|-15.31|-42.01
+São João do Pau d'Alho|25|-21.27|-51.67
+São João do Piauí|17|-8.36|-42.25|1
+São João do Polêsine|19|-29.61|-53.45
+São João do Rio do Peixe|14|-6.73|-38.45|1
+São João do Sabugi|18|-6.72|-37.20|1
+São João dos Inhamuns|5|-6.00|-40.28|1
+São João do Soter|9|-5.11|-43.81|1
+São João dos Patos|9|-6.50|-43.70|1
+São João do Sul|23|-29.22|-49.81
+São João do Tigre|14|-8.08|-36.85|3
+São João do Triunfo|13|-25.68|-50.30
+São João Evangelista|12|-18.55|-42.76
+São João Nepomuceno|12|-21.54|-43.01
+São Joaquim|23|-28.29|-49.93
+São Joaquim da Barra|25|-20.58|-47.85
+São Joaquim de Bicas|12|-20.05|-44.27
+São Joaquim do Monte|16|-8.43|-35.80|3
+São Jorge|19|-28.50|-51.70
+São Jorge d'Oeste|13|-25.71|-52.92
+São Jorge do Ivaí|13|-23.43|-52.29
+São Jorge do Patrocínio|13|-23.76|-53.88
+São José (Braço do Norte)|23|-28.21|-49.16
+São José (São José)|23|-27.62|-48.63
+São José da Barra|12|-20.72|-46.31
+São José da Bela Vista|25|-20.59|-47.64
+São José da Boa Vista|13|-23.92|-49.65
+São José da Coroa Grande|16|-8.90|-35.15|3
+São José da Lagoa Tapada|14|-6.94|-38.16|1
+São José da Laje|1|-9.01|-36.06|4
+São José da Lapa|12|-19.70|-43.96
+São José da Safira|12|-18.32|-42.14
+São José das Missões|19|-27.78|-53.12
+São José das Palmeiras|13|-24.84|-54.06
+São José da Tapera|1|-9.56|-37.38|4
+São José da Varginha|12|-19.71|-44.56
+São José da Vitória|4|-15.08|-39.34|2
+São José de Caiana|14|-7.25|-38.30|1
+São José de Espinharas|14|-6.85|-37.33|1
+São José de Mipibu|18|-6.07|-35.24|1
+São José de Piranhas|14|-7.12|-38.50|1
+São José de Princesa|14|-7.74|-38.10|3
+São José de Ribamar|9|-2.56|-44.06|1
+São José de Ubá|20|-21.36|-41.94
+São José do Alegre|12|-22.33|-45.53
+São José do Barreiro|25|-22.64|-44.58
+São José do Belmonte|16|-7.86|-38.76|3
+São José do Bonfim|14|-7.16|-37.31|1
+São José do Brejo do Cruz|14|-6.21|-37.35|1
+São José do Calçado|6|-21.03|-41.65
+São José do Campestre|18|-6.32|-35.71|1
+São José do Cedro|23|-26.45|-53.49|12
+São José do Cerrito|23|-27.66|-50.58
+São José do Divino|12|-18.48|-41.39
+São José do Divino|17|-3.81|-41.83|1
+São José do Egito|16|-7.48|-37.27|1
+São José do Goiabal|12|-19.93|-42.70
+São José do Herval|19|-29.04|-52.30
+São José do Hortêncio|19|-29.53|-51.25
+São José do Inhacorá|19|-27.72|-54.13
+São José do Jacuípe (São José do Jacuípe)|4|-11.50|-40.02|2
+São José do Jacuri|12|-18.28|-42.67
+São José do Mantimento|12|-20.01|-41.74
+São José do Norte|19|-32.01|-52.04
+São José do Ouro|19|-27.77|-51.59
+São José do Peixe|17|-7.49|-42.56|1
+São José do Piauí|17|-6.87|-41.48|1
+São José do Povo|10|-16.46|-54.25|6
+São José do Rio Claro|10|-13.45|-56.72|6
+São José do Rio Pardo|25|-21.60|-46.89
+São José do Rio Preto|25|-20.82|-49.38
+São José do Sabugi|14|-6.78|-36.80|1
+São José dos Ausentes|19|-28.75|-50.06
+São José dos Basílios|9|-5.05|-44.58|1
+São José dos Campos|25|-23.18|-45.89
+São José dos Cordeiros|14|-7.39|-36.81|1
+São José do Seridó|18|-6.45|-36.88|1
+São José dos Pinhais|13|-25.53|-49.21
+São José dos Quatro Marcos|10|-15.62|-58.18|6
+São José dos Ramos|14|-7.25|-35.38|1
+São José do Sul|19|-29.54|-51.48
+São José do Vale do Rio Preto|20|-22.15|-42.92
+São José do Xingu|10|-10.80|-52.74|6
+São Julião|17|-7.08|-40.83|1
+São Leopoldo|19|-29.76|-51.15
+São Lourenço|12|-22.12|-45.05
+São Lourenço da Mata|16|-8.00|-35.02|3
+São Lourenço da Serra|25|-23.85|-46.94
+São Lourenço do Oeste|23|-26.36|-52.85
+São Lourenço do Piauí|17|-9.17|-42.54|1
+São Lourenço do Sul|19|-31.37|-51.98
+Sao Lucas|25|-23.59|-46.54
+São Ludgero|23|-28.33|-49.18
+São Luís|9|-2.53|-44.30|1
+São Luís de Montes Belos|8|-16.52|-50.37
+São Luís do Curu|5|-3.67|-39.24|1
+São Luís do Paraitinga|25|-23.22|-45.31
+São Luis do Piauí|17|-6.83|-41.32|1
+São Luís do Quitunde|1|-9.32|-35.56|4
+São Luís Gonzaga do Maranhão|9|-4.38|-44.67|1
+São Luiz|22|1.01|-60.04|14
+São Luiz do Norte|8|-14.86|-49.33
+São Luiz Gonzaga|19|-28.41|-54.96
+São Mamede|14|-6.93|-37.10|1
+São Manoel do Paraná|13|-23.40|-52.65
+São Manuel|25|-22.73|-48.57
+São Marcos|19|-28.97|-51.07
+São Martinho|19|-27.71|-53.97
+São Martinho|23|-28.16|-48.98
+São Martinho da Serra|19|-29.53|-53.85
+São Mateus|6|-18.72|-39.86
+São Mateus|25|-23.61|-46.48
+São Mateus do Maranhão|9|-4.04|-44.48|1
+São Mateus do Sul|13|-25.87|-50.38
+São Miguel (Maxaranguape)|18|-5.47|-35.37|1
+São Miguel (São Miguel)|18|-6.21|-38.50|1
+São Miguel|25|-23.49|-46.43
+São Miguel Arcanjo|25|-23.88|-48.00
+São Miguel da Baixa Grande|17|-5.86|-42.19|1
+São Miguel da Boa Vista|23|-26.69|-53.25
+São Miguel das Matas|4|-13.05|-39.46|2
+São Miguel das Missões|19|-28.56|-54.55
+São Miguel de Taipu|14|-7.25|-35.21|1
+São Miguel do Aleixo|24|-10.39|-37.38|4
+São Miguel do Anta|12|-20.71|-42.72
+São Miguel do Araguaia|8|-13.28|-50.16
+São Miguel d'Oeste|23|-26.73|-53.52|12
+São Miguel do Fidalgo|17|-7.58|-42.37|1
+São Miguel do Gostoso|18|-5.12|-35.64|1
+São Miguel do Guamá|15|-1.63|-47.48|5
+São Miguel do Guaporé|21|-11.69|-62.71|10
+São Miguel do Iguaçu|13|-25.35|-54.24
+São Miguel do Passa Quatro|8|-17.06|-48.66
+São Miguel dos Campos|1|-9.78|-36.09|4
+São Miguel dos Milagres|1|-9.27|-35.37|4
+São Miguel do Tapuio|17|-5.50|-41.32|1
+São Miguel do Tocantins|26|-5.55|-47.58|7
+São Nicolau|19|-28.18|-55.27
+São Patrício|8|-15.35|-49.82
+São Paulo|25|-23.55|-46.64
+São Paulo das Missões|19|-28.02|-54.94
+São Paulo de Olivença|3|-3.38|-68.87|9
+São Paulo do Potengi|18|-5.89|-35.76|1
+São Pedro|18|-5.90|-35.63|1
+São Pedro|20|-22.42|-42.97
+São Pedro|25|-22.55|-47.91
+São Pedro da Água Branca|9|-5.08|-48.43|5
+São Pedro da Aldeia|20|-22.84|-42.10
+São Pedro da Cipa|10|-16.00|-54.92|6
+São Pedro da Serra|19|-29.42|-51.51
+São Pedro das Missões|19|-27.77|-53.26
+São Pedro da União|12|-21.13|-46.62
+São Pedro de Alcântara|23|-27.57|-48.81
+São Pedro do Butiá|19|-28.12|-54.89
+São Pedro do Iguaçu|13|-24.94|-53.86
+São Pedro do Ivaí|13|-23.87|-51.86
+São Pedro do Paraná|13|-22.82|-53.22
+São Pedro do Piauí|17|-5.93|-42.72|1
+São Pedro dos Crentes|9|-6.83|-46.53|1
+São Pedro dos Ferros|12|-20.17|-42.52
+São Pedro do Suaçuí|12|-18.37|-42.60
+São Pedro do Sul|19|-29.62|-54.18
+São Pedro do Turvo|25|-22.75|-49.74
+São Rafael|18|-5.80|-36.89|1
+Sao Rafael|25|-23.63|-46.45
+São Raimundo das Mangabeiras|9|-7.02|-45.48|1
+São Raimundo do Doca Bezerra|9|-5.10|-45.08|1
+São Raimundo Nonato|17|-9.02|-42.70|1
+São Roberto|9|-5.02|-44.99|1
+São Romão|12|-16.37|-45.07
+São Roque|25|-23.53|-47.14
+São Roque de Minas|12|-20.25|-46.37
+São Roque do Canaã|6|-19.74|-40.66
+São Salvador do Tocantins|26|-12.74|-48.24|7
+São Sebastião|1|-9.93|-36.55|4
+São Sebastião|7|-15.90|-47.78
+São Sebastião|25|-23.76|-45.41
+São Sebastião da Amoreira|13|-23.47|-50.76
+São Sebastião da Bela Vista|12|-22.16|-45.75
+São Sebastião da Boa Vista|15|-1.71|-49.53|5
+São Sebastião da Grama|25|-21.71|-46.82
+São Sebastião da Vargem Alegre|12|-21.07|-42.64
+São Sebastião de Lagoa de Roça|14|-7.11|-35.87|1
+São Sebastião do Alto|20|-21.96|-42.13
+São Sebastião do Anta|12|-19.50|-41.98
+São Sebastião do Caí|19|-29.59|-51.38
+São Sebastião do Maranhão|12|-18.08|-42.57
+São Sebastião do Oeste|12|-20.28|-45.01
+São Sebastião do Paraíso|12|-20.92|-46.99
+São Sebastião do Passé|4|-12.51|-38.50|2
+São Sebastião do Rio Preto|12|-19.29|-43.17
+São Sebastião do Rio Verde|12|-22.22|-44.98
+São Sebastião do Tocantins|26|-5.26|-48.20|5
+São Sebastião do Uatumã|3|-2.56|-57.87|9
+São Sebastião do Umbuzeiro|14|-8.15|-37.01|3
+São Sepé|19|-30.16|-53.57
+São Simão|8|-18.99|-50.54
+São Simão|25|-21.48|-47.55
+São Thomé das Letras|12|-21.72|-44.99
+São Tiago|12|-20.91|-44.51
+São Tomás de Aquino|12|-20.78|-47.10
+São Tomé|13|-23.54|-52.59
+São Tomé|18|-5.97|-36.08|1
+São Valentim|19|-27.56|-52.52
+São Valentim do Sul|19|-29.05|-51.77
+São Valério do Sul|19|-27.79|-53.94
+São Vendelino|19|-29.37|-51.38
+São Vicente|18|-6.22|-36.68|1
+São Vicente|25|-23.96|-46.39
+São Vicente de Minas|12|-21.71|-44.44
+São Vicente do Seridó|14|-6.93|-36.40|1
+São Vicente do Sul|19|-29.69|-54.68
+São Vicente Ferrer|9|-2.89|-44.88|1
+São Vicente Férrer|16|-7.59|-35.49|3
+Sapé|14|-7.10|-35.23|1
+Sapeaçu|4|-12.73|-39.18|2
+Sapezal|10|-13.54|-58.82|6
+Sapiranga|19|-29.64|-51.01
+Sapopema|13|-23.91|-50.58
+Sapopemba|25|-23.60|-46.52
+Sapucaia|15|-6.95|-49.68|5
+Sapucaia|20|-22.00|-42.91
+Sapucaia do Sul|19|-29.82|-51.15
+Sapucaí-Mirim|12|-22.75|-45.74
+Saquarema|20|-22.90|-42.47
+Sarandi|13|-23.44|-51.87
+Sarandi|19|-27.94|-52.92
+Sarapuí|25|-23.64|-47.82
+Sardoá|12|-18.78|-42.37
+Sarutaiá|25|-23.27|-49.48
+Sarzedo|12|-20.04|-44.14
+Sátiro Dias|4|-11.60|-38.58|2
+Satuba|1|-9.56|-35.82|4
+Satubinha|9|-4.04|-45.24|1
+Saubara|4|-12.74|-38.77|2
+Saudade do Iguaçu|13|-25.69|-52.62
+Saudades|23|-26.92|-53.00
+Saúde|4|-10.94|-40.42|2
+Saúde|20|-22.90|-43.18
+Schroeder|23|-26.41|-49.07
+Se|25|-23.55|-46.63
+Seabra|4|-12.42|-41.77|2
+Seara|23|-27.15|-52.31
+Sebastianópolis do Sul|25|-20.66|-49.92
+Sebastião Barros|17|-10.82|-44.83|2
+Sebastião Laranjeiras|4|-14.57|-42.94|2
+Sebastião Leal|17|-7.57|-44.07|1
+Seberi|19|-27.48|-53.40
+Sede Nova|19|-27.63|-53.95
+Segrêdo|4|-12.01|-41.67|2
+Segredo|19|-29.34|-52.98
+Selbach|19|-28.63|-52.95
+Selvíria|11|-20.37|-51.42|8
+Sem-Peixe|12|-20.11|-42.84
+Senador Alexandre Costa|9|-5.26|-44.06|1
+Senador Amaral|12|-22.59|-46.18
+Senador Canedo|8|-16.71|-49.09
+Senador Cortes|12|-21.80|-42.95
+Senador Elói de Souza|18|-6.04|-35.69|1
+Senador Firmino|12|-20.91|-43.10
+Senador Georgino Avelino|18|-6.16|-35.12|1
+Senador Guiomard||-10.15|-67.74|13
+Senador José Bento|12|-22.16|-46.18
+Senador José Porfírio|15|-2.59|-51.95|5
+Senador La Rocque|9|-5.44|-47.29|1
+Senador Modestino Gonçalves|12|-17.95|-43.22
+Senador Pompeu|5|-5.59|-39.37|1
+Senador Rui Palmeira|1|-9.47|-37.46|4
+Senador Sá|5|-3.35|-40.46|1
+Senador Salgado Filho|19|-28.03|-54.54
+Sena Madureira||-9.06|-68.67|16
+Sengés|13|-24.11|-49.46
+Senhora de Oliveira|12|-20.79|-43.34
+Senhora do Porto|12|-18.89|-43.08
+Senhora dos Remédios|12|-21.03|-43.58
+Senhor do Bonfim|4|-10.46|-40.19|2
+Sentinela do Sul|19|-30.61|-51.58
+Sento Sé|4|-9.75|-41.89|2
+Sepetiba|20|-22.98|-43.70
+Serafina Corrêa|19|-28.71|-51.94
+Sericita|12|-20.47|-42.48
+Seringueiras (Seringueiras)|21|-11.80|-63.03|10
+Sério|19|-29.38|-52.27
+Seritinga|12|-21.91|-44.52
+Seropédica|20|-22.74|-43.71
+Serra|6|-20.13|-40.31
+Serra Alta|23|-26.73|-53.04
+Serra Azul|25|-21.31|-47.57
+Serra Azul de Minas|12|-18.36|-43.17
+Serra Branca (Serra Branca)|14|-7.48|-36.66|1
+Serra Branca (Vieirópolis)|14|-6.53|-38.27|1
+Serra Caiada|18|-6.10|-35.71|1
+Serra da Raiz|14|-6.69|-35.44|1
+Serra de São Bento|18|-6.42|-35.70|1
+Serra do Mel|18|-5.17|-37.03|1
+Serra do Navio|2|0.90|-52.00|5
+Serra do Ramalho|4|-13.54|-43.58|2
+Serra dos Aimorés|12|-17.78|-40.25|2
+Serra do Salitre|12|-19.11|-46.69
+Serra Dourada|4|-12.76|-43.95|2
+Serra Grande|14|-7.22|-38.37|1
+Serrana|25|-21.21|-47.60
+Serra Negra|25|-22.61|-46.70
+Serra Negra do Norte|18|-6.67|-37.40|1
+Serrania|12|-21.55|-46.04
+Serrano do Maranhão|9|-1.86|-45.12|1
+Serranópolis|8|-18.31|-51.96
+Serranópolis de Minas|12|-15.81|-42.87
+Serranópolis do Iguaçu|13|-25.38|-54.05
+Serranos|12|-21.89|-44.51
+Serra Nova Dourada|10|-12.09|-51.40|6
+Serra Preta|4|-12.16|-39.33|2
+Serra Redonda|14|-7.18|-35.67|1
+Serraria|14|-6.83|-35.62|1
+Serra Talhada|16|-7.99|-38.30|3
+Serrinha|4|-11.66|-39.01|2
+Serrinha|18|-6.28|-35.50|1
+Serrinha dos Pintos|18|-6.11|-37.96|1
+Serrita|16|-7.93|-39.30|3
+Serro|12|-18.60|-43.38
+Serrolândia|4|-11.42|-40.30|2
+Sertaneja|13|-23.04|-50.82
+Sertânia|16|-8.07|-37.26|1
+Sertanópolis|13|-23.06|-51.04
+Sertão|19|-27.98|-52.26
+Sertão Santana|19|-30.46|-51.60
+Sertãozinho|14|-6.75|-35.44|1
+Sertãozinho|25|-21.14|-47.99
+Sete Barras|25|-24.39|-47.93
+Sete de Setembro|19|-28.13|-54.46
+Sete Lagoas|12|-19.47|-44.25
+Sete Quedas|11|-23.97|-55.04|8
+Setor Complementar de Indústria e Abastecimento|7|-15.78|-47.99
+Setor de Indústria e Abastecimiento|7|-15.81|-47.96
+Setubinha|12|-17.60|-42.16
+Severiano de Almeida|19|-27.43|-52.12
+Severiano Melo|18|-5.78|-37.96|1
+Severínia|25|-20.81|-48.80
+Siderópolis|23|-28.60|-49.42
+Sidrolândia|11|-20.93|-54.96|8
+Sigefredo Pacheco|17|-4.91|-41.73|1
+Silva Jardim|20|-22.65|-42.39
+Silvânia|8|-16.67|-48.61
+Silvanópolis|26|-11.15|-48.17|7
+Silveira Martins|19|-29.64|-53.59
+Silveirânia|12|-21.16|-43.22
+Silveiras|25|-22.66|-44.85
+Silves|3|-2.84|-58.21|9
+Silvianópolis|12|-22.03|-45.84
+Simão Dias|24|-10.74|-37.81|4
+Simão Pereira|12|-21.96|-43.31
+Simões|17|-7.60|-40.82|1
+Simões Filho|4|-12.78|-38.40|2
+Simolândia|8|-14.47|-46.48|2
+Simonésia|12|-20.12|-42.00
+Simplício Mendes|17|-7.85|-41.91|1
+Sinimbu|19|-29.54|-52.52
+Sinop|10|-11.86|-55.50|6
+Siqueira Campos|13|-23.69|-49.83
+Sirinhaém|16|-8.59|-35.12|3
+Siriri|24|-10.60|-37.11|4
+Sítio dAbadia|8|-14.81|-46.25|2
+Sítio do Mato|4|-13.08|-43.47|2
+Sítio do Quinto|4|-10.37|-38.20|4
+Sítio Novo|9|-5.88|-46.70|1
+Sítio Novo|18|-6.10|-35.91|1
+Sítio Novo do Tocantins|26|-5.60|-47.64|7
+Sobradinho (Sobradinho)|4|-9.47|-40.80|2
+Sobradinho (São Felipe)|4|-12.83|-39.10|2
+Sobradinho|7|-15.65|-47.79
+Sobradinho|19|-29.42|-53.03
+Sobradinho II|7|-15.63|-47.83
+Sobrado|4|-9.30|-40.82|2
+Sobrado|14|-7.15|-35.24|1
+Sobral|5|-3.69|-40.35|1
+Sobrália|12|-19.23|-42.10
+Socorro (Socorro)|25|-22.59|-46.53
+Socorro (São Paulo)|25|-23.69|-46.71
+Socorro do Piauí|17|-7.86|-42.50|1
+Solânea|14|-6.75|-35.66|1
+Soledade|14|-7.06|-36.36|1
+Soledade|19|-28.82|-52.51
+Soledade de Minas|12|-22.06|-45.05
+Solidão|16|-7.60|-37.65|3
+Solonópole|5|-5.73|-39.01|1
+Sombrio|23|-29.11|-49.62
+Sonora|11|-17.58|-54.76|8
+Sooretama|6|-19.20|-40.10
+Sorocaba|25|-23.50|-47.46
+Sorriso|10|-12.55|-55.71|6
+Sossêgo|14|-6.77|-36.25|1
+Soure|15|-0.72|-48.52|5
+Sousa|14|-6.76|-38.23|1
+Souto Soares|4|-12.09|-41.64|2
+Souzas|25|-22.88|-46.96
+Sucupira|26|-11.99|-48.97|7
+Sucupira do Norte|9|-6.48|-44.19|1
+Sucupira do Riachão|9|-6.41|-43.55|1
+Sud Mennucci|25|-20.69|-50.92
+Sudoeste/Octagonal|7|-15.80|-47.93
+Sul Brasil|23|-26.74|-52.96
+Sulina|13|-25.70|-52.72
+Sumaré|25|-22.82|-47.27
+Sumé|14|-7.67|-36.88|1
+Sumidouro|20|-22.05|-42.67
+Surubim|16|-7.83|-35.75|1
+Sussuapara|17|-7.01|-41.38|1
+Suzanápolis|25|-20.50|-51.02
+Suzano|25|-23.54|-46.31
+Tabaí|19|-29.64|-51.68
+Tabaporã|10|-11.31|-56.82|6
+Tabapuã|25|-20.96|-49.03
+Tabatinga|3|-4.23|-69.94|16
+Tabatinga|25|-21.74|-48.69
+Tabira|16|-7.59|-37.54|3
+Taboão da Serra|25|-23.63|-46.79
+Tabocas do Brejo Velho|4|-12.70|-44.01|2
+Taboleiro Grande|18|-5.93|-38.05|1
+Tabuleiro|12|-21.36|-43.25
+Tabuleiro do Norte|5|-5.25|-38.13|1
+Tacaimbó|16|-8.32|-36.29|3
+Tacaratu|16|-9.11|-38.15|3
+Taciba|25|-22.39|-51.28
+Tacima|14|-6.49|-35.64|1
+Tacuru|11|-23.63|-55.02|8
+Taguaí|25|-23.45|-49.41
+Taguatinga|7|-15.83|-48.06
+Taguatinga|26|-12.40|-46.44|7
+Taiaçu|25|-21.14|-48.51
+Tailândia|15|-2.95|-48.95|5
+Taió|23|-27.12|-50.00
+Taiobeiras|12|-15.81|-42.23
+Taipas do Tocantins|26|-12.19|-46.99|7
+Taipu|18|-5.62|-35.60|1
+Taiúva|25|-21.12|-48.45
+Talismã|26|-12.79|-49.09|7
+Tamandaré|16|-8.76|-35.10|3
+Tamarana|13|-23.72|-51.10
+Tambaú|25|-21.70|-47.27
+Tamboara|13|-23.20|-52.50
+Tamboril|5|-4.83|-40.32|1
+Tamboril do Piauí|17|-8.40|-42.91|1
+Tanabi|25|-20.63|-49.65
+Tangará|18|-6.20|-35.80|1
+Tangará|23|-27.10|-51.25
+Tangará da Serra|10|-14.62|-57.49|6
+Tanguá|20|-22.73|-42.71
+Tanhaçu|4|-14.02|-41.25|2
+Tanque d'Arca|1|-9.53|-36.43|4
+Tanque do Piauí|17|-6.60|-42.28|1
+Tanque Novo|4|-13.55|-42.49|2
+Tanquinho|4|-11.98|-39.10|2
+Taparuba|12|-19.76|-41.62
+Tapauá|3|-5.63|-63.18|9
+Tapejara|13|-23.73|-52.87
+Tapejara|19|-28.07|-52.01
+Tapera|19|-28.63|-52.87
+Tapera|23|-27.69|-48.55
+Taperoá|4|-13.54|-39.10|2
+Taperoá|14|-7.21|-36.83|1
+Tapes|19|-30.67|-51.40
+Tapira|12|-19.92|-46.82
+Tapira|13|-23.32|-53.07
+Tapiraí|12|-19.89|-46.02
+Tapiraí|25|-23.96|-47.51
+Tapiramutá|4|-11.85|-40.79|2
+Tapiratiba|25|-21.47|-46.75
+Tapurah|10|-12.74|-56.51|6
+Taquara|19|-29.65|-50.78
+Taquaraçu de Minas|12|-19.67|-43.69
+Taquaral|25|-21.07|-48.41
+Taquaral de Goiás|8|-16.05|-49.60
+Taquarana|1|-9.64|-36.50|4
+Taquari|19|-29.80|-51.86
+Taquaritinga|25|-21.41|-48.50
+Taquaritinga do Norte|16|-7.90|-36.04|1
+Taquarituba|25|-23.53|-49.24
+Taquarivaí|25|-23.92|-48.69
+Taquaruçu do Sul|19|-27.40|-53.47
+Taquarussu|11|-22.49|-53.35|8
+Tarabai|25|-22.30|-51.56
+Tarauacá||-8.16|-70.77|13
+Tarrafas|5|-6.68|-39.76|1
+Tartarugalzinho|2|1.51|-50.91|5
+Tarumã|25|-22.75|-50.58
+Tarumirim|12|-19.28|-42.01
+Tasso Fragoso|9|-8.48|-45.74|1
+Tatuapé|25|-23.54|-46.57
+Tatuí|25|-23.36|-47.86
+Tauá|5|-6.00|-40.29|1
+Taubaté|25|-23.03|-45.56
+Tavares|14|-7.64|-37.88|3
+Tavares|19|-31.29|-51.09
+Tefé|3|-3.37|-64.72|9
+Teixeira|14|-7.22|-37.25|1
+Teixeira de Freitas|4|-17.54|-39.74|2
+Teixeiras|12|-20.65|-42.86
+Teixeira Soares|13|-25.37|-50.46
+Teixeirópolis|21|-10.92|-62.25|10
+Tejuçuoca|5|-3.99|-39.58|1
+Tejupá|25|-23.34|-49.38
+Telêmaco Borba|13|-24.32|-50.62
+Telha|24|-10.21|-36.88|4
+Tenente Ananias|18|-6.47|-38.18|1
+Tenente Laurentino Cruz|18|-6.15|-36.72|1
+Tenente Portela|19|-27.37|-53.76
+Tenório|14|-6.94|-36.63|1
+Teodoro Sampaio|4|-12.30|-38.64|2
+Teodoro Sampaio|25|-22.53|-52.17
+Teofilândia|4|-11.48|-39.00|2
+Teófilo Otoni|12|-17.86|-41.51
+Teolândia|4|-13.60|-39.49|2
+Teotônio Vilela|1|-9.91|-36.36|4
+Terenos|11|-20.44|-54.86|8
+Teresina|17|-5.09|-42.80|1
+Teresina de Goiás|8|-13.78|-47.26
+Teresópolis|20|-22.42|-42.98
+Terezinha|16|-9.06|-36.62|3
+Terezópolis de Goias|8|-16.48|-49.09
+Terra Alta|15|-1.04|-47.91|5
+Terra Boa|13|-23.77|-52.44
+Terra de Areia|19|-29.59|-50.07
+Terra Nova (Ruy Barbosa)|4|-12.37|-40.67|2
+Terra Nova (Terra Nova)|4|-12.39|-38.62|2
+Terra Nova|16|-8.23|-39.38|3
+Terra Nova do Norte (Terra Nova do Norte)|10|-10.52|-55.23|6
+Terra Preta|25|-22.63|-47.05
+Terra Rica|13|-22.73|-52.62
+Terra Roxa (Terra Roxa)|13|-24.16|-54.10
+Terra Roxa (Tomazina)|13|-23.86|-50.03
+Terra Roxa|25|-20.79|-48.33
+Terra Santa|15|-2.10|-56.49|9
+Tesouro|10|-16.08|-53.55|6
+Teutônia|19|-29.45|-51.81
+Theobroma|21|-10.24|-62.36|10
+Tianguá|5|-3.73|-40.99|1
+Tibagi|13|-24.51|-50.41
+Tibau|18|-4.84|-37.25|1
+Tibau do Sul|18|-6.19|-35.09|1
+Tietê|25|-23.10|-47.71
+Tigrinhos|23|-26.69|-53.16
+Tijucas|23|-27.24|-48.63
+Tijucas do Sul|13|-25.93|-49.18
+Timbaúba|16|-7.51|-35.32|3
+Timbaúba dos Batistas|18|-6.46|-37.27|1
+Timbé do Sul|23|-28.83|-49.85
+Timbiras|9|-4.26|-43.94|1
+Timbó|23|-26.82|-49.27
+Timbó Grande|23|-26.61|-50.67
+Timburi|25|-23.21|-49.61
+Timon|9|-5.09|-42.84|1
+Timóteo|12|-19.58|-42.65
+Tio Hugo|19|-28.58|-52.60
+Tiradentes|12|-21.11|-44.18
+Tiradentes do Sul|19|-27.39|-54.09
+Tiros|12|-19.00|-45.96
+Tobias Barreto|24|-11.18|-38.00|4
+Tocantínia|26|-9.56|-48.38|7
+Tocantinópolis|26|-6.33|-47.42|1
+Tocantins|12|-21.18|-43.02
+Tocos do Moji|12|-22.37|-46.10
+Toledo|12|-22.74|-46.37
+Toledo|13|-24.71|-53.74
+Tomar do Geru|24|-11.37|-37.84|4
+Tomazina|13|-23.78|-49.95
+Tombos|12|-20.90|-42.02
+Tomé-Açu|15|-2.42|-48.15|5
+Tonantins|3|-2.87|-67.80|9
+Toritama|16|-8.01|-36.06|3
+Torixoreu|10|-16.20|-52.56|6
+Toropi|19|-29.48|-54.23
+Torre de Pedra|25|-23.24|-48.19
+Torres|19|-29.34|-49.73
+Torrinha|25|-22.43|-48.17
+Touros|18|-5.20|-35.46|1
+Trabiju|25|-22.04|-48.34
+Tracuateua|15|-1.08|-46.90|5
+Tracunhaém|16|-7.80|-35.24|3
+Traipu|1|-9.97|-37.00|4
+Trairão (Trairão)|15|-4.57|-55.94|11
+Trairi|5|-3.28|-39.27|1
+Trajano de Morais|20|-22.06|-42.07
+Tramandaí|19|-29.98|-50.13
+Travesseiro (Travesseiro)|19|-29.29|-52.06
+Tremedal|4|-14.98|-41.41|2
+Tremembé (São Paulo)|25|-23.46|-46.63
+Tremembé (Tremembé)|25|-22.96|-45.55
+Três Arroios|19|-27.50|-52.15
+Três Barras|23|-26.11|-50.32
+Três Barras do Paraná|13|-25.42|-53.18
+Três Cachoeiras|19|-29.46|-49.92
+Três Corações|12|-21.70|-45.25
+Três Coroas|19|-29.52|-50.78
+Três de Maio|19|-27.77|-54.24
+Três Forquilhas|19|-29.54|-50.06
+Três Fronteiras|25|-20.23|-50.89
+Três Lagoas|11|-20.79|-51.70|8
+Três Marias|12|-18.21|-45.24
+Três Palmeiras|19|-27.61|-52.84
+Três Passos|19|-27.46|-53.93
+Três Pontas|12|-21.37|-45.51
+Três Ranchos|8|-18.35|-47.78
+Três Rios|20|-22.12|-43.21
+Treviso|23|-28.52|-49.46
+Treze de Maio|23|-28.56|-49.15
+Treze Tílias|23|-27.00|-51.41
+Trindade|8|-16.65|-49.49
+Trindade|16|-7.76|-40.27|3
+Trindade|23|-27.59|-48.52
+Trindade do Sul|19|-27.52|-52.89
+Triunfo|14|-6.57|-38.60|1
+Triunfo|16|-7.84|-38.10|3
+Triunfo|19|-29.94|-51.72
+Triunfo Potiguar|18|-5.87|-37.19|1
+Trizidela do Vale|9|-4.57|-44.62|1
+Trombas|8|-13.51|-48.74
+Trombudo Central|23|-27.30|-49.79
+Tubarão|23|-28.47|-49.01
+Tucano|4|-10.96|-38.79|2
+Tucumã (Chaves)|15|-0.15|-50.06|5
+Tucumã (Tucumã)|15|-6.75|-51.16|5
+Tucunduva|19|-27.66|-54.44
+Tucuruí|15|-3.77|-49.68|5
+Tucuruvi|25|-23.48|-46.61
+Tufilândia|9|-3.67|-45.64|1
+Tuiuti|25|-22.82|-46.69
+Tumiritinga|12|-18.98|-41.65
+Tunápolis|23|-26.97|-53.64|12
+Tunas|19|-29.10|-52.96
+Tunas do Paraná|13|-24.97|-49.09
+Tuneiras do Oeste|13|-23.87|-52.88
+Tuntum|9|-5.26|-44.65|1
+Tupã|25|-21.93|-50.51
+Tupaciguara|12|-18.59|-48.70
+Tupanatinga|16|-8.75|-37.34|3
+Tupanci do Sul|19|-27.93|-51.54
+Tupanciretã|19|-29.08|-53.84
+Tupandi|19|-29.48|-51.42
+Tuparendi|19|-27.76|-54.48
+Tuparetama|16|-7.60|-37.31|3
+Tupãssi|13|-24.59|-53.51
+Tupi Paulista|25|-21.38|-51.57
+Tupirama|26|-8.97|-48.19|7
+Tupiratins|26|-8.39|-48.12|7
+Turaru|5|-3.60|-39.43|1
+Turiaçu|9|-1.66|-45.37|1
+Turilândia|9|-2.22|-45.31|1
+Turiúba|25|-20.95|-50.11
+Turmalina|12|-17.29|-42.73
+Turmalina|25|-20.05|-50.48
+Turuçu|19|-31.42|-52.18
+Turvânia|8|-16.61|-50.13
+Turvelândia|8|-17.85|-50.30
+Turvo|13|-25.04|-51.53
+Turvo|23|-28.93|-49.68
+Turvolândia|12|-21.88|-45.79
+Tutóia|9|-2.76|-42.27|1
+Uarini|3|-2.99|-65.11|9
+Uauá|4|-9.84|-39.48|2
+Ubá|12|-21.12|-42.94
+Ubaí|12|-16.29|-44.78
+Ubaíra|4|-13.27|-39.66|2
+Ubaitaba|4|-14.31|-39.32|2
+Ubajara|5|-3.85|-40.92|1
+Ubaporanga|12|-19.64|-42.11
+Ubarana|25|-21.17|-49.72
+Ubatã|4|-14.21|-39.53|2
+Ubatuba|25|-23.43|-45.07
+Uberaba|12|-19.75|-47.93
+Uberlândia|12|-18.92|-48.28
+Ubirajara|25|-22.53|-49.66
+Ubiratã|13|-24.55|-52.99
+Ubiretama|19|-28.05|-54.68
+Uchoa|25|-20.95|-49.17
+Uibaí|4|-11.34|-42.13|2
+Uiramutã|22|4.60|-60.17|14
+Uirapuru|8|-14.29|-49.92
+Uiraúna|14|-6.52|-38.41|1
+Ulianópolis|15|-3.74|-47.49|5
+Umari|5|-6.65|-38.70|1
+Umarizal|18|-5.99|-37.81|1
+Umbaúba|24|-11.38|-37.66|4
+Umburanas|4|-10.73|-41.33|2
+Umburatiba|12|-17.26|-40.57
+Umbuzeiro|14|-7.70|-35.66|1
+Umirim|5|-3.68|-39.35|1
+Umuarama|13|-23.77|-53.33
+Una|4|-15.29|-39.08|2
+Unaí|12|-16.36|-46.91
+União|17|-4.59|-42.86|1
+União da Serra (União da Serra)|19|-28.80|-52.04
+União da Vitória|13|-26.23|-51.09
+União de Minas|12|-19.53|-50.33
+União do Oeste|23|-26.76|-52.86
+União dos Palmares|1|-9.16|-36.03|4
+União do Sul|10|-11.53|-54.35|6
+União Paulista|25|-20.89|-49.90
+Uniflor|13|-23.09|-52.16
+Unistalda|19|-29.05|-55.15
+Universidade Rural|20|-22.77|-43.69
+Upanema|18|-5.64|-37.26|1
+Uraí|13|-23.20|-50.80
+Urandi|4|-14.77|-42.66|2
+Urânia|25|-20.25|-50.64
+Urbano Santos|9|-3.21|-43.40|1
+Uru|25|-21.78|-49.28
+Uruaçu|8|-14.52|-49.14
+Uruana|8|-15.50|-49.68
+Uruana de Minas|12|-16.06|-46.25
+Uruará|15|-3.72|-53.74|11
+Urubici|23|-28.02|-49.59
+Uruburetama|5|-3.62|-39.51|1
+Urucânia|12|-20.35|-42.74
+Urucará|3|-2.54|-57.76|9
+Uruçuca|4|-14.59|-39.28|2
+Uruçuí|17|-7.23|-44.56|1
+Urucuia|12|-16.13|-45.74
+Urucurituba|3|-3.13|-58.16|9
+Uruguaiana|19|-29.75|-57.09
+Uruoca|5|-3.31|-40.56|1
+Urupá|21|-11.13|-62.37|10
+Urupema|23|-27.95|-49.87
+Urupês|25|-21.20|-49.29
+Urussanga|23|-28.52|-49.32
+Urutaí|8|-17.46|-48.20
+Utinga|4|-12.08|-41.09|2
+Vacaria|19|-28.51|-50.93
+Vale de São Domingos|10|-15.30|-59.07|6
+Vale do Anari|21|-9.86|-62.18|10
+Vale do Paraíso|21|-10.45|-62.13|10
+Vale do Sol|19|-29.61|-52.68
+Valença|4|-13.37|-39.07|2
+Valença|20|-22.25|-43.70
+Valença do Piauí|17|-6.41|-41.75|1
+Valente|4|-11.41|-39.46|2
+Valentim Gentil|25|-20.42|-50.09
+Vale Real|19|-29.40|-51.25
+Valério|26|-11.63|-48.23|7
+Vale Verde|19|-29.78|-52.18
+Valinhos|25|-22.97|-47.00
+Valparaíso|25|-21.23|-50.87
+Valparaíso de Goiás|8|-16.07|-47.98
+Vanini|19|-28.48|-51.84
+Vargeão|23|-26.86|-52.16
+Vargem|23|-27.49|-50.98
+Vargem|25|-22.89|-46.41
+Vargem Alegre|12|-19.61|-42.30
+Vargem Alta|6|-20.67|-41.01
+Vargem Bonita|12|-20.33|-46.37
+Vargem Bonita|23|-27.01|-51.74
+Vargem Grande|9|-3.54|-43.92|1
+Vargem Grande do Rio Pardo|12|-15.40|-42.31
+Vargem Grande do Sul|25|-21.83|-46.89
+Vargem Grande Paulista|25|-23.60|-47.03
+Varginha|12|-21.55|-45.43
+Varjão|7|-15.71|-47.88
+Varjão|8|-17.05|-49.63
+Varjão de Minas|12|-18.38|-46.03
+Varjota|5|-4.19|-40.48|1
+Varre-Sai|20|-20.93|-41.87
+Várzea|14|-6.77|-36.99|1
+Várzea|18|-6.35|-35.38|1
+Várzea Alegre (Independência)|5|-5.35|-40.38|1
+Várzea Alegre (Várzea Alegre)|5|-6.79|-39.30|1
+Várzea Branca|17|-9.24|-42.96|1
+Várzea da Palma|12|-17.60|-44.73
+Várzea da Roça|4|-11.61|-40.14|2
+Várzea do Poço|4|-11.53|-40.32|2
+Várzea Grande|10|-15.65|-56.13|6
+Várzea Grande|17|-6.54|-42.25|1
+Várzea Nova|4|-11.26|-40.95|2
+Várzea Paulista|25|-23.21|-46.83
+Varzedo|4|-12.97|-39.39|2
+Varzelândia|12|-15.70|-44.03
+Vassouras|20|-22.40|-43.66
+Vazante|12|-17.99|-46.91
+Venâncio Aires|19|-29.61|-52.19
+Venda Nova do Imigrante|6|-20.33|-41.13
+Venha-Ver|18|-6.33|-38.48|1
+Ventania|13|-24.25|-50.24
+Venturosa|16|-8.57|-36.87|3
+Vera (Vera)|10|-12.31|-55.32|6
+Vera Cruz (Andaraí)|4|-12.63|-41.03|2
+Vera Cruz (Vera Cruz)|4|-12.96|-38.61|2
+Vera Cruz|18|-6.04|-35.43|1
+Vera Cruz|19|-29.72|-52.50
+Vera Cruz|25|-22.22|-49.82
+Vera Cruz do Oeste|13|-25.06|-53.88
+Vera Mendes|17|-7.60|-41.48|1
+Veranópolis|19|-28.94|-51.55
+Verdejante|16|-7.93|-38.97|3
+Verdelândia|12|-15.59|-43.60
+Verê|13|-25.88|-52.91
+Vereda|4|-17.22|-40.09|2
+Veredinha|12|-17.40|-42.74
+Veríssimo|12|-19.66|-48.31
+Vermelho Novo|12|-20.04|-42.27
+Vertente do Lério|16|-7.77|-35.85|1
+Vertentes|16|-7.90|-35.99|1
+Vespasiano|12|-19.69|-43.92
+Vespasiano Corrêa|19|-29.07|-51.86
+Viadutos|19|-27.57|-52.02
+Viamão|19|-30.08|-51.02
+Viana|6|-20.39|-40.50
+Viana|9|-3.22|-45.00|1
+Vianópolis|8|-16.74|-48.52
+Vicência|16|-7.66|-35.33|3
+Vicente Dutra|19|-27.16|-53.41
+Vicente Pires|7|-15.81|-48.03
+Vicentina|11|-22.41|-54.44|8
+Vicentinópolis|8|-17.73|-49.80
+Viçosa|1|-9.37|-36.24|3
+Viçosa|12|-20.75|-42.88
+Viçosa|18|-5.99|-37.94|1
+Viçosa do Ceará|5|-3.56|-41.09|1
+Victor Graeff|19|-28.56|-52.75
+Vidal Ramos|23|-27.39|-49.36
+Videira|23|-27.01|-51.15
+Vidigal|20|-22.99|-43.24
+Vieiras|12|-20.87|-42.24
+Vieirópolis|14|-6.54|-38.28|1
+Vigia|15|-0.86|-48.14|5
+Vila Andrade|25|-23.63|-46.73
+Vila Assis|18|-5.24|-35.59|1
+Vila Bela da Santíssima Trindade|10|-15.01|-59.95|6
+Vila Boa|8|-15.04|-47.06
+Vila Curuca|25|-23.51|-46.42
+Vila dos Remédios|16|-3.84|-32.41|17
+Vila Flor|18|-6.31|-35.08|1
+Vila Flores|19|-28.86|-51.53
+Vila Formosa|25|-23.57|-46.55
+Vila Galvão|25|-23.47|-46.58
+Vila Guilherme|25|-23.51|-46.61
+Vila Jacui|25|-23.50|-46.46
+Vila Lângaro|19|-28.11|-52.14
+Vila Leopoldina|25|-23.53|-46.73
+Vila Maria|19|-28.53|-52.15
+Vila Maria|25|-23.51|-46.59
+Vila Mariana|25|-23.59|-46.63
+Vila Matilde|25|-23.54|-46.52
+Vila Medeiros|25|-23.49|-46.58
+Vila Nova do Piauí|17|-7.14|-40.94|1
+Vila Nova dos Martírios|9|-5.18|-48.14|5
+Vila Nova do Sul|19|-30.34|-53.88
+Vila Pavão|6|-18.61|-40.61
+Vila Propício|8|-15.46|-48.89
+Vila Prudente|25|-23.59|-46.57
+Vila Punaú|18|-5.36|-35.42|1
+Vila Rica|10|-10.01|-51.12|6
+Vila Santa Maria|3|-2.38|-56.99|9
+Vila Valério|6|-19.00|-40.39
+Vila Velha|6|-20.33|-40.29
+Vilhena|21|-12.74|-60.15|10
+Vinhedo|25|-23.03|-46.98
+Viradouro|25|-20.87|-48.30
+Virgem da Lapa|12|-16.80|-42.34
+Virgínia|12|-22.33|-45.09
+Virginópolis|12|-18.82|-42.70
+Virgolândia|12|-18.48|-42.31
+Virmond|13|-25.38|-52.20
+Visconde do Rio Branco|12|-21.01|-42.84
+Viseu|15|-1.20|-46.14|1
+Vista Alegre|19|-27.37|-53.49
+Vista Alegre do Alto|25|-21.17|-48.63
+Vista Alegre do Prata|19|-28.81|-51.79
+Vista Gaúcha|19|-27.29|-53.70
+Vista Serrana|14|-6.74|-37.57|1
+Vitória|6|-20.32|-40.34
+Vitória Brasil|25|-20.20|-50.48
+Vitória da Conquista|4|-14.87|-40.84|2
+Vitória das Missões|19|-28.35|-54.50
+Vitória de Santo Antão|16|-8.12|-35.29|3
+Vitória do Jari (Laranjal do Jari)|2|-0.81|-52.45|5
+Vitória do Jari (Vitória do Jari)|2|-0.93|-52.42|5
+Vitória do Mearim|9|-3.46|-44.87|1
+Vitória do Xingu|15|-2.88|-52.01|5
+Vitorino|13|-26.27|-52.78
+Vitorino Freire|9|-4.29|-45.25|1
+Vitor Meireles|23|-26.88|-49.83
+Volta Grande|12|-21.77|-42.54
+Volta Redonda|20|-22.52|-44.10
+Votorantim|25|-23.55|-47.44
+Votuporanga|25|-20.42|-49.97
+Wagner|4|-12.29|-41.17|2
+Wall Ferraz|17|-7.23|-41.91|1
+Wanderlândia|26|-6.85|-47.96|7
+Wanderley|4|-12.12|-43.89|2
+Wenceslau Braz|12|-22.53|-45.36
+Wenceslau Braz|13|-23.87|-49.80
+Wenceslau Guimarães|4|-13.69|-39.48|2
+Westfália|19|-29.43|-51.77
+Witmarsum|23|-26.93|-49.80
+Xambioá|15|-6.41|-48.53|7
+Xambioá|26|-6.41|-48.54|7
+Xambrê|13|-23.74|-53.49
+Xangri-lá|19|-29.80|-50.04
+Xanxerê|23|-26.88|-52.40
+Xapuri||-10.65|-68.50|13
+Xavantina|23|-27.07|-52.34
+Xaxim|23|-26.96|-52.53
+Xexéu|16|-8.80|-35.63|3
+Xinguara|15|-7.10|-49.94|5
+Xique-Xique|4|-10.82|-42.73|2
+Zabelê|14|-8.08|-37.10|1
+Zabelê|18|-5.37|-35.74|1
+Zacarias|25|-21.05|-50.05
+Zé Doca|9|-3.27|-45.66|1
+Zortéa|23|-27.45|-51.56
+Zumbi|20|-22.82|-43.18

@@ -1,0 +1,247 @@
+Asia/Dhaka|Asia/Kolkata
+Barisal Division|Chittagong|Dhaka Division|Khulna Division|Mymensingh Division|Rajshahi Division|Rangpur Division|Sylhet Division
+Acharbania|1|20.82|92.31
+Aich Noadda Shahibag|2|23.85|90.27
+Ajmiriganj|7|24.56|91.24
+Ānandapur|2|23.84|90.26
+Ārāpāra|2|23.86|90.25
+Arpāra|3|23.76|89.02
+Āsānnagar|3|23.74|89.04
+Ashuganj City|1|24.04|91.01
+Ātgāon|6|25.77|88.50
+Ayla Patakata||22.22|90.21
+Azimpur|2|23.73|90.39
+Badarganj|6|25.67|89.05
+Bagerhat|3|22.66|89.79
+Bājitpur|2|24.22|90.95
+Ballabhpur|4|24.67|91.14
+Bānār Hāola|2|24.11|90.56
+Bāndarban|1|22.20|92.22
+Baniachang|7|24.52|91.36
+Bank Colony|2|23.84|90.25
+Bank Town|2|23.82|90.26
+Baragaon|6|25.74|88.47
+Bāraibhog|2|23.62|90.48
+Barajona|2|24.09|90.58
+Barishal||22.70|90.37
+Bārun|2|24.08|90.56
+Bera|5|24.08|89.63
+Bhairab Bāzār|2|24.05|90.98
+Bhāndāria||22.49|90.06
+Bhanga|2|23.39|89.98
+Bhatara|2|23.80|90.45
+Bhātpāra Abhaynagar|3|23.01|89.44
+Bherāmāra|3|24.02|88.99
+Bhola||22.69|90.64
+Bibir Hat|1|22.68|91.79
+Bijaynagar|3|23.22|89.18
+Biral|6|25.63|88.55
+Bogura|5|24.85|89.37
+Brāhmanbāria|1|23.97|91.11
+Burhānuddin||22.50|90.72
+Burirchar||22.14|90.21
+Chāndpur|1|23.23|90.65
+Charāmaddi||22.64|90.43
+Char Bhadrāsan|2|23.31|90.23
+Char Para|3|23.77|89.11
+Chattogram|1|22.34|91.83
+Chhāgalnāiya|1|23.02|91.51|1
+Chhātak|7|25.04|91.67
+Chilmāri|6|25.56|89.67
+Comilla|1|23.46|91.19
+Cox’s Bāzār|1|21.44|92.01
+Dahārpāra|3|23.24|89.18
+Dailpāra|1|20.81|92.31
+Dākātia|3|23.20|89.20
+Dakshin Māgura|3|23.78|89.01
+Dakshinpāra|1|20.76|92.33
+Dasyu Nārāyanpur|2|24.13|90.54
+Daulatdihi|3|23.23|89.17
+Demra|2|23.71|90.48
+Dhaka|2|23.71|90.41
+Dhanāid|2|23.95|90.31
+Dhanmondi|2|23.74|90.37
+Diakhāli|2|23.94|90.32
+Dihi Kanejpur|3|23.22|89.20
+Dinajpur|6|25.63|88.64
+Dohār|2|23.59|90.14
+Dohazāri|1|22.16|92.07
+Dukuria|2|23.71|90.37
+Enayetnagar|2|23.62|90.48
+Farīdpur|2|23.61|89.84
+Feni|1|23.01|91.40
+Gafargaon|4|24.43|90.56
+Gaibandha|6|25.33|89.54
+Gaurnadi||22.97|90.22
+Gazipur|2|24.00|90.42
+Genda|2|23.83|90.26
+Ghona|3|23.23|89.18
+Godārbīl|1|20.86|92.28
+Gopālganj|2|23.22|90.06
+Green Model Town|2|23.73|90.45
+Gulshan|2|23.79|90.41
+Habiganj|7|24.38|91.41
+Habirbāri|4|24.32|90.40
+Hājīganj|1|23.25|90.86
+Hashimpur|3|23.22|89.23
+Hatalia||22.47|89.99
+Hāthazāri|1|22.51|91.81
+Ichhāli|3|23.23|89.24
+Imandipur|2|23.84|90.27
+Indurkani||22.49|89.97
+Ishwardi|5|24.13|89.07
+Jahedpur|7|24.83|91.65
+Jaleshwar|2|23.85|90.27
+Jamālpur|4|24.92|89.95
+Jāmirdia|4|24.29|90.40
+Jāmsing|2|23.86|90.26
+Jessore|3|23.17|89.21
+Jessore Cantonment|3|23.18|89.18
+Jhingergācha|3|23.11|89.09
+Jirāba|2|23.91|90.32
+Joypur Hāt|5|25.10|89.03
+Junia|2|24.11|90.57
+Kafrul|2|23.79|90.37
+Kālia|3|23.04|89.63
+Kaliakair|2|24.07|90.22
+Kālīganj|3|23.41|89.14
+Kalyanpur|4|24.68|91.21
+Kapasia|2|24.11|90.56
+Kardania|2|24.09|90.57
+Karnapāra|2|23.83|90.26
+Karnaphuli|1|22.69|92.23|1
+Kashimpur|3|23.23|89.20
+Kāsipur|2|23.61|90.48
+Kāyetkhāli|3|23.21|89.25
+Kesabpur|3|22.91|89.22
+Khagrachhari|1|23.11|91.97|1
+Khanbaniara|2|23.78|90.18
+Khojārhāt|3|23.23|89.20
+Khudādia|2|24.10|90.57
+Khulna|3|22.81|89.56
+Kishorganj|2|24.44|90.78
+Kismat Rājāpur|3|23.25|89.25
+Kotrabad|1|23.19|90.65
+Krishnapur|4|24.69|91.22
+Kushtia|3|23.90|89.12
+Kutubpur|4|24.68|91.21
+Lākshām|1|23.24|91.12
+Lakshmipur|1|23.18|90.65
+Lakshmīpur|1|22.94|90.83
+Lakshmipur|3|23.76|89.12
+Lālmohan||22.34|90.74
+Lalmonirhat|6|25.92|89.45
+Lāma|1|21.77|92.22
+Madaripur|2|23.17|90.21
+Magura|3|23.49|89.42
+Mahasthangarh|5|24.96|89.34
+Mahishkhālipāra|1|20.86|92.27
+Maijdi|1|22.87|91.10
+Manikchari|1|22.84|91.84
+Mānikganj|2|23.86|90.01
+Manoharpur|3|23.23|89.24
+Mathapanichara|1|20.88|92.26
+Mathba||22.29|89.96
+Mātuail|2|23.71|90.46
+Maulavi Bāzār|7|24.49|91.77
+Mehendiganj||22.82|90.53
+Mirpur Model Thana|2|23.81|90.36
+Mirzāpur|2|24.10|90.10
+Mohammadpur|5|24.90|88.53
+Morrelgonj|3|22.46|89.86
+Motijheel|2|23.73|90.42
+Muktāgācha|4|24.76|90.26
+Muslimpur|4|24.68|91.20
+Mymensingh|4|24.76|90.41
+Nabīnagar|1|23.89|90.97
+Nachnapāra|3|22.17|89.97
+Nagar Naluākot|2|24.16|90.77
+Nāgarpur|2|24.06|89.88
+Nageswari|6|25.97|89.69|1
+Nālchiti||22.64|90.27
+Nalua|3|22.49|90.41
+Narail|3|23.16|89.50
+Narayanganj|2|23.61|90.50
+Narayanpur|1|23.65|91.16|1
+Narsingdi|2|23.92|90.72
+Natona||22.05|90.03
+Natore|5|24.41|88.99
+Natun Pallānpāra|1|20.87|92.29
+Nawāb Char|2|23.71|90.37
+Nawābganj|5|24.59|88.27
+Nāzirpāra|1|20.85|92.30
+Nazirpur|4|24.66|91.22
+Netrakona|4|24.88|90.73
+Nilphamari|6|25.94|88.85
+Nowlamary|3|23.67|88.99
+Pābna|5|24.01|89.24
+Pābur|2|24.09|90.54
+Pālang|2|23.22|90.35
+Pallabi|2|23.82|90.37
+Paltan|2|23.74|90.41
+Panchagarh|6|26.33|88.56
+Paotana Hat|6|25.66|89.50
+Parbatipur|6|25.66|88.93
+Pār Naogaon|5|24.80|88.95
+Patiya|1|22.30|91.98
+Patuakhali||22.37|90.35
+Phuljhuri||22.20|90.07
+Phultala|3|22.72|89.51
+Pīrgaaj|6|25.86|88.36
+Pirojpur||22.58|89.98
+Purbadhala|4|24.94|90.60
+Purba Narsinghapur|2|23.94|90.31
+Puthia|5|24.37|88.83
+Rahelāpur|3|23.23|89.22
+Rāipur|1|23.04|90.77
+Rājāsan|2|23.85|90.27
+Rajshahi|5|24.37|88.60
+Rāmdāsdi|1|23.20|90.65
+Rāmganj|1|23.10|90.85
+Rāmkrishnapur|3|23.22|89.26
+Ramnagar|2|23.78|90.18
+Ramna Maidan|2|23.73|90.40
+Rangamati|1|22.64|92.19|1
+Rangpur|6|25.75|89.25
+Raojān|1|22.54|91.92|1
+Rāutkona|2|24.11|90.55
+Rāynanda|2|24.10|90.58
+Saidpur|6|25.78|88.89
+Sakhipur|2|24.32|90.17
+Samonta Bazar|3|23.25|88.78|1
+Sandwīp|1|22.51|91.45
+Sāntala|3|23.21|89.18
+Sāphāisri|2|24.11|90.57
+Sarankhola|3|22.31|89.79
+Sarishābāri|4|24.75|89.83
+Sātkania|1|22.08|92.05
+Sātkhira|3|22.71|89.07
+Savar|2|23.85|90.25
+Sayani|2|23.79|90.17
+Shāhānpur|3|23.75|89.11
+Shāhbāzpur Town|1|24.05|91.17
+Shāhzādpur|5|24.18|89.60
+Sherpur|4|25.02|90.02
+Shibganj (Bogra)|5|25.00|89.32
+Shibganj (Chapai Nababganj)|5|24.69|88.16
+Shyāmnagar|3|23.24|89.19
+Singair|2|23.79|90.16
+Singārbīl|1|23.91|91.22
+Sirajganj|5|24.46|89.71
+Sonārgaon|2|23.65|90.62
+Srimangal|7|24.31|91.73
+Sunāmganj|7|25.07|91.40
+Surjya Narayanpur|2|24.12|90.52
+Sylhet|7|24.90|91.87
+Tājpur|2|23.95|90.32
+Taluker Char Doani|3|22.14|89.94
+Tangail|2|24.25|89.92
+Teknāf|1|20.86|92.30
+Thākurgaon|6|26.03|88.47
+Tola Nurpur|3|23.20|89.18
+Tungi|2|23.89|90.40
+Tungipara|2|22.90|89.90
+Ujalpur|3|23.81|88.62
+Uttar Char Fasson|3|22.23|90.71
+Uttar Char Lakshmi||21.95|90.55
+Zaherpur|4|24.68|91.18

@@ -1,0 +1,311 @@
+Asia/Aden|Africa/Mogadishu|Asia/Riyadh
+Abyan Governorate|Aden|Al Bayda|Al Hudaydah|Al Jawf|Al Mahrah Governorate|Al Mahwit Governorate|Amanat Alasimah|Aḑ Ḑāli‘|Dhamār|Ibb Governorate|Laḩij|Ma’rib|Muhafazat Hadramaout|Omran|Raymah|Sanaa Governorate|Shabwah|Soqatra|Ta‘izz|Şa‘dah|Ḩajjah
+Abs|21|16.00|43.20
+Aḑ Ḑaḩī|3|15.22|43.07
+Aḑ Ḑāli‘|8|13.70|44.73
+Ad Dann|9|14.35|43.85
+Aḑ Ḑil‘|15|14.67|43.82
+Ad Dimnah|19|13.45|44.18
+Ad Dīs ash Sharqīyah|13|14.91|49.95
+Ad Durayhimī|3|14.64|43.06
+Aden|1|12.78|45.04
+Ahl Mohammed bin Ahmed||13.28|45.39
+Aḩwar||13.52|46.71
+Al ‘Abr|13|16.14|47.24
+Al Aḩad|9|14.26|43.64
+Al ‘Amūd|12|14.72|45.21
+Al ‘Aqabah|2|14.27|44.79
+Al ‘Āqir|17|14.57|45.91
+Al Aqţa‘|12|14.66|45.35
+Al ‘Ashshah|14|16.26|43.85
+Al ‘Awābil|8|13.84|44.86
+Al ‘Ayn|19|13.33|44.09
+Al Bāţinah|13|15.48|48.43
+Al Bayda|2|13.99|45.57
+Al Bilād|13|16.14|49.29
+Al Burayqah|1|12.74|44.88
+Al Ghayl|4|16.11|44.68
+Al Ghaylah|2|14.60|45.58
+Al Ghayz̧ah|5|16.21|52.18
+Al Ḩabīlayn|11|13.52|44.85
+Al Ḩadīyah|15|14.53|43.57
+Al Ḩajab|17|14.85|45.53
+Al Ḩamdī|13|15.95|48.78
+Al Ḩarf|14|16.36|44.09
+Al Ḩarjah|12|15.49|44.67
+Al Ḩashwah|20|16.91|44.28
+Al Ḩayfah|16|15.73|44.24
+Al Ḩazm|2|14.69|45.61
+Al Ḩazm|4|16.16|44.78
+Al Hijrah|20|17.30|43.39
+Al Ḩudaydah|3|14.80|42.95
+Al Ḩumaydāt|4|16.48|44.43
+Al Ḩusayn|8|13.79|44.77
+Al Ḩuşūn|12|15.47|45.37
+Al ‘Inān|4|16.72|44.31
+Al Jabīn|15|14.70|43.60
+Al Jamīmah|21|16.02|43.60
+Al Jarrāḩī|3|14.13|43.39
+Al Jawl|13|14.46|48.28
+Al Jum‘ah|9|14.74|43.96
+Al Jurbah|11|13.79|45.16
+Al Khamīs|6|15.19|43.51
+Al Khāniq|16|15.50|44.18
+Al Kharāb|20|16.99|43.34
+AL-khashā upper|17|14.34|46.71
+Al Khawkhah|3|13.81|43.25
+Al Khirāb|4|16.55|44.29
+Al Luḩayyah|3|15.70|42.69
+Al Ma‘allā’|1|12.79|45.00
+Al Madakisha|11|13.24|44.41
+Al Madān|14|16.22|43.64
+Al Madīd|16|15.64|44.47
+Al Madu|8|13.86|44.82
+Al Māfūd|17|15.34|47.25
+Al Maghrabah|21|15.88|43.67
+Al Maḩābishah|21|15.95|43.44
+Al Maḩfid||14.06|46.91
+Al Maḩjal|4|16.71|44.85
+Al Maḩwīt|6|15.47|43.54
+Al Makhādir|10|14.12|44.20
+Al Malāḩīţ|20|16.77|43.28
+Al Manşūrah|1|12.86|44.98
+Al Manşūrīyah|3|14.69|43.30
+Al Marāwi‘ah|3|14.83|43.15
+Al Masālīyah|19|13.53|44.00
+Al Mashāf|20|16.86|43.20
+Al Maşlūb|4|16.18|44.63
+Al Matūn|4|16.23|44.58
+Āl Ma‘ūdah|2|14.21|45.39
+Al Mayfa’ah|9|14.46|44.55
+Al-Medy Village, قرية المدي|9|14.40|43.79
+Al Miftāḩ|21|15.97|43.46
+Al Mighlāf|3|15.29|43.19
+Al Milāḩ|11|13.43|44.83
+Al Mirwāḩ|6|15.47|43.43
+Al Misrākh|19|13.46|44.02
+Al Munīrah|3|15.32|42.93
+Al Musaymīr|11|13.44|44.62
+Al Nashmah|19|13.39|43.97
+Al Qabyal|11|13.24|44.41
+Al Qaflah|14|16.32|43.77
+Al Qanāwiş|3|15.49|43.13
+Al Qaţan|13|15.84|48.46
+Al Qurayshīyah|2|14.51|44.85
+Al Qurḩ|5|16.73|51.48
+Al Shirūj|13|14.69|47.77
+Al ‘Udayn|10|13.97|44.00
+Al ‘Ulayb|13|15.15|49.07
+Al ‘Urrah|16|15.25|43.89
+Al Wuday‘||13.77|46.02
+‘Amd|13|15.30|47.98
+‘Amrān|14|15.66|43.94
+An Nādirah|10|14.10|44.48
+An Najd|2|14.42|45.30
+An Nāşirah|14|15.77|43.81
+An Naz̧īr|20|16.91|43.26
+Ar Raḑmah|10|14.22|44.59
+Ar Ramādī|10|13.96|43.78
+Ar Rawḑ|4|16.06|44.81
+Ar Rawḑah|7|15.43|44.22
+Ar Rawḑah|17|14.47|47.28
+Ar Rawnah|19|13.76|43.80
+Ar Raydah|13|15.04|50.48
+Ar Riḑā’ī|10|14.02|44.39
+Ar Rubū‘|19|13.78|43.87
+Ar Rujum|6|15.46|43.63
+Asdās|12|15.77|45.08
+Ash Shaghādirah|21|15.62|43.52
+Ash Shāhil|21|15.87|43.40
+Ash Sharyah|2|14.36|45.02
+Ash Shaţţ|11|12.89|44.04
+Ash Shawātī|20|16.78|43.81
+Ash Shaykh ‘Uthmān|1|12.88|44.99
+Ash Shiḩr|13|14.76|49.61
+Ash Shuqayrah|19|13.13|43.79
+Aslam|21|16.06|43.33
+As Saddah|10|14.12|44.42
+Aş Şafaqayn|6|15.38|43.42
+Aş Şa‘īd|17|14.33|46.87
+As Salāsil|13|16.48|48.83
+Aş Şalīf|3|15.31|42.67
+Aş Şalw|19|13.33|44.22
+Aş Şarārah|14|15.79|43.87
+As Sawādīyah|2|14.30|45.22
+Aş Şawma‘ah|2|14.09|45.80
+As Sayyānī|10|13.84|44.17
+As Sūdah|14|15.96|43.78
+As Sukhnah|3|14.79|43.44
+As Sūq al Jadīd|14|15.82|44.06
+As Suwaydā|11|13.79|45.23
+Ataq|17|14.54|46.83
+At Taḩāluf|13|15.94|48.79
+Aţ Ţalḩ|17|15.16|47.40
+At Tawāhī|1|12.78|44.98
+Aţ Ţawīlah|6|15.49|43.75
+At Tuḩaytā’|3|14.18|43.23
+At Turbah|19|13.21|44.12
+Az Zāhir|2|13.97|45.48
+Az Zāhir|4|16.32|44.50
+Az̧ Z̧alī‘ah|13|15.02|48.02
+Az Zaydīyah|3|15.33|43.01
+Az Zuhrah|3|15.72|43.00
+Bājil|3|15.06|43.29
+Banī al ‘Awwām|21|15.58|43.59
+Banī an Nahārī|21|15.64|43.56
+Banī Bakr|11|13.93|45.27
+Banī Ḩujjāj|6|15.42|43.32
+Bāqim as Sūq|20|17.40|43.48
+Bayḩān|17|14.80|45.72
+Bayt ‘Adhāqah|14|15.62|43.70
+Bayt al Faqīh|3|14.52|43.32
+Bayt Marrān|16|15.69|44.21
+Bidbadah|12|15.43|44.70
+Bi’r Ḩāt|5|17.32|52.10
+Burūm|13|14.36|48.98
+CPF|13|15.59|49.14
+Crater|1|12.78|45.04
+Daḩasuways|5|15.72|50.73
+Dār an Nāşir|19|13.56|44.02
+Ḑawrān|8|13.77|44.44
+Ḑawrān ad Daydah|9|14.74|44.21
+Dhamār|9|14.54|44.41
+Dhaybīn|14|15.98|44.13
+Dhī as Sufāl|10|13.83|44.11
+Dhī Jalāl|8|13.62|44.71
+Dhī Nā‘im|2|14.11|45.45
+Dhubāb|19|12.94|43.41
+Ghayl Bā Wazīr|13|14.78|49.37
+Ḩabābah|14|15.54|43.88
+Ḩabbān|17|14.35|47.08
+Ḩabīl al Jabr|11|13.60|44.99
+Ḩabīl ar Raydah|11|13.64|44.85
+Ḩabūr|14|16.05|43.71
+Ḩadādah|11|13.18|44.27
+Hadibu|18|12.65|54.02
+Ḩajar al Mashā’ikh|13|16.14|47.83
+Ḩajjah|21|15.69|43.61
+Ḩammām ‘Alī|9|14.66|44.15
+Ḩammām Damt|8|14.09|44.67
+Ḩaraḑ|21|16.41|43.06|2
+Ḩarīb|12|14.93|45.50
+Ḩaşwayn|5|15.59|52.10
+Ḩawf|5|16.63|53.03
+Ḩawrah|19|13.36|44.15
+Ḩaydān|20|16.78|43.43
+Ḩayfān|19|13.32|44.28
+Ḩays|3|13.93|43.48
+Ḩazm al ‘Udayn|10|14.03|44.01
+Ḩişn Banī Sa‘d|4|16.27|44.48
+Ḩurayḑah|13|15.60|48.18
+Ḩūth|14|16.23|43.97
+Ibb|10|13.97|44.18
+Ja‘ār||13.22|45.31
+Jadder Cemetery|7|15.47|44.18
+Jawf al Maqbābah||13.84|45.83
+Jawl al Majma‘|17|14.93|47.03
+Jayshān||14.25|46.18
+Jiblah|10|13.92|44.15
+Jiḩānah|16|15.23|44.48
+Juban|8|14.01|44.87
+Judaydah|12|15.08|45.30
+Khamir|14|15.99|43.95
+Khawrah|17|14.43|46.15
+Khawr Maksar|1|12.81|45.03
+Khayrān|21|16.02|43.38
+Khimār|17|14.32|46.74
+Kilmia|13|12.19|52.23|1
+Kirsh|11|13.36|44.49
+Kitāf|20|17.03|44.11
+Ku‘aydinah|21|15.82|43.34
+Kuḩlān ‘Affār|21|15.73|43.72
+Kushar|21|16.16|43.42
+Kusmah|15|14.58|43.64
+Laḩij|11|13.06|44.88
+Lawdar||13.88|45.87
+Ma‘bar|9|14.79|44.29
+Mabyan|21|15.74|43.56
+Madghil|12|15.60|45.04
+Madīnat Lab‘ūs|11|13.87|45.25
+Mafḩaq|16|15.10|43.90
+Majz|20|17.07|43.58
+Majzar|12|15.85|44.77
+Manākhah|16|15.07|43.74
+Maqbanah|19|13.66|43.69
+Marbāţ|17|14.21|46.39
+Ma'rib|12|15.46|45.33
+Markaz al Marīr|3|13.98|43.60
+Markaz Bilād aţ Ţa‘ām|15|14.83|43.54
+Markaz Mudhaykirah|10|13.89|43.97
+Maswarah|2|14.34|45.73
+Maţarah|17|15.53|47.63
+Matnah|16|15.25|44.02
+Matwaḩ|16|15.07|43.64
+Māwiyah|19|13.58|44.35
+Mawza‘|19|13.27|43.51
+Mayfa‘ah|17|14.28|47.58
+Mīdī|21|16.32|42.81
+Milāḩ|2|14.42|44.79
+Minwakh|13|16.80|48.11
+Mocha|19|13.32|43.25
+Mūdīyah||13.93|46.08
+Mukalla|13|14.54|49.12
+Mukayrās|2|13.94|45.67
+Mustabā’|21|16.23|43.25
+Najd al Jamā‘ī|10|13.92|44.32
+Nişāb|17|14.51|46.49
+Qalansīyah|18|12.69|53.49
+Qaryat ad Da‘īs|10|13.99|44.27
+Qaryat al Qābil|7|15.45|44.13
+Qa‘ţabah|8|13.85|44.71
+Qishn|5|15.42|51.68
+Radā‘|2|14.42|44.84
+Raḩabah|12|14.90|44.99
+Rajūzah|4|16.70|44.41
+Raşad||13.71|45.30
+Raydah|14|15.81|44.04
+Riḩāb|10|14.23|44.19
+Riqāb|3|14.89|43.46
+Ruḑūm|17|14.09|47.74
+Rumāh|13|17.46|50.58
+Sa'dah|20|16.94|43.76
+Sāh|13|15.58|48.85
+Saḩar|16|15.32|44.31
+Saḩḩab|14|15.60|44.02
+Şanā’|13|15.40|47.77
+Sanaa|7|15.35|44.21
+Sāqayn|20|16.88|43.52
+Sayḩūt|5|15.21|51.25
+Sayyān|16|15.17|44.32
+Shahārat al Ghīs|14|16.18|43.70
+Sharas|21|15.71|43.65
+Shibām|6|15.51|43.90
+Shibām|13|15.93|48.63
+Shiḩan as Suflá|5|17.77|52.49
+Şīf|13|15.31|48.33
+Sirār||13.64|45.31
+Suḩayl Shibām|13|15.91|48.64
+Sūq al Khamīs|20|17.18|43.29
+Sūq ar Rubū‘|9|14.51|44.02
+Sūq Shamar|21|15.88|43.37
+Sūq Sibāḩ||13.81|45.39
+Sūq Şirwāḩ|12|15.45|45.02
+Şuwayr|14|16.18|43.61
+Taiz|19|13.58|44.02
+Tarim|13|16.06|49.00
+Ţawr al Bāḩah|11|13.18|44.30
+Thamūd|13|17.29|49.92
+‘Ubāl|3|14.99|43.54
+‘Usaylān|17|15.03|45.83
+Village of ALAMRAH|19|13.74|43.73
+Waḑarah|21|15.71|43.48
+Wa‘lān|16|15.07|44.28
+Washḩah|21|16.31|43.41
+Yarīm|10|14.30|44.38
+Yufrus|19|13.46|43.95
+Z̧abah|9|14.49|44.13
+Zabīd|3|14.20|43.32
+Zakhim|2|14.29|44.69
+Z̧almah al ‘Ulyā|10|14.10|44.09
+Zarājah|9|14.87|44.38
+Zinjibār||13.13|45.38

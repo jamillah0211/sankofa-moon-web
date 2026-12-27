@@ -1,0 +1,43 @@
+Europe/Podgorica|Europe/Sarajevo|Europe/Tirane
+|Andrijevica|Bar|Berane|Bijelo Polje|Budva|Cetinje|Danilovgrad|Gusinje Municipality|Herceg Novi|Kotor|Mojkovac|Opština Kolašin|Opština Nikšić|Opština Plav|Opština Plužine|Opština Šavnik|Opština Žabljak|Petnjica Municipality|Pljevlja|Podgorica|Rožaje Municipality|Tivat|Tuzi Municipality|Ulcinj|Zeta
+Andrijevica|1|42.73|19.79
+Bar|2|42.09|19.10
+Berane|3|42.84|19.87
+Bijela|9|42.45|18.66
+Bijelo Polje|4|43.04|19.75
+Budva|5|42.29|18.84
+Cetinje|6|42.39|18.91
+Danilovgrad|7|42.55|19.15
+Dobrota|10|42.45|18.77
+Golubovci|25|42.34|19.23
+Goričani|20|42.33|19.21
+Gusinje|8|42.56|19.83|2
+Herceg Novi|9|42.45|18.54
+Ibarac|21|42.84|20.16
+Igalo|9|42.46|18.51
+Kolašin|12|42.82|19.52
+Kotor|10|42.42|18.77
+Lipci||42.50|18.66
+Mataguži|20|42.32|19.27
+Mojanovići|20|42.34|19.22
+Mojkovac|11|42.96|19.58
+Nikšić|13|42.77|18.94
+Pešca|3|42.83|19.86
+Petnjica|18|42.91|19.96
+Petrovac na Moru|5|42.21|18.94
+Plav|14|42.60|19.94|2
+Pljevlja|19|43.36|19.36|1
+Plužine|15|43.15|18.84|1
+Podgorica|20|42.44|19.26
+Prčanj|10|42.46|18.74
+Risan|10|42.52|18.70
+Rožaje|21|42.83|20.17
+Šavnik|16|42.96|19.10
+Spuž|7|42.52|19.20
+Stari Bar|2|42.10|19.14
+Šušanj|2|42.12|19.09
+Sutomore|2|42.14|19.05
+Tivat|22|42.44|18.69
+Tuzi|23|42.37|19.33
+Ulcinj|24|41.93|19.22
+Žabljak|17|43.15|19.12|1

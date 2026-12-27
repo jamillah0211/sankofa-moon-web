@@ -1,0 +1,4572 @@
+Europe/Bucharest|Europe/Kyiv|Europe/Chisinau|Europe/Sofia|Europe/Belgrade|Europe/Budapest
+Alba County|Arad County|Arges|Bacău County|Bihor County|Bistrița-Năsăud County|Botoșani County|Brașov County|Brăila County|Bucharest|Buzău County|Caraș-Severin County|Cluj County|Constanța County|Covasna County|Călărași County|Dolj|Dâmbovița County|Galați County|Giurgiu County|Gorj County|Harghita County|Hunedoara County|Ialomița County|Iași County|Ilfov|Maramureş|Mehedinți County|Mureș County|Neamț County|Olt|Prahova|Satu Mare County|Sibiu County|Suceava|Sălaj County|Teleorman County|Timiș County|Tulcea County|Vaslui County|Vrancea|Vâlcea County
+1 Decembrie|25|44.29|26.06
+23 August|13|43.92|28.58
+Abram|4|47.32|22.38
+Abrămuţ|4|47.32|22.25
+Abrud||46.27|23.06
+Abrud-Sat||46.28|23.06
+Acâş|32|47.53|22.78
+Acăţari|28|46.48|24.63
+Acriș|7|45.64|25.99
+Adamclisi|13|44.08|27.95
+Adămuş|28|46.30|24.23
+Adânca|17|44.92|25.61
+Adâncata|23|44.77|26.43
+Adâncata|34|47.73|26.30
+Adășeni|6|48.07|26.94
+Adea|1|46.56|21.58
+Adjud|40|46.10|27.18
+Adjudeni|29|47.01|26.95
+Adjudu Vechi|40|46.13|27.19
+Adunaţi|31|45.13|25.62
+Adunații-Copăceni|19|44.25|26.05
+Afumaţi|16|44.00|23.47
+Afumaţi|25|44.52|26.27
+Agapia|29|47.17|26.28
+Agârbiciu|33|46.07|24.19
+Agăş|3|46.48|26.22
+Aghireș|35|47.16|23.02
+Aghireșu|12|46.87|23.24
+Aghireșu-Fabrici|12|46.87|23.27
+Agigea|13|44.09|28.61
+Agighiol|38|45.03|28.88
+Agnita|33|45.97|24.62
+Agrieș|5|47.40|24.13
+Agrij|35|47.07|23.10
+Agriș|32|47.88|23.00|1
+Agrișu Mare|1|46.27|21.76
+Aita Mare|14|45.97|25.55
+Aiton|12|46.68|23.73
+Aiud||46.31|23.72
+Aiudul de Sus||46.32|23.69
+Alămor|33|45.93|23.99
+Alba|6|48.16|26.48
+Albac||46.45|22.95
+Alba Iulia||46.07|23.58
+Albeni|20|45.03|23.60
+Albeşti|2|45.31|25.01
+Albeşti|6|47.70|27.07
+Albeşti|13|43.80|28.42
+Albeşti|23|44.53|27.13
+Albeşti|28|46.23|24.85
+Albeşti|39|46.50|27.87
+Albeştii de Argeş|2|45.22|24.67
+Albeştii Pământeni|2|45.21|24.67
+Albeștii Ungureni|2|45.23|24.67
+Albești-Muru|31|44.94|26.21
+Albeşti-Paleologu|31|44.95|26.22
+Albiș|4|47.39|22.25
+Albota|2|44.78|24.85
+Albota de Jos|2|44.77|24.83
+Aleşd|4|47.06|22.40
+Alexandria|36|43.98|25.33
+Alexandru I. Cuza|24|47.13|26.85
+Alexandru Odobescu|15|44.27|27.08
+Alexandru Vlăhuţă|39|46.42|27.63
+Alexeni|23|44.68|26.70
+Aliman|13|44.18|27.85
+Alimănești|30|44.26|24.54
+Alimpeşti|20|45.08|23.80
+Alma|33|46.21|24.48
+Almăj|16|44.45|23.72
+Almaş|1|46.28|22.23
+Almaşu|35|46.95|23.13
+Almaşu Mare||46.11|23.12
+Alparea|4|47.03|22.05
+Alțâna|33|45.93|24.47
+Aluniş|12|47.03|23.75
+Aluniş|28|46.89|24.83
+Aluniş|31|45.20|25.87
+Alunișu|25|44.34|26.06
+Alunișu|30|44.72|24.55
+Alunu|41|45.02|23.82
+Amara|10|45.25|27.29
+Amara|23|44.62|27.32
+Amărăşti|41|44.77|24.15
+Amărăştii de Jos|16|43.95|24.17
+Amărăştii de Sus|16|43.98|24.15
+Amaru|10|44.93|26.58
+Amzacea|13|43.95|28.40
+Andrăşeşti|23|44.57|27.13
+Andreești|20|44.79|23.55
+Andreiaşu de Jos|40|45.75|26.83
+Andrei Șaguna|1|46.29|21.39
+Andrid|32|47.52|22.35
+Andrieşeni|24|47.53|27.28|2
+Anghelești|40|46.08|27.06
+Anieș|5|47.41|24.77
+Anina|11|45.08|21.86
+Aninoasa|2|45.18|24.93
+Aninoasa|17|44.97|25.43
+Aninoasa|20|44.75|23.48
+Aninoasa|22|45.41|23.32
+Apa|32|47.77|23.20
+Apa Asău|3|46.50|26.37
+Apahida|12|46.82|23.75
+Apalina|28|46.75|24.69
+Apaţa|7|45.95|25.52
+Apateu|1|46.62|21.78
+Apele Vii|16|44.07|24.07
+Apold|28|46.12|24.82
+Apoldu de Jos|33|45.87|23.85
+Apostolache|31|45.13|26.27
+Aprozi|15|44.27|26.50
+Araci|14|45.81|25.65
+Arad|1|46.18|21.32
+Arbore|34|47.73|25.93
+Arcani|20|45.08|23.13
+Archiş|1|46.48|22.05
+Arcuș|14|45.90|25.78
+Ardeoani|3|46.53|26.60
+Ardud|32|47.63|22.88
+Ardusat|26|47.65|23.37
+Arefu|2|45.33|24.60
+Argel|34|47.76|25.47
+Argeșelu|2|44.93|24.87
+Argetoaia|16|44.52|23.37
+Arghira|34|47.45|26.47
+Ariceştii-Rahtivani|31|44.95|25.83
+Ariceștii Zeletin|31|45.22|26.18
+Arieşeni||46.48|22.76
+Arini|3|46.35|27.18
+Ariniş|26|47.50|23.23
+Armăşeşti|23|44.75|26.58
+Armeniş|11|45.20|22.32
+Aroneanu|24|47.20|27.60
+Arpaşu de Jos|33|45.78|24.62
+Arpașu de Sus|33|45.73|24.62
+Arsura|39|46.81|28.02
+Asău|3|46.44|26.40
+Aşchileu Dorna|12|46.98|23.48
+Aştileu|4|47.03|22.38
+Asuaju de Sus|26|47.57|23.18
+Aţel|33|46.15|24.47
+Atid|21|46.45|25.05
+Aţintiş|28|46.43|24.10
+Augustin|7|46.05|25.55
+Auşeu|4|47.03|22.50
+Avrămeni|6|48.02|26.95
+Avrămeşti|21|46.33|25.02
+Avram Iancu||46.38|22.78
+Avram Iancu|4|46.67|21.52|5
+Avrig|33|45.72|24.38
+Axente Sever|33|46.10|24.22
+Axintele|23|44.60|26.78
+Azuga|31|45.45|25.55
+Baba Ana|31|44.97|26.45
+Babadag|38|44.90|28.72
+Băbăiţa|36|44.17|25.38
+Băbana|2|44.90|24.70
+Băbeni|10|45.45|26.98
+Băbeni|35|47.30|23.40
+Băbeni|41|44.97|24.23
+Băbeni-Oltețu|41|44.61|23.98
+Babeţi|10|45.32|26.38
+Băbiciu|30|44.03|24.57
+Babța|32|47.46|22.94
+Băcălești|36|44.06|24.82
+Băcani|39|46.33|27.67
+Bacău|3|46.57|26.91
+Bacea|30|44.40|24.64
+Băceşti|39|46.85|27.23
+Băcia|22|45.80|23.02
+Băcioiu|3|46.31|27.16
+Baciu|12|46.80|23.52
+Baciu|36|44.33|25.44
+Bâcleș|27|44.48|23.13
+Bacova|37|45.66|21.55
+Bâcu|19|44.48|25.89
+Bădeana|39|46.15|27.58
+Bădeni|17|45.15|25.40
+Bădeni|24|47.41|26.95
+Bădești|2|45.17|24.86
+Bădeuți|34|47.80|25.98
+Bădoși|16|44.15|23.89
+Băduleasa|36|43.92|24.98
+Băgaciu|28|46.27|24.37
+Bahna|29|46.78|26.78
+Bahnea|28|46.37|24.48
+Baia|34|47.42|26.22
+Baia|38|44.72|28.67
+Baia de Aramă|27|45.00|22.81
+Baia de Arieş||46.38|23.28
+Baia de Criş|22|46.17|22.72
+Baia de Fier|20|45.17|23.77
+Baia Mare|26|47.66|23.57
+Baia Sprie|26|47.66|23.69
+Băicoi|31|45.03|25.85
+Băiculeşti|2|45.07|24.70
+Băile Borșa|26|47.68|24.71
+Băile Drânceni|39|46.82|28.10
+Băile Govora|41|45.08|24.18
+Băile Herculane|11|44.88|22.41
+Băile Olănești|41|45.20|24.23
+Băileşti|16|44.02|23.35
+Băile Tuşnad|21|46.14|25.86
+Băișești|34|47.48|26.11
+Băişoara|12|46.58|23.47
+Băiţa|22|46.03|22.90
+Băița|26|47.71|23.49
+Băiţa de sub Codru|26|47.53|23.15
+Băiuţ|26|47.62|24.00
+Băjești|2|45.03|24.94
+Bajura|6|48.20|26.54
+Bala|27|44.88|22.83
+Băla|28|46.72|24.50
+Bălăbănești|18|46.10|27.72
+Bălăceana|34|47.64|26.05
+Bălăceanca|25|44.39|26.29
+Bălăceanu|10|45.27|27.15
+Balaci|36|44.35|24.92
+Bălăciţa|27|44.38|23.13
+Balaciu|23|44.63|26.88
+Bălan|21|46.65|25.81
+Bălan|35|47.16|23.31
+Bălănești|30|44.25|24.48
+Bălăşeşti|18|46.10|27.67
+Bălăuşeri|28|46.40|24.68
+Balc|4|47.28|22.53
+Bălcaciu||46.19|24.06
+Balcani|3|46.63|26.55
+Bălcăuţi|34|47.89|26.07
+Bălcești|20|45.11|23.63
+Bălceşti|41|44.62|23.95
+Balda|28|46.73|24.14
+Bâldana|17|44.60|25.78
+Baldovinești|8|45.32|27.91
+Baldovineşti|30|44.38|24.05
+Băleni|18|45.82|27.83
+Băleni Sârbi|17|44.82|25.63
+Băleşti|20|45.02|23.22
+Băleşti|40|45.43|27.23
+Bălileşti|2|45.07|24.93
+Balinţ|37|45.81|21.85
+Balintești|18|46.03|27.92
+Bălnaca|4|46.94|22.57
+Baloteşti|25|44.62|26.12
+Balș|24|47.30|26.98
+Balş|30|44.35|24.10
+Balşa|22|46.03|23.12
+Bâlta|16|44.54|23.47
+Bâlta|20|45.12|23.10
+Balta|27|44.89|22.64
+Balta Albă|10|45.30|27.29
+Balta Doamnei|31|44.76|26.17
+Bălţăteşti|29|47.12|26.30
+Bălţaţi|24|47.22|27.15
+Balta Verde|27|44.34|22.60
+Bălteni|17|44.66|25.69
+Bâlteni|20|44.87|23.27
+Bălteni|30|44.45|24.53
+Bălteni|39|46.67|27.62
+Bălțești|31|45.11|26.13
+Băluşeni|6|47.67|26.80
+Bălușești|29|46.82|27.00
+Bâlvăneşti|27|44.80|22.68
+Banca|39|46.30|27.80
+Bancu|21|46.30|25.94
+Band|28|46.58|24.38
+Băneasa|13|44.07|27.70
+Băneasa|18|45.93|27.93
+Băneasa|19|44.05|26.06
+Băneasa|36|43.94|24.95
+Băneşti|31|45.10|25.77
+Bănești|34|47.59|26.52
+Bănia|11|44.90|22.04
+Bănişor|35|47.10|22.84
+Băniţa|22|45.45|23.27
+Banloc|37|45.39|21.14
+Bâra|29|47.03|27.05
+Bara|37|45.89|21.87
+Bărăbanț||46.10|23.58
+Bărăganu|13|44.09|28.42
+Bărăganul|8|44.80|27.52
+Baranca|6|48.20|26.48
+Baraolt|14|46.08|25.60
+Bărăști|2|45.25|24.60
+Bărăștii de Vede|30|44.72|24.66
+Barați|3|46.58|26.87
+Bărbăteşti|20|44.87|23.50
+Bărbăteşti|41|45.18|24.12
+Bărbulești|23|44.73|26.60
+Bărbuleţu|17|45.13|25.30
+Bârca|16|43.97|23.62
+Bărcăneşti|23|44.63|26.65
+Bărcăneşti|29|46.72|26.58
+Bărcăneşti|31|44.88|26.05
+Barcani|14|45.70|26.08
+Barcea|18|45.75|27.47
+Bârgăuani|29|46.98|26.63
+Bârghiş|33|45.98|24.53
+Bârla|2|44.43|24.78
+Bârlad|39|46.23|27.67
+Bârlogu|2|44.63|25.08
+Bârna|37|45.72|22.05
+Bârnova|24|47.07|27.62
+Bârsa|1|46.38|22.07
+Bârsana|26|47.82|24.07
+Bârsăneşti|3|46.33|26.70
+Bârsău de Sus|32|47.60|23.22
+Bârseşti|40|45.92|26.73
+Barticești|29|47.06|26.79
+Baru|22|45.47|23.16
+Baru Mic|22|45.47|23.15
+Barza|22|46.12|22.86
+Bârza|28|46.57|24.14
+Bârza|30|44.33|24.14
+Barza|30|44.33|24.78
+Bârzava|1|46.12|21.98
+Bârzești|39|46.75|27.55
+Basarabi|16|44.01|23.01|3
+Basarabi|34|47.45|26.44
+Bâsca Chiojdului|10|45.37|26.18
+Bâsca Rozilei|10|45.45|26.34
+Bâscenii de Jos|10|45.25|26.32
+Bâscenii de Sus|10|45.27|26.27
+Bascov|2|44.90|24.82
+Bâscoveni|36|44.24|25.36
+Băseşti|26|47.48|23.15
+Bata|1|46.02|22.03
+Băţanii Mari|14|46.08|25.68
+Batăr|4|46.70|21.82
+Batârăşti|41|44.82|24.15
+Bătarci|32|48.03|23.17|1
+Bătești|31|44.85|26.04
+Batoş|28|46.88|24.67
+Bătrâna|22|45.78|22.58
+Bătrâni|31|45.31|26.15
+Băuţar|11|45.52|22.57
+Bazna|33|46.20|24.28
+Beba Veche|37|46.13|20.32
+Beceni|10|45.38|26.78
+Bechet|16|43.78|23.96
+Becicherecu Mic|37|45.83|21.05
+Beciu|36|44.00|24.67
+Beclean|5|47.18|24.18
+Beclean|7|45.83|24.92
+Beica de Jos|28|46.73|24.80
+Beidaud|38|44.72|28.57
+Beiu|36|43.87|25.46
+Beiuş|4|46.67|22.35
+Belceşti|24|47.30|27.08
+Belciugatele|15|44.48|26.43
+Beleţi|2|44.90|25.08
+Belin|14|45.93|25.57
+Belinţ|37|45.76|21.76
+Belin-Vale|14|45.93|25.61
+Beliş|12|46.65|23.03
+Beliu|1|46.48|21.98
+Beltiug|32|47.55|22.85
+Benesat|35|47.41|23.29
+Bengești|20|45.07|23.60
+Berbești|26|47.85|23.93
+Berbeşti|41|44.98|23.88
+Berca|10|45.28|26.68
+Berceni|25|44.31|26.19
+Berceni|31|44.93|26.12
+Berchișești|34|47.52|26.03
+Beregsău Mare|37|45.76|21.03
+Bereni|28|46.56|24.87
+Berești|3|46.20|27.14
+Berești|18|46.10|27.88
+Bereşti-Bistriţa|3|46.72|26.83
+Bereşti-Sat|18|46.10|27.88
+Bereşti-Tazlău|3|46.47|26.67
+Berevoeşti|2|45.23|24.92
+Berezeni|39|46.38|28.15|2
+Berghin||46.08|23.74
+Berislăveşti|41|45.25|24.42
+Beriu|22|45.78|23.18
+Berleşti|20|44.92|23.67
+Berlişte|11|44.99|21.46|4
+Bertea|31|45.23|25.87
+Berteştii de Jos|8|44.83|27.75
+Berveni|32|47.75|22.47
+Berzasca|11|44.65|21.95
+Berzovia|11|45.43|21.63
+Berzunţi|3|46.40|26.63
+Beștepe|38|45.09|29.01
+Bethausen|37|45.83|21.95
+Beuca|36|44.25|24.97
+Bezdead|17|45.15|25.52
+Beznea|4|46.96|22.62
+Bicaz|26|47.47|23.03
+Bicaz|29|46.92|26.07
+Bicaz-Chei|29|46.82|25.88
+Bicazu Ardelean|29|46.85|25.93
+Bichigiu|5|47.43|24.34
+Bichiş|28|46.37|24.10
+Biertan|33|46.13|24.52
+Biharia|4|47.15|21.92
+Biia||46.23|24.00
+Bijghir|3|46.60|27.02
+Bilbor|21|47.05|25.52
+Bilca|34|47.92|25.75|1
+Bilciureşti|17|44.73|25.80
+Biled|37|45.89|20.96
+Biliești|40|45.72|27.35
+Birchiş|1|45.97|22.17
+Bircii|30|44.52|24.60
+Birda|37|45.43|21.34
+Bisoca|10|45.53|26.70
+Bistra||46.38|23.10
+Bistra|4|47.25|22.42
+Bistra|26|47.87|24.20|1
+Bistra Mureșului|28|46.96|24.91
+Bistreț|16|43.90|23.50
+Bistriţa|5|47.13|24.50
+Bistrița|27|44.59|22.79
+Bistrița|29|46.95|26.30
+Bistrița|41|45.19|24.04
+Bistriţa Bârgăului|5|47.22|24.77
+Bivolari|24|47.53|27.43|2
+Bivolărie|34|47.91|25.66|1
+Bixad|14|46.10|25.87
+Bixad|32|47.93|23.40|1
+Blăgeşti|3|46.68|26.65
+Blăgeşti|39|46.14|28.01
+Blaj||46.18|23.92
+Blăjani|10|45.32|26.82
+Blăjel|33|46.22|24.32
+Blăjeni|22|46.23|22.90
+Blândeşti|6|47.70|26.87
+Blândiana||45.98|23.39
+Blânzi|18|45.94|27.65
+Blejeşti|36|44.30|25.47
+Blejoi|31|45.00|26.02
+Blideşti||46.30|23.13
+Bobâlna|12|47.14|23.64
+Bobiceşti|30|44.38|24.15
+Boboc|10|45.20|26.98
+Bobohalma|28|46.35|24.23
+Boboiești|29|47.25|26.04
+Bobolia|31|45.09|25.74
+Bobota|35|47.38|22.77
+Bobulești|6|47.75|27.23|2
+Bocicoiu Mare|26|47.96|24.01
+Bocşa|11|45.37|21.71
+Bocşa|35|47.29|22.91
+Bocsig|1|46.42|21.95
+Bod|7|45.77|25.65
+Bodeşti|29|47.03|26.42
+Bodești|41|45.14|24.12
+Bodeștii de Jos|29|47.03|26.44
+Bodoc|14|45.95|25.85
+Bogata|28|46.46|24.12
+Bogata|34|47.41|26.19
+Bogaţi|2|44.87|25.13
+Bogda|37|45.98|21.57
+Bogdana|36|43.93|25.08
+Bogdana|39|46.53|27.63
+Bogdand|32|47.42|22.93
+Bogdăneşti|3|46.22|26.68
+Bogdăneşti|12|46.63|23.13
+Bogdăneşti|34|47.37|26.28
+Bogdănești|39|46.45|27.73
+Bogdăniţa|39|46.45|27.68
+Bogdan Vodă|26|47.69|24.27
+Bogei|4|47.27|22.36
+Bogheşti|40|46.17|27.40
+Boghicea|29|47.05|27.07
+Boghiș|35|47.16|22.74
+Bogza|40|45.51|27.20
+Bohotin|24|46.94|27.98
+Boian|33|46.20|24.23
+Boianu Mare|4|47.38|22.53
+Boinești|32|47.92|23.35|1
+Boişoara|41|45.43|24.38
+Boița|33|45.63|24.26
+Boiu|28|46.27|24.87
+Boiu Mare|26|47.40|23.58
+Bolătău|3|46.63|26.40
+Bolboşi|20|44.75|23.22
+Boldeşti|31|44.87|26.55
+Boldeşti-Scăeni|31|45.03|26.03
+Boldu|10|45.33|27.23
+Boldur|37|45.69|21.78
+Bolintin Deal|19|44.46|25.82
+Bolintin Vale|19|44.45|25.76
+Boloteşti|40|45.83|27.07
+Bolovăniș|3|46.62|26.05
+Bolvașnița|11|45.35|22.31
+Bonțida|12|46.92|23.81
+Borănești|23|44.66|26.61
+Borăscu|20|44.70|23.28
+Borca|29|47.18|25.77
+Borcea|15|44.33|27.75
+Borcut|26|47.48|23.84
+Bordeasca Veche|40|45.54|27.32
+Bordei Verde|8|45.08|27.57
+Bordenii Mari|31|45.09|25.87
+Bordeşti|40|45.55|27.05
+Borduşani|23|44.48|27.90
+Borleşti|29|46.77|26.48
+Borlova|11|45.37|22.35
+Boroaia|34|47.35|26.33
+Borod|4|46.98|22.63
+Boroşneu Mare|14|45.82|26.00
+Borosoaia|24|47.46|27.10
+Borş|4|47.12|21.82
+Borşa|12|46.93|23.67
+Borşa|26|47.66|24.66
+Borsec|21|46.95|25.57
+Bosanci|34|47.58|26.32
+Bosia|24|47.22|27.77
+Boşorod|22|45.68|23.08
+Boteni|2|45.18|25.12
+Boţeşti|2|45.02|25.13
+Botești|29|47.05|26.75
+Boţeşti|39|46.80|27.88
+Botiz|32|47.83|22.95
+Botiza|26|47.67|24.15
+Botoroaga|36|44.15|25.54
+Botoşana|34|47.68|25.95
+Botoşani|6|47.75|26.67
+Botoşeşti-Paia|16|44.40|23.27
+Boureni|16|44.02|23.43
+Boureni (Comuna Balş)|24|47.26|26.98
+Boureni (Comuna Moţca)|24|47.21|26.63
+Bozieni|29|46.83|27.15
+Bozioru|10|45.38|26.48
+Bozovici|11|44.94|22.00
+Brabeți|16|43.96|24.01
+Brabova|16|44.37|23.43
+Brad|22|46.13|22.78
+Brădeanu|10|44.93|26.85
+Brădeni|33|46.08|24.83
+Brădeşti|16|44.48|23.63
+Brădeşti|21|46.35|25.35
+Brădicești|24|46.85|27.90
+Bradu|2|44.78|24.90
+Bradu|33|45.72|24.33
+Brăduleţ|2|45.28|24.77
+Brăduţ|14|46.13|25.62
+Brăeşti|6|47.87|26.45
+Brăeşti|10|45.43|26.50
+Brăeşti|24|47.15|27.10
+Bragadiru|25|44.37|25.98
+Bragadiru|36|43.77|25.52
+Brăhășești|18|46.03|27.37
+Brăhăşeştii de Sus|18|46.05|27.35
+Brăiești|34|47.50|26.07
+Brăila|8|45.27|27.97
+Braloştiţa|16|44.50|23.52
+Bran|7|45.52|25.35
+Brânceni|36|43.88|25.40
+Brâncoveanca|36|43.94|24.69
+Brâncoveneşti|28|46.86|24.76
+Brâncoveni|30|44.32|24.30
+Brăneşti|17|45.03|25.42
+Brăneşti|20|44.65|23.47
+Brăneşti|25|44.45|26.33
+Braneț|30|44.33|24.18
+Brănişca|22|45.92|22.78
+Brăniștari|19|44.18|26.06
+Braniştea|5|47.17|24.07
+Braniştea|17|44.68|25.58
+Braniştea|18|45.45|27.85
+Braniștea|19|43.96|26.04
+Braniștea|27|44.24|22.97
+Braşov|7|45.65|25.61
+Brastavățu|30|43.91|24.41
+Bratca|4|46.93|22.62
+Brateiu|33|46.17|24.42
+Brateş|14|45.83|26.07
+Brătești|3|46.33|26.64
+Brătești|24|47.19|26.69
+Brătila|3|46.32|26.77
+Bratovoești|16|44.13|23.90
+Brazi|22|45.49|22.84
+Brazii|1|46.23|22.33
+Brazii de Sus|31|44.87|26.02
+Breasta|16|44.33|23.68
+Breaza|5|47.35|24.06
+Breaza|10|45.10|26.53
+Breaza|28|46.77|24.63
+Breaza|31|45.18|25.67
+Breaza|34|47.62|25.32
+Breaza de Jos|31|45.17|25.68
+Breaza de Sus|31|45.20|25.66
+Breazu|24|47.21|27.52
+Breb|26|47.75|23.90
+Brebeni|30|44.37|24.45
+Brebu|11|45.42|21.99
+Brebu Mânăstirei|31|45.18|25.77
+Brebu Megieșesc|31|45.17|25.77
+Brebu Nou|11|45.23|22.13
+Brehuiești|6|47.70|26.54
+Brestovăț|37|45.87|21.68
+Breţcu|14|46.05|26.30
+Bretea Română|22|45.66|23.02
+Brezniţa-Motru|27|44.57|23.22
+Brezniţa Ocol|27|44.67|22.62
+Brezoaele|17|44.58|25.73
+Brezoaia|17|44.56|25.79
+Brezoi|41|45.34|24.25
+Brodina|34|47.88|25.42|1
+Brodoc|39|46.65|27.68
+Broscăuţi|6|47.95|26.45
+Broșteni|17|44.72|25.51
+Broșteni|23|44.67|26.75
+Broşteni|27|44.76|22.98
+Broșteni|34|47.30|26.56
+Broşteni|34|47.23|25.70
+Broşteni|40|45.75|27.03
+Bruiu|33|45.87|24.70
+Brusturi|4|47.15|22.25
+Brusturi|29|47.28|26.38
+Brusturoasa|3|46.52|26.20
+Bucecea|6|47.77|26.43
+Bucerdea-Grânoasă||46.20|23.83
+Buceş|22|46.18|22.93
+Bucești|18|45.65|27.53
+Bucharest|9|44.43|26.11
+Buchin|11|45.37|22.25
+Bucinişu|30|43.95|24.25
+Bucium (Comuna Bucium)||46.26|23.18
+Buciumeni|17|45.15|25.45
+Buciumeni|18|46.00|27.30
+Buciumeni|25|44.55|25.96
+Buciumi|3|46.20|26.78
+Buciumi|35|47.03|23.07
+Bucium-Orlea|22|45.58|22.97
+Bucoşniţa|11|45.30|22.27
+Bucov|31|44.97|26.08
+Bucova|11|45.51|22.64
+Bucovăţ|16|44.30|23.75
+Bucovăț|37|45.76|21.38
+Bucovineni|6|47.85|26.33
+Bucşani|17|44.87|25.65
+Bucşani|19|44.38|25.66
+Bucșenești|2|45.30|24.66
+Bucșenești-Lotași|2|45.01|24.97
+Bucșești|3|46.48|26.58
+Bucșoaia|34|47.54|25.81
+Bucu|23|44.61|27.49
+Bucureşci|22|46.13|22.90
+Buda|3|46.67|26.72
+Buda|10|45.50|26.90
+Buda|24|47.40|26.68
+Buda|31|44.82|26.19
+Buda|39|46.76|27.42
+Budacu de Jos|5|47.08|24.52
+Budacu de Sus|5|47.06|24.66
+Budăi|24|47.22|27.22
+Budeasa|2|45.02|24.85
+Budeasa Mică|2|44.95|24.85
+Budeni|34|47.41|26.66
+Budeşti|5|46.88|24.25
+Budeşti|15|44.23|26.47
+Budeşti|26|47.73|23.95
+Budești|29|46.94|26.71
+Budești|40|45.63|27.06
+Budeşti|41|45.05|24.38
+Budila|7|45.67|25.80
+Budureasa|4|46.67|22.50
+Buduslău|4|47.40|22.27
+Buești|23|44.54|27.19
+Buftea|25|44.56|25.95
+Bughea de Jos|2|45.27|25.00
+Bughea de Jos|31|45.18|26.02
+Bughea de Sus|2|45.30|25.03
+Buhalnița|24|47.38|26.92
+Buhoci|3|46.57|27.02
+Buhuşi|3|46.72|26.70
+Bujoreni|36|44.12|25.63
+Bujoreni|41|45.14|24.36
+Bujoru|36|43.72|25.57
+Bulbucata|19|44.28|25.80
+Bulgăruș|37|45.92|20.82
+Buliga|23|44.36|27.79
+Bulz|4|46.92|22.68
+Bulzeşti|16|44.53|23.88
+Bulzeștii de Sus|22|46.30|22.76
+Bumbeşti-Jiu|20|45.17|23.40
+Buneşti|7|46.10|25.05
+Bunești|34|47.53|26.29
+Buneşti|39|46.83|27.97
+Buneşti|41|45.12|24.18
+Bungetu|17|44.84|25.54
+Bunila|22|45.70|22.67
+Bunteşti|4|46.62|22.47
+Burca|40|45.91|26.95
+Buriaș|25|44.73|25.98
+Burila Mare|27|44.45|22.57
+Burjuc|22|45.95|22.48
+Burla|34|47.79|25.93
+Bursuceni|34|47.65|26.48
+Burueneşti|10|45.32|26.35
+Buruienești|29|47.00|26.98
+Burzuc|4|47.16|22.17
+Bușca|30|44.11|24.80
+Buşteni|31|45.40|25.53
+Bustuchin|20|44.97|23.73
+Butea|24|47.07|26.92
+Buteni|1|46.32|22.12
+Butimanu|17|44.68|25.90
+Butoieşti|27|44.58|23.37
+Buturugeni|19|44.37|25.84
+Buza|12|46.90|24.15
+Buzău|10|45.15|26.83
+Buzescu|36|44.02|25.23
+Buziaş|37|45.65|21.60
+Buznea|24|47.20|27.02
+Buzoeşti|2|44.58|24.92
+Căbeşti|4|46.77|22.37
+Cacica|34|47.63|25.90
+Căciulați|25|44.63|26.17
+Cadea|4|47.31|22.06
+Căianu|12|46.78|23.92
+Căianu Mic|5|47.23|24.15
+Căianu Mic|12|46.80|23.89
+Câinenii Mici|41|45.48|24.30
+Căiuți|3|46.18|26.93
+Căiuţi-Sat|3|46.18|26.93
+Cajvana|34|47.70|25.97
+Călacea|4|46.68|21.93
+Calafat|16|43.99|22.93
+Calafindeşti|34|47.85|26.12
+Călan|22|45.73|22.98
+Călăraşi|6|47.61|27.26|2
+Călăraşi|12|46.48|23.87
+Călăraşi|15|44.21|27.31
+Călăraşi|16|43.79|24.04
+Călăţele|12|46.77|23.02
+Căldăraru|2|44.45|24.95
+Căldăraru|25|44.41|26.26
+Căldărăști|10|44.89|27.03
+Călimăneşti|41|45.23|24.33
+Călina|41|44.70|24.25
+Călineşti|2|44.82|25.05
+Călineşti|26|47.78|23.97
+Călinești|30|44.08|24.69
+Călinești|34|47.80|26.15
+Călineşti|36|44.08|25.23
+Călineşti-Oaş|32|47.90|23.30|1
+Călmăţuiu|36|43.97|24.87
+Călmățuiu de Sus|36|44.03|24.81
+Câlnic||45.88|23.67
+Câlnic|11|45.34|21.86
+Câlnic|20|44.95|23.08
+Calomfirești|36|43.92|25.36
+Calopăr|16|44.17|23.76
+Călugăreni|19|44.17|26.00
+Călugăreni|31|45.08|26.38
+Călui|30|44.45|24.06
+Calvini|10|45.25|26.30
+Camăr|35|47.30|22.62
+Cămăraşu|12|46.78|24.13
+Cămărzana|32|48.00|23.32|1
+Cămin|32|47.73|22.48
+Câmpani|4|46.51|22.52
+Câmpani de Pomezeu|4|46.80|22.32
+Câmpeni||46.37|23.05
+Câmpia Turzii|12|46.55|23.88
+Câmpina|31|45.13|25.73
+Câmpineanca|40|45.71|27.13
+Câmpulung|2|45.27|25.05
+Câmpulung la Tisa|26|47.99|23.77
+Câmpulung Moldovenesc|34|47.53|25.57
+Câmpurelu|19|44.23|26.19
+Câmpuri|40|46.02|26.79
+Câmpurile de Jos|40|46.02|26.78
+Cândeşti|6|47.93|26.20
+Cândeşti|29|46.72|26.58
+Cândeşti Vale|17|45.08|25.22
+Căneşti|10|45.40|26.60
+Căpâlna|4|46.73|22.10
+Căpâlniţa|21|46.37|25.52
+Căpățânenii Pământeni|2|45.32|24.65
+Căpățânești|10|45.18|26.80
+Căpeni|14|46.04|25.58
+Căpleni|32|47.72|22.50
+Caporal Alexa|1|46.34|21.58
+Căpreni|20|44.75|23.62
+Căprioru|17|44.98|25.28
+Capu Câmpului|34|47.51|25.98
+Capu Codrului|34|47.53|25.99
+Capu Piscului|2|45.18|24.98
+Căpuşu Mare|12|46.78|23.30
+Caracal|30|44.12|24.35
+Caraclău|3|46.31|26.72
+Cărand|1|46.45|22.08
+Carani|37|45.91|21.16
+Caransebeş|11|45.42|22.22
+Cărășeu|32|47.74|23.10
+Caraşova|11|45.20|21.87
+Carastelec|35|47.30|22.70
+Caraula|16|44.18|23.25
+Cărbunari|11|44.83|21.74
+Cărbuneşti|31|45.23|26.20
+Carcaliu|38|45.18|28.15
+Cârcea|16|44.27|23.90
+Carei|32|47.68|22.47
+Cârja|39|46.15|28.11
+Cârjiţi|22|45.85|22.83
+Cârjoaia|24|47.34|26.91
+Cârlibaba|34|47.58|25.13
+Cârligele|40|45.68|27.10
+Cârligi|3|46.77|26.85
+Cârlogani|30|44.52|24.15
+Cârna|16|43.89|23.60
+Cârniceni|24|47.34|27.51
+C.a. Rosetti|10|45.05|27.17
+C.A. Rosetti|38|45.30|29.57
+Carpen|16|44.33|23.25
+Cărpinet|4|46.45|22.48
+Cărpiniș|20|45.18|23.58
+Cărpiniş|37|45.79|20.90
+Cârţa|21|46.53|25.75
+Cârţa|33|45.78|24.57
+Cârţişoara|33|45.72|24.58
+Cartojani|19|44.43|25.49
+Căscioarele|15|44.13|26.47
+Căscioarele|19|44.50|25.64
+Căşeiu|12|47.18|23.87
+Casimcea|38|44.72|28.38
+Caşin|3|46.20|26.75
+Cașoca|10|45.49|26.27
+Căstău|22|45.81|23.21
+Castelu|13|44.26|28.34
+Castranova|16|44.12|24.02
+Castrele Traiane|16|44.23|23.14
+Caţa|7|46.08|25.27
+Catalina|14|45.97|26.15
+Cataloi|38|45.10|28.73
+Cătămărești-Deal|6|47.77|26.60
+Catane|16|43.93|23.41
+Catanele|30|44.38|24.56
+Câţcău|12|47.20|23.78
+Căteasca|2|44.77|25.08
+Cățelu|25|44.40|26.22
+Cătina|10|45.30|26.25
+Cătina|12|46.85|24.18
+Cătina|31|45.01|25.78
+Cătunele|20|44.86|22.91
+Căuaş|32|47.57|22.55
+Cavadineşti|18|46.07|28.02
+Cavnic|26|47.65|23.82
+Cazaci|17|44.80|25.55
+Căzăneşti|23|44.62|27.02
+Căzăneşti|27|44.72|22.89
+Cazasu|8|45.27|27.89
+Ceacu|15|44.27|27.25
+Ceahlău|29|47.05|25.97
+Ceamurlia de Jos|38|44.73|28.72
+Ceamurlia de Sus|38|44.76|28.61
+Ceanu Mare|12|46.67|23.95
+Ceardac|40|45.67|27.17
+Ceatalchioi|38|45.28|28.78
+Ceauru|20|45.01|23.20
+Cefa|4|46.92|21.73
+Cegani|23|44.46|27.90
+Cehal|32|47.38|22.60
+Cehei|35|47.26|22.78
+Cehu Silvaniei|35|47.41|23.17
+Ceica|4|46.85|22.18
+Celaru|16|44.05|24.13
+Cenad|37|46.13|20.58
+Cenade||46.05|24.02
+Cenei|37|45.72|20.90
+Cepari|30|44.50|24.17
+Ceparii Pământeni|2|45.22|24.57
+Cepleniţa|24|47.38|27.02
+Ceptura de Jos|31|45.02|26.33
+Ceptura de Sus|31|45.02|26.32
+Ceraşu|31|45.32|26.03
+Cerăt|16|44.07|23.67
+Cerbăl|22|45.78|22.72
+Cerchezu|13|43.82|28.10|3
+Cerdac|3|46.24|26.52
+Cergău Mare||46.10|23.92
+Cergău Mic||46.08|23.94
+Cermei|1|46.55|21.85
+Cerna|38|45.08|28.32
+Cernat|14|45.95|26.03
+Cernăteşti|10|45.27|26.77
+Cernăteşti|16|44.45|23.43
+Cernavodă|13|44.34|28.03
+Cernele|16|44.33|23.74
+Cerneşti|26|47.52|23.75
+Cerneți|27|44.63|22.71
+Cernetu|36|43.91|25.46
+Cernica|25|44.42|26.28
+Cernişoara|41|45.03|23.98
+Cernu|3|46.47|26.58
+Certeju de Sus|22|45.97|22.97
+Cerţeşti|18|46.02|27.62
+Certeze|32|47.90|23.47
+Ceru-Băcăinţi||45.98|23.25
+Cervenia|36|43.83|25.47
+Cetariu|4|47.13|22.02
+Cetate|16|44.10|23.05
+Cetatea|19|43.95|25.93
+Cetatea de Baltă||46.25|24.17
+Cetăţeni|2|45.20|25.18
+Ceuașu de Câmpie|28|46.63|24.52
+Cezieni|30|44.18|24.27
+Checea|37|45.75|20.84
+Cheia|41|45.18|24.22
+Chelința|26|47.45|23.32
+Chendrea|35|47.12|23.30
+Chendu|28|46.39|24.73
+Cherechiu|4|47.38|22.13
+Chereluș|1|46.47|21.71
+Cheșereu|4|47.43|22.11
+Chesinț|1|46.05|21.58
+Cheț|4|47.42|22.34
+Cheţani|28|46.47|24.03
+Chevereşu Mare|37|45.67|21.49
+Chiajna|25|44.46|25.97
+Chibed|28|46.53|24.96
+Chichiş|14|45.78|25.80
+Chier|1|46.34|21.82
+Chieşd|35|47.38|22.88
+Chiheru de Jos|28|46.68|24.88
+Chilia Veche|38|45.42|29.28
+Chilii|29|46.80|27.03
+Chiliile|10|45.45|26.58
+Chinteni|12|46.87|23.53
+Chintinici|29|46.83|26.49
+Chiochiş|5|46.98|24.18
+Chiojdeanca|31|45.17|26.27
+Chiojdeni|40|45.55|26.87
+Chiojdu|10|45.35|26.20
+Chiraftei|18|45.77|28.03
+Chircești|39|46.85|27.85
+Chiriacu|19|44.05|25.78
+Chirnogeni|13|43.90|28.23
+Chirnogi|15|44.12|26.57
+Chirpăr|33|45.90|24.60
+Chiscani|8|45.18|27.93
+Chișcăreni|24|47.47|27.20|2
+Chiselet|15|44.18|26.85
+Chisindia|1|46.28|22.10
+Chişineu-Criş|1|46.53|21.52
+Chişlaz|4|47.28|22.23
+Chișoda|37|45.70|21.21
+Chitila|25|44.51|25.98
+Chițoc|39|46.60|27.67
+Chițorani|31|44.97|26.12
+Chiuiești|12|47.30|23.88
+Chiuza|5|47.23|24.25
+Ciacova|37|45.51|21.13
+Cicănești|2|45.25|24.61
+Cicârlău|26|47.69|23.40
+Ciceu|21|46.41|25.78
+Ciceu-Giurgeşti|5|47.25|24.02
+Ciceu-Mihăiești|5|47.19|23.97
+Ciclova-Română|11|45.01|21.72
+Cidreag|32|47.99|22.96|1
+Cilibia|10|45.07|27.07
+Cilieni|30|43.90|24.62
+Cincu|7|45.92|24.80
+Cintei|1|46.44|21.57
+Ciobanu|13|44.72|27.99
+Ciocănari|17|44.70|25.98
+Ciocăneşti|15|44.20|27.07
+Ciocăneşti|17|44.60|25.85
+Ciocănești|34|47.48|25.28
+Ciocani|39|46.26|27.56
+Ciocârlia|13|44.10|28.28
+Ciocârlia|23|44.80|26.67
+Ciocârlia de Sus|13|44.12|28.33
+Ciochina|23|44.58|27.07
+Ciochiuța|27|44.60|23.12
+Ciocile|8|44.82|27.23
+Ciofliceni|25|44.68|26.12
+Ciofrângeni|2|45.08|24.53
+Ciohorăni|24|47.14|26.69
+Ciolpani|25|44.73|26.08
+Ciomăgeşti|2|44.83|24.45
+Ciorani|40|45.99|27.22
+Cioranii de Jos|31|44.82|26.42
+Cioranii de Sus|31|44.84|26.39
+Ciorăști|18|46.11|27.45
+Ciorăşti|40|45.43|27.30
+Cioroboreni|27|44.39|22.76
+Ciorogârla|25|44.44|25.88
+Cioroiași|16|44.08|23.45
+Ciorteşti|24|46.90|27.83
+Cipău|28|46.45|24.28
+Ciprian Porumbescu|34|47.57|26.07
+Cireșoaia|3|46.25|26.55
+Cireșoaia|5|47.14|24.06
+Cireşu|8|44.95|27.35
+Cireşu|27|44.82|22.54
+Cislău|10|45.25|26.37
+Cișmele|18|45.52|27.93
+Cisnădie|33|45.72|24.15
+Ciuani|36|44.23|25.65
+Ciucani|21|46.26|25.95
+Ciucea|12|46.95|22.82
+Ciuchici|11|44.94|21.61
+Ciucsângeorgiu|21|46.32|25.95
+Ciucurova|38|44.93|28.48
+Ciudanoviţa|11|45.14|21.80
+Ciugheș|3|46.52|26.12
+Ciugud||46.05|23.62
+Ciulnița|2|44.79|25.15
+Ciulniţa|23|44.53|27.35
+Ciumani|21|46.68|25.52
+Ciumbrud||46.31|23.76
+Ciumeghiu|4|46.73|21.58
+Ciumești|32|47.66|22.34
+Ciuperceni|20|44.93|23.02
+Ciuperceni (Comuna Ciuperceni)|36|43.77|24.95|3
+Ciuperceni (Comuna Cosmeşti)|36|44.32|25.38
+Ciupercenii Noi|16|43.91|22.95
+Ciupercenii Vechi|16|43.95|22.89
+Ciurea|24|47.05|27.57
+Ciurila|12|46.65|23.55
+Ciuruleasa||46.25|23.03
+Ciușlea|40|45.79|27.31
+Ciutelec|4|47.26|22.39
+Cizer|35|47.07|22.88
+Cleanov|16|44.35|23.21
+Cleja|3|46.42|26.90
+Clejani|19|44.32|25.70
+Clinceni|25|44.37|25.95
+Clit|34|47.75|25.86
+Clocotici|11|45.24|21.83
+Cloșani|20|45.07|22.80
+Cluj-Napoca|12|46.77|23.60
+Coada Izvorului|31|44.86|25.82
+Coarnele Caprei|24|47.38|27.10
+Coaș|26|47.54|23.59
+Cobadin|13|44.08|28.22
+Cochirleanca|10|45.22|27.03
+Cociu|5|47.20|24.23
+Cociuba Mare|4|46.73|22.00
+Coconi|15|44.25|26.88
+Cocora|23|44.73|27.05
+Cocorăștii Colț|31|44.83|25.90
+Cocorăștii Mislii|31|45.09|25.92
+Cocoreni|20|44.83|23.31
+Cocu|2|44.87|24.65
+Codăeşti|39|46.87|27.75
+Codlea|7|45.70|25.45
+Cogealac|13|44.55|28.57
+Cogeasca|24|47.17|27.39
+Cojasca|17|44.72|25.85
+Cojocna|12|46.75|23.83
+Colacu|17|44.67|25.76
+Colacu|34|47.54|25.37
+Colceag|31|44.95|26.35
+Colelia|23|44.76|27.01
+Colibași|2|44.94|24.91
+Colibaşi|19|44.20|26.19
+Coloneşti|3|46.57|27.30
+Coloneşti|30|44.65|24.67
+Colonia Bod|7|45.76|25.60
+Colonia Fabricii|37|45.77|22.31
+Coltău|26|47.60|23.52
+Colţi|10|45.38|26.38
+Comana|13|43.90|28.32
+Comana|19|44.17|26.14
+Comana de Jos|7|45.91|25.23
+Comana de Sus|7|45.90|25.27
+Comanca|30|44.08|24.36
+Comanda|27|44.65|23.16
+Comandău|14|45.76|26.28
+Comăneşti|3|46.42|26.44
+Comănești|34|47.67|25.99
+Comani|30|44.18|24.49
+Comarna|24|47.05|27.78
+Comarnic|31|45.25|25.63
+Comişani|17|44.88|25.58
+Comloşu Mare|37|45.89|20.63
+Comoșteni|16|43.87|23.86
+Comuna Radomireşti|30|44.08|24.68
+Conceşti|6|48.17|26.55
+Condeești|23|44.63|26.69
+Conduratu|31|44.97|26.43
+Conop|1|46.10|21.88
+Constanţa|13|44.18|28.63
+Constantin Brâncoveanu|15|44.48|27.41
+Constantin Daicoviciu|11|45.55|22.15
+Conțești|2|44.98|25.01
+Conțești|17|44.69|25.64
+Conțești|24|47.31|26.66
+Conţeşti|36|43.80|25.48
+Copăcel|4|46.98|22.17
+Copăcele|11|45.50|22.10
+Copăcelu|41|45.07|24.31
+Copăceni|12|46.60|23.74
+Copăceni|25|44.26|26.09
+Copăceni|41|45.00|23.98
+Copaciu|19|44.18|25.77
+Copălău|6|47.62|26.83
+Copalnic Mănăştur|26|47.50|23.68
+Copşa Mică|33|46.12|24.25
+Corabia|30|43.78|24.50
+Corbasca|3|46.28|27.17
+Corbeanca|25|44.60|26.05
+Corbeni|2|45.30|24.65
+Corbi|2|45.28|24.80
+Corbii Mari|17|44.55|25.50
+Corbiţa|40|46.15|27.30
+Corbu|10|45.32|26.25
+Corbu|13|44.38|28.65
+Corbu|21|46.98|25.70
+Corbu|30|44.48|24.72
+Corbu Nou|8|45.41|27.59
+Corcova|27|44.70|23.05
+Cordăreni|6|47.98|26.58
+Cordău|4|46.95|21.98
+Cordun|29|46.95|26.87
+Corlăţel|27|44.40|22.93
+Corlăteni|6|47.93|26.55
+Corlătești|31|44.91|26.09
+Cormaia|5|47.37|24.68
+Cornățel|2|44.58|24.95
+Cornăţelu|17|44.75|25.67
+Cornea|11|45.03|22.32
+Cornereva|11|45.07|22.42
+Corneşti|12|47.03|23.68
+Corneşti|17|44.78|25.87
+Cornești|28|46.29|24.21
+Cornetu|25|44.34|25.94
+Cornetu|40|45.50|27.05
+Corni|6|47.65|26.58
+Corni|18|45.85|27.77
+Corni-Albești|39|46.52|27.87
+Cornu de Jos|31|45.16|25.70
+Cornu de Sus|31|45.17|25.70
+Cornu Luncii|34|47.47|26.15
+Cornuțel|11|45.43|22.10
+Corocăiești|34|47.63|26.48
+Corod|18|45.90|27.62
+Coroieni|26|47.37|23.77
+Coroieşti|39|46.24|27.49
+Coroisânmartin|28|46.40|24.60
+Coronini|11|44.68|21.69
+Coropceni|24|46.94|27.84
+Corunca|28|46.52|24.62
+Corund|21|46.47|25.18
+Cosâmbeşti|23|44.56|27.43
+Coșani|41|45.01|24.19
+Coşbuc|5|47.37|24.39
+Coşeiu|35|47.32|22.98
+Coşereni|23|44.68|26.57
+Coşeşti|2|45.07|24.87
+Cosmeşti|18|45.87|27.31
+Cosmeşti|36|44.30|25.38
+Cosmeștii-Vale|18|45.87|27.29
+Cosmina de Jos|31|45.15|25.88
+Coșna|34|47.37|25.18
+Cosoba|19|44.52|25.82
+Coşoveni|16|44.25|23.93
+Costache Negri|18|45.70|27.72
+Costâna|34|47.69|26.12
+Coşteiu|37|45.74|21.85
+Costeşti|2|44.67|24.88
+Costești|6|47.80|26.68
+Costeşti|10|45.05|26.77
+Costești|20|44.73|23.44
+Costești|24|47.23|26.93
+Costeşti|39|46.50|27.75
+Costeşti|41|45.15|24.07
+Costeștii din Deal|17|44.68|25.49
+Costeştii din Vale|17|44.65|25.48
+Costineşti|13|43.95|28.63
+Costişa|29|46.75|26.65
+Costuleni|24|47.03|27.85
+Coșula|6|47.63|26.78
+Coțatcu|10|45.47|27.01
+Coteana|30|44.30|24.47
+Cotenești|2|45.23|25.19
+Coteşti|40|45.65|27.05
+Cotmeana|2|44.97|24.62
+Cotnari|24|47.35|26.98
+Coţofăneşti|3|46.15|26.98
+Coţofenii din Dos|16|44.43|23.62
+Coțofenii din Față|16|44.46|23.66
+Cotumba|3|46.50|26.19
+Coţuşca|6|48.13|26.85
+Cotu Vameș|29|46.91|26.96
+Covăsinţ|1|46.20|21.60
+Covasna|14|45.85|26.18
+Covasna|24|47.00|27.85
+Covrigi|20|44.74|23.15
+Cozia|24|47.00|27.89
+Cozieni|10|45.33|26.48
+Cozma|28|46.82|24.53
+Cozmeni|21|46.23|25.94
+Cozmeşti|24|46.88|27.98
+Cozmești|39|46.73|27.50
+Crăcăoani|29|47.10|26.31
+Cracăul Negru|29|47.09|26.24
+Crăciunei|30|44.15|24.66
+Crăciunelu de Jos||46.17|23.83
+Crăciunești|26|47.96|23.98
+Crăciuneşti|28|46.48|24.58
+Craidorolţ|32|47.62|22.70
+Crăiești|18|45.94|27.81
+Crăieşti|28|46.30|24.19
+Crăiești|28|46.76|24.42
+Craiova|16|44.32|23.80
+Craiva|1|46.58|21.97
+Crâmpoia|30|44.30|24.75
+Crângeni|36|44.03|24.78
+Crângu|36|43.85|25.07
+Crângurile de Sus|17|44.77|25.24
+Crasna|20|45.17|23.50
+Crasna|35|47.17|22.90
+Crasna Vișeului|26|47.83|24.23|1
+Creaca|35|47.20|23.25
+Creţeni|41|44.68|24.18
+Crețești|25|44.28|26.14
+Crețești|39|46.63|27.95
+Crevedia|17|44.60|25.93
+Crevedia Mare|19|44.43|25.63
+Crevenicu|36|44.24|25.59
+Cricău||46.18|23.57
+Criciova|37|45.63|22.07
+Crișan|38|45.17|29.39
+Crişan|38|44.97|29.47
+Crişcior|22|46.12|22.87
+Crişeni|35|47.23|23.05
+Cristeşti|6|47.63|26.73
+Cristești|24|47.16|27.08
+Cristeşti|24|47.27|26.57
+Cristeşti|28|46.50|24.48
+Cristeștii Ciceului|5|47.19|24.10
+Cristian|7|45.62|25.47
+Cristian|33|45.78|24.03
+Cristineşti|6|48.10|26.38
+Criştioru de Jos|4|46.42|22.53
+Cristolţ|35|47.20|23.43
+Cristur|22|45.83|22.94
+Cristuru Secuiesc|21|46.28|25.03
+Crivăț|15|44.19|26.44
+Crivești|24|47.32|26.78
+Crivina|7|45.58|25.98
+Crivina|31|44.79|26.06
+Crizbav|7|45.82|25.47
+Croitori|17|44.58|25.41
+Crovu|17|44.59|25.54
+Crucea|13|44.53|28.23
+Crucea|24|47.17|27.17
+Crucea|34|47.35|25.62
+Crucişor|32|47.68|23.25
+Crușeț|20|44.63|23.67
+Crușovu|30|43.92|24.41
+Cubulcut|4|47.32|22.19
+Cuca|2|44.95|24.52
+Cuca|18|45.73|27.88
+Cucerdea|28|46.40|24.27
+Cuci|28|46.47|24.15
+Cuciulata|7|45.94|25.28
+Cucueți|36|44.18|24.95
+Cucuieți (Comuna Dofteana)|3|46.33|26.56
+Cucuieți (Comuna Solonţ)|3|46.59|26.53
+Cucuruzu|19|44.08|25.73
+Cucuteni|24|47.28|26.93
+Cudalbi|18|45.78|27.70
+Cuejdiu|29|46.99|26.29
+Cugir||45.84|23.37
+Cujmir|27|44.21|22.93
+Culciu Mic|32|47.76|23.03
+Culmea|13|44.26|28.47
+Cumpăna|13|44.12|28.57
+Cungrea|30|44.67|24.38
+Cupşeni|26|47.55|23.93
+Curăţele|4|46.70|22.42
+Curcani|15|44.20|26.58
+Curtea|37|45.82|22.30
+Curtea de Argeş|2|45.13|24.67
+Curteşti|6|47.72|26.65
+Curtici|1|46.35|21.30
+Curtişoara|30|44.50|24.33
+Curtuișeni|4|47.55|22.20
+Cut||45.94|23.67
+Cut|29|46.88|26.42
+Cuvin|1|46.17|21.59
+Cuzap|4|47.20|22.42
+Cuzăplac|35|46.97|23.20
+Cuza Vodă (Comuna Salcia Tudor)|8|45.39|27.45
+Cuza Vodă (Comuna Stăncuţa)|8|44.93|27.73
+Cuza Vodă|13|44.29|28.31
+Cuza Vodă|15|44.27|27.27
+Cuza Vodă|18|45.60|27.79
+Cuzdrioara|12|47.17|23.92
+Dăbâca|12|46.98|23.67
+Dăbuleni|16|43.80|24.08
+Dăeni|38|44.83|28.12
+Dăești|41|45.20|24.39
+Dăeşti|41|44.97|24.11
+Dagâţa|24|46.93|27.18
+Daia|19|44.00|25.98
+Daia Română||46.02|23.67
+Dalboșeț|11|44.86|21.96
+Dâlga-Gară|15|44.43|27.05
+Dalnic|14|45.92|25.99
+Dămăcușeni|26|47.46|23.91
+Dâmbău|28|46.32|24.23
+Dâmbovicioara|2|45.45|25.23
+Dâmbovicioara|17|44.68|25.55
+Dâmbroca|10|45.12|26.96
+Dâmbu|31|45.05|25.89
+Dămieneşti|3|46.73|26.98
+Dămoc|3|46.47|26.87
+Dămuc|29|46.80|25.90
+Dănceu|27|44.36|22.72
+Dănciuleşti|20|44.73|23.75
+Dancu|24|47.15|27.67
+Dăneasa|30|44.15|24.57
+Daneş|28|46.22|24.70
+Dăneşti|20|44.97|23.33
+Dăneşti|21|46.52|25.75
+Dăneşti|39|46.85|27.67
+Dăneţi|16|43.98|24.05
+Dângeni|6|47.85|26.97
+Dara|32|47.82|22.75
+Darabani|6|48.18|26.58
+Dărăşti-Ilfov|25|44.31|26.02
+Dărăști-Vlașca|19|44.29|26.01
+Dârjiu|21|46.20|25.20
+Dârlos|33|46.18|24.40
+Dărmăneşti|2|45.02|24.90
+Dărmăneşti|3|46.37|26.48
+Dărmăneşti|17|44.92|25.78
+Dărmăneşti|34|47.73|26.15
+Darova|37|45.64|21.77
+Darova Nouă|37|45.63|21.77
+Dârvari|25|44.42|25.88
+Dârvari|27|44.20|23.05
+Dârza|17|44.60|25.95
+Dăscălești|10|45.41|27.25
+Dascălu|25|44.60|26.23
+Davideşti|2|45.02|25.03
+Deaj|28|46.35|24.40
+Dealu|19|44.40|25.65
+Dealu|21|46.40|25.30
+Dealu Aluniș|41|44.98|23.87
+Dealu Dănicei|41|44.90|24.43
+Dealu Frumos|17|45.19|25.41
+Dealu Mare|17|45.16|25.45
+Dealu Morii|3|46.32|27.23
+Decebal|32|47.77|22.76
+Decindeni|17|44.91|25.33
+Deda|28|46.93|24.90
+Dedrad|28|46.83|24.66
+Dedulești|8|45.15|27.39
+Dedulești|10|45.47|26.97
+Dej|12|47.15|23.87
+Deja|35|47.36|23.18
+Dejești|30|44.83|24.36
+Deleni|3|46.35|26.78
+Deleni|13|44.10|28.02
+Deleni|24|47.47|26.88
+Deleni|28|46.26|24.34
+Deleni|39|46.55|27.75
+Deleşti|39|46.70|27.55
+Demacușa|34|47.70|25.50
+Densuş|22|45.58|22.80
+Denta|37|45.35|21.25
+Deparați|36|44.28|25.22
+Derna|4|47.20|22.30
+Dersca|6|47.98|26.20
+Derșida|35|47.39|22.80
+Desa|16|43.87|23.03
+Deseşti|26|47.77|23.85
+Deta|37|45.39|21.22
+Deva|22|45.88|22.90
+Devesel|27|44.47|22.67
+Deveselu|30|44.07|24.38
+Dezmir|12|46.76|23.72
+Dezna|1|46.40|22.25
+Dichiseni|15|44.23|27.53
+Diculești|41|44.59|23.99
+Didești|36|44.22|24.88
+Dieci|1|46.32|22.25
+Dimăcheni|6|47.91|26.55
+Diosig|4|47.30|22.00
+Dioșod|35|47.29|23.02
+Dioşti|16|44.12|24.18
+Dițești|31|44.98|25.73
+Ditrău|21|46.82|25.52
+Doanca|30|43.85|24.65
+Doba|32|47.73|22.72
+Dobârceni|6|47.82|27.07
+Dobârlău|14|45.73|25.88
+Doboșeni|14|46.12|25.59
+Dobra||45.77|23.64
+Dobra|17|44.78|25.72
+Dobra|22|45.92|22.57
+Dobra|32|47.49|22.83
+Dobreni|19|44.25|26.21
+Dobreni|29|46.98|26.42
+Dobreni|36|44.42|25.12
+Dobreşti|2|44.97|25.13
+Dobreşti|4|46.85|22.30
+Dobreşti|16|43.97|23.95
+Dobreţu|30|44.50|23.95
+Dobric|5|47.25|24.13
+Dobridor|16|44.12|23.17
+Dobrin|35|47.28|23.13
+Dobrița|20|45.14|23.17
+Dobroeşti|25|44.45|26.18
+Dobromir|13|44.02|27.78|3
+Dobrosloveni|30|44.18|24.37
+Dobroteasa|30|44.78|24.38
+Dobrotești|16|43.96|24.12
+Dobroteşti|36|44.28|24.88
+Dobrotinet|30|44.48|24.35
+Dobrotu|2|45.21|24.66
+Dobrovăţ|24|46.95|27.70
+Dobrun|30|44.27|24.22
+Dobrușa|41|44.63|24.21
+Dochia|29|46.91|26.57
+Doclin|11|45.30|21.65
+Dodeni|29|46.93|26.09
+Dodești|39|46.35|27.89
+Doftana|31|45.15|25.80
+Dofteana|3|46.32|26.52
+Dognecea|11|45.27|21.76
+Doiceşti|17|44.98|25.40
+Dolhasca|34|47.43|26.60
+Dolheşti|24|46.87|27.90
+Dolhești|29|47.21|26.07
+Dolheștii-Mari|34|47.45|26.51
+Dolheștii Mici|34|47.44|26.55
+Doljeşti|29|47.03|26.98
+Domănești|32|47.71|22.59
+Domaşnea|11|45.08|22.32
+Domneşti|2|45.20|24.83
+Domnești|25|44.40|25.92
+Domneşti-Sârbi|25|44.38|25.92
+Domnești-Târg|40|46.02|27.18
+Domnița|24|47.02|27.34
+Dorgoş|1|46.05|21.83
+Dor Mărunt|15|44.45|26.92
+Dorna-Arini|34|47.34|25.41
+Dorna Cândrenilor|34|47.35|25.25
+Dorneşti|34|47.87|26.00
+Dorobanți|1|46.35|21.24
+Dorobanți|6|47.88|26.65
+Dorobanțu|13|44.41|28.33
+Dorobanţu|15|44.22|26.95
+Dorobanțu|15|44.35|26.39
+Dorobanţu|38|44.95|28.27
+Dorohoi|6|47.95|26.40
+Dorolţ|32|47.85|22.82
+Doştat||45.97|23.85
+Dracea|36|43.85|25.05
+Dracșani|6|47.63|26.93
+Drăcşani|36|44.22|24.98
+Drăcșenei|36|44.23|24.99
+Drăgăești Ungureni|17|44.95|25.31
+Dragalina|15|44.43|27.32
+Drăgăneasa|31|45.10|25.68
+Drăgăneşti|4|46.62|22.38
+Drăgăneşti|18|45.78|27.47
+Drăgănești|29|47.31|26.41
+Drăgăneşti|31|44.82|26.30
+Drăgăneşti de Vede|36|44.13|25.05
+Drăgăneşti-Olt|30|44.17|24.53
+Drăgăneşti-Vlaşca|36|44.10|25.60
+Drăganu-Olteni|2|44.93|24.72
+Drăgăşani|41|44.65|24.27
+Drăgeşti|4|46.88|22.13
+Drăghiceni|30|44.13|24.25
+Drăghici|2|45.13|25.05
+Drăghinești|36|44.43|25.43
+Dragodana|17|44.73|25.35
+Dragodănești|17|45.06|25.24
+Drăgoești|23|44.57|26.54
+Drăgoeşti|41|44.82|24.30
+Drăgoeşti-Snagov|23|44.57|26.53
+Drăgoiești|34|47.55|26.08
+Dragomir|3|46.41|26.63
+Dragomireşti|17|44.92|25.33
+Dragomireşti|26|47.67|24.29
+Dragomireşti|29|47.02|26.53
+Dragomireşti|39|46.63|27.35
+Dragomirești-Deal|25|44.46|25.94
+Dragomireşti-Vale|25|44.48|25.93
+Dragoslavele|2|45.35|25.17
+Dragosloveni|40|46.00|26.67
+Dragoș Vodă|15|44.43|27.15
+Drăgoteşti|16|44.25|24.10
+Drăgoteşti|20|44.80|23.17
+Dragu|35|47.02|23.40
+Drăgugești|3|46.37|26.77
+Drăguș|7|45.76|24.78
+Drăguşeni|6|48.02|26.82
+Drăguşeni|18|45.97|27.75
+Drăgușeni|24|46.90|27.51
+Drăgușeni|32|47.91|23.08|1
+Drăguşeni|34|47.28|26.48
+Drăguţeşti|20|44.97|23.23
+Drajna de Jos|31|45.22|26.05
+Drajna de Sus|31|45.26|26.07
+Drajna Nouă|15|44.42|27.38
+Drânceni|39|46.80|28.13|2
+Drănic|16|44.06|23.85
+Dranovățu|30|44.44|24.28
+Drauț|1|46.26|21.81
+Draxini|6|47.65|26.82
+Dridu|23|44.70|26.45
+Drobeta-Turnu Severin|27|44.63|22.65
+Dubova|27|44.62|22.27
+Duda|39|46.75|28.04
+Dudașu|27|44.65|22.70
+Dudeşti|8|44.89|27.43
+Dudeștii Noi|37|45.84|21.10
+Dudeştii Vechi|37|46.05|20.48
+Dudu|36|43.98|24.68
+Dulcești|13|43.91|28.55
+Dulceşti|29|46.97|26.77
+Dumbrava|3|46.31|26.89
+Dumbrava|24|47.08|27.55
+Dumbrava|29|47.22|26.46
+Dumbrava|31|44.88|26.18
+Dumbrava|32|47.84|23.08|1
+Dumbrava|37|45.82|22.12
+Dumbrava de Sus|27|44.52|23.12
+Dumbrava Roşie|29|46.88|26.43
+Dumbrăveni|13|43.93|27.98
+Dumbrăveni|33|46.23|24.57
+Dumbrăveni|34|47.65|26.42
+Dumbrăveni|40|45.53|27.12
+Dumbrăveşti|31|45.08|26.00
+Dumbrăvița|6|48.02|26.43
+Dumbrăviţa|7|45.77|25.43
+Dumbrăvița|24|47.25|26.84
+Dumbrăviţa|26|47.60|23.65
+Dumbrăvița|34|47.40|26.35
+Dumbrăviţa|37|45.80|21.24
+Dumeni|6|48.01|26.54
+Dumeşti|24|47.18|27.35
+Dumeşti|39|46.85|27.28
+Dumitra|5|47.22|24.48
+Dumitrești|30|44.68|24.32
+Dumitrești|40|45.55|26.93
+Dumitrița|5|47.07|24.63
+Dunăreni|13|44.20|27.79
+Durneşti|6|47.77|27.10
+Eforie|13|44.04|28.65
+Eforie Nord|13|44.07|28.63
+Eforie Sud|13|44.02|28.65
+Eftimie Murgu|11|44.90|22.09
+Eliseni|21|46.29|24.94
+Emil Racoviță|39|46.87|27.68
+Enisala|38|44.88|28.82
+Epureni (Comuna Duda Epureni)|39|46.71|28.04
+Epureni (Comuna Epureni)|39|46.25|27.91
+Erbiceni|24|47.27|27.23
+Eremitu|28|46.67|24.93
+Ernei|28|46.61|24.64
+Eşelniţa|27|44.70|22.36
+Estelnic|14|46.10|26.21
+Ezeriş|11|45.41|21.89
+Făcăeni|23|44.57|27.90
+Făcăi|16|44.27|23.82
+Făclia|13|44.28|28.11
+Făgăraș|7|45.85|24.97
+Făget|3|46.59|26.05
+Făget|37|45.85|22.18
+Făgeţelu|30|44.78|24.53
+Făgetu|2|44.91|24.91
+Făgetu|31|45.14|26.02
+Falaștoaca|19|44.19|26.18
+Falcău|34|47.91|25.47|1
+Fălciu|39|46.30|28.14|2
+Fălcoiu|30|44.23|24.37
+Fălticeni|34|47.45|26.30
+Fântâna Mare|34|47.41|26.30
+Fântânele|1|46.12|21.38
+Fântânele|13|44.61|28.58
+Fântânele|17|44.72|25.87
+Fântânele|18|45.70|28.00
+Fântânele|24|47.41|27.18
+Fântânele|28|46.42|24.75
+Fântânele|31|45.01|26.38
+Fântânele (Comuna Buneşti)|34|47.52|26.32
+Fântânele (Comuna Fântânele)|34|47.57|26.53
+Fântânele|36|43.72|25.29
+Fărăgău|28|46.77|24.52
+Faraoaní|3|46.43|26.90
+Fărău||46.33|24.02
+Fărcaș|16|44.60|23.75
+Fărcaşa|26|47.58|23.33
+Fărcaşa|29|47.17|25.83
+Fărcaşele|30|44.15|24.43
+Fărcășeni|24|47.16|26.90
+Fărcăşeşti|20|44.87|23.20
+Fărcașu de Jos|30|44.14|24.46
+Fârdea|37|45.73|22.17
+Fârliug|11|45.49|21.85
+Fârţăneşti|18|45.82|27.98
+Fărtăţeşti|41|44.78|24.00
+Fâstâci|39|46.73|27.45
+Făurei|8|45.08|27.27
+Făurei|29|46.92|26.68
+Făureşti|41|44.57|24.02
+Feisa||46.23|24.14
+Feldioara|7|45.82|25.60
+Feldru|5|47.28|24.60
+Feleacu|12|46.72|23.62
+Feliceni|21|46.27|25.27
+Felnac|1|46.12|21.15
+Feneș||46.10|23.30
+Ferești|39|46.78|27.70
+Ferestrău-Oituz|3|46.20|26.58
+Feteşti|23|44.38|27.83
+Fetești|24|47.41|26.91
+Fetești-Gară|23|44.42|27.83
+Fibiș|37|45.97|21.42
+Fieni|17|45.13|25.42
+Fierbinți|17|44.51|25.29
+Fierbinții de Jos|23|44.70|26.40
+Fierbinții de Sus|23|44.69|26.40
+Fierbinţi-Târg|23|44.68|26.40
+Fildu de Jos|35|46.93|23.07
+Filia|14|46.14|25.62
+Filiaș|21|46.27|25.02
+Filiaşi|16|44.55|23.52
+Filioara|29|47.16|26.28
+Filipeni|3|46.53|27.18
+Filipeşti|3|46.75|26.88
+Filipeştii de Pădure|31|45.00|25.75
+Filipeştii de Târg|31|44.98|25.78
+Finiş|4|46.63|22.32
+Finta Mare|17|44.80|25.80
+Fișer|7|46.08|25.15
+Fitioneşti|40|45.98|27.05
+Fizeș|11|45.36|21.60
+Fizeşu Gherlii|12|47.02|23.98
+Flămânzi|6|47.55|26.87
+Floreşti|12|46.75|23.49
+Florești|19|44.51|25.70
+Florești|20|44.62|23.53
+Floreşti|27|44.76|22.95
+Floreşti|31|45.05|25.78
+Florica|10|44.91|26.77
+Floroaia|14|45.69|26.02
+Focșani|40|45.70|27.18
+Focuri|24|47.35|27.22|2
+Foeni|37|45.50|20.88
+Foglaş|4|47.25|22.53
+Foieni|32|47.70|22.38
+Folteşti|18|45.75|28.05
+Forăşti|34|47.35|26.47
+Forău|4|46.71|22.20
+Forotic|11|45.23|21.59
+Frasin|34|47.53|25.80
+Frăsinet|15|44.32|26.80
+Frăsinet|36|44.18|25.38
+Frata|12|46.70|24.05
+Frătăuţii Noi|34|47.94|25.84
+Frătăuţii Vechi|34|47.90|25.88
+Frăteşti|19|43.97|25.97
+Fratoștița|16|44.59|23.57
+Frecăţei|8|44.90|28.12
+Frecăţei|38|45.10|28.67
+Frumoasa|3|46.66|26.54
+Frumoasa|21|46.45|25.85
+Frumoasa|36|43.80|25.47
+Frumosu|34|47.62|25.65
+Frumuşani|15|44.30|26.33
+Frumușelu|3|46.28|27.35
+Frumușeni|1|46.10|21.46
+Frumuşica|6|47.53|26.90
+Frumuşiţa|18|45.67|28.07
+Fruntișeni|39|46.21|27.77
+Frunzi|5|46.90|24.33
+Fulga de Jos|31|44.88|26.44
+Fulga de Sus|31|44.90|26.45
+Fundata|7|45.45|25.30
+Fundeni|10|45.29|26.88
+Fundeni|15|44.38|26.35
+Fundeni|18|45.54|27.54
+Fundeni|25|44.46|26.17
+Fundulea|15|44.47|26.52
+Fundu Moldovei|34|47.53|25.40
+Fundu Răcăciuni|3|46.36|26.89
+Furcenii Noi|18|45.81|27.34
+Furculești|36|43.87|25.14
+Furtunești|10|45.46|26.40
+Gâdinţi|29|46.93|27.02
+Găeşti|17|44.72|25.32
+Găgeni|31|45.02|25.95
+Găgeşti|39|46.33|27.97
+Găgești|40|45.86|27.06
+Găiceana|3|46.33|27.22
+Găinești|34|47.42|25.92
+Găiseni|19|44.52|25.65
+Gălăneşti|34|47.92|25.80
+Gălășești|2|44.96|24.79
+Gălăţeni|36|44.22|25.35
+Galaţi|18|45.44|28.05
+Galaţii Bistriţei|5|46.98|24.40
+Gălăuţaş|21|46.91|25.40
+Galbeni|3|46.46|26.95
+Galbenu|8|45.22|27.17
+Gălbinaşi|10|45.08|26.92
+Gălbinași|15|44.32|26.42
+Galda de Jos||46.18|23.62
+Gâldău|15|44.31|27.67
+Găleşti|28|46.52|24.75
+Gâlgău|35|47.28|23.70
+Gâlgău Almaşului|35|47.20|23.33
+Galicea|41|44.92|24.28
+Galicea Mare|16|44.10|23.30
+Galiciuica|16|44.10|23.39
+Galoșpetreu|4|47.48|22.22
+Galșa|1|46.29|21.65
+Găneasa|25|44.49|26.29
+Găneasa|30|44.42|24.28
+Gănești|18|46.09|27.99
+Găneşti|28|46.33|24.35
+Gângiova|16|43.90|23.85
+Gărăgău|36|44.23|25.19
+Gârbău|12|46.83|23.35
+Gârbești|24|46.98|27.30
+Gârbou|35|47.15|23.43
+Gârbova||45.87|23.73
+Gârbovi|23|44.78|26.77
+Gârceni|39|46.77|27.28
+Gârcina|29|46.98|26.35
+Gârcov|30|43.76|24.62
+Gârda de Sus||46.45|22.82
+Gârdani|26|47.55|23.31
+Gârla-Mare|27|44.21|22.77
+Gârleni|3|46.67|26.80
+Gârlenii de Sus|3|46.65|26.79
+Gârliciu|13|44.77|28.08
+Gârnic|11|44.79|21.79
+Garoafa|40|45.78|27.20
+Garvăn|38|45.35|28.16
+Gătaia|37|45.43|21.43
+Găujani|19|43.73|25.70
+Găvănești|10|45.09|27.06
+Găvănești|30|44.42|24.02
+Gavojdia|37|45.62|22.02
+Găzărie|3|46.49|26.52
+Geaca|12|46.87|24.10
+Geamăna|2|44.82|24.89
+Gelu|37|46.01|21.06
+Gemenea Brătulești|17|45.11|25.23
+Gemenele|8|45.28|27.62
+Gemeni|27|44.17|23.08
+General Berthelot|22|45.62|22.88
+Geoagiu|22|45.92|23.20
+George Enescu|6|48.03|26.48
+Gepiu|4|46.93|21.79
+Gheaba|31|45.31|26.01
+Gheboaia|17|44.80|25.75
+Gheboieni|17|44.99|25.31
+Gheja|28|46.45|24.06
+Ghelari|22|45.72|22.78
+Ghelinţa|14|45.95|26.23
+Gheorghe Doja|3|46.38|26.96
+Gheorghe Doja|23|44.62|27.19
+Gheorghe Doja|28|46.47|24.50
+Gheorghe Lazăr|23|44.63|27.45
+Gheorgheni|21|46.72|25.60
+Gheorghieni|12|46.71|23.69
+Gherăeşti|29|47.02|26.82
+Gherăseni|10|45.03|26.79
+Ghergheasa|10|45.27|27.20
+Ghergheşti|39|46.50|27.52
+Gherghiţa|31|44.80|26.27
+Gherla|12|47.03|23.92
+Ghermănești|25|44.69|26.15
+Ghermănești|39|46.83|28.08
+Gherța Mare|32|47.97|23.21|1
+Gherţa Mică|32|47.93|23.23|1
+Gherteniș|11|45.43|21.58
+Ghidfalău|14|45.90|25.85
+Ghidici|16|43.89|23.19
+Ghidigeni|18|46.05|27.50
+Ghighișeni|4|46.55|22.43
+Ghilad|37|45.47|21.14
+Ghimbav|7|45.67|25.50
+Ghimeș|3|46.57|26.09
+Ghimeş-Făget|3|46.58|26.07
+Ghimpați|19|44.20|25.78
+Ghimpați|30|44.15|24.43
+Ghimpețeni|30|44.28|24.77
+Ghindăoani|29|47.11|26.34
+Ghindăreşti|13|44.65|28.03
+Ghindari|28|46.50|24.92
+Ghindeni|16|44.21|23.92
+Ghinești|17|44.75|25.55
+Ghioca|30|44.32|24.73
+Ghiorac|4|46.71|21.68
+Ghioroc|1|46.15|21.58
+Ghioroiu|41|44.70|23.83
+Ghioșești|31|45.24|25.63
+Ghirdoveni|17|44.94|25.67
+Ghiroda|37|45.76|21.30
+Ghizdăvești|16|44.06|24.11
+Ghizela|37|45.82|21.74
+Giarmata|37|45.84|21.31
+Giarmata-Vii|37|45.80|21.30
+Giera|37|45.41|20.99|4
+Gighera|16|43.85|23.80
+Gilău|12|46.73|23.36
+Gioseni|3|46.43|26.99
+Girișu de Criș|4|47.06|21.76
+Giroc|37|45.69|21.24
+Girov|29|46.95|26.52
+Giubega|16|44.13|23.41
+Giuleşti|26|47.82|23.93
+Giulvăz|37|45.55|20.98
+Giurgeni|23|44.74|27.86
+Giurgiţa|16|44.02|23.63
+Giurgiu|19|43.89|25.96
+Giurtelecu Șimleului|35|47.30|22.80
+Giuvărăşti|30|43.80|24.70
+Glăvăneşti|3|46.25|27.38
+Glăvile|41|44.82|24.15
+Glimboca|11|45.48|22.32
+Glina|25|44.38|26.25
+Glod|17|45.24|25.45
+Glodeanu-Sărat|10|44.87|26.65
+Glodeanu-Siliştea|10|44.83|26.80
+Glodeni (Comuna Glodeni)|17|45.02|25.47
+Glodeni (Oraş Pucioasa)|17|45.06|25.45
+Glodeni|28|46.65|24.60
+Glodenii Gândului|24|46.95|27.30
+Glogova|20|44.93|22.91
+Godeanu|27|44.80|22.61
+Godeni|2|45.23|24.98
+Godineşti|20|45.00|22.97
+Goești|24|47.16|27.14
+Gogoşari|19|43.87|25.70
+Gogoşu|16|44.42|23.37
+Gogoşu|27|44.37|22.59
+Gohor|18|46.07|27.40
+Goicea|16|43.92|23.62
+Goiești|16|44.48|23.77
+Golăiești|24|47.23|27.70|2
+Golești|2|44.84|24.97
+Goleşti|40|45.67|27.17
+Gologanu|40|45.61|27.27
+Goranu|41|45.11|24.38
+Gorban|24|46.88|28.08
+Gorbăneşti|6|47.78|26.85
+Goreni|28|46.85|24.66
+Gorganu|2|44.84|25.04
+Gorgota|17|44.98|25.51
+Gorgota|31|44.78|26.08
+Gorneşti|28|46.67|24.65
+Gornet|31|45.12|26.07
+Gornet-Cricov|31|45.08|26.27
+Goruia|11|45.19|21.78
+Goruna|31|45.09|25.94
+Goruni|24|47.10|27.72
+Goșmani|29|46.84|26.72
+Gostavăţu|30|44.08|24.53
+Gostinari|19|44.19|26.23
+Goştinari-Văcăreşti|19|44.18|26.22
+Gostinu|19|44.00|26.12
+Gottlob|37|45.94|20.71
+Grabăț|37|45.88|20.74
+Grădina|13|44.56|28.43
+Grădinari|11|45.12|21.60
+Grădinari|19|44.39|25.82
+Grădinari|30|44.57|24.27
+Grădiştea|8|45.27|27.38
+Grădiştea|15|44.23|27.22
+Grădiștea|19|44.21|26.17
+Grădiştea|25|44.67|26.28
+Gradiștea|31|44.89|26.52
+Grădiştea|41|44.88|23.83
+Grăjdana|10|45.21|26.63
+Grajduri|24|46.97|27.52
+Grămeşti|34|47.92|26.15
+Grăniceri|1|46.52|21.30|5
+Grăniceşti|34|47.82|26.07
+Gratia|36|44.43|25.45
+Greaca|19|44.11|26.34
+Grebănu|10|45.38|26.97
+Grebenişu de Câmpie|28|46.60|24.30
+Greblești|41|45.48|24.31
+Greceanca|10|45.08|26.54
+Greceşti|16|44.45|23.28
+Greci|17|44.66|25.34
+Greci|27|44.55|23.12
+Greci (Comuna Osica de Sus)|30|44.28|24.35
+Greci (Comuna Schitu)|30|44.33|24.56
+Greci|38|45.18|28.23
+Greoni|11|45.09|21.62
+Grindu|23|44.77|26.92
+Grindu|38|45.40|28.22
+Grinţieş|29|47.05|25.87
+Griviţa|18|45.72|27.65
+Griviţa|23|44.73|27.28
+Griviţa|39|46.15|27.65
+Grojdibodu|30|43.75|24.27
+Gropeni|8|45.08|27.88
+Gropniţa|24|47.35|27.25|2
+Gropșani|30|44.44|23.97
+Groșani|31|45.25|25.95
+Groși|4|47.05|22.48
+Groşi|26|47.62|23.62
+Groșii Țibleșului|26|47.49|24.06
+Grozăvești|17|44.57|25.45
+Grozeşti|24|46.99|28.05
+Grozeşti|27|44.65|23.32
+Gruia|27|44.27|22.70
+Gruiu|25|44.73|26.23
+Grumăzeşti|29|47.13|26.37
+Grunji|10|45.50|26.65
+Gugești|39|46.76|27.90
+Gugeşti|40|45.57|27.13
+Gulia|17|44.55|25.87
+Gulia|34|47.41|26.61
+Gura Beliei|31|45.21|25.65
+Gura Caliţei|40|45.58|27.02
+Gura Căluiu|30|44.46|24.04
+Gura Foii|17|44.75|25.28
+Gurahonţ|1|46.27|22.35
+Gura Humorului|34|47.55|25.90
+Gura Ialomiței|23|44.72|27.75
+Gura Ocniței|17|44.94|25.57
+Gura Padinii|30|43.76|24.32
+Gura Putnei|34|47.90|25.60|1
+Gura Râului|33|45.73|23.98
+Gurasada|22|45.95|22.59
+Gura Suhașului|41|45.09|24.30
+Gura Şuţii|17|44.75|25.52
+Gura Teghii|10|45.48|26.42
+Gura Vadului|31|45.05|26.47
+Gura Văii (Comuna Bârsăneşti)|3|46.33|26.73
+Gura Văii (Comuna Gura Văii)|3|46.27|26.83
+Gura Văii|27|44.67|22.56
+Gura Viţioarei|31|45.15|26.03
+Gura Vulcanei|17|45.02|25.40
+Gurba|1|46.47|21.79
+Gurbăneşti|15|44.38|26.70
+Gurbediu|4|46.79|21.86
+Gurghiu|28|46.77|24.85
+Guruieni|36|44.06|25.40
+Guşoeni|41|44.73|24.12
+Gvardinița|27|44.40|23.15
+Hăbeni|17|44.86|25.63
+Hăghiac|3|46.31|26.52
+Hăghig|14|45.83|25.58
+Halânga|27|44.68|22.69
+Hălărești|39|46.39|27.56
+Hălăuceşti|24|47.10|26.80
+Hălchiu|7|45.77|25.55
+Hălmăgel|1|46.27|22.62
+Hălmagiu|1|46.27|22.58
+Halmăşd|35|47.15|22.62
+Halmeu|32|47.97|23.02|1
+Hamcearca|38|45.12|28.37
+Haneș Mină||46.12|23.09
+Hăneşti|6|47.92|26.98
+Hangu|29|47.05|26.03
+Hănțești|34|47.76|26.37
+Hanu Conachi|18|45.59|27.59
+Hărău|22|45.90|22.95
+Hârlău|24|47.43|26.90
+Hărman|7|45.72|25.68
+Hărmăneasa|24|47.20|26.87
+Hărmăneștii Vechi|24|47.28|26.81
+Hârşeni|7|45.75|25.02
+Hârseşti|2|44.53|24.78
+Hârşova|13|44.69|27.95
+Hărțăgani|22|46.05|22.92
+Hârtieşti|2|45.12|25.10
+Hârtoape|24|47.32|26.72
+Hârtop|34|47.49|26.37
+Hășmaș|1|46.50|22.08
+Haţeg|22|45.62|22.95
+Havârna|6|48.07|26.65
+Heci|24|47.34|26.66
+Helegiu|3|46.35|26.75
+Heleșteni|24|47.20|26.88
+Hemeiuș|3|46.63|26.85
+Herăști|19|44.21|26.36
+Herculian|14|46.13|25.71
+Hereclean|35|47.25|23.02
+Herla|34|47.44|26.01
+Hida|35|47.07|23.28
+Hidişelu de Sus|4|46.95|22.05
+Hilişeu-Horia|6|48.03|26.25
+Hinova|27|44.54|22.78
+Hlăpești|29|47.04|26.60
+Hlipiceni|6|47.60|27.15
+Hoceni|39|46.54|28.01
+Hociungi|29|46.81|26.78
+Hodac|28|46.78|24.94
+Hodod|32|47.40|23.03
+Hodoni|37|45.91|21.09
+Hodora|24|47.34|27.02
+Hodoșa|21|46.87|25.45
+Hodoşa|28|46.63|24.82
+Hoghilag|33|46.23|24.62
+Hoghiz|7|45.98|25.30
+Holbav|7|45.66|25.39
+Holboca|24|47.15|27.70
+Holod|4|46.78|22.13
+Holt|3|46.58|26.97
+Homocea|40|46.13|27.23
+Homorâciu|31|45.27|26.02
+Homorod|7|46.05|25.27
+Homorodu de Jos|32|47.67|23.08
+Hopârta||46.32|23.87
+Horea||46.50|22.95
+Horezu|41|45.15|24.02
+Horgeşti|3|46.43|27.07
+Horia|1|46.21|21.46
+Horia|13|44.63|28.12
+Horia|29|46.91|26.92
+Horia|38|45.02|28.45
+Horleşti|24|47.12|27.37
+Horoatu Crasnei|35|47.13|22.88
+Horodnic de Jos|34|47.87|25.82
+Horodnic de Sus|34|47.84|25.82
+Horodniceni|34|47.53|26.17
+Hotar|4|47.02|22.29
+Hotarele|19|44.17|26.37
+Hudeşti|6|48.15|26.50
+Huedin|12|46.87|23.05
+Hulubeşti|17|44.83|25.23
+Hulubești|19|44.17|25.94
+Humele|2|44.53|24.98
+Humoreni|34|47.65|25.99
+Humulești|29|47.20|26.35
+Hunedoara|22|45.75|22.90
+Hunia|16|44.06|23.10
+Hurdugi|39|46.51|28.05
+Hurezani|20|44.80|23.65
+Hurjuieni|34|47.92|25.82
+Huruiești|3|46.27|27.25
+Husasău de Tinca|4|46.82|21.92
+Huşi|39|46.67|28.06
+Husnicioara|27|44.68|22.84
+Huta Certeze|32|47.93|23.49
+Iablaniţa|11|44.95|22.31
+Iacobeni|6|47.86|26.91
+Iacobeni|33|46.05|24.72
+Iacobeni|34|47.43|25.32
+Iadăra|26|47.48|23.40
+Iana|39|46.38|27.55
+Ianca|8|45.13|27.45
+Ianca|30|43.78|24.18
+Iancu Jianu|30|44.50|24.03
+Ianoșda|4|46.84|21.81
+Iapa|26|47.93|23.83
+Iara|12|46.55|23.52
+Iaşi|24|47.17|27.60
+Iaslovăț|34|47.76|25.98
+Iazu|17|44.72|25.83
+Iazu|23|44.73|27.42
+Iazu Nou|24|47.48|27.21|2
+Iazurile|38|45.02|28.94
+Ibăneşti|6|48.07|26.37
+Ibăneşti|28|46.77|24.93
+Ibănești|39|46.39|27.63
+Ibănești-Pădure|28|46.76|24.99
+Ibrianu|17|44.78|25.84
+I. C. Brătianu|38|45.41|28.05
+Iclănzel|28|46.53|24.28
+Iclod|12|46.98|23.80
+Icoana|19|44.49|25.75
+Icoana|30|44.42|24.72
+Icușeni|6|47.59|26.60
+Icuseşti|29|46.80|26.93
+Ideciu de Jos|28|46.80|24.75
+Iecea Mare|37|45.85|20.89
+Iecea Mică|37|45.82|20.92
+Iedera de Jos|17|45.03|25.63
+Iedera de Sus|17|45.04|25.63
+Iepureşti|19|44.26|25.88
+Iernut|28|46.45|24.25
+Iernuțeni|28|46.76|24.72
+Ieud|26|47.68|24.23
+Iezeru|15|44.29|27.62
+Igești|40|45.82|27.18
+Ighiel||46.15|23.48
+Ighișu Nou|33|46.11|24.35
+Ighiu||46.15|23.52
+Igneşti|1|46.40|22.17
+Igoiu|41|45.05|23.81
+Igriș|37|46.11|20.78
+Ilba|26|47.71|23.36
+I. L. Caragiale|17|44.91|25.70
+Ileana|15|44.52|26.67
+Ileanda|35|47.33|23.63
+Ilia|22|45.93|22.65
+Ilieni|14|45.80|25.77
+Ilișești|34|47.61|26.05
+Ilovăț|27|44.81|22.76
+Iloviţa|27|44.76|22.47
+Ilva Mare|5|47.37|24.90
+Ilva Mică|5|47.32|24.67
+Imper|21|46.22|26.10
+Independenţa|13|43.97|28.08
+Independenţa|15|44.28|27.15
+Independenţa|18|45.48|27.75
+Ineu|1|46.43|21.84
+Ineu|4|47.08|22.12
+Ineu|21|46.55|25.76
+Inotești|31|44.96|26.36
+Însurăţei|8|44.92|27.60
+Întorsura|16|44.11|23.58
+Întorsura Buzăului|14|45.68|26.03
+Intregalde||46.25|23.42
+Iojib|32|47.82|23.16|1
+Ionășeni|6|47.73|26.99
+Ion Corvin|13|44.12|27.80
+Ion Creangă|29|46.87|26.98
+Ionești|17|44.69|25.28
+Ioneşti|20|44.62|23.43
+Ioneşti|41|44.85|24.23
+Ion Neculce|24|47.20|27.05
+Ion Roată|23|44.67|26.77
+Iordăcheanu|31|45.04|26.24
+Ip|35|47.23|22.65
+Ipatele|24|46.92|27.42
+Ipotești|30|44.33|24.40
+Ipoteşti|34|47.62|26.28
+Iratoşu|1|46.32|21.20|5
+Irești|40|45.93|26.94
+Isaccea|38|45.27|28.47|1
+Işalniţa|16|44.40|23.73
+Iscroni|22|45.38|23.34
+Islaz|25|44.46|26.39
+Islaz|36|43.72|24.76
+Istria|13|44.57|28.72
+Isverna|27|44.98|22.63
+Iteşti|3|46.65|26.87
+Iugani|24|47.04|26.83
+Ivănești|39|46.63|27.46
+Iveşti|18|45.68|27.52
+Iveşti|39|46.18|27.53
+Izbiceni|30|43.82|24.66
+Izimșa|27|44.18|22.96
+Izvin|37|45.80|21.46
+Izvoare|16|44.15|23.30
+Izvoare (Comuna Bahna)|29|46.75|26.80
+Izvoare (Comuna Dumbrava Roşie)|29|46.91|26.47
+Izvoarele||46.17|23.90
+Izvoarele|17|45.03|25.27
+Izvoarele (Comuna Isvoarele)|19|44.17|26.31
+Izvoarele (Comuna Izvoarele)|19|44.03|25.77
+Izvoarele|24|47.04|26.90
+Izvoarele|27|44.31|22.66
+Izvoarele|30|44.27|24.52
+Izvoarele|31|45.28|26.00
+Izvoarele|36|43.82|25.38
+Izvoarele|38|45.03|28.53
+Izvoarele Sucevei|34|47.75|25.18
+Izvoru|2|44.49|25.06
+Izvoru|10|45.19|26.59
+Izvoru Bârzii|27|44.71|22.67
+Izvoru Berheciului|3|46.58|27.22
+Izvoru Crişului|12|46.83|23.10
+Izvoru de Sus|2|44.82|24.65
+Izvoru Dulce|10|45.34|26.78
+Jabenița|28|46.78|24.80
+Jamu Mare|37|45.25|21.42
+Jariştea|40|45.78|27.07
+Jebel|37|45.56|21.21
+Jegălia|15|44.30|27.63
+Jiana|27|44.40|22.71
+Jiana Veche|27|44.39|22.67
+Jibert|7|46.00|25.07
+Jiblea Veche|41|45.24|24.35
+Jibou|35|47.26|23.26
+Jichişu de Jos|12|47.12|23.80
+Jidoștița|27|44.72|22.59
+Jidvei||46.22|24.10
+Jieni|30|43.95|24.59
+Jijila|38|45.30|28.15
+Jilava|25|44.33|26.08
+Jilavele|23|44.77|26.53
+Jimbolia|37|45.79|20.72
+Jina|33|45.78|23.68
+Jirlău|8|45.17|27.17
+Jirov|27|44.67|23.09
+Jitia|40|45.58|26.72
+Jiu-Paroșeni|22|45.36|23.26
+Joiţa|19|44.49|25.85
+Joldești|6|47.56|26.58
+Jorăşti|18|45.98|27.87
+Jorăști|40|45.71|27.26
+Joseni|21|46.70|25.50
+Josenii Bârgăului|5|47.22|24.68
+Jugur|2|45.19|25.08
+Jugureanu|8|44.94|27.28
+Jugureni|31|45.10|26.45
+Jupânești|2|45.07|24.85
+Jupâneşti|20|44.90|23.53
+Jurilovca|38|44.77|28.87
+Lăceni|36|44.08|25.33
+Lăculețe|17|45.02|25.43
+Lacu Sărat|8|45.22|27.89
+Lăcusteni|23|44.61|27.68
+Lăcusteni|41|44.70|23.90
+Lădeşti|41|44.88|24.05
+Laloşu|41|44.55|24.02
+Lămășeni|34|47.49|26.23
+Lancrăm||45.99|23.56
+Lanurile|8|45.04|27.75
+Lăpoș|3|46.39|26.46
+Lapoș|31|45.15|26.42
+Lăpugiu de Jos|22|45.88|22.48
+Lăpuş|26|47.50|24.02
+Lăpușel|26|47.62|23.48
+Lăpuşnicel|11|44.98|22.23
+Lăpuşnicu Mare|11|44.91|21.94
+Larga|3|46.35|26.53
+Largu|10|44.97|27.15
+Laslea|33|46.22|24.65
+Laza|39|46.65|27.58
+Lăzarea|21|46.75|25.53
+Lăzăreni|4|46.87|22.07
+Lăzărești|2|45.16|25.00
+Lazuri|17|44.88|25.55
+Lazuri|32|47.85|22.87
+Lazuri de Beiuş|4|46.58|22.40
+Lechinţa|5|47.02|24.35
+Lehliu|15|44.47|26.82
+Lehliu-Gară|15|44.43|26.85
+Leicești|2|45.10|24.86
+Leleasca|30|44.78|24.43
+Lelese|22|45.73|22.70
+Leleşti|20|45.10|23.20
+Leliceni|21|46.35|25.85
+Lemnia|14|46.05|26.27
+Lenauheim|37|45.87|20.80
+Leorda|6|47.82|26.45
+Leordeni|2|44.78|25.12
+Leordina|26|47.78|24.25
+Lereşti|2|45.33|25.07
+Lespezi|3|46.66|26.77
+Lespezi|24|47.37|26.70
+Lespezi|40|46.16|27.24
+Leşu|5|47.32|24.75
+Letca|35|47.33|23.45
+Leţcani|24|47.18|27.42
+Letca Nouă|19|44.23|25.74
+Letca Veche|19|44.20|25.69
+Letea Veche|3|46.55|26.95
+Leu|16|44.18|24.00
+Libotin|26|47.51|23.97
+Licurici|20|44.92|23.62
+Liebling|37|45.58|21.32
+Lieşti|18|45.62|27.52
+Lilieci|3|46.63|26.87
+Liliești|31|45.03|25.89
+Limanu|13|43.80|28.53
+Limpeziș|10|44.95|26.70
+Lipăneşti|31|45.05|26.02
+Lipia|10|45.14|26.74
+Lipia|25|44.71|26.26
+Lipniţa|13|44.10|27.60
+Lipova|1|46.09|21.70
+Lipova|3|46.72|27.23
+Lipovăţ|39|46.57|27.70
+Lipovu|16|44.10|23.63
+Lisa|7|45.72|24.85
+Lisa|36|43.80|25.13
+Lișteava|16|43.83|23.92
+Liţa|36|43.80|24.82
+Liteni|24|47.30|27.04
+Liteni (Comuna Moara)|34|47.57|26.20
+Liteni (Oraş Liteni)|34|47.52|26.53
+Liubcova|11|44.66|21.90
+Livada|1|46.22|21.38
+Livada|32|47.87|23.13|1
+Livada de Bihor|4|47.01|21.81
+Livadea|31|45.19|25.93
+Livadia|41|45.21|24.24
+Livezeni|2|45.04|24.98
+Livezeni|28|46.55|24.63
+Livezi|3|46.41|26.74
+Livezi|41|44.84|23.83
+Livezile||46.35|23.63
+Livezile|5|47.18|24.57
+Livezile|27|44.51|22.86
+Livezile|37|45.39|21.06|4
+Livezi-Vale|3|46.42|26.73
+Loamneş|33|45.93|24.10
+Logreşti|20|44.90|23.70
+Logrești Moșteni|20|44.91|23.70
+Loloiasca|31|44.97|26.29
+Lopadea Nouă||46.29|23.82
+Lopătari|10|45.48|26.58
+Lovrin|37|45.97|20.77
+Lozna|6|47.95|26.28
+Lozna|35|47.32|23.47
+Lucăceni|32|47.74|22.48
+Lucieni|17|44.85|25.43
+Luciu|10|44.97|27.08
+Luciu|23|44.75|27.73
+Ludași|3|46.62|26.58
+Ludeşti|17|44.87|25.23
+Ludoş|33|45.92|23.90
+Luduş|28|46.48|24.10
+Lueta|21|46.27|25.48
+Lugaşu de Jos|4|47.07|22.35
+Lugoj|37|45.69|21.90
+Luica|15|44.23|26.58
+Luizi-Călugăra|3|46.53|26.83
+Lumina|13|44.28|28.57
+Luminiș|29|46.81|26.45
+Luna|12|46.51|23.92
+Luna de Sus|12|46.74|23.44
+Lunca|4|46.52|22.47
+Lunca|6|47.62|26.98
+Lunca|10|45.00|27.21
+Lunca|17|45.20|25.44
+Lunca|24|47.28|26.74
+Lunca|28|46.85|24.57
+Lunca|29|47.23|26.30
+Lunca|36|43.83|24.77
+Lunca|38|44.73|28.77
+Lunca Banului|39|46.59|28.17|2
+Lunca Bradului|28|46.96|25.11
+Lunca Cernii de Jos|22|45.63|22.62
+Lunca Cetățuii|24|47.10|27.56
+Lunca Corbului|2|44.68|24.76
+Lunca de Jos|21|46.57|25.98
+Lunca de Sus|21|46.53|25.97
+Lunca Ilvei|5|47.37|24.98
+Lunca Jariștei|10|45.48|26.25
+Lunca la Tisa|26|47.95|24.05|1
+Lunca Leșului|5|47.31|24.78
+Lunca Mureşului||46.43|23.90
+Luncani|12|46.47|23.95
+Lunca Prahovei|31|45.05|25.77
+Lunca Priporului|10|45.44|26.31
+Luncaviţa|11|45.08|22.27
+Luncaviţa|38|45.28|28.27
+Luncoiu de Jos|22|46.08|22.79
+Luncșoara|4|47.04|22.54
+Lunga|14|46.02|26.21
+Lungani|24|47.18|27.15
+Lungeşti|41|44.57|24.18
+Lunguleţu|17|44.62|25.65
+Lupac|11|45.28|21.81
+Lupeni|21|46.38|25.22
+Lupeni|22|45.36|23.24
+Lupşa||46.37|23.20
+Lupşanu|15|44.38|26.90
+Macea|1|46.38|21.30
+Măceşu de Jos|16|43.88|23.72
+Măceşu de Sus|16|43.92|23.70
+Măcin|38|45.24|28.14
+Mădăraş|4|46.83|21.68
+Mădăraș|21|46.49|25.75
+Mădăraș|28|46.60|24.43
+Mădăras|32|47.68|22.87
+Mădârjac|24|47.05|27.26
+Măderat|1|46.29|21.71
+Mădulari|41|45.05|23.99
+Măerişte|35|47.32|22.80
+Măgeşti|4|47.02|22.45
+Măgherani|28|46.57|24.90
+Măgireşti|3|46.52|26.55
+Maglavit|16|44.03|23.10
+Magula|31|44.93|26.30
+Măgura|3|46.57|26.85
+Măgura|10|45.27|26.58
+Măgura|36|44.03|25.40
+Măgura Ilvei|5|47.38|24.80
+Măgurele|25|44.35|26.03
+Măgurele|31|45.10|26.03
+Măgureni|31|45.07|25.73
+Măguri|12|46.63|23.10
+Măguri-Răcătău|12|46.65|23.20
+Mahmudia|38|45.08|29.08
+Maia|23|44.74|26.40
+Măicăneşti|40|45.50|27.50
+Măieru|5|47.40|24.75
+Măieruş|7|45.90|25.53
+Mailat|1|46.04|21.11
+Mal|35|47.07|22.81
+Malaia|41|45.35|24.03
+Mălâncrav|33|46.11|24.65
+Malcoci|38|45.14|28.89
+Măldăeni|36|44.12|24.93
+Măldăreşti|41|45.12|24.00
+Mălini|34|47.47|26.08
+Maliuc|38|45.18|29.11
+Malnaş|14|46.02|25.83
+Malovăţ|27|44.70|22.73
+Malu|19|43.82|25.82
+Malu cu Flori|17|45.15|25.20
+Malu Mare|16|44.24|23.85
+Mălureni|2|45.10|24.80
+Malu Roșu|23|44.78|26.58
+Malu Spart|19|44.44|25.72
+Măluşteni|39|46.18|27.92
+Mamaia-Sat|13|44.31|28.63
+Mănăilești|41|45.02|24.12
+Manasia|23|44.70|26.67
+Mânăstirea|15|44.22|26.90
+Mănăstirea|24|46.95|27.20
+Mânăstirea Caşin|3|46.15|26.68
+Mănăstirea Humorului|34|47.60|25.87
+Mânăstireni|12|46.77|23.08
+Mănăştiur|37|45.82|22.07
+Mănăștur|1|46.01|21.13
+Mânău|26|47.48|23.26
+Mândra|7|45.82|25.05
+Mândrești|6|47.73|26.48
+Mândrești|18|45.88|27.70
+Mândruloc|1|46.15|21.47
+Măneciu-Ungureni|31|45.32|25.98
+Măneşti|17|44.97|25.28
+Măneşti|31|44.87|25.85
+Mangalia|13|43.82|28.58
+Manoleasa|6|47.98|27.07
+Mânzăleşti|10|45.50|26.65
+Mara|26|47.76|23.83
+Mărăcineni|2|44.90|24.88
+Mărăcineni|10|45.20|26.80
+Mărășești|40|45.88|27.23
+Măraşu|8|44.85|27.97
+Marca|35|47.22|22.57
+Mărcești|17|44.81|25.71
+Mărculești|23|44.57|27.52
+Mareș|2|44.78|24.79
+Marga|11|45.50|22.52
+Mărgăriteşti|10|45.43|26.83
+Mărgău|12|46.75|22.97
+Marghita|4|47.35|22.33
+Margina|37|45.86|22.27
+Marginea|34|47.82|25.82
+Mărgineni|3|46.59|26.85
+Mărgineni|29|46.90|26.63
+Mărginenii de Jos|31|44.96|25.76
+Mărginenii de Sus|17|44.93|25.75
+Mărgineni-Munteni|3|46.60|26.90
+Mărgineni Slobozia|30|44.53|24.56
+Marin|35|47.13|22.81
+Mărişel|12|46.65|23.13
+Mărişelu|5|47.02|24.52
+Măriței|34|47.75|26.15
+Marpod|33|45.87|24.50
+Mârşa|19|44.37|25.56
+Mârșa|33|45.70|24.37
+Mârşani|16|44.02|24.02
+Mârţeşti|2|44.72|24.75
+Mărtineşti|22|45.82|23.13
+Mărtiniş|21|46.23|25.38
+Măru|11|45.48|22.45
+Mărunţei|30|44.20|24.47
+Mărunțișu|10|45.29|26.35
+Mârzăneşti|36|43.93|25.47
+Mâsca|1|46.30|21.67
+Maşloc|37|46.00|21.45
+Mastacăn|29|46.79|26.49
+Măstăcani|18|45.78|28.03
+Mătăcina|40|45.88|26.80
+Mătăsari|20|44.85|23.08
+Mătăsaru|17|44.72|25.42
+Mățău|2|45.24|25.08
+Matca|18|45.85|27.53
+Mateeşti|41|45.07|23.85
+Matei|5|46.98|24.27
+Mătești|10|45.21|26.76
+Măureni|11|45.40|21.50
+Mavrodin|17|44.65|25.72
+Mavrodin|36|44.03|25.25
+Maxenu|10|45.05|26.85
+Măxineni|8|45.40|27.63
+Maxut|24|47.44|26.89
+Măzănăești|34|47.53|26.08
+Medgidia|13|44.25|28.28
+Mediaş|33|46.17|24.35
+Medieşu Aurit|32|47.78|23.15
+Mehadia|11|44.90|22.37
+Mehadica|11|45.03|22.27
+Melineşti|16|44.57|23.72
+Mera|12|46.82|23.45
+Mera|40|45.77|26.95
+Merei|10|45.13|26.68
+Mereni|13|44.03|28.38
+Mereni|14|46.08|26.24
+Merenii de Jos|36|44.23|25.64
+Merenii de Sus|36|44.23|25.62
+Mereşti|21|46.23|25.45
+Merghindeal|33|45.97|24.73
+Meri|31|44.83|26.31
+Merii Petchii|25|44.74|26.30
+Merişani|2|44.97|24.74
+Merișani (Comuna Băbăiţa)|36|44.12|25.40
+Merișani (Comuna Dobroteşti)|36|44.25|24.88
+Meseşenii de Jos|35|47.15|22.98
+Meteş||46.10|23.42
+Meziad|4|46.74|22.43
+Mica|12|47.13|23.93
+Mica|28|46.37|24.42
+Micăsasa|33|46.09|24.11
+Micești||46.10|23.56
+Miceşti|2|44.95|24.87
+Miceştii de Câmpie|5|46.87|24.32
+Micfalău|14|46.05|25.84
+Micleşti|39|46.82|27.83
+Micula|32|47.90|22.95
+Miercurea-Ciuc|21|46.35|25.80
+Miercurea Nirajului|28|46.53|24.80
+Miercurea Sibiului|33|45.88|23.80
+Mihăeşti|2|45.12|25.00
+Mihăeşti|30|44.13|24.78
+Mihăeşti|41|45.03|24.25
+Mihai Bravu|4|47.26|21.94
+Mihai Bravu|8|44.78|27.72
+Mihai Bravu|19|44.14|26.06
+Mihai Bravu|38|44.95|28.65
+Mihăiești|34|47.52|26.22
+Mihăileni|6|47.97|26.15
+Mihăileni|21|46.47|25.82
+Mihăileni|33|45.98|24.35
+Mihăileşti|10|44.92|26.67
+Mihăileşti|19|44.33|25.91
+Mihail Kogălniceanu|13|44.37|28.46
+Mihail Kogălniceanu|23|44.68|27.73
+Mihail Kogălniceanu|38|45.03|28.73
+Mihai Viteazu|12|46.53|23.75
+Mihai Viteazu|13|44.63|28.68
+Mihai Viteazu|15|44.35|27.07
+Mihai Vodă|19|44.44|25.82
+Mihălăşeni|6|47.88|27.07
+Mihălceni|40|45.44|27.30
+Mihalţ||46.15|23.73
+Miheşu de Câmpie|28|46.68|24.15
+Mihoveni|34|47.68|26.18
+Mija|17|44.91|25.68
+Mijlocenii Bârgăului|5|47.22|24.69
+Milaş|5|46.82|24.43
+Milcoiu|41|45.05|24.47
+Milcovățu|19|44.27|25.70
+Milcovul|40|45.65|27.25
+Mileanca|6|48.08|26.70
+Milişăuţi|34|47.78|26.00
+Miloşeşti|23|44.73|27.23
+Mineri|38|45.16|28.72
+Minieri|31|44.98|25.76
+Mintiu Gherlii|12|47.05|23.95
+Miorcani|6|48.20|26.85
+Mioveni|2|44.96|24.94
+Mirăslău||46.37|23.72
+Mircea Vodă|8|45.12|27.38
+Mircea Vodă|13|44.28|28.17
+Mirceşti|24|47.08|26.83
+Mirceștii Noi|40|45.75|27.27
+Mireşu Mare|26|47.50|23.33
+Mireșu Mare|31|45.14|26.38
+Miron Costin|29|46.92|26.81
+Mironeasa|24|46.97|27.42
+Mironu|34|47.49|26.01
+Miroşi|2|44.42|24.93
+Miroslava|24|47.15|27.52
+Miroslăvești|31|44.80|26.09
+Miroslovești|24|47.15|26.65
+Mirşid|35|47.23|23.13
+Mișca|1|46.60|21.60
+Mișca|4|47.26|22.26
+Mischii|16|44.38|23.85
+Misentea|21|46.33|25.90
+Mislea|31|45.10|25.82
+Mitoc|6|48.10|27.03
+Mitocu Dragomirnei|34|47.73|26.25
+Mitreni|15|44.17|26.60
+Mitrofani|41|44.73|24.21
+Mizil|31|45.02|26.45
+Mlenăuți|6|48.13|26.49
+Moacşa|14|45.87|25.97
+Moara Carp|34|47.57|26.23
+Moara Domnească|39|46.71|27.76
+Moara Grecilor|39|46.67|27.75
+Moara Nica|34|47.60|26.22
+Moara Vlăsiei|25|44.64|26.21
+Moceşti|31|45.05|26.25
+Mociu|12|46.80|24.03
+Modelu|15|44.20|27.39
+Moeciu de Jos|7|45.48|25.32
+Mofleni|16|44.30|23.76
+Moftinu Mare|32|47.68|22.66
+Moftinu Mic|32|47.69|22.60
+Mogești|41|45.12|23.92
+Mogoș||46.28|23.28
+Mogoşani|17|44.68|25.40
+Mogoşeşti|24|47.03|27.53
+Mogoşeşti-Siret|24|47.13|26.78
+Mogoşoaia|25|44.53|26.00
+Moieciu de Jos|7|45.50|25.34
+Moineşti|3|46.48|26.49
+Moisei|26|47.66|24.54
+Moișeni|32|47.93|23.47
+Moldova Nouă|11|44.74|21.67
+Moldova Suliţa|34|47.68|25.25
+Moldoveneşti|12|46.50|23.65
+Moldoveni|23|44.71|26.52
+Moldoveni|29|46.83|26.77
+Moldoveni|36|43.78|24.73
+Moldoviţa|34|47.68|25.53
+Moneasa|1|46.45|22.25
+Monor|5|46.97|24.70
+Morăreşti|2|45.02|24.57
+Moraviţa|37|45.26|21.27
+Moreni|17|44.98|25.64
+Moroeni|17|45.22|25.43
+Morteni|17|44.67|25.23
+Morunglav|30|44.47|24.12
+Moscu|18|45.90|27.93
+Moşna|24|46.92|27.95
+Moşna|33|46.08|24.40
+Moșneni|13|43.93|28.53
+Moşniţa Nouă|37|45.72|21.33
+Moșnița Veche|37|45.74|21.33
+Moşoaia|2|44.82|24.77
+Moșteni|36|44.20|25.51
+Moțăieni|17|45.10|25.42
+Moţăţei|16|44.08|23.20
+Moţca|24|47.25|26.62
+Motoşeni|3|46.33|27.38
+Motru|20|44.80|22.97
+Movila|23|44.55|27.70
+Movila Banului|10|44.98|26.68
+Movila Miresii|8|45.22|27.60
+Movileni|18|45.76|27.37
+Movileni|24|47.32|27.35
+Movileni|30|44.37|24.65
+Moviliţa|23|44.65|26.48
+Moviliţa|40|45.95|27.10
+Mozăceni|2|44.57|25.17
+Muereasca|41|45.19|24.32
+Mugeni|21|46.25|25.22
+Muncelu de Sus|24|47.12|26.74
+Muntele Mic|11|45.38|22.33
+Munteni|18|45.93|27.43
+Munteni|24|47.32|27.14
+Munteni Buzău|23|44.63|26.98
+Muntenii de Jos|39|46.62|27.77
+Muntenii de Sus|39|46.69|27.78
+Murfatlar|13|44.18|28.42
+Murgași|16|44.50|23.87
+Murgeni|39|46.20|28.02
+Murgeşti|10|45.40|26.88
+Murighiol|38|45.03|29.17
+Mușătești|2|45.22|24.78
+Muşeniţa|34|47.97|26.00
+Muşeteşti|20|45.15|23.47
+Nadab|1|46.48|21.51
+Nadăș|1|46.22|21.95
+Nadeş|28|46.32|24.73
+Nădlac|1|46.17|20.75
+Nădrag|37|45.65|22.18
+Năeni|10|45.10|26.48
+Naidăș|11|44.88|21.59
+Naipu|19|44.15|25.76
+Nalbant|38|45.05|28.62
+Nămoloasa|18|45.54|27.55
+Nămoloasa-Sat|18|45.54|27.58
+Nana|15|44.27|26.58
+Năneşti|40|45.55|27.50
+Nanov|36|44.00|25.30
+Năpradea|35|47.37|23.32
+Năruja|40|45.83|26.78
+Năsăud|5|47.28|24.40
+Năsturelu|36|43.67|25.47
+Năvodari|13|44.32|28.60
+Năvodari|36|43.74|25.09
+Nazna|28|46.54|24.50
+Neagra Șarului|34|47.24|25.33
+Neaua|28|46.48|24.83
+Necşeşti|36|44.25|25.15
+Nedeia|16|43.85|23.78
+Nedelea|31|44.97|25.82
+Negoești|15|44.23|26.50
+Negoi|16|43.91|23.37
+Negoiești|16|44.54|23.73
+Negoiești|31|44.87|25.98
+Negomir|20|44.83|23.17
+Negostina|34|47.92|26.08
+Negraşi|2|44.60|25.12
+Negreni|12|46.95|22.76
+Negreni|30|44.57|24.60
+Negrești|29|47.03|26.38
+Negreşti|39|46.83|27.43
+Negreşti-Oaş|32|47.87|23.43|1
+Negri|3|46.70|26.97
+Negrileasa|34|47.42|25.82
+Negrilești|5|47.27|24.05
+Negrilești|18|45.96|27.48
+Negrilești|40|45.94|26.71
+Negru Vodă|13|43.82|28.20|3
+Nehoiu|10|45.42|26.30
+Nemțișor|29|47.24|26.27
+Nenciulești|36|44.03|25.20
+Nepos|5|47.28|24.53
+Nerău|37|45.97|20.56
+Nereju|40|45.72|26.72
+Nereju Mic|40|45.71|26.70
+Neudorf|1|46.07|21.62
+Nicolae Bălcescu|3|46.47|26.92
+Nicolae Bălcescu|6|47.57|26.90
+Nicolae Bălcescu|13|44.38|28.38
+Nicolae Bălcescu (Comuna Alexandru Odobescu)|15|44.29|27.08
+Nicolae Bălcescu (Comuna Nicolae Bălcescu)|15|44.45|26.77
+Nicolae Bălcescu|27|44.37|22.86
+Nicolae Bălcescu|38|45.00|28.59
+Nicolae Titulescu|30|44.30|24.80
+Nicolești|21|46.44|25.84
+Nicoreşti|18|45.93|27.31
+Nicşeni|6|47.87|26.63
+Niculești|17|44.68|25.94
+Niculiţel|38|45.18|28.48
+Nimigea de Jos|5|47.25|24.30
+Nimigea de Sus|5|47.28|24.32
+Nireș|12|47.11|23.98
+Nisipari|13|44.26|28.40
+Nisiporești|29|47.08|26.74
+Nistoreşti|40|45.83|26.73
+Nistru|26|47.72|23.45
+Niţchidorf|37|45.58|21.53
+Nocrich|33|45.90|24.45
+Nojorid|4|46.98|21.88
+Noşlac||46.40|23.93
+Nou|33|45.83|24.28
+Novaci|19|44.30|25.99
+Novaci|20|45.18|23.67
+Nucet|4|46.49|22.56
+Nucet|17|44.78|25.55
+Nuci|25|44.72|26.30
+Nucşoara|2|45.33|24.78
+Nufăru|38|45.15|28.92
+Nuntași|13|44.54|28.65
+Nuşeni|5|47.10|24.20
+Nuşfalău|35|47.20|22.73
+Oancea|18|45.92|28.10
+Oanțu|29|46.91|26.20
+Oar|32|47.81|22.73
+Oarda||46.03|23.57
+Oarja|2|44.76|24.98
+Oarja Sat|2|44.76|24.97
+Oarţa de Jos|26|47.46|23.13
+Obârşia|30|43.88|24.33
+Obârşia-Cloşani|27|45.02|22.68
+Obârșia de Câmp|27|44.17|22.98
+Oboga|30|44.42|24.10
+Obreja|11|45.48|22.25
+Obrejița|40|45.50|27.09
+Ocina de Sus|31|45.20|25.60
+Ocland|21|46.17|25.42
+Ocna de Jos|21|46.53|25.13
+Ocna Dejului|12|47.12|23.86
+Ocna de Sus|21|46.53|25.15
+Ocna Mureş||46.38|23.85
+Ocna Sibiului|33|45.88|24.05
+Ocna Şugatag|26|47.78|23.93
+Ocnița|5|46.86|24.49
+Ocniţa|17|44.98|25.55
+Ocoliş||46.48|23.47
+Ocolna|16|43.88|24.13
+Odăi|9|44.39|26.04
+Odaia Manolache|18|45.55|27.99
+Odaia Turcului|17|44.70|25.45
+Odăile|10|45.38|26.55
+Odobești|3|46.68|27.15
+Odobeşti|17|44.62|25.57
+Odobeşti|40|45.77|27.05
+Odoreu|32|47.80|23.00
+Odorheiu Secuiesc|21|46.30|25.30
+Oeștii Pământeni|2|45.25|24.66
+Oglinzi|29|47.25|26.35
+Ogra|28|46.43|24.32
+Ograda|23|44.61|27.57
+Ogretin|31|45.26|26.09
+Ogrezeni|19|44.42|25.77
+Ohaba||46.07|23.78
+Ohaba Lungă|37|45.91|21.99
+Oinacu|19|43.95|26.02
+Oituz|3|46.20|26.62
+Ojdula|14|45.98|26.25
+Olănești|41|45.18|24.26
+Olanu|41|44.87|24.30
+Olari|1|46.38|21.55
+Olari|30|44.31|24.21
+Olari|31|44.78|26.22
+Olcea|4|46.68|21.98
+Oleșești|40|45.85|27.10
+Ologeni|31|44.73|25.95
+Olteanca|36|43.83|24.80
+Olteneşti|39|46.58|27.90
+Olteni|25|44.39|25.95
+Olteni|36|44.18|25.28
+Olteniţa|15|44.08|26.63
+Oltina|13|44.17|27.67
+Onceşti|3|46.47|27.25
+Oncești|26|47.85|23.98
+Oneaga|6|47.58|26.73
+Onesti|3|46.25|26.75
+Oniceni|29|46.82|27.15
+Oniceni|34|47.32|26.46
+Oporelu|30|44.60|24.42
+Oprişor|27|44.28|23.08
+Optaşi|30|44.58|24.65
+Oradea|4|47.05|21.92
+Orășa|3|46.42|26.74
+Orășeni-Deal|6|47.68|26.68
+Orăştie|22|45.83|23.20
+Orăştioara de Sus|22|45.73|23.17
+Oraşu Nou|32|47.83|23.28|1
+Oraviţa|11|45.03|21.69
+Orbeasca de Jos|36|44.12|25.33
+Orbeasca de Sus|36|44.15|25.32
+Orbeni|3|46.28|27.02
+Oreavu|10|45.37|27.02
+Orevița Mare|27|44.46|22.91
+Orlat|33|45.75|23.97
+Orlea|30|43.75|24.38
+Orlea Nouă|30|43.76|24.36
+Orleşti|41|44.80|24.22
+Ormeniş|7|46.02|25.55
+Orodel|16|44.23|23.23
+Oroftiana|6|48.18|26.35
+Orşova|27|44.72|22.40
+Orţişoara|37|45.96|21.20
+Osebiți|3|46.54|26.84
+Oşeşti|39|46.77|27.47
+Osica de Jos|30|44.24|24.28
+Osica de Sus|30|44.25|24.32
+Osoi|24|47.09|27.80
+Oșorhei|4|47.03|22.05
+Ostra|34|47.40|25.77
+Ostrov|13|44.12|27.37
+Ostrov|38|44.93|28.15
+Ostroveni|16|43.80|23.90
+Ostrovu|31|45.20|25.90
+Ostrovu Mare|27|44.38|22.52
+Otelec|37|45.61|20.85
+Oţeleni|24|47.08|27.03
+Oţelu Roşu|11|45.53|22.37
+Oteşani|41|45.07|24.03
+Otetelișu|41|44.64|23.96
+Otopeni|25|44.55|26.07
+Oveselu|41|44.75|24.02
+Ovidiu|13|44.26|28.56
+Ozun|14|45.80|25.85
+Păcureţi|31|45.15|26.13
+Padea|16|44.02|23.87
+Padeş|20|45.02|22.85
+Padina|10|44.83|27.12
+Padina Matei|11|44.76|21.75
+Padina Mică|27|44.43|22.99
+Pădurea Neagră|4|47.17|22.41
+Pădureni|6|47.97|26.32
+Pădureni|12|46.59|24.03
+Pădureni|19|44.35|25.80
+Pădureni|37|45.60|21.22
+Pădureni|39|46.62|28.08
+Palanca|3|46.53|26.12
+Palanca|19|44.48|25.73
+Palanca|31|44.82|26.20
+Pălatca|12|46.85|23.98
+Palazu Mare|13|44.23|28.60
+Paleu|4|47.12|21.96
+Paltin|40|45.78|26.72
+Păltineni|10|45.40|26.32
+Păltiniş|6|48.22|26.65
+Păltiniş|11|45.43|22.15
+Păltinoasa|34|47.55|25.95
+Panaci|34|47.27|25.38
+Pănătău|10|45.32|26.39
+Pânceşti|3|46.33|27.08
+Păncești|3|46.21|27.07
+Pânceşti|29|46.90|27.15
+Panciu|40|45.90|27.08
+Pâncota|1|46.33|21.70
+Pănet|28|46.56|24.47
+Pângărăcior|29|46.93|26.22
+Pângăraţi|29|46.93|26.15
+Pantazi|31|44.93|26.14
+Pantelimon|13|44.55|28.33
+Pantelimon|25|44.45|26.20
+Pantelimon de Jos|13|44.57|28.39
+Panticeu|12|47.03|23.57
+Păpăuți|14|45.78|26.13
+Papiu Ilarian|28|46.55|24.20
+Pâraie|34|47.46|26.07
+Pârâu|7|45.85|25.18
+Parava|3|46.30|27.00
+Pârcovaci|24|47.44|26.85
+Pardina|38|45.30|28.97
+Pardoşi|10|45.46|26.88
+Parepa-Rușani|31|44.91|26.35
+Pârgăreşti|3|46.25|26.65
+Părhăuți|34|47.71|26.09
+Parincea|3|46.48|27.10
+Pârjol|3|46.58|26.60
+Pârscov|10|45.28|26.55
+Pârşcoveni|30|44.30|24.23
+Parța|37|45.63|21.14
+Părteştii de Jos|34|47.63|25.97
+Parva|5|47.40|24.55
+Păsăreni|28|46.48|24.70
+Paşcani|24|47.25|26.72
+Păstrăveni|29|47.17|26.57
+Pătârlagele|10|45.32|26.36
+Pătrăuţi|34|47.72|26.20
+Patru Frați|23|44.74|26.47
+Pătulele|27|44.35|22.77
+Pătuleni|2|44.73|25.16
+Păuca|33|46.02|23.90
+Păuleni-Ciuc|21|46.40|25.83
+Păuleşti|31|45.00|25.96
+Păuleşti|32|47.78|22.92
+Păulești|40|45.89|26.69
+Păuliş|1|46.12|21.58
+Păuneşti|40|46.03|27.10
+Păușești|24|47.16|27.33
+Păuşeşti|41|45.07|24.13
+Păuşeşti-Măglaşi|41|45.13|24.25
+Peceiu|35|47.12|22.86
+Peceneaga|38|45.02|28.13
+Pechea|18|45.63|27.80
+Pecica|1|46.17|21.07
+Pecineaga|13|43.90|28.50
+Peciu Nou|37|45.61|21.06
+Peregu Mare|1|46.23|20.90
+Peregu Mic|1|46.25|20.95
+Peretu|36|44.05|25.08
+Periam|37|46.05|20.87
+Pericei|35|47.23|22.88
+Perieni|24|47.38|27.47|2
+Perieni|39|46.30|27.62
+Perieţi|23|44.55|27.22
+Perieţi|30|44.40|24.55
+Perii Broșteni|36|44.20|25.26
+Periş|25|44.68|26.01
+Perişani|41|45.38|24.40
+Perișor|16|44.14|23.48
+Perișoru|8|45.11|27.50
+Perişoru|15|44.45|27.55
+Perșani|7|45.78|25.21
+Perșinari|17|44.80|25.50
+Perșunari|31|45.06|26.45
+Pesac|37|46.00|20.84
+Pesceana|41|44.87|24.13
+Peșteana de Jos|20|44.83|23.27
+Peșteana Jiu|20|44.85|23.30
+Peştera|13|44.18|28.13
+Peștiș|4|47.07|22.41
+Peştişani|20|45.07|23.03
+Peștișu Mare|22|45.80|22.93
+Peştişu Mic|22|45.80|22.88
+Petelea|28|46.73|24.71
+Petrăchioaia|25|44.58|26.31
+Petrești||45.92|23.56
+Petrești|2|45.04|24.89
+Petreşti|17|44.65|25.33
+Petreşti|32|47.60|22.37
+Petreştii de Jos|12|46.58|23.65
+Petreu|4|47.34|22.30
+Petricani|29|47.17|26.47
+Petrila|22|45.45|23.42
+Petriş|1|46.05|22.38
+Petriș|5|47.10|24.62
+Petroşani|22|45.42|23.37
+Petroșnița|11|45.32|22.26
+Petrova|26|47.83|24.22|1
+Pianu de Jos||45.94|23.49
+Pianu de Sus||45.90|23.48
+Piatra|13|44.40|28.56
+Piatra|30|44.36|24.30
+Piatra|36|43.82|25.17
+Piatra Neamţ|29|46.92|26.33
+Piatra Olt|30|44.37|24.27
+Piatra Şoimului|29|46.83|26.43
+Picior de Munte|17|44.78|25.39
+Pieleştí|16|44.33|23.95
+Pietrari|17|45.09|25.29
+Pietrari|41|45.10|24.13
+Pietrarii de Sus|41|45.12|24.09
+Pietrele|19|44.06|26.12
+Pietreni|13|44.10|28.07
+Pietriceaua|31|45.22|25.81
+Pietrișu|19|43.73|25.67
+Pietroasa|4|46.58|22.55
+Pietroasa|37|45.83|22.40
+Pietroasele|10|45.10|26.57
+Pietroşani|2|45.18|24.85
+Pietroșani|31|44.84|26.10
+Pietroşani|36|43.71|25.64
+Pietroşiţa|17|45.18|25.43
+Pietrosu|10|45.06|26.76
+Pietrosu|24|47.34|26.61
+Pildești|29|47.00|26.83
+Pilu|1|46.57|21.35
+Pipirig|29|47.25|26.07
+Pir|32|47.47|22.37
+Pişchia|37|45.90|21.34
+Piscoiu|20|44.85|23.75
+Pişcolt|32|47.58|22.30
+Piscu|18|45.50|27.73
+Piscu Nou|16|43.92|23.18
+Piscu Sadovei|16|43.88|23.94
+Piscu Vechi|16|43.90|23.17
+Pitaru|17|44.59|25.58
+Piteasca|25|44.49|26.33
+Piteşti|2|44.85|24.87
+Plătăreşti|15|44.35|26.37
+Platonești|23|44.61|27.70
+Plăvălari|34|47.57|26.36
+Pleașa|31|45.01|26.07
+Pleașov|36|43.85|24.75
+Pleniţa|16|44.22|23.18
+Pleşcuţa|1|46.30|22.43
+Pleșoi|16|44.35|23.53
+Pleşoiu|30|44.47|24.27
+Plevna|10|45.38|27.01
+Ploieşti|31|44.95|26.02
+Ploieștiori|31|44.98|26.02
+Plopana|3|46.68|27.22
+Plopeni|13|43.95|28.19
+Plopeni (Comuna Dumbrãveşti)|31|45.07|25.98
+Plopeni (Oraş Plopeni)|31|45.05|25.95
+Plopeni|34|47.66|26.34
+Plopii Slăviţeştí|36|43.97|24.68
+Plopiş|35|47.13|22.68
+Plopșoru|19|44.01|25.99
+Plopşoru|20|44.78|23.35
+Plopu|3|46.39|26.50
+Plopu|8|45.15|27.51
+Plopu|31|45.02|26.15
+Plosca|36|44.03|25.13
+Ploscoș|12|46.64|23.85
+Ploscuțeni|40|46.08|27.27
+Ploștina|20|44.82|22.99
+Plugari|24|47.48|27.10
+Plugova|11|44.96|22.36
+Plutonița|34|47.48|25.79
+Poarta Albă|13|44.22|28.40
+Poboru|30|44.67|24.50
+Pochidia|39|46.04|27.59
+Pociovaliștea|20|45.15|23.64
+Pocola|4|46.68|22.28
+Pocruia|20|45.04|22.92
+Podari|16|44.25|23.78
+Podeni|27|44.88|22.54
+Podenii Noi|31|45.12|26.17
+Podenii Vechi|31|45.09|26.12
+Podgoria|10|45.42|27.03
+Podoleni|18|45.75|27.45
+Podoleni|29|46.80|26.62
+Podolenii de Sus|24|46.86|28.02
+Podu Iloaiei|24|47.22|27.27
+Poduri|3|46.47|26.53
+Poduri|28|46.62|24.07
+Podu Turcului|3|46.20|27.38
+Poeni|36|44.40|25.33
+Pogăceaua|28|46.68|24.30
+Pogana|39|46.32|27.57
+Pogănești|39|46.69|28.17|2
+Pogoanele|10|44.92|27.00
+Pogonele|10|45.09|26.86
+Pogonești|39|46.15|27.53
+Poian|14|46.07|26.15
+Poiana|3|46.70|27.02
+Poiana (Comuna Vorona)|6|47.60|26.61
+Poiana (Oraş Flãmânzi)|6|47.56|26.86
+Poiana|17|44.57|25.68
+Poiana|18|45.99|27.26
+Poiana|20|44.65|23.53
+Poiana|24|47.49|26.86
+Poiana|31|45.25|25.66
+Poiana|36|43.74|24.95|3
+Poiana Blenchii|35|47.30|23.75
+Poiana Câmpina|31|45.13|25.71
+Poiana Codrului|32|47.63|23.25
+Poiana Copăceni|31|45.16|26.07
+Poiana Crăcăoani|29|47.07|26.32
+Poiana Cristei|40|45.65|26.98
+Poiana Ilvei|5|47.36|24.74
+Poiana Lacului|2|44.82|24.73
+Poiana Mare|16|43.92|23.07
+Poiana Mărului|7|45.60|25.30
+Poiana Mărului|24|47.38|26.89
+Poiana Mărului|34|47.41|26.04
+Poiana Sibiului|33|45.80|23.73
+Poiana Stampei|34|47.32|25.13
+Poiana Țapului|31|45.39|25.54
+Poiana Teiului|29|47.10|25.97
+Poiana Vadului||46.40|22.88
+Poienari (Comuna Poienarii de Argeş)|2|45.07|24.53
+Poienari (Comuna Poienarii de Muscel)|2|45.22|25.05
+Poienari|29|46.89|27.13
+Poienarii Apostoli|31|44.77|26.05
+Poienarii Burchii|31|44.75|26.02
+Poieneşti|39|46.62|27.53
+Poieni|12|46.92|22.86
+Poieni|29|46.83|26.35
+Poienile|24|46.93|27.18
+Poienile de sub Munte|26|47.82|24.43|1
+Poienile Izei|26|47.70|24.12
+Poienile-Mogoş||46.28|23.28
+Poieni-Solca|34|47.69|25.89
+Pojejena|11|44.77|21.58
+Pojogeni|20|44.99|23.48
+Pojorâta|34|47.52|25.45
+Poloboc|29|46.76|26.55
+Polovragi|20|45.18|23.80
+Pomârla|6|48.07|26.32
+Pomezeu|4|46.78|22.28
+Pomi|32|47.70|23.32
+Ponoarele|27|44.97|22.76
+Ponor||46.33|23.42
+Popeni|39|46.25|27.81
+Popeşti (Comuna Căteasca)|2|44.77|25.07
+Popeşti (Comuna Popeşti)|2|44.44|25.10
+Popeşti|4|47.23|22.42
+Popești|19|44.30|25.96
+Popeşti|24|47.15|27.23
+Popești|31|44.86|26.00
+Popești|40|45.60|27.08
+Popeşti|41|45.01|24.08
+Popeşti-Leordeni|25|44.38|26.17
+Poplaca|33|45.72|24.05
+Poporogi|36|44.37|25.18
+Popoveni|16|44.29|23.78
+Popricani|24|47.30|27.52
+Poroina Mare|27|44.50|22.94
+Poroschia|36|43.93|25.37
+Porumbacu de Jos|33|45.75|24.45
+Porumbenii Mari|21|46.28|25.14
+Porumbești|32|47.98|22.98|1
+Posada|31|45.29|25.62
+Poşaga de Sus||46.47|23.38
+Poseștii-Pământeni|31|45.27|26.15
+Poşta Câlnău|10|45.23|26.85
+Potău|32|47.76|23.12
+Potcoava|15|44.26|27.13
+Potcoava|30|44.48|24.65
+Potcoava Fălcoeni|30|44.49|24.62
+Potelu|30|43.77|24.21
+Potigrafu|31|44.79|26.10
+Potlogeni|30|43.88|24.63
+Potlogi|17|44.55|25.58
+Potoceni|10|45.20|26.78
+Praid|21|46.55|25.13
+Prăjani|31|45.20|25.95
+Prăjeni|6|47.52|27.02
+Prăjești|3|46.65|26.98
+Prajila|41|45.08|24.17
+Prapor|16|43.94|24.17
+Preajba|16|44.27|23.85
+Predeal|7|45.50|25.57
+Predeşti|16|44.35|23.60
+Prejmer|7|45.72|25.77
+Prelipca|34|47.61|26.35
+Preuteşti|34|47.45|26.42
+Pribești|39|46.91|27.80
+Priboieni|2|44.88|25.08
+Priboiu|17|45.03|25.26
+Pricaz|22|45.86|23.17
+Prigor|11|44.94|22.11
+Prigoria|20|45.07|23.68
+Priponeşti|18|46.08|27.43
+Prisăcani|24|47.08|27.88
+Priseaca|30|44.52|24.45
+Pristol|27|44.22|22.71
+Probota|24|47.38|27.50|2
+Probota|34|47.38|26.62
+Produleşti|17|44.70|25.50
+Progresu|15|44.36|26.46
+Prohozești|3|46.48|26.55
+Proviţa de Jos|31|45.12|25.65
+Proviţa de Sus|31|45.13|25.63
+Prundeni|41|44.73|24.27
+Prundu|19|44.09|26.23
+Prundu|36|43.82|24.69
+Prundu Bârgăului|5|47.22|24.74
+Prunişor|27|44.61|22.92
+Pucheni|17|45.18|25.28
+Puchenii Mari|31|44.82|26.08
+Puchenii Moșneni|31|44.81|26.09
+Pucioasa|17|45.08|25.43
+Pufeşti|40|46.00|27.20
+Pui|22|45.52|23.10
+Puieni|19|44.08|26.19
+Puieşti|39|46.43|27.49
+Puieștii de Jos|10|45.40|27.22
+Pungeşti|39|46.70|27.33
+Punghina|27|44.28|22.93
+Purani (Comuna Purani)|36|44.36|25.43
+Purani (Comuna Vităneşti)|36|43.98|25.44
+Purcăreni|2|44.97|24.89
+Purcăreni|7|45.64|25.79
+Pușcași|39|46.62|27.65
+Pusta|35|47.25|22.72
+Pustiana|3|46.59|26.63
+Putineiu|19|43.90|25.73
+Putineiu|36|43.90|24.97
+Putna|34|47.87|25.62|1
+Puțuri|16|44.14|24.01
+Răbăgani|4|46.75|22.23
+Râca|2|44.43|25.04
+Răcăciuni|3|46.33|26.98
+Răcari|17|44.63|25.73
+Răcarii de Sus|16|44.54|23.56
+Răcăşdia|11|44.99|21.62
+Răcăuți|3|46.22|26.79
+Rachelu|38|45.29|28.32
+Rachieri|31|44.95|26.13
+Răchita|37|45.84|22.11
+Răchiteni|24|47.05|26.92
+Răchiţi|6|47.77|26.68
+Răchitoasa|3|46.43|27.37
+Răchitova|22|45.60|22.75
+Raciu|17|44.82|25.44
+Râciu|28|46.68|24.40
+Răcoasa|40|46.00|26.88
+Racoș|7|46.03|25.41
+Racova|3|46.70|26.75
+Racovița|2|44.97|24.98
+Racoviţa|8|45.30|27.45
+Racovița|17|44.84|25.62
+Racoviţa|33|45.68|24.35
+Racoviţa|37|45.70|21.64
+Racoviţa|41|45.42|24.32
+Racoviţeni|10|45.37|26.90
+Racşa|32|47.82|23.33|1
+Racu|21|46.45|25.76
+Rădăşeni|34|47.47|26.25
+Rădăuți|34|47.85|25.92
+Rădăuți-Prut|6|48.23|26.80
+Rădeni|6|47.51|26.89
+Rădeni|29|47.14|26.54
+Rădeşti||46.27|23.72
+Rădești|2|45.07|25.00
+Rădești|18|46.07|27.79
+Radna|1|46.09|21.69
+Rădoiești-Deal|36|44.15|25.13
+Radomir|16|44.12|24.17
+Radomireşti|30|44.12|24.68
+Radovan|16|44.17|23.62
+Radovanu|15|44.20|26.52
+Răducăneni|24|46.95|27.93
+Rădulești|23|44.77|26.35
+Radu Vodă|15|44.39|26.93
+Rafaila|39|46.80|27.36
+Râfov|31|44.87|26.13
+Râmești|41|44.57|24.10
+Ramna|11|45.44|21.69
+Râmnicelu|8|45.28|27.53
+Râmnicelu|10|45.36|27.11
+Râmniceni|40|45.51|27.45
+Râmnicu Sărat|10|45.38|27.05
+Râmnicu Vâlcea|41|45.10|24.37
+Râncăciov|17|44.89|25.36
+Rânzești|39|46.22|28.09
+Răpănaşu|5|47.38|24.18
+Rapoltu Mare|22|45.87|23.07
+Rasa|15|44.21|27.15
+Râșca|12|46.74|23.11
+Râşca|34|47.37|26.23
+Răscăeți|17|44.59|25.27
+Răscruci|12|46.91|23.77
+Râșești|39|46.77|28.14|2
+Rași|23|44.54|26.92
+Răşinari|33|45.70|24.07
+Răsmireşti|36|43.98|25.55
+Râşnov|7|45.58|25.45
+Rasova|13|44.25|27.93
+Rast|16|43.88|23.28
+Răstoaca|40|45.66|27.29
+Răstoliţa|28|46.97|24.99
+Răsuceni|19|44.09|25.66
+Răteşti|2|44.73|25.13
+Râu Alb de Jos|17|45.14|25.35
+Răuceşti|29|47.25|26.42
+Râu de Mori|22|45.48|22.85
+Râu Sadului|33|45.62|24.07
+Răuseni|6|47.57|27.20|2
+Războieni|24|47.22|27.05
+Războieni-Cetate||46.41|23.87
+Războienii de Jos|29|47.07|26.56
+Răzvad|17|44.93|25.53
+Răzvani|15|44.42|26.88
+Rebra|5|47.32|24.50
+Rebricea|39|46.87|27.55
+Rebrişoara|5|47.28|24.45
+Recaş|37|45.80|21.50
+Recea|2|44.53|25.02
+Recea|7|45.71|24.93
+Recea|26|47.63|23.52
+Recea|27|44.32|22.92
+Recea Cristur|12|47.07|23.53
+Reci|14|45.85|25.93
+Redea|30|44.05|24.30
+Rediu|6|48.23|26.78
+Rediu|18|45.72|27.83
+Rediu (Comuna Rediu-Tătar)|24|47.22|27.50
+Rediu (Comuna Ruginoasa)|24|47.24|26.86
+Rediu|29|46.76|26.56
+Rediu|39|46.63|27.69
+Reghin|28|46.77|24.70
+Reghin-Sat|28|46.78|24.72
+Reghiu|40|45.78|26.83
+Remetea|4|46.73|22.35
+Remetea|21|46.78|25.45
+Remetea|28|46.57|24.51
+Remetea Chioarului|26|47.53|23.55
+Remetea Mare|37|45.78|21.38
+Remeţi|26|47.98|23.63
+Remuș|19|43.94|25.98
+Repedea|26|47.83|24.40|1
+Reşiţa|11|45.30|21.89
+Reteag|5|47.20|24.02
+Retevoiești|2|45.14|24.84
+Reviga|23|44.72|27.10
+Ribiţa|22|46.18|22.77
+Rieni|4|46.57|22.45
+Rimetea||46.45|23.57
+Ripiceni|6|47.95|27.13
+Roata de Jos|19|44.41|25.54
+Robeasca|10|45.16|27.14
+Rociu|2|44.67|25.03
+Rodna|5|47.42|24.82
+Roeşti|41|44.92|24.08
+Rogova|27|44.47|22.81
+Rogoz|26|47.47|23.93
+Rojiște|16|44.07|23.94
+Roma|6|47.83|26.60
+Roman|29|46.92|26.93
+Românaşi|35|47.10|23.18
+Românești|6|47.73|27.24|2
+Românești|17|44.57|25.62
+Româneşti|24|47.28|27.32
+Românești|31|44.87|26.07
+Români|29|46.78|26.68
+Români|41|44.97|24.21
+Romanu|8|45.28|27.73
+Romos|22|45.83|23.28
+Romuli|5|47.53|24.43
+Rona de Jos|26|47.92|24.02
+Rona de Sus|26|47.90|24.05
+Roșcani|24|47.46|27.40|2
+Roșcani|34|47.53|26.55
+Roseţi|15|44.21|27.45
+Roşia|4|46.80|22.40
+Roşia|33|45.82|24.32
+Roşia de Amaradia|20|45.05|23.75
+Roşia de Secaş||46.05|23.88
+Roșia Montană||46.31|23.13
+Roşieşti|39|46.43|27.88
+Roşiile|41|44.87|23.93
+Roşiori|3|46.72|27.08
+Roșiori|4|47.26|21.95
+Roșiori|6|47.76|26.72
+Roşiori|8|44.80|27.38
+Roșiori|23|44.61|26.53
+Roșiori|27|44.26|22.93
+Roșiorii de Vede|36|44.12|24.98
+Roșu|25|44.45|26.01
+Rotunda|29|47.02|26.96
+Rotunda|30|43.98|24.32
+Rotunda|34|47.49|26.52
+Rovinari|20|44.92|23.18
+Rovine|23|44.70|27.09
+Rozavlea|26|47.73|24.22
+Roznov|29|46.83|26.52
+Rubla|10|45.35|27.08
+Rucăr|2|45.40|25.17
+Rucăreni|40|45.99|26.65
+Rudeni|25|44.47|25.97
+Rugășești|12|47.23|23.87
+Rugineşti|40|46.07|27.12
+Ruginoasa|24|47.25|26.85
+Ruginoasa|29|46.99|26.71
+Ruja|33|46.01|24.65
+Runcu|17|45.18|25.38
+Runcu|20|45.12|23.13
+Runcu|41|45.17|24.45
+Runcu Salvei|5|47.34|24.33
+Rupea|7|46.03|25.22
+Rus|35|47.28|23.60
+Rusăneşti|30|43.93|24.60
+Rusca|11|45.15|22.34
+Rusca Montană|11|45.57|22.46
+Ruscova|26|47.79|24.29
+Ruseni|29|46.80|26.54
+Ruşeţu|10|44.95|27.22
+Ruşii Munţi|28|46.92|24.85
+Săbăoani|29|47.01|26.87
+Săbăreni|19|44.50|25.89
+Sabasa|29|47.20|25.82
+Săcădat|4|47.03|22.15
+Săcălășeni|26|47.58|23.56
+Săcălaz|37|45.76|21.11
+Săcăşeni|32|47.48|22.68
+Săcel|21|46.30|24.93
+Săcel|26|47.63|24.43
+Săcele|7|45.62|25.71
+Săcele|13|44.48|28.65
+Săcelu|20|45.10|23.53
+Săceni|36|44.23|25.07
+Sacoșu Mare|37|45.59|21.73
+Sacoşu Turcesc|37|45.65|21.43
+Sacu|11|45.57|22.12
+Săcueni|4|47.35|22.10
+Săcueni|17|44.91|25.57
+Săcuieu|12|46.82|22.89
+Sadina|19|44.41|25.53
+Sadova|16|43.90|23.95
+Sadova|34|47.53|25.50
+Sadu|33|45.67|24.18
+Saelele|36|43.86|24.73
+Șaeș|28|46.16|24.77
+Sâg|35|47.08|22.78
+Şag|37|45.65|21.18
+Săgeata|10|45.10|26.98
+Sagna|29|46.98|27.02
+Şagu|1|46.05|21.28
+Săhăteni|10|45.03|26.52
+Sălacea|4|47.47|22.32
+Sălard|4|47.22|22.05
+Sălaşu de Sus|22|45.52|22.95
+Sălăţig|35|47.37|23.13
+Sălătrucel|41|45.25|24.38
+Sălătrucu|2|45.33|24.52
+Salcea|34|47.65|26.37
+Salcia|16|44.48|23.45
+Salcia|27|44.14|22.93
+Salcia|31|45.18|26.33
+Salcia|36|43.95|24.92
+Salcia Tudor|8|45.37|27.52
+Sălciile|31|44.82|26.48
+Sălcioara|10|45.31|27.18
+Sălcioara|17|44.72|25.58
+Sălcioara|23|44.53|26.88
+Sălcioara|38|44.77|28.88
+Sălciua de Sus||46.40|23.42
+Sălcuța|16|44.16|23.70
+Sălcuţa|16|44.25|23.43
+Sălcuța|17|44.64|25.58
+Saligny|13|44.28|28.09
+Sălişte|33|45.80|23.89
+Săliștea||45.91|23.40
+Săliştea-Deal||45.90|23.40
+Săliştea de Sus|26|47.65|24.35
+Salonta|4|46.80|21.65
+Sălsig|26|47.53|23.30
+Salva|5|47.30|24.35
+Samarineşti|20|44.75|23.05
+Sâmbăta|4|46.80|22.20
+Sâmbăta de Sus|7|45.76|24.82
+Sâmbăteni|1|46.14|21.53
+Sâmbotin|20|45.13|23.33
+Sâmbureşti|30|44.80|24.42
+Şamşud|35|47.35|22.95
+Sânandrei|37|45.85|21.17
+Sâncel||46.20|23.95
+Sâncrai||46.29|23.75
+Sâncrai|21|46.37|25.32
+Sâncrăieni|21|46.31|25.84
+Sâncraiu|12|46.83|22.98
+Sâncraiu de Mureş|28|46.55|24.53
+Sândominic|21|46.58|25.78
+Şandra|37|45.92|20.89
+Sănduleni|3|46.45|26.73
+Sănduleşti|12|46.58|23.72
+Sângeorgiu de Mureş|28|46.57|24.59
+Sângeorgiu de Pădure|28|46.43|24.84
+Sângeorz-Băi|5|47.37|24.67
+Sânger|28|46.56|24.14
+Sângeru|31|45.13|26.35
+Sâniob|4|47.26|22.13
+Sanislău|32|47.63|22.33
+Sânmărghita|12|47.16|23.99
+Sânmartin|1|46.42|21.35
+Sânmartin|4|47.01|21.97
+Sânmărtin (Comuna Chinteni)|12|46.90|23.57
+Sânmărtin (Comuna Sânmărtin)|12|47.01|24.08
+Sânmartin|21|46.27|25.93
+Sânmihaiu Almaşului|35|47.03|23.27
+Sânmihaiu de Câmpie|5|46.89|24.34
+Sânmihaiu Român|37|45.70|21.09
+Sânnicoară|12|46.79|23.73
+Sânnicolau Mare|37|46.08|20.63
+Sânnicolau Român|4|46.96|21.71
+Sânpaul|12|46.88|23.42
+Sânpaul|28|46.45|24.35
+Sânpetru|7|45.71|25.64
+Sânpetru de Câmpie|28|46.72|24.26
+Sânpetru German|1|46.11|21.05
+Sânpetru Mare|37|46.05|20.82
+Sânsimion|21|46.25|25.88
+Șanț|5|47.45|24.90
+Santa Mare|6|47.61|27.35|2
+Sântămăria-Orlea|22|45.59|22.97
+Sântana|1|46.35|21.50
+Sântana de Mureş|28|46.57|24.55
+Sântandrei|4|47.07|21.85
+Santău|32|47.52|22.52
+Sântimbru||46.13|23.65
+Sântimbru|21|46.28|25.85
+Sântion|4|47.10|21.84
+Sânzieni|14|46.05|26.13
+Săpânţa|26|47.96|23.70
+Săpoca|10|45.25|26.75
+Săpunari|15|44.50|26.84
+Sarafinești|6|47.62|26.61
+Saraiu|13|44.72|28.15
+Sarasău|26|47.96|23.83
+Sărata|3|46.50|26.87
+Sărata|16|43.77|24.03
+Sărățeni|23|44.63|26.93
+Sărățeni|28|46.56|25.01
+Sărăuad|32|47.48|22.63
+Saravale|37|46.07|20.74
+Sârbeni|36|44.47|25.38
+Sârbi|4|47.19|22.12
+Sârbi|6|47.94|26.92
+Sârbi|26|47.76|23.94
+Sârbii-Măgura|30|44.55|24.72
+Șard||46.13|23.54
+Sarichioi|38|44.95|28.85
+Sărmaş|21|46.88|25.45
+Şărmăşag|35|47.35|22.83
+Sărmaşu|28|46.75|24.17
+Sarmizegetusa|22|45.52|22.78
+Șaroș pe Târnave|33|46.20|24.55
+Şaru Dornei|34|47.28|25.35
+Săruleşti|10|45.50|26.75
+Săruleşti|15|44.42|26.65
+Sărulești-Gară|15|44.44|26.66
+Săsar|26|47.64|23.50
+Sasca Montană|11|44.89|21.71
+Saschiz|28|46.18|24.97
+Săsciori||45.87|23.58
+Sascut|3|46.20|27.10
+Sascut-Sat|3|46.19|27.07
+Satchinez|37|45.94|21.04
+Săteni|17|44.97|25.42
+Sătmărel|32|47.73|22.80
+Sat-Șugatag|26|47.80|23.91
+Satulung|26|47.57|23.43
+Satu Mare|1|46.07|20.96
+Satu Mare|21|46.34|25.38
+Satu Mare|32|47.80|22.86
+Satu Mare|34|47.83|26.02
+Satu Nou|3|46.24|26.65
+Satu Nou|13|44.27|28.23
+Satu Nou|24|47.32|27.10
+Satu Nou (Comuna Berezeni)|39|46.36|28.15|2
+Satu Nou (Comuna Muntenii de Sus)|39|46.70|27.75
+Satu Nou Calopăr|16|44.17|23.77
+Săuca|32|47.47|22.48
+Sauca|39|46.65|27.61
+Săucești|3|46.62|26.94
+Săuleşti|20|44.80|23.48
+Şăulia|28|46.63|24.22
+Săvădisla|12|46.68|23.45
+Săvârşin|1|46.02|22.23
+Săveni|6|47.95|26.87
+Săveni|23|44.60|27.65
+Săvineşti|29|46.85|26.47
+Scăeşti|16|44.47|23.58
+Scânteia|23|44.73|27.47
+Scânteia|24|46.92|27.57
+Scânteiești|18|45.68|27.98
+Scărişoara||46.47|22.85
+Scărişoara|30|44.00|24.57
+Scheia|24|47.12|26.88
+Şcheia|24|46.93|27.52
+Scheia|34|47.65|26.23
+Scheiu de Jos|17|44.93|25.20
+Scheiu de Sus|17|44.96|25.19
+Schela|18|45.50|27.84
+Schitu|13|43.94|28.63
+Schitu|19|44.14|25.84
+Schitu|30|44.35|24.57
+Schitu-Duca|24|47.03|27.77
+Schitu Frumoasa|3|46.64|26.49
+Schitu-Goleşti|2|45.20|25.00
+Schiulești|31|45.28|25.95
+Scoarţa|20|45.02|23.45
+Scobinţi|24|47.40|26.91
+Scorniceşti|30|44.57|24.55
+Scorţaru Nou|8|45.32|27.60
+Scorțaru Vechi|8|45.22|27.75
+Scorţeni|3|46.55|26.65
+Scorţeni|31|45.10|25.85
+Scorţoasa|10|45.36|26.66
+Scrioaştea|36|44.15|24.95
+Sculia|37|45.44|21.43
+Scundu|41|44.83|24.20
+Scurta|3|46.26|27.02
+Scurtești|10|45.14|26.90
+Scurtești|31|45.24|25.90
+Scurtu Mare|36|44.35|25.27
+Scutelnici|10|44.85|26.92
+Seaca|30|44.17|24.75
+Seaca|36|43.75|25.07|3
+Seaca de Câmp|16|43.93|23.22
+Seaca de Pădure|16|44.37|23.31
+Sebeş||45.96|23.57
+Sebeșel||45.89|23.57
+Sebiş|1|46.37|22.12
+Secăria|31|45.28|25.68
+Secaş|37|45.88|21.82
+Seciu|31|45.03|26.06
+Sector 1|9|44.49|26.05
+Sector 2|9|44.45|26.13
+Sector 3|9|44.42|26.17
+Sector 4|9|44.38|26.12
+Sector 5|9|44.39|26.07
+Sector 6|9|44.44|26.02
+Secu|16|44.47|23.30
+Secui|16|44.19|23.86
+Secuieni|3|46.65|27.10
+Secuieni|29|46.85|26.83
+Secusigiu|1|46.08|20.98
+Segarcea|16|44.10|23.75
+Segarcea-Deal|36|43.83|24.84
+Segarcea Vale|36|43.82|24.80
+Şeíca Mare|33|46.02|24.15
+Şeica Mică|33|46.05|24.13
+Seimeni|13|44.38|28.07
+Seini|26|47.75|23.28
+Şeitin|1|46.10|20.85
+Şelaru|17|44.48|25.30
+Seleuş|1|46.38|21.72
+Seleuș|28|46.24|24.69
+Şelimbăr|33|45.77|24.20
+Semlac|1|46.12|20.93
+Şendreni|18|45.41|27.93
+Şendriceni|6|47.95|26.33
+Șepreuș|1|46.57|21.73
+Șerbănești|2|44.68|24.99
+Şerbăneşti|30|44.33|24.70
+Șerbănești|34|47.81|26.32
+Șerbăuți|34|47.83|26.14
+Șerboeni|2|44.64|24.89
+Şercaia|7|45.83|25.13
+Serdanu|17|44.63|25.63
+Sfântu Gheorghe|14|45.87|25.78
+Sfântu Gheorghe|23|44.65|26.83
+Sfântu Gheorghe|38|44.90|29.59
+Sfârcea|16|44.49|23.55
+Sfinţeşti|36|44.18|25.10
+Sibiu|33|45.80|24.15
+Şibot||45.95|23.33
+Sic|12|46.93|23.88
+Sicheviţa|11|44.73|21.85
+Șiclău|1|46.49|21.37
+Şicula|1|46.43|21.75
+Siculeni|21|46.42|25.75
+Şieu|5|47.02|24.60
+Șieu|26|47.72|24.22
+Şieu-Măgheruş|5|47.08|24.38
+Şieu-Odorhei|5|47.15|24.29
+Şieuţ|5|46.98|24.65
+Sighetu Marmaţiei|26|47.93|23.89
+Sighișoara|28|46.22|24.79
+Sihlea|40|45.50|27.12
+Şilindia|1|46.35|21.92
+Șilindru|4|47.44|22.05
+Siliştea|8|45.31|27.83
+Siliştea|13|44.40|28.17
+Siliștea|29|46.78|26.69
+Siliştea|36|44.38|25.35
+Siliştea Crucii|16|44.04|23.48
+Siliștea Gumești|36|44.38|25.00
+Siliștea Snagovului|25|44.74|26.18
+Silivașu de Câmpie|5|46.78|24.30
+Şimand|1|46.43|21.45
+Simeria|22|45.85|23.02
+Şimian|4|47.48|22.10
+Şimian|27|44.61|22.71
+Siminicea|34|47.70|26.40
+Siminoc|13|44.17|28.35
+Șimișna|35|47.23|23.62
+Şimleu Silvaniei|35|47.23|22.80
+Şimnicu de Sus|16|44.38|23.80
+Șimon|7|45.48|25.36
+Simoneşti|21|46.33|25.10
+Sinaia|31|45.35|25.55
+Şincai|28|46.65|24.38
+Șinca Nouă|7|45.69|25.24
+Şinca Veche|7|45.77|25.17
+Șindrilari|40|45.79|26.88
+Sineşti|23|44.57|26.38
+Sineşti|24|47.12|27.18
+Sinești|30|44.47|24.67
+Sineşti|41|44.95|23.85
+Singureni|19|44.23|25.94
+Sintea Mare|1|46.52|21.60
+Şintereag|5|47.18|24.30
+Sintești|25|44.30|26.12
+Şinteu|4|47.15|22.48
+Şipote|24|47.47|27.22|2
+Șipotu|31|45.04|26.02
+Siret|34|47.95|26.07
+Sireţel|24|47.40|26.73
+Şiria|1|46.27|21.63
+Şirineasa|41|44.93|24.20
+Şirna|31|44.80|25.95
+Șisești|26|47.64|23.71
+Şişeşti|27|44.78|22.84
+Şiştarovăţ|1|46.02|21.73
+Sita Buzăului|14|45.65|26.07
+Șivița|18|45.61|28.06
+Slănic|2|45.23|24.89
+Slănic|31|45.25|25.93
+Slănic-Moldova|3|46.22|26.47
+Slatina|30|44.43|24.37
+Slatina|34|47.45|26.02
+Slatina-Timiş|11|45.25|22.28
+Slătioara|30|44.40|24.32
+Slava Cercheză|38|44.90|28.55
+Slava Rusă|38|44.85|28.61
+Slăveni|30|44.09|24.53
+Slimnic|33|45.92|24.17
+Slivileşti|20|44.78|23.13
+Slobozia|2|44.53|25.24
+Slobozia|3|46.47|27.31
+Slobozia|19|43.85|25.90
+Slobozia|23|44.56|27.36
+Slobozia (Comuna Deleni)|24|47.48|26.89
+Slobozia (Comuna Voineşti)|24|47.06|27.41
+Slobozia|29|46.85|26.53
+Slobozia Bradului|40|45.50|27.05
+Slobozia-Câmpineanca|40|45.70|27.13
+Slobozia-Ciorăşti|40|45.62|27.20
+Slobozia Conachi|18|45.58|27.78
+Slobozia-Mândra|36|43.92|24.70
+Slobozia Moara|17|44.60|25.72
+Slon|31|45.36|26.04
+Smârdan|16|43.93|22.97
+Smârdan|18|45.48|27.93
+Smârdan|38|45.29|28.00
+Smârdioasa|36|43.85|25.43
+Smeeni|10|44.98|26.85
+Smirna|23|44.72|27.35
+Smulţi|18|45.93|27.75
+Snagov|25|44.70|26.18
+Şoarş|7|45.93|24.93
+Socetu|36|44.20|24.85
+Soci|24|47.19|26.64
+Socodor|1|46.52|21.43
+Socol|11|44.86|21.37|4
+Socond|32|47.57|22.95
+Sodomeni|24|47.22|26.69
+Şofronea|1|46.27|21.30
+Sohatu|15|44.32|26.50
+Sohodol||46.36|23.03
+Sohodol|7|45.53|25.40
+Sohodol|20|45.06|22.88
+Şoimari|31|45.18|26.20
+Şoimi|4|46.68|22.12
+Şoimuş|22|45.92|22.90
+Solca|34|47.70|25.85
+Şoldanu|15|44.22|26.52
+Soleşti|39|46.77|27.78
+Soloneț|34|47.69|26.03
+Solonţ|3|46.55|26.52
+Solovăstru|28|46.77|24.77
+Şomcuta Mare|26|47.52|23.47
+Someş-Odorhei|35|47.32|23.27
+Somova|38|45.18|28.67
+Somușca|3|46.40|26.91
+Şona||46.22|24.02
+Şopârliţa|30|44.28|24.28
+Soporu de Câmpie|12|46.70|24.01
+Sopot|16|44.42|23.50
+Şopotu Nou|11|44.81|21.86
+Şotânga|17|44.98|25.37
+Şotrile|31|45.22|25.72
+Şovarna|27|44.85|22.79
+Sovata|28|46.58|25.07
+Spanţov|15|44.12|26.78
+Spătărei|36|43.89|25.14
+Speriețeni|17|44.77|25.45
+Spermezeu|5|47.30|24.15
+Spinuş|4|47.20|22.20
+Spiru Haret|8|44.87|27.74
+Sprâncenata|30|44.08|24.63
+Şpring||45.97|23.78
+Spulber|40|45.75|26.76
+Stâlpeni|2|45.05|24.97
+Stâlpu|10|45.08|26.72
+Stamate|34|47.61|26.52
+Stâna|32|47.51|22.96
+Stânca|29|47.23|26.13
+Stancea|15|44.14|26.81
+Stânceni|28|46.98|25.23
+Stâncești|6|47.75|26.60
+Stăncești|10|45.13|26.92
+Stăncuţa|8|44.90|27.83
+Stăneşti|19|43.92|25.83
+Stăneşti|20|45.12|23.25
+Stănești|41|44.82|24.05
+Stângăceaua|27|44.61|23.31
+Stănileşti|39|46.62|28.17|2
+Stănişeşti|3|46.43|27.30
+Stăniţa|29|47.02|27.10
+Starchiojd|31|45.32|26.18
+Stârciu|35|47.09|22.92
+Stăuceni|6|47.72|26.75
+Stăvaru|30|43.86|24.26
+Ştefan cel Mare|2|44.49|25.24
+Ştefan Cel Mare|3|46.21|26.85
+Ștefan cel Mare|15|44.43|27.65
+Ştefan cel Mare|29|46.98|26.51
+Ştefan cel Mare|30|43.81|24.22
+Ştefan cel Mare|39|46.72|27.63
+Ştefăneşti|2|44.87|24.95
+Ștefănești|6|47.79|27.20|2
+Ştefăneşti|41|44.62|24.25
+Ştefăneştii de Jos|25|44.53|26.20
+Ştefăneşti-Sat|6|47.80|27.20|2
+Ștefan Vodă|3|46.32|26.51
+Ştefan Vodă|15|44.33|27.33
+Ştefeşti|31|45.23|25.90
+Ștei|4|46.53|22.45
+Steierdorf|11|45.06|21.85
+Stejari|20|44.77|23.68
+Stejaru|29|46.92|26.18
+Stejaru|36|44.18|24.88
+Stejaru|38|44.77|28.55
+Stelnica|23|44.42|27.88
+Sterpoaia|20|44.79|23.44
+Sticlăria|24|47.40|26.84
+Ştiubieni|6|47.97|26.78
+Ştiuca|37|45.57|21.98
+Stoeneşti|2|45.25|25.17
+Stoeneşti|19|44.14|25.89
+Stoenești|19|44.49|25.71
+Stoeneşti|30|44.12|24.50
+Stoenești|31|44.92|25.86
+Stoeneşti|41|45.12|24.17
+Stoicăneşti|30|44.18|24.63
+Stoileşti|41|44.90|24.38
+Stoina|20|44.68|23.63
+Stolniceni|41|45.04|24.31
+Stolniceni-Prăjescu|24|47.20|26.75
+Stolnici|2|44.57|24.78
+Storeşti|6|47.55|26.87
+Stornești|24|47.12|27.18
+Storobăneasa|36|43.88|25.45
+Straja|3|46.44|26.36
+Straja|34|47.92|25.55|1
+Strâmbeni|2|44.47|24.97
+Strâmtura|26|47.78|24.13
+Strâmtura|34|47.58|25.68
+Străoane|40|45.93|27.05
+Străteni|6|47.94|26.30
+Strehaia|27|44.62|23.20
+Strejeşti|30|44.53|24.27
+Strejeștii de Sus|30|44.54|24.23
+Strejnicu|31|44.92|25.95
+Stremţ||46.22|23.63
+Stroești|2|45.13|24.79
+Stroeşti|41|45.08|23.90
+Stroiești|6|47.61|26.97
+Stroiești|34|47.62|26.13
+Strugari|3|46.53|26.72
+Strunga|24|47.17|26.98
+Studina|30|43.97|24.42
+Studinița|30|43.98|24.43
+Stulpicani|34|47.47|25.77
+Suatu|12|46.77|23.97
+Subcetate|21|46.85|25.45
+Suceagu|12|46.78|23.47
+Suceava|34|47.63|26.25
+Suceveni|18|46.01|28.02
+Suceviţa|34|47.78|25.72
+Suciu de Jos|26|47.45|23.98
+Suciu de Sus|26|47.43|24.03
+Sudiți|10|45.27|26.87
+Sudiţi|23|44.58|27.60
+Şugag||45.77|23.63
+Suhaia|36|43.73|25.25
+Suharău|6|48.13|26.42
+Suhuleț|24|46.90|27.26
+Suhurlui|18|45.73|27.83
+Şuici|2|45.25|24.53
+Şuletea|39|46.29|27.91
+Sulina|38|45.16|29.65
+Sulița|6|47.65|26.92
+Sultana|15|44.26|26.85
+Şuncuiuş|4|46.93|22.53
+Șupitca|6|47.61|26.78
+Suplac|28|46.38|24.52
+Suplacu de Barcău|4|47.26|22.53
+Supuru de Jos|32|47.47|22.80
+Suraia|40|45.68|27.40
+Şura Mare|33|45.85|24.17
+Şura Mică|33|45.83|24.07
+Surani|31|45.20|26.17
+Șurdești|26|47.60|23.77
+Surdila-Găiseanca|8|45.07|27.33
+Surdila-Greci|8|45.07|27.27
+Surduc|35|47.25|23.35
+Surdulești|2|44.39|24.96
+Şuşani|41|44.58|24.10
+Suseni (Comuna Bogaţi)|2|44.90|25.14
+Suseni (Comuna Suseni)|2|44.72|24.95
+Suseni|21|46.67|25.55
+Suseni|28|46.81|24.73
+Susenii Bârgăului|5|47.22|24.71
+Suseni Socetu|17|44.76|25.80
+Şuţeşti|8|45.22|27.43
+Sutești|41|44.67|24.21
+Sviniţa|27|44.50|22.11|4
+Tabăra|24|47.57|27.41|2
+Tăbărăști|10|45.08|26.92
+Tăcuta|39|46.92|27.68
+Ţaga|12|46.95|24.05
+Talea|31|45.23|25.56
+Tălmăcel|33|45.65|24.24
+Tălmaciu|33|45.67|24.26
+Talpa-Ogrăzile|36|44.29|25.29
+Tălpaș|16|44.68|23.75
+Talpa-Trivalea|36|44.28|25.28
+Tălpigi|18|46.01|27.47
+Talpoș|4|46.69|21.80
+Tămădău Mare|15|44.47|26.57
+Tămașda|4|46.64|21.56|5
+Tămăşeni|29|46.98|26.93
+Tămășeu|4|47.22|21.93
+Tamaşi|3|46.48|26.98
+Tamași|25|44.58|26.01
+Tâmboeşti|40|45.52|27.05
+Tâmna|27|44.57|23.02
+Tanacu|39|46.68|27.82
+Tănăsoaia|40|46.10|27.37
+Ţăndărei|23|44.64|27.66
+Tânganu|25|44.41|26.31
+Tansa (Comuna Belceşti)|24|47.30|27.08
+Tansa (Comuna Tansa)|24|46.92|27.23
+Ţânţăreni|20|44.60|23.48
+Tântava|19|44.42|25.82
+Tărcaia|4|46.63|22.37
+Tarcău|29|46.87|26.13
+Tarcea|4|47.45|22.18
+Târgovişte|17|44.93|25.46
+Târgşoru Vechi|31|44.87|25.92
+Târgu Bujor|18|45.87|27.90
+Târgu Cărbuneşti|20|44.95|23.52
+Târgu Frumos|24|47.20|27.00
+Târgu Jiu|20|45.05|23.28
+Târgu Lăpuş|26|47.45|23.87
+Târgu Mureş|28|46.54|24.56
+Târgu Neamţ|29|47.20|26.37
+Târgu Ocna|3|46.28|26.61
+Târgu Secuiesc|14|46.00|26.13
+Târguşor|13|44.45|28.42
+Târgu Trotuş|3|46.27|26.67
+Tăriceni|31|44.80|25.97
+Tariverde|13|44.56|28.60
+Târlişua|5|47.38|24.18
+Tărlungeni|7|45.63|25.75
+Tarna Mare|32|48.09|23.19|1
+Târnava|33|46.14|24.29
+Târnava|36|44.14|25.56
+Târnăveni|28|46.33|24.30
+Târnova|1|46.32|21.80
+Târnova|11|45.34|22.01
+Târşolţ|32|47.95|23.35|1
+Târşolţel|32|47.95|23.35|1
+Tărtăşeşti|17|44.58|25.81
+Tășad|4|46.94|22.13
+Taşca|29|46.90|26.02
+Tăşnad|32|47.48|22.58
+Tătărani|17|45.00|25.27
+Tătărani|31|44.90|26.04
+Tătărăni|39|46.69|27.96
+Tătăranu|40|45.52|27.32
+Tătărăști|3|46.22|27.20
+Tătărăștii de Jos|36|44.38|25.18
+Tătărăștii de Sus|36|44.41|25.12
+Tătaru|8|44.84|27.43
+Tătaru|31|45.10|26.33
+Tătăruşi|24|47.35|26.60
+Tătuleşti|30|44.63|24.63
+Tăureni|21|46.27|25.26
+Tauţ|1|46.28|21.92
+Tăut|4|46.72|21.84
+Tăuteu|4|47.27|22.33
+Tăuții de Sus|26|47.66|23.66
+Tăuții-Măgherăuș|26|47.65|23.48
+Tazlău|29|46.72|26.47
+Teaca|5|46.92|24.52
+Teasc|16|44.16|23.86
+Techirghiol|13|44.05|28.60
+Tecuci|18|45.85|27.43
+Tecuci|36|44.34|24.86
+Teiș|17|44.96|25.40
+Teişani|31|45.23|25.98
+Teiu|2|44.67|25.10
+Teiuş||46.20|23.68
+Telcișor|5|47.46|24.45
+Telciu|5|47.43|24.40
+Telec|29|46.88|25.88
+Telega|31|45.13|25.78
+Teleormanu|36|43.96|25.46
+Teleşti|20|45.00|23.08
+Teliu|7|45.70|25.86
+Teliucu Inferior|22|45.72|22.88
+Țelna||46.16|23.50
+Ţepu|18|45.97|27.37
+Terebeşti|32|47.68|22.72
+Teregova|11|45.15|22.28
+Teremia Mare|37|45.94|20.52|4
+Terpeziţa|16|44.29|23.51
+Teșila|31|45.30|25.72
+Teslui|16|44.21|24.15
+Teslui|30|44.52|24.37
+Tețcoiu|17|44.68|25.44
+Tetoiu|41|44.75|23.92
+Tia Mare|30|43.87|24.63
+Ţibana|24|46.98|27.33
+Ţibăneşti|24|46.92|27.33
+Țibeni|34|47.82|26.02
+Ţibucani|29|47.10|26.53
+Tichileşti|8|45.12|27.90
+Ţicleni|20|44.88|23.40
+Ticuşu Vechi|7|45.93|25.10
+Ticvaniu Mare|11|45.14|21.64
+Ţifeşti|40|45.85|27.10
+Ţigănaşi|24|47.33|27.47
+Ţigăneşti|36|43.90|25.37
+Tigveni|2|45.13|24.58
+Tiha Bârgăului|5|47.23|24.77
+Tihău|35|47.23|23.33
+Tileagd|4|47.07|22.20
+Tilişca|33|45.80|23.85
+Timişeşti|29|47.23|26.55
+Timişoara|37|45.75|21.23
+Tinca|4|46.78|21.93
+Tinosu|31|44.82|26.02
+Țintea|31|45.03|25.90
+Ţinteşti|10|45.07|26.87
+Țipar|1|46.48|21.63
+Tiream|32|47.62|22.47
+Tisa|26|47.95|23.96
+Tismana|20|45.05|22.97
+Titeşti|2|45.02|25.00
+Titești|41|45.42|24.39
+Titu|17|44.65|25.53
+Tiur||46.16|23.89
+Toaca|28|46.80|24.96
+Toboliu|4|47.04|21.72
+Tocileni|6|47.71|26.79
+Todireni|6|47.62|27.12
+Todireşti|24|47.32|26.83
+Todireşti|34|47.70|26.03
+Todireşti|39|46.85|27.37
+Toflea|18|46.06|27.33
+Tohanu Nou|7|45.55|25.39
+Țolici|29|47.12|26.45
+Tomești|21|46.56|25.78
+Tomeşti|22|46.22|22.65
+Tomeşti|24|47.12|27.68
+Tomeşti|37|45.78|22.30
+Tomnatic|37|45.99|20.66
+Tomşani|31|44.95|26.28
+Tomşani|41|45.12|24.05
+Topalu|13|44.54|28.05
+Topana|30|44.82|24.52
+Topile|24|47.26|26.67
+Topleţ|11|44.80|22.39
+Topliceni|10|45.42|27.00
+Toplița|2|45.09|24.73
+Topliţa|21|46.92|25.35
+Topliţa|22|45.68|22.78
+Topolița|29|47.17|26.38
+Topolog|38|44.88|28.37
+Topolovăţu Mare|37|45.77|21.62
+Topoloveni|2|44.82|25.08
+Toporu|19|44.01|25.65
+Topraisar|13|44.02|28.45
+Tormac|37|45.52|21.49
+Tortoman|13|44.35|28.22
+Toteşti|22|45.57|22.88
+Totoești|24|47.25|27.29
+Traian|3|46.63|27.03
+Traian|8|45.18|27.73
+Traian|23|44.76|27.34
+Traian (Comuna Săbăoani)|29|46.99|26.90
+Traian (Comuna Zăneşti)|29|46.83|26.58
+Traian|30|44.02|24.45
+Traian|36|43.77|25.00|3
+Traian|38|45.03|28.24
+Traian Vuia|37|45.80|22.07
+Trăisteni|31|45.34|25.73
+Trei Sate|28|46.48|24.90
+Trestiana|39|46.20|27.65
+Trestieni|19|44.50|25.76
+Treznea|35|47.10|23.12
+Trifeşti|24|47.45|27.52|2
+Trifeşti|29|46.92|26.82
+Trip|32|47.92|23.38|1
+Tritenii de Jos|12|46.58|24.00
+Tritenii de Sus|12|46.61|24.00
+Trivalea-Moşteni|36|44.27|25.23
+Troianul|36|44.00|25.00
+Truşeşti|6|47.77|27.02
+Tudora|6|47.52|26.63
+Tudor Vladimirescu|6|47.69|27.17
+Tudor Vladimirescu|8|45.22|27.80
+Tudor Vladimirescu|18|45.57|27.65
+Tudor Vladimirescu|36|43.95|24.91
+Tufeni|30|44.37|24.78
+Tufeni|31|45.06|25.84
+Tufeşti|8|45.05|27.82
+Ţuglui|16|44.18|23.82
+Tulca|4|46.78|21.78
+Tulcea|38|45.18|28.81
+Tulgheş|21|46.95|25.77
+Tulnici|40|45.92|26.67
+Tuluceşti|18|45.57|28.03
+Tunari|25|44.55|26.15
+Tunelu-Teliu|7|45.70|25.85
+Tupilaţi|29|47.07|26.63
+Tur|32|47.88|23.39|1
+Turburea|20|44.72|23.52
+Turceni|20|44.68|23.37
+Turcești|41|45.04|23.87
+Turcineşti|20|45.09|23.30
+Turcoaia|38|45.11|28.19
+Turda|12|46.57|23.78
+Turda|38|44.98|28.62
+Turdaş|22|45.85|23.12
+Tureac|5|47.23|24.81
+Tureni|12|46.63|23.70
+Turia|14|46.03|26.05
+Turluianu|3|46.45|26.65
+Turnu|1|46.26|21.13
+Turnu Măgurele|36|43.75|24.87|3
+Turnu Roşu|33|45.63|24.30
+Turnu Ruieni|11|45.39|22.34
+Turţ|32|47.98|23.22|1
+Turulung|32|47.93|23.08|1
+Tuşnad|21|46.20|25.90
+Tușnadu Nou|21|46.19|25.89
+Tuta|3|46.26|26.69
+Tutana|2|45.04|24.65
+Ţuţora|24|47.13|27.78
+Tutova|39|46.12|27.55
+Tuzla|13|44.00|28.63
+Ucea de Jos|7|45.78|24.67
+Ucea de Sus|7|45.75|24.68
+Uda|2|44.92|24.57
+Uda|24|47.34|26.57
+Uda-Clocociov|36|43.89|24.71
+Uda-Paciurea|36|43.88|24.72
+Udeşti|34|47.57|26.42
+Udupu|36|44.40|25.14
+Uileacu de Beiuș|4|46.69|22.22
+Uioara de Jos||46.37|23.84
+Uivar|37|45.66|20.91
+Ulieşti|17|44.58|25.42
+Ulma|34|47.88|25.30|1
+Ulmeni|10|45.07|26.65
+Ulmeni|15|44.15|26.72
+Ulmeni|26|47.47|23.30
+Ulmi|17|44.90|25.50
+Ulmi|19|44.49|25.78
+Ulmu|8|44.95|27.32
+Ulmu|15|44.27|26.92
+Umbrăreşti|18|45.72|27.47
+Umbrărești|18|45.85|27.92
+Umbrărești-Deal|18|45.70|27.47
+Ungheni|2|44.50|24.97
+Ungheni|28|46.48|24.47
+Ungra|7|45.98|25.27
+Unguraş|12|47.12|24.05
+Ungureni (Comuna Letea Veche)|3|46.52|26.95
+Ungureni (Comuna Ungureni)|3|46.52|27.11
+Ungureni|6|47.88|26.80
+Ungureni (Comuna Corbii Mari)|17|44.58|25.50
+Ungureni (Comuna Dragomireşti)|17|44.87|25.39
+Ungureni|18|45.91|27.47
+Ungureni|26|47.55|23.95
+Ungureni-Jianu|6|47.88|26.78
+Unguriu|10|45.28|26.63
+Unirea||46.40|23.81
+Unirea|5|47.16|24.53
+Unirea|8|45.11|27.79
+Unirea|15|44.27|27.63
+Unirea|16|44.15|23.18
+Unirea|40|45.74|27.11
+Unţeni|6|47.80|26.78
+Urca|12|46.55|23.96
+Urdari|20|44.80|23.30
+Urecheni|29|47.17|26.52
+Urecheşti|3|46.13|27.08
+Urecheşti|40|45.60|27.07
+Uricani|22|45.34|23.15
+Uriu|5|47.20|24.05
+Urlaţi|31|44.98|26.23
+Urleasca|8|45.14|27.65
+Urleta|31|45.09|25.79
+Urmeniş|5|46.77|24.37
+Ursa|30|43.79|24.64
+Urseni|37|45.69|21.31
+Urși|41|44.99|24.09
+Urzica|30|43.86|24.29
+Urziceanca|17|44.63|25.84
+Urziceni|23|44.72|26.63
+Urziceni|32|47.73|22.40
+Urzicuţa|16|44.02|23.55
+Ususău|1|46.07|21.81
+Utvin|37|45.71|21.13
+Uzunu|19|44.15|25.97
+Văcăreni|38|45.32|28.20
+Văcăreşti|17|44.85|25.48
+Văculeşti|6|47.88|26.42
+Vad|12|47.20|23.75
+Vădastra|30|43.87|24.37
+Vădăstriţa|30|43.85|24.33
+Vădeni|8|45.37|27.93
+Vadu Crişului|4|46.98|22.52
+Vadu Izei (Comuna Vadu Izei)|26|47.89|23.93
+Vadu Izei (Municipiul Sighetu Marmaţiei)|26|47.93|23.88
+Vadu Moldovei|34|47.38|26.37
+Vadu Moţilor||46.40|22.97
+Vadu Părului|31|44.93|26.21
+Vadu Paşii|10|45.17|26.90
+Vădurele (Alexandru Cel Bun)|29|46.93|26.25
+Vădurele (Comuna Cândeşti)|29|46.73|26.57
+Vadu Roșca|40|45.64|27.46
+Vadu Săpat|31|45.04|26.39
+Vadu Sorești|10|45.31|26.88
+Văgiuleşti|20|44.72|23.08
+Vaida-Cămăraș|12|46.83|23.95
+Vaideeni|41|45.17|23.93
+Vâlcăneşti|31|45.12|25.93
+Vălcani|37|46.00|20.40
+Valcău de Jos|35|47.13|22.74
+Vâlcele|3|46.30|26.60
+Vâlcele|10|45.09|26.63
+Vâlcele|14|45.85|25.68
+Vâlcele|30|44.28|24.54
+Vâlcelele|10|45.34|27.35
+Vâlcelele|15|44.39|27.15
+Vâlcelele de Sus|30|44.28|24.56
+Vale|21|46.95|25.38
+Valea Argovei|15|44.35|26.78
+Valea Arini|29|47.13|26.29
+Valea Arinilor|3|46.50|26.51
+Valea Bolvașnița|11|44.95|22.39
+Valea Borcutului|5|47.37|24.65
+Valea Călugărească|31|44.97|26.15
+Valea Cânepii|8|45.08|27.80
+Valea Caselor|2|45.35|25.17
+Valea Chioarului|26|47.43|23.48
+Valea Ciorii|23|44.72|27.57
+Valea Cireșului|36|44.17|25.56
+Valea Crişului|14|45.92|25.77
+Valea Cucului|31|45.07|26.23
+Valea Dacilor|13|44.19|28.32
+Valea Danului|2|45.18|24.65
+Valea Dragului|19|44.21|26.30
+Valea Dulce|31|45.11|26.21
+Valea Grecului|39|46.72|28.10
+Valea Iaşului|2|45.18|24.72
+Valea Ierii|12|46.65|23.35
+Valea Izvoarelor|28|46.44|24.38
+Valea Largă|28|46.62|24.08
+Valea Leurzii|17|45.16|25.49
+Valea lui Ion|3|46.70|26.62
+Valea lui Mihai|4|47.52|22.15
+Valea Lungă Alba Romania||46.13|24.05
+Valea Lungă-Cricov|17|45.07|25.59
+Valea Lungă Ogrea|17|45.06|25.59
+Valea Lupului|24|47.18|27.50
+Valea Măcrișului|23|44.74|26.83
+Valea Mare|14|45.76|26.01
+Valea Mare|17|44.78|25.23
+Valea Mare|20|45.11|23.08
+Valea Mare|30|44.47|24.43
+Valea Mare (Comuna Valea Mare)|41|44.67|24.00
+Valea Mare (Oraş Bãbeni)|41|44.94|24.24
+Valea Mare-Podgoria|2|44.89|24.91
+Valea Mare Pravăț|2|45.29|25.09
+Valea Mărului|18|45.84|27.69
+Valea Merilor|30|44.47|24.66
+Valea Moldovei|34|47.47|26.03
+Valea Nucarilor|38|45.03|28.93
+Valea Părului|10|45.36|26.78
+Valea Părului|36|43.92|25.47
+Valea Popii|2|45.09|25.02
+Valea Râmnicului|10|45.36|27.04
+Valea Rece|21|46.62|25.96
+Valea Roșie|15|44.18|26.63
+Valea Salciei|10|45.50|26.82
+Valea Sării|40|45.88|26.80
+Valea Seacă (Comuna Nicolae Bălcescu)|3|46.46|26.88
+Valea Seacă (Comuna Valea Seacă)|3|46.24|27.05
+Valea Seacă|24|47.29|26.67
+Valea Seacă|29|47.14|26.30
+Valea Seacă|32|48.08|23.16|1
+Valea Șoșii|3|46.46|26.55
+Valea Stanciului|16|43.98|23.87
+Valea Strâmbă|21|46.69|25.60
+Valea Târsei|31|45.18|25.63
+Valea Teilor|38|45.11|28.49
+Valea Ursului|29|46.82|27.08
+Valea Viilor|33|46.08|24.28
+Valea Vinului|32|47.72|23.18
+Valea Vișeului|26|47.91|24.16|1
+Valea Voievozilor|17|44.94|25.49
+Văleni|26|47.79|24.02
+Văleni (Comuna Văleni)|29|47.03|26.69
+Văleni (Municipiul Piatra-Neamţ)|29|46.90|26.39
+Văleni|30|44.23|24.78
+Văleni (Comuna Pădureni)|39|46.59|28.06
+Văleni (Comuna Vãleni)|39|46.75|27.76
+Văleni-Dâmbovița|17|45.17|25.18
+Vălenii de Munte|31|45.18|26.03
+Vălenii de Mureș|28|46.89|24.80
+Vălenii Șomcutei|26|47.47|23.45
+Văleni-Podgoria|2|44.86|24.99
+Vălişoara|22|46.05|22.82
+Văliug|11|45.23|22.03
+Valu lui Traian|13|44.17|28.47
+Vama|32|47.83|23.40|1
+Vama|34|47.57|25.68
+Vama Buzăului|7|45.60|25.99
+Vânători|1|46.62|21.67
+Vânători|18|45.53|28.02
+Vânători (Comuna Popricani)|24|47.23|27.53
+Vânători (Comuna Vânãtori)|24|47.36|26.76
+Vânători|27|44.24|22.93
+Vânători|28|46.23|24.93
+Vânători|40|45.73|27.25
+Vânătorii Mari|19|44.49|25.55
+Vânătorii Mici|19|44.49|25.56
+Vânători-Neamţ|29|47.20|26.32
+Vânjuleţ|27|44.44|22.79
+Vânju-Mare|27|44.43|22.87
+Vărădia|11|45.08|21.55
+Vărădia de Mureş|1|46.02|22.15
+Vărăști|15|44.21|26.97
+Vărăşti|19|44.24|26.25
+Văratec|34|47.64|26.40
+Vărbila|31|45.05|26.20
+Vărbilău|31|45.18|25.95
+Vârciorog|4|46.97|22.30
+Vârciorova|11|45.33|22.35
+Vârfu Câmpului|6|47.85|26.33
+Vârfuri|17|45.10|25.52
+Vârfurile|1|46.32|22.52
+Vărgata|28|46.57|24.80
+Vârghiş|14|46.13|25.53
+Variaş|37|46.02|20.95
+Vârlezi|18|45.90|27.85
+Varnița|31|44.81|25.95
+Vărşag|21|46.52|25.35
+Vârşolţ|35|47.20|22.93
+Vârteju|25|44.36|25.99
+Vârteşcoiu|40|45.73|27.08
+Vârtoapele de Jos|36|44.18|25.20
+Vârtoapele de Sus|36|44.19|25.20
+Vârtop|16|44.21|23.35
+Vârvoru de Jos|16|44.24|23.61
+Vășad|4|47.52|22.26
+Vaşcău|4|46.47|22.47
+Vasilaţi|15|44.29|26.45
+Vaslui|39|46.63|27.73
+Vaţa de Jos|22|46.18|22.60
+Vătava|28|46.97|24.77
+Vatra Dornei|34|47.35|25.37
+Vatra Moldoviţei|34|47.65|25.57
+Vedea|2|44.78|24.62
+Vedea|19|43.78|25.78
+Vedea|36|44.09|25.07
+Vela|16|44.28|23.42
+Verbiţa|16|44.30|23.17
+Verendin|11|45.08|22.24
+Vereşti|34|47.60|26.43
+Verguleasa|30|44.65|24.32
+Vermeş|11|45.52|21.66
+Vermești|3|46.42|26.48
+Verneşti|10|45.22|26.73
+Verșeni|24|47.11|26.64
+Verșești|3|46.45|26.70
+Veseuș||46.27|24.14
+Veștem|33|45.72|24.24
+Veţca|28|46.35|24.78
+Veţel|22|45.90|22.82
+Vetiş|32|47.80|22.77
+Vetrişoaia|39|46.43|28.21|2
+Veza||46.17|23.92
+Vicovu de Jos|34|47.90|25.73|1
+Vicovu de Sus|34|47.93|25.68|1
+Victoria|6|47.61|27.17
+Victoria|7|45.73|24.70
+Victoria|8|44.82|27.62
+Victoria|24|47.28|27.58
+Victor Vlad Delamarina|37|45.64|21.89
+Videle|36|44.28|25.52
+Vidra||46.37|22.89
+Vidra|25|44.26|26.17
+Vidra|40|45.92|26.90
+Vierșani|20|44.88|23.53
+Vieru|19|43.89|25.81
+Viforâta|17|44.96|25.46
+Viile|13|44.16|27.76
+Viile|18|45.81|27.95
+Viile Satu Mare|32|47.67|22.95
+Viile Tecii|5|46.93|24.48
+Viișoara|3|46.28|26.66
+Viişoara|4|47.38|22.45
+Viișoara|5|47.10|24.45
+Viişoara|6|48.17|26.73
+Viişoara|12|46.55|23.92
+Viișoara|13|44.08|28.19
+Viișoara|17|44.88|25.43
+Viişoara|28|46.28|24.60
+Viişoara|29|46.93|26.23
+Viişoara|36|43.78|25.17
+Viişoara|39|46.38|27.88
+Viișoara|40|46.05|27.10
+Vima Mică|26|47.40|23.72
+Vinderei|39|46.15|27.80
+Vinerea||45.89|23.35
+Vinga|1|46.02|21.20
+Vintere|4|46.77|22.15
+Vintilă Vodă|10|45.47|26.72
+Vintileanca|10|44.98|26.58
+Vintileasca|40|45.61|26.71
+Vințu de Jos||45.99|23.49
+Vipereşti|10|45.23|26.47
+Vişani|8|45.15|27.28
+Viscri|7|46.06|25.09
+Vişeu de Jos|26|47.73|24.37
+Vișeu de Mijloc|26|47.72|24.41
+Vişeu de Sus|26|47.71|24.43
+Vişina|17|44.58|25.33
+Vişina|30|43.87|24.45
+Vișina Nouă|30|43.87|24.42
+Vişineşti|17|45.10|25.55
+Viștea de Jos|7|45.80|24.72
+Vitănești|30|44.53|24.70
+Vităneşti|36|44.00|25.42
+Vitomireşti|30|44.87|24.40
+Vizantea-Mânăstirească|40|45.98|26.78
+Viziru|8|45.02|27.70
+Vizurești|17|44.64|25.81
+Vlădaia|27|44.35|23.03
+Vlădeni|6|47.72|26.52
+Vlădeni|17|44.88|25.77
+Vlădeni|23|44.62|27.88
+Vlădeni|24|47.42|27.33|2
+Vlădeni-Deal|6|47.52|26.87
+Vlădești|2|45.15|24.92
+Vlădeşti|18|45.85|28.08
+Vlădeşti|41|45.12|24.30
+Vlădila|30|44.00|24.40
+Vladimirescu|1|46.17|21.40
+Vlad Ţepeş|15|44.35|27.08
+Vlad Țepeș|19|44.13|26.13
+Vlăduleni|20|44.89|23.24
+Vlăhiţa|21|46.34|25.53
+Vlașca|23|44.40|27.85
+Vlăsceni|17|44.59|25.60
+Vlăsineşti|6|47.93|26.88
+Voetin|40|45.44|27.15
+Voiceşti|41|44.60|24.28
+Voievodeasa|34|47.80|25.75
+Voila|7|45.82|24.84
+Voineasa|30|44.28|24.13
+Voineasa|41|45.42|23.95
+Voinești|2|45.30|25.07
+Voineşti|17|45.07|25.25
+Voineşti|24|47.07|27.42
+Voineşti|39|46.57|27.42
+Voiteg|37|45.47|21.24
+Voiteștii din Vale|20|45.09|23.42
+Voitinel|34|47.88|25.76|1
+Voivodeni|28|46.70|24.63
+Voivozi|4|47.22|22.39
+Voloiac|27|44.62|23.10
+Volovăţ|34|47.82|25.90
+Voluntari|25|44.49|26.17
+Vorniceni|6|47.98|26.67
+Vorona|6|47.58|26.63
+Vorona Teodoru|6|47.55|26.60
+Vorţa|22|46.02|22.68
+Voșlăbeni|21|46.65|25.63
+Vrâncioaia|40|45.85|26.73
+Vrănești|2|44.85|25.01
+Vrani|11|45.04|21.49
+Vrata|27|44.19|22.85
+Vulcan|7|45.63|25.42
+Vulcan|22|45.38|23.27
+Vulcana Băi|17|45.08|25.38
+Vulcana de Sus|17|45.10|25.36
+Vulcana-Pandele|17|45.02|25.39
+Vulcăneasa|40|45.77|26.91
+Vulpeni|30|44.47|23.92
+Vultureni|3|46.37|27.28
+Vultureni|12|46.97|23.57
+Vulturești|2|45.07|25.08
+Vultureşti|30|44.73|24.32
+Vultureşti|34|47.52|26.45
+Vultureşti|39|46.82|27.53
+Vulturu|13|44.65|28.27
+Vulturu|40|45.62|27.42
+Vurpăr||46.00|23.47
+Vurpăr|33|45.90|24.35
+Vutcani|39|46.47|27.97
+Zăbala|14|45.90|26.18
+Zăbrani|1|46.07|21.55
+Zădăreni|1|46.13|21.22
+Zagăr|28|46.35|24.62
+Zagavia|24|47.42|26.90
+Zagon|14|45.77|26.12
+Zagra|5|47.33|24.28
+Zalău|35|47.20|23.05
+Zalha|35|47.18|23.53
+Zam|22|46.00|22.45
+Zâmbreasca|36|44.32|24.98
+Zamostea|34|47.87|26.20
+Zăneşti|29|46.82|26.55
+Zănoaga|16|44.16|24.10
+Zăpodeni|39|46.75|27.65
+Zărand|1|46.40|21.65
+Zărnești|7|45.56|25.32
+Zărneşti|10|45.30|26.87
+Zărneștii de Slănic|10|45.28|26.76
+Zătreni|41|44.77|23.85
+Zăuan|35|47.22|22.66
+Zau de Câmpie|28|46.61|24.13
+Zăval|16|43.85|23.84
+Zăvoaia|8|44.95|27.48
+Zăvoi|11|45.52|22.42
+Zăvoiu|17|44.66|25.40
+Zdrapți|22|46.16|22.87
+Zebil|38|44.95|28.77
+Zemeş|3|46.58|26.42
+Zencani|21|46.93|25.33
+Zerind|1|46.62|21.52
+Zetea|21|46.38|25.37
+Ziduri|10|45.30|27.08
+Zidurile|17|44.58|25.55
+Zimandu Nou|1|46.28|21.40
+Zimbor|35|47.00|23.27
+Zimnicea|36|43.66|25.36
+Zimnicele|36|43.66|25.41
+Zizin|7|45.64|25.78
+Zlătărei|41|44.63|24.26
+Zlatna||46.11|23.23
+Zlătunoaia|6|47.65|27.01
+Zmeu|24|47.19|27.18
+Zorești|10|45.18|26.70
+Zorile|19|44.38|25.81
+Zorleni|39|46.27|27.72
+Zorlenţu Mare|11|45.45|21.96
+Zvoriştea|34|47.83|26.28

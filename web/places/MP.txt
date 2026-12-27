@@ -1,0 +1,8 @@
+Pacific/Saipan|Pacific/Guam
+Saipan|Tinian
+Chalan Laulau Village||15.18|145.71
+Chalan Piao village||15.14|145.70
+Fananganan village||15.21|145.73
+Garapan||15.21|145.72
+Saipan||15.21|145.75
+San Jose Village|1|14.97|145.62|1

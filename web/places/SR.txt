@@ -1,0 +1,33 @@
+America/Paramaribo|America/Cayenne
+Brokopondo District|Commewijne District|Coronie District|Marowijne District|Nickerie District|Para District|Paramaribo District|Saramacca District|Wanica District
+Albina|3|5.50|-54.06|1
+Alkmaar|1|5.85|-55.02
+Beekhuizen|6|5.81|-55.17
+Blauwgrond|6|5.84|-55.12
+Brokopondo||5.06|-54.98
+Brownsweg||5.00|-55.15
+Calcutta|7|5.84|-55.67
+Flora|6|5.80|-55.20
+Groningen|7|5.80|-55.47
+Jarikaba|7|5.81|-55.33
+Kampong Baroe|7|5.75|-55.40
+Latour|6|5.80|-55.21
+Lelydorp|8|5.70|-55.23
+Livorno|6|5.78|-55.18
+Mariënburg|1|5.88|-55.04
+Meerzorg|1|5.81|-55.14
+Moengo|3|5.61|-54.40
+Munder Buiten|6|5.84|-55.18
+Nieuw Amsterdam|1|5.89|-55.09
+Nieuw Nickerie|4|5.93|-56.97
+Onverwacht|5|5.59|-55.19
+Paramaribo|6|5.87|-55.17
+Pontbuiten|8|5.79|-55.21
+Powakka|5|5.45|-55.08
+Rainville|6|5.83|-55.14
+Tamanredjo|1|5.79|-55.02
+Tammenga|6|5.83|-55.20
+Totness|2|5.88|-56.33
+Wageningen|4|5.76|-56.67
+Weg naar Zee|6|5.87|-55.21
+Welgelegen|6|5.84|-55.22

@@ -1,0 +1,16 @@
+Europe/Vaduz|Europe/Zurich
+Balzers|Eschen|Gamprin|Mauren|Planken|Ruggell|Schaan|Schellenberg|Triesen|Triesenberg|Vaduz
+Balzers||47.07|9.50|1
+Bendern|2|47.21|9.51|1
+Eschen|1|47.21|9.52
+Gamprin|2|47.22|9.51
+Mäls||47.06|9.50|1
+Mauren|3|47.22|9.54
+Nendeln|1|47.20|9.54
+Planken|4|47.19|9.54
+Ruggell|5|47.24|9.53|1
+Schaan|6|47.16|9.51
+Schellenberg|7|47.23|9.55|1
+Triesen|8|47.11|9.53|1
+Triesenberg|9|47.12|9.54
+Vaduz|10|47.14|9.52

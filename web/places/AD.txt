@@ -1,0 +1,17 @@
+Europe/Andorra
+Andorra la Vella|Canillo|Encamp|Escaldes-Engordany|La Massana|Ordino|Sant Julià de Loria
+Aixirivall|6|42.46|1.50
+Andorra la Vella||42.51|1.52
+Anyós|4|42.53|1.53
+Arinsal|4|42.57|1.48
+Canillo|1|42.57|1.60
+El Tarter|1|42.58|1.65
+Encamp|2|42.53|1.58
+la Massana|4|42.54|1.51
+Les Bons|2|42.54|1.59
+les Escaldes|3|42.51|1.53
+Ordino|5|42.56|1.53
+Pas de la Casa|2|42.54|1.73
+Santa Coloma||42.49|1.50
+Sant Julià de Lòria|6|42.46|1.49
+Vila|2|42.53|1.57

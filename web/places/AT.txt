@@ -1,0 +1,2295 @@
+Europe/Vienna|Europe/Ljubljana|Europe/Berlin|Europe/Prague|Europe/Budapest|Europe/Rome|Europe/Zurich
+Burgenland|Carinthia|Lower Austria|Salzburg|Styria|Tyrol|Upper Austria|Vienna|Vorarlberg
+Abfaltersbach|5|46.76|12.53
+Absam|5|47.30|11.51
+Absdorf|2|48.40|15.98
+Abtenau|3|47.56|13.35
+Abtissendorf|4|47.00|15.46
+Abwinden|6|48.26|14.43
+Achau|2|48.08|16.39
+Achenkirch|5|47.53|11.71
+Aderklaa|2|48.28|16.53
+Adlwang|6|47.99|14.22
+Admont|4|47.58|14.46
+Adnet|3|47.70|13.13
+Aflenz Kurort|4|47.54|15.24
+Aggsbach|2|48.29|15.40
+Ahorn|6|48.52|14.17|3
+Aibl|4|46.68|15.23|1
+Aich|4|47.42|13.82
+Aichkirchen|6|48.11|13.79
+Aigen im Ennstal|4|47.52|14.15
+Aigen im Mühlkreis|6|48.65|13.97
+Ainet|5|46.87|12.69
+Aistersheim|6|48.19|13.74
+Alberndorf in der Riedmark|6|48.41|14.41
+Alberschwende|8|47.45|9.83
+Albersdorf|4|47.12|15.70
+Aldrans|5|47.25|11.45
+Alkoven|6|48.29|14.11
+Alland|2|48.06|16.08
+Allentsteig|2|48.70|15.33
+Allerheiligen bei Wildon|4|46.91|15.55
+Allerheiligen im Mühlkreis|6|48.30|14.65
+Allerheiligen im Mürztal|4|47.48|15.40
+Allhaming|6|48.15|14.17
+Allhartsberg|2|48.03|14.79
+Alpbach|5|47.40|11.94
+Alsergrund|7|48.22|16.36
+Altach|8|47.35|9.65
+Altaussee|4|47.64|13.76
+Altenberg|2|48.34|16.23
+Altenberg bei Linz|6|48.37|14.35
+Altenburg|2|48.65|15.59
+Altendorf|2|47.65|16.02
+Altenfelden|6|48.49|13.97
+Altenmarkt an der Triesting|2|48.02|16.00
+Altenmarkt bei Fürstenfeld|4|47.07|16.05
+Altenmarkt bei Sankt Gallen|4|47.72|14.65
+Altenmarkt im Pongau|3|47.38|13.42
+Altheim|6|48.25|13.23
+Althofen|1|46.87|14.47
+Altlengbach|2|48.15|15.93
+Altlichtenberg|6|48.36|14.26
+Altlichtenwarth|2|48.64|16.80
+Altmelon|2|48.46|14.97
+Altmünster|6|47.90|13.76
+Amlach|5|46.82|12.76
+Ampass|5|47.26|11.46
+Ampflwang|6|48.08|13.57
+Amras|5|47.25|11.42
+Amstetten|2|48.12|14.87
+Andau||47.77|17.03|4
+Andelsbuch|8|47.41|9.89
+Andlersdorf|2|48.18|16.67
+Andorf|6|48.37|13.57
+Andritz|4|47.11|15.42
+Angath|5|47.51|12.07
+Anger|3|47.16|13.11
+Anger|4|47.27|15.69
+Angerberg|5|47.51|12.04
+Angern an der March|2|48.38|16.83
+Anif|3|47.75|13.07
+Annaberg|2|47.87|15.38
+Annabichl|1|46.65|14.32
+Anras|5|46.77|12.56
+Ansfelden|6|48.21|14.29
+Antau||47.77|16.48
+Anthering|3|47.88|13.02
+Antiesenhofen|6|48.34|13.40
+Apetlon||47.74|16.83
+Apfelberg|4|47.20|14.83
+Arbesbach|2|48.49|14.95
+Ardagger Stift|2|48.15|14.83
+Ardning|4|47.59|14.36
+Arnfels|4|46.68|15.40|1
+Arnoldstein|1|46.55|13.71
+Arnreit|6|48.53|13.99
+Arriach|1|46.73|13.85
+Arzberg|4|47.25|15.52
+Arzl|5|47.28|11.43
+Arzl im Pitztal|5|47.21|10.76
+Aschach an der Donau|6|48.36|14.02
+Aschach an der Steyr|6|48.01|14.34
+Aschau|5|47.27|11.90
+Aschau im Zillertal|5|47.27|11.90
+Aschbach Markt|2|48.07|14.75
+Aspang Markt|2|47.55|16.08
+Asparn an der Zaya|2|48.58|16.50
+Asperhofen|2|48.25|15.93
+Aspern|7|48.22|16.48
+Assling|5|46.79|12.64
+Asten|6|48.22|14.42
+Attendorf|4|47.00|15.34
+Attersee|6|47.92|13.54
+Attnang|6|48.02|13.72
+Attnang-Puchheim|6|48.01|13.72
+Atzbach|6|48.08|13.70
+Atzenbrugg|2|48.29|15.91
+Atzesberg|6|48.54|13.87
+Au|3|47.70|13.07
+Au|8|47.32|9.98
+Au am Leithaberge|2|47.92|16.56
+Au an der Traun|6|48.18|14.11
+Audorf|6|48.22|14.28
+Auen|1|46.60|13.84
+Auersbach|4|47.02|15.87
+Auersthal|2|48.37|16.64
+Aurach|5|47.41|12.43
+Aurach am Hongar|6|47.95|13.67
+Aurolzmünster|6|48.25|13.46
+Ausserbraz|8|47.15|9.90
+Außervillgraten|5|46.79|12.43
+Axams|5|47.23|11.28
+Bachmanning|6|48.13|13.79
+Bad Aussee|4|47.61|13.78
+Bad Blumau|4|47.12|16.05
+Bad Deutsch-Altenburg|2|48.13|16.91
+Baden|2|48.01|16.23
+Bad Erlach|2|47.73|16.21
+Badersdorf||47.20|16.37
+Bad Fischau|2|47.83|16.17
+Bad Gams|4|46.87|15.22|1
+Bad Gastein|3|47.12|13.13
+Bad Gleichenberg|4|46.88|15.91
+Bad Goisern|6|47.64|13.62
+Bad Hall|6|48.04|14.21
+Bad Häring|5|47.51|12.12
+Bad Hofgastein|3|47.17|13.10
+Bad Ischl|6|47.71|13.62
+Bad Kleinkirchheim|1|46.82|13.78
+Bad Kreuzen|6|48.27|14.81
+Bad Leonfelden|6|48.52|14.29|3
+Bad Pirawarth|2|48.45|16.60
+Bad Radkersburg|4|46.69|15.99
+Bad Sankt Leonhard im Lavanttal|1|46.96|14.79
+Bad Sauerbrunn||47.77|16.33
+Bad Schallerbach|6|48.23|13.92
+Bad Schönau|2|47.49|16.23
+Bad Tatzmannsdorf||47.33|16.23
+Bad Traunstein|2|48.44|15.12
+Bad Vigaun|3|47.67|13.13
+Bad Vöslau|2|47.97|16.21
+Bad Waltersdorf|4|47.17|16.01
+Bad Zell|6|48.35|14.67
+Baierdorf-Umgebung|4|47.29|15.71
+Bairisch Kölldorf|4|46.87|15.93
+Baldramsdorf|1|46.80|13.45
+Bärnbach|4|47.07|15.13
+Bärnkopf|2|48.39|15.00
+Bartholomäberg|8|47.09|9.91
+Barwies|5|47.30|10.97
+Batschuns|8|47.28|9.67
+Baumgarten bei Gnas|4|46.92|15.77
+Baumkirchen|5|47.30|11.57
+Behamberg|2|48.02|14.48
+Berg|2|48.10|17.04
+Berg|6|48.29|14.25
+Bergern|6|48.17|14.11
+Bergham|6|48.28|14.23
+Bergheim|3|47.85|13.03
+Berg im Drautal|1|46.75|13.14
+Bergland|2|48.16|15.19
+Bernardin|6|48.16|14.01
+Berndorf|2|47.95|16.11
+Berndorf|4|47.42|15.27
+Berndorf bei Salzburg|3|48.00|13.06
+Bernhardsthal|2|48.69|16.87
+Bernstein||47.41|16.26
+Berwang|5|47.41|10.75
+Bezau|8|47.38|9.90
+Biberbach|2|48.03|14.71
+Biberwier|5|47.38|10.90|2
+Bichlbach|5|47.42|10.79|2
+Biedermannsdorf|2|48.08|16.35
+Bierbaum am Auersbach|4|46.83|15.79
+Bildstein|8|47.45|9.77
+Birgitz|5|47.24|11.30
+Birkfeld|4|47.35|15.68
+Bisamberg|2|48.33|16.36
+Bischofshofen|3|47.42|13.22
+Bischofstetten|2|48.12|15.47
+Bizau|8|47.37|9.93
+Blaindorf|4|47.17|15.87
+Bleiburg/Pliberk|1|46.59|14.80|1
+Blindenmarkt|2|48.13|14.99
+Blons|8|47.22|9.83
+Bludenz|8|47.15|9.82
+Bludesch|8|47.20|9.73
+Blumau|2|47.92|16.29
+Bockfließ|2|48.36|16.60
+Bocksdorf||47.14|16.18
+Bodensdorf|1|46.69|13.97
+Böheimkirchen|2|48.20|15.76
+Böhlerwerk|2|47.98|14.75
+Bramberg am Wildkogel|3|47.27|12.34
+Brand|8|47.10|9.74|6
+Brandenberg|5|47.49|11.89
+Brandln|6|48.15|14.00
+Braunau am Inn|6|48.26|13.04
+Braunau Neustadt|6|48.25|13.04
+Bregenz|8|47.50|9.75
+Breitenau|2|47.73|16.14
+Breitenbach am Inn|5|47.48|11.97
+Breitenbrunn||47.94|16.73
+Breitenfeld am Tannenriegel|4|46.85|15.63
+Breitenfeld an der Rittschein|4|47.03|15.96
+Breitenfurt bei Wien|2|48.13|16.15
+Breitenwang|5|47.49|10.73
+Bretstein|4|47.33|14.42
+Brigittenau|7|48.24|16.38
+Brixen im Thale|5|47.45|12.25
+Brixlegg|5|47.43|11.88
+Bromberg|2|47.67|16.21
+Bruck am Ziller|5|47.39|11.85
+Bruck an der Großglocknerstraße|3|47.28|12.82
+Bruck an der Leitha|2|48.02|16.78
+Bruck an der Mur|4|47.41|15.26
+Brückl|1|46.75|14.54
+Bruckneudorf||48.02|16.78
+Brunn|3|47.89|13.13
+Brunn|4|46.73|15.30|1
+Brunn am Gebirge|2|48.11|16.28
+Brunn an der Schneebergbahn|2|47.82|16.16
+Brunn an der Wild|2|48.69|15.52
+Buchbach|2|47.70|15.98
+Buch in Tirol|5|47.37|11.75
+Buchkirchen|6|48.22|14.02
+Burgau|4|47.14|16.10
+Burgfried|3|47.68|13.11|2
+Burgfried|6|48.52|14.30|3
+Bürmoos|3|47.98|12.92
+Bürs|8|47.15|9.80
+Bürserberg|8|47.15|9.78
+Dalaas|8|47.12|9.99
+Damüls|8|47.28|9.89
+Debant|5|46.83|12.82
+Dechantskirchen|4|47.42|16.02
+Dellach|1|46.66|13.08
+Dellach im Drautal|1|46.74|13.08
+Desselbrunn|6|48.02|13.77
+Deuchendorf|4|47.47|15.32
+Deutschfeistritz|4|47.20|15.34
+Deutsch Goritz|4|46.75|15.83
+Deutsch Griffen|1|46.86|14.08
+Deutsch Jahrndorf||48.01|17.11
+Deutsch Kaltenbrunn||47.09|16.11
+Deutschkreutz||47.60|16.63
+Deutschlandsberg|4|46.82|15.21|1
+Deutsch Schützen-Eisenberg||47.17|16.45|4
+Deutsch-Wagram|2|48.30|16.57
+Dickerldorf|6|48.18|14.06
+Diemlach|4|47.43|15.28
+Dienersdorf|4|47.24|15.90
+Dienten am Hochkönig|3|47.38|13.00
+Diesseits|6|48.29|13.44
+Dietach|6|48.09|14.42
+Dietachdorf|6|48.08|14.43
+Dietersdorf|4|47.21|14.66
+Dietersdorf am Gnasbach|4|46.81|15.81
+Diex|1|46.74|14.62
+Dobersberg|2|48.92|15.32|3
+Döbling|7|48.25|16.33
+Döbriach|1|46.78|13.66
+Dölsach|5|46.83|12.85
+Donaustadt|7|48.23|16.46
+Donawitz|4|47.38|15.06
+Donnersbach|4|47.46|14.13
+Donnerskirchen||47.89|16.65
+Doppl (Politischer Bezirk Linz-Land)|6|48.25|14.25
+Doppl (Politischer Bezirk Perg)|6|48.28|14.57
+Doren|8|47.49|9.88
+Dorfbeuern|3|48.02|13.02
+Dorfgastein|3|47.24|13.10
+Dörfl|6|48.01|13.65
+Dorfstetten|2|48.33|14.98
+Dornbirn|8|47.41|9.74
+Draschen|1|46.77|14.07
+Drasenhofen|2|48.75|16.65
+Drassburg||47.75|16.49
+Drösing|2|48.54|16.90
+Droß|2|48.46|15.58
+Düns|8|47.22|9.72
+Dünserberg|8|47.23|9.72
+Dürnau|6|48.00|13.64
+Dürnkrut|2|48.47|16.85
+Dürnstein|2|48.40|15.52
+Dürnstein in der Steiermark|4|46.99|14.39
+Ebbs|5|47.63|12.22
+Eben am Achensee|5|47.41|11.76
+Ebenau|3|47.79|13.18
+Ebenfurth|2|47.88|16.37
+Eben im Pongau|3|47.40|13.40
+Ebensee|6|47.81|13.78
+Ebenthal|1|46.61|14.36
+Ebenthal|2|48.43|16.78
+Eberau||47.11|16.46
+Ebergassing|2|48.05|16.52
+Eberndorf|1|46.59|14.64
+Eberschwang|6|48.16|13.56
+Ebersdorf|4|47.20|15.96
+Eberstalzell|6|48.04|13.98
+Eberstein|1|46.81|14.56
+Ebreichsdorf|2|47.96|16.41
+Eching|3|47.97|12.89|2
+Echsenbach|2|48.72|15.22
+Eckartsau|2|48.15|16.80
+Edelsbach bei Feldbach|4|46.99|15.84
+Edelschrott|4|47.02|15.05
+Edelsgrub|4|47.03|15.60
+Edelstal||48.10|16.99
+Edelstauden|4|46.98|15.62
+Edlitz|2|47.60|16.14
+Edt bei Lambach|6|48.12|13.88
+Eferding|6|48.31|14.02
+Egg|8|47.43|9.90
+Eggelsberg|6|48.08|12.99
+Eggenberg|4|47.07|15.40
+Eggenburg|2|48.64|15.82
+Eggendorf (Politischer Bezirk Wiener Neustadt)|2|47.86|16.32
+Eggendorf (Sankt Pölten Stadt)|2|48.13|15.62
+Eggern|2|48.91|15.15|3
+Eggersdorf bei Graz|4|47.12|15.60
+Ehenbichl|5|47.47|10.70
+Ehrenhausen|4|46.72|15.59
+Ehrwald|5|47.40|10.92|2
+Eibiswald|4|46.69|15.25|1
+Eichberg|4|47.38|15.97
+Eichelwang|5|47.60|12.19|2
+Eichenberg|8|47.53|9.78
+Eichfeld|4|46.73|15.77
+Eichgraben|2|48.17|15.98
+Eidenberg|6|48.39|14.23
+Eisbach|4|47.12|15.27
+Eisenerz|4|47.54|14.89
+Eisenstadt||47.85|16.52
+Eisgarn|2|48.92|15.10|3
+Elbigenalp|5|47.29|10.44
+Elixhausen|3|47.87|13.07
+Ellbögen|5|47.17|11.45
+Ellmau|5|47.51|12.30
+Elmen|5|47.34|10.54
+Elsbethen|3|47.76|13.08
+Eltendorf||47.01|16.20
+Emmersdorf an der Donau|2|48.24|15.34
+Empersdorf|4|47.00|15.60
+Endach|5|47.57|12.16
+Engelhartstetten|2|48.18|16.88
+Engerwitzdorf|6|48.35|14.44
+Enns|6|48.21|14.48
+Ennsdorf|2|48.21|14.50
+Enzenreith|2|47.67|15.95
+Enzersdorf an der Fischa|2|48.09|16.61
+Enzersfeld|2|48.36|16.42
+Eppenstein|4|47.13|14.74
+Erl|5|47.68|12.18|2
+Erlauf|2|48.18|15.18
+Ernstbrunn|2|48.53|16.35
+Ernsthofen|2|48.13|14.48
+Erpersdorf|2|48.34|15.92
+Erpfendorf|5|47.58|12.47
+Ertl|2|47.98|14.63
+Esch|3|47.84|13.09
+Eschenau|2|48.05|15.57
+Essling|7|48.21|16.52
+Etsdorf am Kamp|2|48.44|15.74
+Eugendorf|3|47.87|13.13
+Euratsfeld|2|48.08|14.93
+Faak am See|1|46.57|13.91
+Faistenau|3|47.78|13.23
+Falkenburg|4|47.50|14.08
+Falkenstein|2|48.72|16.58
+Fallbach|2|48.65|16.42
+Farrach|4|47.18|14.73
+Favoriten|7|48.16|16.38
+Fehring|4|46.94|16.01
+Feistritz am Wechsel|2|47.60|16.05
+Feistritz an der Drau|1|46.70|13.66
+Feistritz an der Gail|1|46.58|13.61
+Feistritz bei Knittelfeld|4|47.27|14.89
+Feistritz im Rosental|1|46.52|14.17
+Feistritz ob Bleiburg|1|46.56|14.76
+Feld am See|1|46.78|13.75
+Feldbach|4|46.95|15.89
+Feldkirch|8|47.24|9.60
+Feldkirchen an der Donau|6|48.35|14.05
+Feldkirchen bei Graz|4|47.02|15.45
+Feldkirchen in Kärnten|1|46.72|14.10
+Felixdorf|2|47.88|16.24
+Fels am Wagram|2|48.43|15.82
+Fendels|5|47.05|10.68
+Ferlach|1|46.53|14.30
+Ferndorf|1|46.74|13.63
+Fernitz|4|46.97|15.50
+Ferschnitz|2|48.09|14.98
+Fieberbrunn|5|47.48|12.54
+Fiecht|5|47.35|11.70
+Filzmoos|3|47.43|13.52
+Finkenberg|5|47.15|11.82
+Finkenstein|1|46.56|13.87
+Finkenstein am Faaker See|1|46.56|13.87
+Fischamend|2|48.12|16.61
+Fischamend-Markt|2|48.12|16.60
+Fischbach|4|47.44|15.65
+Fisching|6|48.22|14.43
+Fiss|5|47.06|10.62
+Flachau|3|47.34|13.39
+Fladnitz im Raabtal|4|46.99|15.79
+Flatschach|4|47.22|14.75
+Flattach|1|46.94|13.13
+Flaurling|5|47.29|11.12
+Fliess|5|47.12|10.62
+Flirsch|5|47.15|10.40
+Floing|4|47.26|15.75
+Floridsdorf|7|48.25|16.40
+Föderlach I|1|46.60|13.96
+Fohnsdorf|4|47.21|14.68
+Forchach|5|47.42|10.58
+Forchtenstein||47.71|16.35
+Fornach|6|48.02|13.43
+Forstau|3|47.38|13.56
+Frankenburg|6|48.07|13.49
+Frankenfels|2|47.98|15.33
+Frankenmarkt|6|47.98|13.42
+Frannach|4|46.91|15.63
+Frastanz|8|47.22|9.63
+Frauenberg|4|47.43|15.34
+Frauenkirchen||47.84|16.93
+Frauenstein|1|46.81|14.29
+Fraxern|8|47.31|9.67
+Freidorf an der Laßnitz|4|46.82|15.25|1
+Freiland bei Deutschlandsberg|4|46.83|15.13|1
+Freindorf|6|48.23|14.30
+Freistadt|6|48.51|14.50
+Fresach|1|46.72|13.69
+Fresen|1|46.71|14.05
+Friedberg|4|47.43|16.05
+Friesach|1|46.96|14.41
+Fritzens|5|47.31|11.59
+Frohnleiten|4|47.27|15.32
+Frohsdorf|2|47.75|16.26
+Fügen|5|47.35|11.85
+Fügenberg|5|47.35|11.84
+Fulpmes|5|47.15|11.35
+Fünfhaus|7|48.20|16.32
+Fürnitz|1|46.56|13.82
+Fürstenfeld|4|47.05|16.08
+Furth an der Triesting|2|47.97|15.97
+Furth bei Göttweig|2|48.37|15.61
+Fuschl am See|3|47.80|13.30
+Fußach|8|47.48|9.66
+Gaaden|2|48.05|16.20
+Gaal|4|47.27|14.67
+Gabersdorf|4|46.78|15.58
+Gablitz|2|48.23|16.15
+Gaflenz|6|47.90|14.72
+Gainfarn|2|47.96|16.19
+Gaißau|8|47.47|9.60
+Gallizien|1|46.55|14.52
+Gallmannsegg|4|47.18|15.07
+Gallneukirchen|6|48.35|14.42
+Gallspach|6|48.21|13.81
+Gallzein|5|47.37|11.77
+Galtür|5|46.97|10.18
+Gaming|2|47.93|15.09
+Gamlitz|4|46.72|15.55
+Gampern|6|47.99|13.55
+Gams bei Hieflau|4|47.67|14.78
+Gänserndorf|2|48.34|16.72
+Ganz|4|47.58|15.68
+Garanas|4|46.77|15.12|1
+Gars am Kamp|2|48.60|15.66
+Garsten|6|48.02|14.41
+Gaschurn|8|46.99|10.03
+Gasen|4|47.38|15.57
+Gaspoltshofen|6|48.14|13.74
+Gastern|2|48.89|15.22|3
+Gattendorf||48.02|16.98
+Gaubitsch|2|48.65|16.38
+Gaumberg|6|48.28|14.27
+Gaweinstal|2|48.48|16.59
+Geboltskirchen|6|48.15|13.63
+Gedersdorf|2|48.43|15.69
+Geidorf|4|47.08|15.44
+Geistthal|4|47.17|15.17
+Georgenberg|3|47.63|13.15
+Geras|2|48.80|15.67
+Gerasdorf bei Wien|2|48.29|16.47
+Gerersdorf|2|48.20|15.56
+Gerlos|5|47.22|12.03
+Gerlosberg|5|47.22|11.93
+Gerolding|2|48.25|15.42
+Gersdorf an der Feistritz|4|47.16|15.85
+Gfangen||47.38|16.10
+Gföhl|2|48.52|15.48
+Gießhübl|2|48.10|16.23
+Glanegg|1|46.72|14.20
+Glanegg|3|47.75|13.00
+Glasenbach|3|47.77|13.08
+Gleinstätten|4|46.75|15.37|1
+Gleisdorf|4|47.11|15.71
+Glinzendorf|2|48.25|16.64
+Globasnitz|1|46.56|14.70
+Glödnitz|1|46.87|14.12
+Gloggnitz|2|47.67|15.94
+Glojach|4|46.87|15.67
+Gmünd|1|46.91|13.53
+Gmünd|2|48.77|14.98|3
+Gmunden|6|47.92|13.80
+Gnadendorf|2|48.62|16.40
+Gnadenwald|5|47.32|11.57
+Gnas|4|46.87|15.83
+Gneixendorf|2|48.44|15.62
+Gnesau|1|46.78|13.96
+Gniebing|4|46.96|15.86
+Göfis|8|47.23|9.63
+Going|5|47.51|12.33
+Goldegg|3|47.32|13.10
+Goldwörth|6|48.33|14.10
+Göllersdorf|2|48.49|16.12
+Golling an der Salzach|3|47.60|13.17
+Gols||47.90|16.91
+Göpfritz an der Wild|2|48.72|15.40
+Gosau|6|47.58|13.53
+Gosdorf|4|46.73|15.79
+Göss|4|47.36|15.10
+Gössenberg|4|47.42|13.82
+Gössendorf|4|47.00|15.49
+Gossendorf|4|46.91|15.93
+Gösting|4|47.10|15.40
+Göstling an der Ybbs|2|47.81|14.94
+Göttelsberg|4|47.22|15.60
+Götzendorf an der Leitha|2|48.02|16.58
+Götzens|5|47.24|11.31
+Götzis|8|47.33|9.63
+Grabersdorf|4|46.84|15.82
+Grafendorf bei Hartberg|4|47.34|15.99
+Grafenegg|2|48.43|15.75
+Grafenschachen||47.36|16.07
+Grafenschlag|2|48.50|15.17
+Grafenstein|1|46.61|14.47
+Grafenwörth|2|48.41|15.78
+Gralla|4|46.81|15.56
+Gramais|5|47.27|10.53
+Gramastetten|6|48.38|14.19
+Gramatneusiedl|2|48.03|16.49
+Grambach|4|47.01|15.50
+Grän|5|47.50|10.55
+Gratkorn|4|47.13|15.35
+Gratwein|4|47.12|15.32
+Graz|4|47.07|15.44
+Greifenburg|1|46.75|13.18
+Grein|6|48.23|14.86
+Greinsfurth|2|48.11|14.84
+Greisdorf|4|46.93|15.22
+Gressenberg|4|46.80|15.12|1
+Gresten|2|47.99|15.03
+Gries|1|46.83|14.85
+Gries|4|47.06|15.42
+Gries am Brenner|5|47.04|11.48
+Gries im Sellrain|5|47.20|11.16
+Grieskirchen|6|48.23|13.83
+Griffen|1|46.70|14.73
+Grimmenstein|2|47.62|16.13
+Grins|5|47.14|10.51
+Grinzens|5|47.23|11.25
+Gröbming|4|47.44|13.90
+Grödig|3|47.74|13.04
+Grossarl|3|47.23|13.20
+Grossgmain|3|47.72|12.91|2
+Grosshöflein||47.84|16.48
+Grosspetersdorf||47.24|16.32
+Grossraming|6|47.88|14.55
+Grosssulz|4|46.95|15.49
+Großdorf|8|47.43|9.92
+Großebersdorf|2|48.36|16.47
+Groß-Engersdorf|2|48.36|16.57
+Groß-Enzersdorf|2|48.20|16.55
+Groß-Gerungs|2|48.57|14.96
+Großharras|2|48.66|16.25
+Großhofen|2|48.26|16.62
+Großkirchheim|1|46.97|12.90
+Großklein|4|46.74|15.44|1
+Großkrut|2|48.64|16.72
+Großlobming|4|47.18|14.80
+Großmugl|2|48.50|16.23
+Großriedenthal|2|48.48|15.87
+Großrußbach|2|48.47|16.42
+Groß Sankt Florian|4|46.82|15.32|1
+Groß-Schweinbarth|2|48.41|16.63
+Groß-Siegharts|2|48.79|15.40|3
+Großsölk|4|47.42|13.97
+Großvassach|1|46.63|13.85
+Großweikersdorf|2|48.47|15.98
+Grünau im Almtal|6|47.85|13.96
+Grünbach am Schneeberg|2|47.80|15.99
+Grünburg|6|47.97|14.26
+Gschnitz|5|47.04|11.35
+Gschwandt|6|47.94|13.85
+Gschwendt|4|47.18|15.57
+Gugging|2|48.31|16.25
+Gumpoldskirchen|2|48.05|16.28
+Gundersdorf|4|46.95|15.23
+Günselsdorf|2|47.94|16.26
+Gunskirchen|6|48.13|13.95
+Guntersdorf|2|48.65|16.05
+Guntramsdorf|2|48.05|16.31
+Gurk|1|46.87|14.29
+Güssing||47.06|16.32
+Gutau|6|48.42|14.61
+Gutenbrunn|2|48.37|15.12
+Gutenstein|2|47.88|15.89
+Guttaring|1|46.89|14.51
+Güttenbach||47.16|16.29
+Haag (Politischer Bezirk Amstetten)|2|48.11|14.57
+Haag (Politischer Bezirk Sankt Pölten)|2|48.19|15.90
+Haag|6|48.27|14.27
+Haag am Hausruck|6|48.18|13.64
+Habach|3|47.82|13.16
+Hackerberg||47.20|16.11
+Hadersdorf am Kamp|2|48.46|15.72
+Haderswörth|2|47.74|16.22
+Hadres|2|48.71|16.13
+Hafendorf|4|47.46|15.32
+Hafnerbach|2|48.22|15.49
+Hagenberg im Mühlkreis|6|48.37|14.52
+Hagenbrunn|2|48.33|16.40
+Haibach im Mühlkreis|6|48.44|14.34
+Haid|6|48.20|14.25
+Haiden|6|47.72|13.57
+Haidershofen|2|48.08|14.46
+Haidl|6|48.17|14.05
+Haiming|5|47.25|10.88
+Hainburg an der Donau|2|48.15|16.95
+Hainersdorf|4|47.12|15.94
+Hainfeld|2|48.03|15.77
+Hainsdorf im Schwarzautal|4|46.84|15.64
+Hainzenberg|5|47.22|11.90
+Halbenrain|4|46.72|15.95
+Halbturn||47.87|16.98
+Hall bei Admont|4|47.59|14.46
+Hallein|3|47.68|13.10|2
+Hall in Tirol|5|47.28|11.52
+Hallwang|3|47.85|13.08
+Handenberg|6|48.13|13.01
+Hannersdorf||47.23|16.38
+Hard|8|47.48|9.68
+Hardegg|2|48.85|15.85|3
+Haringsee|2|48.19|16.79
+Harland|2|48.16|15.64
+Harmannsdorf|2|48.40|16.37
+Hart|2|48.15|15.62
+Hart|6|48.27|14.26
+Hart bei Graz|4|47.04|15.52
+Hartberg|4|47.28|15.97
+Hartheim|6|48.28|14.11
+Hart im Zillertal|5|47.35|11.86
+Hartkirchen|6|48.36|14.00
+Hartl|4|47.18|15.92
+Hartmannsdorf|4|47.05|15.84
+Haselbach|6|48.25|13.06
+Häselgehr|5|47.32|10.50
+Haslach an der Mühl|6|48.58|14.04
+Hatting|5|47.28|11.17
+Hatzendorf|4|46.98|16.00
+Haugschlag|2|49.00|15.06|3
+Haugsdorf|2|48.71|16.08
+Haunoldstein|2|48.20|15.45
+Haus|4|47.41|13.77
+Hausbrunn|2|48.63|16.83
+Haus im Ennstal|4|47.41|13.77
+Hauskirchen|2|48.61|16.76
+Hausleiten|2|48.38|16.10
+Hausmannstätten|4|46.99|15.51
+Hausmening|2|48.07|14.81
+Hautzendorf|4|46.98|15.40
+Heidenreichstein|2|48.87|15.12|3
+Heiligenblut|1|47.04|12.84
+Heiligenbrunn||47.03|16.42
+Heiligeneich|2|48.30|15.89
+Heiligenkreuz|2|48.06|16.12
+Heiligenkreuz am Waasen|4|46.96|15.59
+Heiligenkreuz im Lafnitztal||46.99|16.26
+Heimschuh|4|46.76|15.49
+Heinfels|5|46.75|12.45
+Heiterwang|5|47.45|10.75
+Hellmonsödt|6|48.43|14.30
+Hengsberg|4|46.87|15.45|1
+Henndorf am Wallersee|3|47.90|13.18
+Hennersdorf|2|48.11|16.36
+Hermagor|1|46.63|13.37|5
+Hernals|7|48.23|16.31
+Hernstein|2|47.89|16.11
+Herrnbaumgarten|2|48.70|16.68
+Herzogenburg|2|48.28|15.69
+Herzogsdorf|6|48.43|14.11
+Hetzendorf|4|47.18|14.68
+Heugraben||47.12|16.19
+Hieflau|4|47.61|14.75
+Hietzing|7|48.19|16.30
+Himberg|2|48.08|16.43
+Himmelberg|1|46.76|14.03
+Himmelreich|3|47.79|12.99
+Hinterberg|4|47.36|15.07
+Hinterbrühl|2|48.09|16.25
+Hinterglemm|3|47.38|12.60
+Hinterleiten|2|48.17|15.97
+Hintersee|3|47.70|13.28
+Hippach|5|47.20|11.87
+Hirm||47.79|16.45
+Hirnsdorf|4|47.19|15.83
+Hirschbach|2|48.74|15.13
+Hirschegg|8|47.35|10.17|2
+Hirtenberg|2|47.93|16.18
+Hittisau|8|47.46|9.96
+Hitzendorf|4|47.03|15.30
+Hochburg-Ach|6|48.13|12.88
+Hochfilzen|5|47.47|12.62
+Hochleithen|2|48.45|16.53
+Hochpoint|6|48.16|14.04
+Höchst|8|47.46|9.64|6
+Hochtregist|4|47.10|15.13
+Hochwolkersdorf|2|47.66|16.28
+Hof|3|47.35|13.32
+Höf|4|47.13|15.49
+Hof|6|47.87|13.32
+Hof am Leithaberge|2|47.95|16.58
+Hofamt Priel|2|48.20|15.08
+Hof bei Salzburg|3|47.82|13.21
+Hof bei Straden|4|46.80|15.93
+Höfen|5|47.47|10.68
+Hofkirchen im Traunkreis|6|48.14|14.38
+Höflein|2|48.07|16.78
+Höfling|2|48.05|15.04
+Hofstätten an der Raab|4|47.08|15.74
+Hofstetten|2|48.10|15.51
+Hohenau an der March|2|48.60|16.90
+Hohenau an der Raab|4|47.30|15.55
+Hohenberg|2|47.91|15.62
+Hoheneich|2|48.77|15.03|3
+Hohenems|8|47.36|9.69
+Hohenruppersdorf|2|48.46|16.65
+Hohentauern|4|47.43|14.48
+Hohenthurn|1|46.56|13.66
+Hohenweiler|8|47.58|9.78|2
+Hollabrunn|2|48.55|16.08
+Hollenegg|4|46.79|15.21|1
+Hollenstein an der Ybbs|2|47.80|14.77
+Hollenthon|2|47.59|16.26
+Hollersbach im Pinzgau|3|47.28|12.42
+Holzgau|5|47.26|10.34
+Holzhausen|6|48.22|14.10
+Hönigsberg|4|47.58|15.64
+Hopfgarten im Brixental|5|47.45|12.16
+Hopfgarten in Defereggen|5|46.92|12.54
+Hörbranz|8|47.55|9.75
+Horitschon||47.59|16.55
+Horn|2|48.66|15.66
+Hornstein||47.88|16.44
+Hörsching|6|48.23|14.18
+Hörtendorf|1|46.63|14.40
+Hötting|5|47.27|11.37
+Hundsheim|2|48.12|16.94
+Hürm|2|48.16|15.41
+Hüttau|3|47.42|13.31
+Hutten|2|48.18|15.99
+Hüttenberg|1|46.94|14.55
+Hüttschlag|3|47.18|13.23
+Igls|5|47.23|11.41
+Illitsch|1|46.54|13.87
+Illmitz||47.76|16.80
+Ilz|4|47.09|15.93
+Imst|5|47.25|10.74
+Imsterberg|5|47.21|10.70
+Innerbraz|8|47.15|9.92
+Innere Stadt|4|47.07|15.44
+Innere Stadt|7|48.21|16.37
+Innerschwand|6|47.83|13.40
+Innervillgraten|5|46.81|12.37|5
+Innsbruck|5|47.26|11.39
+Inzenhof||47.02|16.32
+Inzersdorf im Kremstal|6|47.93|14.08
+Inzing|5|47.27|11.20
+Irdning|4|47.51|14.10
+Irrsdorf|3|47.97|13.28
+Irschen|1|46.76|13.03
+Ischgl|5|47.01|10.29
+Itter|5|47.47|12.14
+Jabing||47.24|16.28
+Jagerberg|4|46.85|15.74
+Jaidhof|2|48.53|15.48
+Jakomini|4|47.05|15.45
+Japons|2|48.79|15.57
+Jedenspeigen|2|48.50|16.87
+Jenbach|5|47.39|11.77
+Jennersdorf||46.94|16.14
+Jerzens|5|47.15|10.75
+Jochberg|5|47.38|12.42
+Johnsbach|4|47.53|14.58
+Jois||47.96|16.80
+Josefstadt|7|48.21|16.35
+Judenburg|4|47.17|14.67
+Judendorf (Politischer Bezirk Graz-Umgebung)|4|47.12|15.35
+Judendorf (Politischer Bezirk Leoben)|4|47.40|15.10
+Jungholz|5|47.57|10.45|2
+Kaibing|4|47.20|15.83
+Kainach bei Voitsberg|4|47.14|15.10
+Kainbach|4|47.08|15.52
+Kaindorf|4|47.23|15.91
+Kaindorf an der Sulm|4|46.79|15.54
+Kaisersdorf||47.54|16.39
+Kals am Großglockner|5|47.00|12.65
+Kalsdorf bei Graz|4|46.97|15.48
+Kaltenbach|5|47.28|11.87
+Kaltenbach|6|47.71|13.61
+Kaltenleutgeben|2|48.12|16.20
+Kalwang|4|47.43|14.75
+Kammern im Liesingtal|4|47.39|14.90
+Kapellen|4|47.65|15.63
+Kapellerfeld|2|48.32|16.50
+Kapelln|2|48.26|15.76
+Kapfenberg|4|47.44|15.29
+Kapfenstein|4|46.89|15.97
+Kappel am Krappfeld|1|46.84|14.49
+Kappl|5|47.07|10.38
+Kaprun|3|47.27|12.76
+Karlstetten|2|48.26|15.57
+Karres|5|47.22|10.78
+Karrösten|5|47.23|10.77
+Kartitsch|5|46.73|12.50
+Kasten bei Böheimkirchen|2|48.15|15.78
+Katsdorf|6|48.32|14.47
+Katzelsdorf (Politischer Bezirk Tulln)|2|48.28|16.11
+Katzelsdorf (Politischer Bezirk Wiener Neustadt)|2|47.78|16.27
+Kaumberg|2|48.02|15.90
+Kauns|5|47.08|10.69
+Kautzen|2|48.93|15.24|3
+Kematen an der Krems|6|48.11|14.19
+Kematen an der Ybbs|2|48.03|14.76
+Kematen in Tirol|5|47.25|11.27
+Kemeten||47.25|16.15
+Kennelbach|8|47.48|9.77
+Keutschach am See|1|46.59|14.19
+Kierling|2|48.31|16.28
+Kilb|2|48.10|15.41
+Kindberg|4|47.50|15.45
+Kirchbach|1|46.64|13.18
+Kirchbach in Steiermark|4|46.93|15.66
+Kirchberg am Wagram|2|48.43|15.90
+Kirchberg am Walde|2|48.72|15.09
+Kirchberg am Wechsel|2|47.61|15.99
+Kirchberg an der Pielach|2|48.03|15.43
+Kirchberg an der Raab|4|46.99|15.77
+Kirchberg in Tirol|5|47.45|12.32
+Kirchberg ob der Donau|6|48.44|13.94
+Kirchbichl|5|47.52|12.10
+Kirchdorf an der Krems|6|47.91|14.12
+Kirchdorf in Tirol|5|47.56|12.45
+Kirchenviertel|4|47.13|15.35
+Kirchschlag|2|48.39|15.22
+Kirchschlag bei Linz|6|48.41|14.28
+Kirchschlag in der Buckligen Welt|2|47.50|16.28
+Kirchstetten|2|48.18|15.82
+Kirnberg an der Mank|2|48.07|15.32
+Kittsee||48.09|17.06
+Kitzbühel|5|47.45|12.39
+Kitzeck im Sausal|4|46.78|15.45|1
+Klaffenegg|4|47.52|15.76
+Klaffer am Hochficht|6|48.70|13.88
+Klagenfurt am Wörthersee|1|46.62|14.31
+Klaus (Politischer Bezirk Bregenz)|8|47.36|9.88
+Klaus (Politischer Bezirk Feldkirch)|8|47.31|9.65
+Klausen-Leopoldsdorf|2|48.09|16.02
+Klausner|4|47.58|14.35
+Kleinarl|3|47.28|13.32
+Kleinedling|1|46.81|14.83
+Kleinhöflein im Burgenland||47.84|16.50
+Kleinlobming|4|47.15|14.85
+Kleinmürbisch||47.03|16.32
+Klein-Neusiedl|2|48.09|16.61
+Klein-Pöchlarn|2|48.22|15.22
+Klein Sankt Paul|1|46.84|14.54
+Kleinsöding|4|47.00|15.28
+Kleinsölk|4|47.39|13.94
+Kleinzell|2|47.98|15.74
+Klingenbach||47.75|16.54
+Klöch|4|46.76|15.97
+Kloster|4|46.88|15.08
+Klösterle|8|47.13|10.08
+Klosterneuburg|2|48.31|16.33
+Knittelfeld|4|47.22|14.82
+Kobenz|4|47.25|14.85
+Kobersdorf||47.60|16.39
+Koblach|8|47.33|9.60
+Köflach|4|47.07|15.08
+Kohfidisch||47.17|16.36
+Kohlberg|4|46.90|15.78
+Kohlschwarz|4|47.12|15.12
+Kolsass|5|47.30|11.63
+Kolsassberg|5|47.28|11.65
+Königsdorf||47.00|16.17
+Königstetten|2|48.30|16.14
+Königswiesen|6|48.40|14.84
+Kopfing im Innkreis|6|48.44|13.66
+Koppl|3|47.81|13.16
+Korneuburg|2|48.35|16.33
+Kössen|5|47.67|12.41
+Köstendorf|3|47.95|13.20
+Kötschach|1|46.68|13.01
+Kottingbrunn|2|47.95|16.23
+Köttmannsdorf|1|46.56|14.23
+Krakaudorf|4|47.18|14.02
+Krakauhintermühlen|4|47.18|13.98
+Krakauschatten|4|47.18|13.97
+Kramsach|5|47.44|11.88
+Kraubath an der Mur|4|47.30|14.93
+Krems an der Donau|2|48.41|15.61
+Kremsdorf|6|48.20|14.26
+Kremsmünster|6|48.05|14.13
+Krensdorf||47.79|16.41
+Kreuzstetten|2|48.48|16.47
+Krieglach|4|47.55|15.56
+Krimml|3|47.22|12.17
+Krispl|3|47.72|13.18
+Kristein|6|48.22|14.45
+Kritzendorf|2|48.33|16.30
+Kronstorf|6|48.14|14.46
+Krottendorf|4|47.20|15.63
+Krottendorf bei Ligist|4|47.02|15.22
+Krumau am Kamp|2|48.59|15.45
+Krumbach|8|47.48|9.94
+Krumbach Markt|2|47.52|16.19
+Krumegg|4|47.02|15.63
+Krumnussbaum|2|48.21|15.16
+Krumpendorf|1|46.63|14.22
+Krusdorf|4|46.84|15.86
+Kuchl|3|47.63|13.14
+Kufstein|5|47.58|12.17|2
+Kühnsdorf|1|46.62|14.64
+Kukmirn||47.08|16.21
+Kulm am Zirbitz|4|47.06|14.49
+Kumberg|4|47.16|15.53
+Kundl|5|47.47|11.98
+Laa an der Thaya|2|48.72|16.38
+Laab|6|48.26|13.05
+Laab im Walde|2|48.15|16.17
+Laahen|6|48.17|14.01
+Laakirchen|6|47.98|13.82
+Labuch|4|47.07|15.67
+Lackenbach||47.59|16.47
+Lackendorf||47.59|16.50
+Ladendorf|2|48.53|16.48
+Ladis|5|47.07|10.65
+Lafnitz|4|47.37|16.01
+Lambach|6|48.09|13.87
+Lamprechtshausen|3|47.99|12.95
+Landeck|5|47.14|10.57
+Landegg|2|47.90|16.40
+Landersdorf|2|48.42|15.63
+Landl|4|47.66|14.73
+Landskron|1|46.63|13.88
+Landstraße|7|48.20|16.39
+Lang|4|46.84|15.50
+Langau|2|48.83|15.72|3
+Langegg bei Graz|4|47.05|15.63
+Langen|8|47.52|9.82
+Langenegg|8|47.47|9.90
+Längenfeld|5|47.07|10.97
+Langenlebarn-Oberaigen|2|48.33|16.11
+Langenlois|2|48.47|15.67
+Langenrohr|2|48.30|16.01
+Langenstein|6|48.25|14.48
+Langenwang|4|47.57|15.62
+Langenzersdorf|2|48.30|16.36
+Langholzfeld|6|48.24|14.25
+Langkampfen|5|47.55|12.10
+Langschlag|2|48.57|14.88
+Lannach|4|46.95|15.34
+Lans|5|47.24|11.43
+Lanzendorf|2|48.11|16.45
+Lanzenkirchen|2|47.74|16.24
+Lasberg|6|48.47|14.54
+Lassee|2|48.22|16.82
+Lassing|4|47.53|14.26
+Lassnitzhöhe|4|47.07|15.58
+Launsdorf|1|46.77|14.45
+Laussa|6|47.95|14.45
+Lauterach|8|47.48|9.73
+Lavamünd|1|46.64|14.95|1
+Lavant|5|46.80|12.84
+Laxenburg|2|48.07|16.36
+Lebern|4|47.00|15.45
+Lebring|4|46.85|15.54
+Lech|8|47.21|10.14
+Lechaschau|5|47.49|10.71
+Ledenitzen|1|46.57|13.96
+Leiben|2|48.25|15.27
+Leibnitz|4|46.78|15.54
+Leisach|5|46.81|12.75
+Leitendorf|4|47.37|15.08
+Leitersdorf im Raabtal|4|46.94|15.93
+Leithaprodersdorf||47.93|16.48
+Leitring|4|46.78|15.56
+Leitzersdorf|2|48.42|16.25
+Lembach im Mühlkreis|6|48.50|13.90
+Lend|3|47.30|13.05
+Lend|4|47.08|15.42
+Lendorf|1|46.84|13.43
+Lengenfeld|2|48.47|15.60
+Lengfelden|3|47.85|13.05
+Lenzing|6|47.97|13.61
+Leoben|4|47.38|15.09
+Leobendorf|2|48.38|16.32
+Leobersdorf|2|47.93|16.22
+Leogang|3|47.44|12.76
+Leonding|6|48.28|14.25
+Leonstein|6|47.90|14.23
+Leopoldsdorf|2|48.12|16.39
+Leopoldsdorf im Marchfelde|2|48.22|16.69
+Lerchenfeld|2|48.41|15.63
+Lermoos|5|47.40|10.88|2
+Leutasch|5|47.37|11.14|2
+Leutschach|4|46.67|15.47
+Lichtenegg|2|47.60|16.20
+Lichtenegg|6|48.15|14.00
+Lichtenwörth|2|47.83|16.30
+Liebenau|4|47.03|15.47
+Liebenfels|1|46.74|14.29
+Lieboch|4|46.97|15.34
+Lienz|5|46.83|12.77
+Liesingtal|4|47.35|15.01
+Liezen|4|47.57|14.23
+Ligist|4|46.99|15.21
+Lilienfeld|2|48.01|15.60
+Lind|1|46.62|13.85
+Lingenau|8|47.45|9.92
+Linz|6|48.31|14.29
+Litschau|2|48.94|15.04|3
+Litzelsdorf||47.21|16.17
+Lochau|8|47.53|9.75
+Lockenhaus||47.41|16.42
+Lödersdorf|4|46.96|15.94
+Lofer|3|47.58|12.69|2
+Loich|2|48.00|15.40
+Loipersbach im Burgenland||47.70|16.48
+Loipersdorf bei Fürstenfeld|4|47.00|16.10
+Loipersdorf im Burgenland||47.33|16.08
+Loitzenberg|6|48.27|14.55
+Loosdorf|2|48.20|15.40
+Loretto||47.92|16.52
+Lorüns|8|47.13|9.85
+Losenstein|6|47.92|14.44
+Ludesch|8|47.20|9.78
+Ludmannsdorf|1|46.54|14.13
+Luftenberg an der Donau|6|48.27|14.41
+Lunz am See|2|47.86|15.03
+Lustenau|8|47.43|9.66
+Lutzmannsburg||47.46|16.64
+Mäder|8|47.35|9.62
+Maierdorf|4|46.89|15.85
+Mailberg|2|48.67|16.18
+Maishofen|3|47.37|12.80
+Maissau|2|48.57|15.83
+Mallnitz|1|46.99|13.17
+Mank|2|48.11|15.34
+Mannersdorf am Leithagebirge|2|47.97|16.60
+Mannersdorf an der Rabnitz||47.43|16.53
+Manning|6|48.09|13.67
+Mannsdorf an der Donau|2|48.15|16.67
+Mannswörth|2|48.15|16.51
+Marbach an der Donau|2|48.22|15.15
+Marchegg|2|48.26|16.91
+Marchtrenk|6|48.19|14.11
+Margareten|7|48.19|16.35
+Margarethen am Moos|2|48.03|16.60
+Maria Alm am Steinernen Meer|3|47.41|12.90
+Maria-Anzbach|2|48.19|15.93
+Maria Ellend|2|48.11|16.68
+Maria Enzersdorf|2|48.10|16.28
+Mariahilf|7|48.20|16.35
+Mariahof|4|47.10|14.40
+Maria Laach am Jauerling|2|48.30|15.34
+Maria Lankowitz|4|47.06|15.07
+Maria Lanzendorf|2|48.10|16.42
+Maria Neustift|6|47.93|14.60
+Mariapfarr|3|47.15|13.75
+Maria Rain|1|46.55|14.30
+Maria Saal|1|46.68|14.35
+Maria Schmolln|6|48.14|13.22
+Mariasdorf||47.37|16.23
+Mariastein|5|47.53|12.05
+Maria Taferl|2|48.23|15.16
+Mariatal|5|47.45|11.87
+Mariatrost|4|47.10|15.47
+Maria Wörth|1|46.62|14.16
+Mariazell|4|47.77|15.32
+Markersdorf an der Pielach|2|48.18|15.50
+Markgrafneusiedl|2|48.27|16.63
+Markt Allhau||47.28|16.08
+Markt Neuhodis||47.30|16.40
+Markt Piesting|2|47.87|16.13
+Markt Sankt Martin||47.56|16.43
+Martinsberg|2|48.38|15.15
+Marz||47.72|16.42
+Maschl|3|47.37|13.20
+Matrei am Brenner|5|47.13|11.45
+Matrei in Osttirol|5|47.00|12.53
+Mattersburg||47.73|16.40
+Mattighofen|6|48.11|13.15
+Mattsee|3|47.97|13.10
+Matzen|2|48.40|16.70
+Matzendorf|2|47.89|16.21
+Mauer|1|46.74|14.23
+Mauerbach|2|48.25|16.17
+Mauer bei Amstetten|2|48.10|14.80
+Mauerkirchen|6|48.19|13.13
+Maurach|5|47.42|11.75
+Mautbrücken|1|46.72|14.19
+Mautern|2|48.39|15.58
+Mauterndorf|3|47.13|13.68
+Mautern in Steiermark|4|47.40|14.83
+Mayrhofen|5|47.17|11.87
+Medraz|5|47.14|11.34
+Meggenhofen|6|48.18|13.80
+Mehrnbach|6|48.21|13.44
+Meidling|7|48.17|16.33
+Meiningen|8|47.30|9.58
+Melk|2|48.23|15.33
+Mellach|4|46.93|15.52
+Mellau|8|47.35|9.88
+Merkendorf|4|46.86|15.90
+Metnitz|1|46.98|14.22
+Mettersdorf am Saßbach|4|46.81|15.71
+Michaelerberg|4|47.41|13.89
+Michaelnbach|6|48.29|13.83
+Micheldorf|1|46.91|14.43
+Micheldorf in Kärnten|1|46.91|14.43
+Micheldorf in Oberösterreich|6|47.88|14.13
+Michelhausen|2|48.29|15.94
+Mieders|5|47.17|11.38
+Mieming|5|47.30|10.98
+Miesenbach|2|47.84|15.98
+Miesenbach bei Birkfeld|4|47.37|15.76
+Millstatt|1|46.80|13.58
+Mils bei Imst|5|47.21|10.67
+Mils bei Solbad Hall|5|47.28|11.53
+Mischendorf||47.19|16.31
+Mistelbach|2|48.57|16.58
+Mittelberg|8|47.35|10.17|2
+Mitterbach am Erlaufsee|2|47.81|15.30
+Mitterberghütten|3|47.40|13.22
+Mitterdorf an der Raab|4|47.17|15.60
+Mitterdorf im Mürztal|4|47.53|15.52
+Mitterhofen|3|47.38|12.80
+Mitterkirchen im Machland|6|48.19|14.70
+Mitterlabill|4|46.89|15.64
+Mitterndorf|5|47.58|12.17
+Mitterndorf an der Fischa|2|48.00|16.47
+Mitterndorf im Steirischen Salzkammergut|4|47.56|13.93
+Mitterpullendorf||47.49|16.52
+Mittersill|3|47.28|12.48
+Mittertreffling|6|48.34|14.37
+Mödling|2|48.09|16.29
+Modriach|4|46.95|15.05
+Mogersdorf||46.95|16.23|4
+Möggers|8|47.56|9.82
+Mölbling|1|46.85|14.43
+Möllbrücke|1|46.84|13.37
+Möllersdorf|2|48.03|16.31
+Molln|6|47.89|14.26
+Mönchhof||47.88|16.94
+Mondsee|6|47.86|13.35
+Mönichkirchen|2|47.51|16.03
+Mönichwald|4|47.45|15.88
+Moosbrunn|2|48.02|16.45
+Moosburg|1|46.66|14.17
+Moosdorf|6|48.04|12.99
+Mooskirchen|4|46.98|15.28
+Mörbisch am See||47.75|16.67
+Mortantsch|4|47.21|15.58
+Mörtschach|1|46.92|12.92
+Moschendorf||47.06|16.48
+Mötz|5|47.28|10.95
+Muckendorf an der Donau|2|48.33|16.16
+Muggendorf|2|47.91|15.94
+Mühlau|5|47.28|11.40
+Mühlbach am Hochkönig|3|47.38|13.13
+Mühlbachl|5|47.13|11.45
+Mühldorf|1|46.86|13.35
+Mühldorf|2|48.37|15.35
+Mühldorf|6|47.90|13.95
+Mühldorf bei Feldbach|4|46.94|15.91
+Mühlen|4|47.03|14.51
+Mühlgraben||46.89|16.04
+Muhr|3|47.10|13.50
+Müllendorf||47.84|16.46
+Münchendorf|2|48.03|16.38
+Munderfing|6|48.07|13.18
+Münster|5|47.42|11.83
+Muntlix|8|47.28|9.66
+Münzbach|6|48.27|14.71
+Münzkirchen|6|48.48|13.57
+Murau|4|47.11|14.17
+Mureck|4|46.71|15.77
+Mürzhofen|4|47.48|15.38
+Mürzsteg|4|47.68|15.49
+Mürzzuschlag|4|47.61|15.67
+Musau|5|47.53|10.67
+Mutters|5|47.23|11.38
+Naarn im Machlande|6|48.23|14.61
+Naas|4|47.25|15.60
+Namlos|5|47.35|10.67
+Nassereith|5|47.32|10.83
+Natternbach|6|48.40|13.75
+Natters|5|47.23|11.37
+Nauders|5|46.89|10.50
+Navis|5|47.13|11.54
+Nebelberg|6|48.63|13.85
+Neckenmarkt||47.60|16.55
+Neidling|2|48.24|15.56
+Nenzing|8|47.18|9.71
+Nesselwängle|5|47.48|10.62
+Nestelbach bei Graz|4|47.06|15.61
+Nestelbach im Ilztal|4|47.09|15.88
+Neualm|3|47.69|13.09|2
+Neubau|6|48.22|14.19
+Neubau|7|48.20|16.35
+Neuberg an der Mürz|4|47.66|15.57
+Neuberg im Burgenland||47.17|16.26
+Neudau|4|47.18|16.10
+Neudorf im Weinviertel|2|48.72|16.49
+Neudörfl||47.80|16.30
+Neue Heimat|6|48.25|13.04
+Neu-Feffernitz|1|46.69|13.68
+Neufeld an der Leitha||47.87|16.38
+Neufurth|2|48.08|14.81
+Neu-Guntramsdorf|2|48.06|16.32
+Neuhaus|1|46.63|14.88|1
+Neuhaus am Klausenbach||46.87|16.03
+Neuhofen an der Krems|6|48.14|14.23
+Neuhofen an der Ybbs|2|48.06|14.85
+Neukirchen|6|47.88|13.71
+Neukirchen am Großvenediger|3|47.25|12.28
+Neukirchen am Walde|6|48.41|13.78
+Neukirchen an der Vöckla|6|48.04|13.54
+Neukirchen bei Lambach|6|48.10|13.82
+Neulengbach|2|48.20|15.90
+Neumarkt am Wallersee|3|47.95|13.23
+Neumarkt an der Ybbs|2|48.14|15.06
+Neumarkt im Hausruckkreis|6|48.27|13.73
+Neumarkt im Mühlkreis|6|48.43|14.48
+Neumarkt in Steiermark|4|47.07|14.43
+Neunkirchen|2|47.72|16.08
+Neurisshof|2|47.93|16.30
+Neusiedl|2|47.89|15.96
+Neusiedl am See||47.95|16.84
+Neusiedl an der Zaya|2|48.60|16.78
+Neustift an der Lafnitz||47.37|16.03
+Neustift bei Güssing||47.02|16.26
+Neustift im Stubaital|5|47.12|11.32
+Neutal||47.55|16.45
+Neutillmitsch|4|46.82|15.53
+Neuzeug|6|48.05|14.33
+Nickelsdorf||47.94|17.07
+Niederalm|3|47.73|13.06
+Niederau|5|47.45|12.08
+Niederbreitenbach|5|47.53|12.08
+Niederdorf|1|46.62|14.40
+Niederhollabrunn|2|48.45|16.30
+Niederleis|2|48.55|16.40
+Niederndorf|5|47.65|12.22
+Niederneukirchen|6|48.16|14.34
+Niedernsill|3|47.28|12.65
+Niederöblarn|4|47.48|14.02
+Niederschöckl|4|47.15|15.50
+Niederstraß|6|48.01|13.73
+Niederthalheim|6|48.10|13.77
+Niederwölz|4|47.15|14.37
+Nikitsch||47.54|16.66|4
+Niklasdorf|4|47.39|15.15
+Nikolsdorf|5|46.79|12.91
+Nitscha|4|47.13|15.75
+Nöchling|2|48.22|14.98
+Nöstlbach|6|48.17|14.25
+Nussbach|6|47.97|14.16
+Nüziders|8|47.17|9.80
+Nußdorf am Haunsberg|3|47.96|13.01
+Obdach|4|47.07|14.69
+Oberaich|4|47.40|15.22
+Oberalm|3|47.70|13.10
+Oberau|5|47.44|12.05
+Oberdorf am Hochegg|4|46.98|15.72
+Oberdorf im Burgenland||47.22|16.22
+Oberdrauburg|1|46.74|12.97
+Obergäu|3|47.59|13.18
+Ober-Grafendorf|2|48.15|15.55
+Oberhaag|4|46.69|15.33|1
+Oberhaid|6|48.18|14.01
+Oberhausen|2|48.18|16.59
+Oberhofen am Irrsee|6|47.95|13.30
+Oberhofen im Inntal|5|47.30|11.09
+Oberkurzheim|4|47.23|14.58
+Oberlangkampfen|5|47.52|12.09
+Oberlienz|5|46.85|12.73
+Oberloisdorf||47.45|16.51
+Obermieming|5|47.31|10.97
+Obernberg am Brenner|5|47.02|11.42
+Obernberg am Inn|6|48.32|13.33
+Oberndorf an der Melk|2|48.06|15.22
+Oberndorf bei Salzburg|3|47.94|12.95
+Oberndorf bei Schwanenstadt|6|48.06|13.76
+Oberndorf in der Ebene|2|48.27|15.69
+Oberndorf in Tirol|5|47.50|12.38
+Oberneukirchen|6|48.46|14.22
+Oberperfuss|5|47.24|11.25
+Oberpremstätten|4|46.97|15.40
+Oberpullendorf||47.50|16.50
+Oberrettenbach|4|47.15|15.80
+Oberschützen||47.35|16.21
+Obersdorf|2|48.37|16.52
+Obersiebenbrunn|2|48.27|16.71
+Oberstorcha|4|46.97|15.80
+Obertilliach|5|46.71|12.61
+Obertrum am See|3|47.94|13.08
+Obervellach|1|46.94|13.20
+Obervogau|4|46.74|15.58
+Oberwagram|2|48.20|15.65
+Oberwaltersdorf|2|47.98|16.32
+Oberwang|6|47.87|13.43
+Oberwart||47.29|16.21
+Oberweg|4|47.15|14.63
+Oberwölbling|2|48.32|15.59
+Oberwölz Stadt|4|47.20|14.28
+Oberzeiring|4|47.25|14.48
+Öblarn|4|47.46|13.99
+Obsteig|5|47.30|10.93
+Oedt|6|48.21|14.21
+Oehling|2|48.10|14.80
+Oepping|6|48.60|13.95
+Oetz|5|47.20|10.90
+Oeynhausen|2|47.99|16.29
+Offenhausen|6|48.15|13.83
+Oggau||47.83|16.67
+Ohlsdorf|6|47.96|13.79
+Olbendorf||47.18|16.20
+Ollersdorf im Burgenland||47.18|16.17
+Oppenberg|4|47.48|14.27
+Opponitz|2|47.88|14.82
+Ortgraben|4|47.45|16.05
+Orth an der Donau|2|48.15|16.70
+Ort im Innkreis|6|48.32|13.43
+Oslip||47.83|16.62
+Ossiach|1|46.67|13.98
+Ostermiething|6|48.05|12.83|2
+Osterwitz|4|46.86|15.09|1
+Ottakring|7|48.22|16.30
+Ottenschlag|2|48.42|15.22
+Ottenschlag im Mühlkreis|6|48.47|14.38
+Ottensheim|6|48.33|14.17
+Ottenthal|2|48.76|16.58
+Otterthal|2|47.62|15.93
+Ottnang am Hausruck|6|48.10|13.66
+Ötztal-Bahnhof|5|47.23|10.85
+Pabneukirchen|6|48.32|14.82
+Pack|4|46.98|14.98
+Paldau|4|46.94|15.80
+Palfau|4|47.70|14.80
+Palting|6|48.02|13.13
+Pama||48.05|17.03
+Pamhagen||47.70|16.91|4
+Parbasdorf|2|48.28|16.60
+Parndorf||48.00|16.86
+Parschlug|4|47.48|15.29
+Pasching|6|48.26|14.20
+Passail|4|47.28|15.52
+Paternion|1|46.71|13.64
+Patsch|5|47.21|11.42
+Pattigham|6|48.16|13.48
+Paudorf|2|48.35|15.62
+Payerbach|2|47.69|15.86
+Peggau|4|47.20|15.35
+Pennewang|6|48.13|13.85
+Penz|2|48.03|14.48
+Penzing|7|48.20|16.27
+Perchau am Sattel|4|47.10|14.45
+Perchtoldsdorf|2|48.12|16.27
+Perg|6|48.25|14.63
+Perlsdorf|4|46.91|15.81
+Pernau|6|48.17|14.04
+Pernegg|2|48.74|15.63
+Pernegg an der Mur|4|47.36|15.34
+Pernersdorf|2|48.70|16.02
+Pernitz|2|47.90|15.96
+Persenbeug|2|48.19|15.09
+Pertlstein|4|46.94|15.96
+Perwang am Grabensee|6|48.01|13.08
+Petronell-Carnuntum|2|48.11|16.87
+Pettenbach|6|47.96|14.02
+Pettnau|5|47.29|11.16
+Pettneu|5|47.15|10.34
+Petzenkirchen|2|48.15|15.15
+Peuerbach|6|48.35|13.77
+Pfaffenhofen|5|47.30|11.08
+Pfaffing|6|48.02|13.48
+Pfaffstätt|6|48.08|13.14
+Pfaffstätten|2|48.02|16.26
+Pfarrkirchen bei Bad Hall|6|48.03|14.20
+Pfarrwerfen|3|47.46|13.21
+Pflach|5|47.52|10.72
+Pfons|5|47.14|11.46
+Pfunds|5|46.97|10.55
+Pians|5|47.13|10.51
+Piberegg|4|47.09|15.12
+Pichl|3|47.28|12.85
+Pichl bei Wels|6|48.19|13.90
+Pichling bei Köflach|4|47.05|15.07
+Pierbach|6|48.35|14.76
+Piesendorf|3|47.29|12.72
+Pilgersdorf||47.44|16.35
+Pill|5|47.32|11.68
+Pillichsdorf|2|48.35|16.53
+Pinggau|4|47.44|16.07
+Pinkafeld||47.37|16.12
+Pinsdorf|6|47.93|13.77
+Pirching am Traubenberg|4|46.95|15.60
+Piringsdorf||47.45|16.42
+Pirka|4|47.00|15.39
+Pischelsdorf in der Steiermark|4|47.17|15.81
+Pistorf|4|46.77|15.37|1
+Pitschgau|4|46.70|15.29|1
+Pitten|2|47.72|16.18
+Pitzenberg|6|48.07|13.72
+Pixendorf|2|48.29|15.98
+Plainfeld|3|47.83|13.18
+Plankenau|3|47.33|13.19
+Pöchlarn|2|48.21|15.21
+Podersdorf am See||47.85|16.84
+Poggersdorf|1|46.65|14.45
+Pöggstall|2|48.32|15.20
+Pöllau|4|47.30|15.83
+Pöllauberg|4|47.32|15.85
+Polling in Tirol|5|47.28|11.15
+Pöls|4|47.22|14.58
+Poppendorf|4|46.86|15.86
+Pörtschach am Wörthersee|1|46.64|14.15
+Pöttelsdorf||47.75|16.44
+Pottenbrunn|2|48.23|15.70
+Pottendorf|2|47.90|16.38
+Pottenstein|2|47.96|16.09
+Pötting|6|48.28|13.77
+Pottschach|2|47.70|16.01
+Pöttsching||47.80|16.37
+Potzneusiedl||48.05|16.95
+Poysdorf|2|48.67|16.63
+Pradl|5|47.27|11.42
+Prägraten|5|47.02|12.38
+Pram|6|48.24|13.61
+Prambachkirchen|6|48.32|13.90
+Pramet|6|48.14|13.49
+Preding|4|46.86|15.41|1
+Pregarten|6|48.35|14.53
+Preising|6|47.99|13.71
+Preitenegg|1|46.94|14.93
+Prellenkirchen|2|48.07|16.95
+Pressbaum|2|48.18|16.08
+Priel|1|46.83|14.83
+Prigglitz|2|47.70|15.93
+Prinzersdorf|2|48.20|15.52
+Proleb|4|47.40|15.13
+Prottes|2|48.39|16.74
+Pruggern|4|47.42|13.88
+Prutz|5|47.08|10.67
+Puch bei Hallein|3|47.72|13.09
+Puch bei Weiz|4|47.22|15.73
+Puchberg am Schneeberg|2|47.79|15.91
+Puchenau|6|48.31|14.24
+Puchenstuben|2|47.93|15.29
+Puchheim|6|48.00|13.72
+Puchkirchen am Trattberg|6|48.04|13.57
+Pucking|6|48.19|14.19
+Pühret|6|48.03|13.72
+Pulkau|2|48.70|15.86
+Puntigam|4|47.03|15.43
+Purbach am Neusiedler See||47.91|16.70
+Purgstall|2|48.06|15.13
+Purkersdorf|2|48.21|16.18
+Pusterwald|4|47.31|14.38
+Pyhra|2|48.16|15.69
+Raab|6|48.35|13.65
+Raaba|4|47.03|15.50
+Raabau|4|46.96|15.91
+Raabs an der Thaya|2|48.85|15.50
+Raach am Hochgebirge|2|47.63|15.93
+Raasdorf|2|48.25|16.57
+Rabensburg|2|48.65|16.90
+Rabenstein an der Pielach|2|48.07|15.47
+Rabenwald|4|47.40|15.90
+Rachau|4|47.22|14.90
+Radenthein|1|46.80|13.71
+Radfeld|5|47.45|11.91
+Radstadt|3|47.38|13.45
+Raffelstetten|6|48.24|14.40
+Raggal|8|47.21|9.84
+Ragnitz|4|46.84|15.59
+Raiding||47.57|16.53
+Rain|1|46.61|14.39
+Rainbach im Mühlkreis|6|48.56|14.47|3
+Ramingstein|3|47.07|13.84
+Ramsau|2|48.00|15.80
+Ramsau am Dachstein|4|47.42|13.66
+Ramsau im Zillertal|5|47.20|11.88
+Randegg|2|48.01|14.97
+Rangersdorf|1|46.86|12.95
+Ranggen|5|47.26|11.21
+Raning|4|46.85|15.82
+Rankweil|8|47.27|9.64
+Rannersdorf|2|48.13|16.46
+Ranshofen|6|48.23|13.02
+Ranten|4|47.16|14.08
+Rappottenstein|2|48.52|15.08
+Rassach|4|46.86|15.27|1
+Rastenfeld|2|48.57|15.33
+Ratsch an der Weinstraße|4|46.69|15.57
+Ratschendorf|4|46.74|15.82
+Ratten|4|47.48|15.72
+Rattenberg|5|47.44|11.89
+Ratzersdorf an der Traisen|2|48.23|15.67
+Rauchenwarth|2|48.08|16.53
+Rauris|3|47.23|12.99
+Ravelsbach|2|48.55|15.85
+Raxendorf|2|48.34|15.28
+Rechnitz||47.30|16.44
+Reding|1|46.82|14.85
+Redlham|6|48.02|13.75
+Regau|6|47.99|13.69
+Rehberg|2|48.43|15.59
+Reichenau an der Rax|2|47.70|15.85
+Reichenau im Mühlkreis|6|48.46|14.35
+Reichendorf|4|47.19|15.76
+Reichenfels|1|47.01|14.74
+Reichenthal|6|48.54|14.38|3
+Reichraming|6|47.88|14.45
+Reidling|2|48.32|15.82
+Reifling|4|47.13|14.67
+Reinbach|3|47.35|13.19
+Reingers|2|48.97|15.13|3
+Reinsberg|2|47.99|15.07
+Reisenberg|2|47.99|16.52
+Reitberg|3|47.85|13.16
+Reiterndorf|6|47.70|13.63
+Reith bei Kitzbühel|5|47.47|12.35
+Reith bei Seefeld|5|47.30|11.20
+Reith im Alpbachtal|5|47.42|11.88
+Rennweg am Katschberg|1|47.02|13.62
+Rettenegg|4|47.53|15.78
+Rettenschöss|5|47.66|12.27
+Retz|2|48.76|15.95
+Retznei|4|46.73|15.57
+Reuthe|8|47.37|9.89
+Reutte|5|47.48|10.72
+Ried im Innkreis|6|48.21|13.49
+Ried im Oberinntal|5|47.05|10.65
+Ried im Traunkreis|6|48.03|14.07
+Ried im Zillertal|5|47.30|11.87
+Ried in der Riedmark|6|48.27|14.53
+Riedlingsdorf||47.35|16.13
+Riefensberg|8|47.50|9.96
+Riegersburg|4|47.00|15.93
+Ries|4|47.08|15.48
+Rietz|5|47.29|11.03
+Riezlern|8|47.36|10.19|2
+Rinn|5|47.25|11.50
+Ritzing||47.61|16.50
+Rohrau|2|48.07|16.85
+Rohrbach an der Gölsen|2|48.05|15.74
+Rohrbach an der Lafnitz|4|47.38|16.00
+Rohrbach bei Mattersburg||47.71|16.43
+Rohrbach in Oberösterreich|6|48.57|13.99
+Rohrberg|5|47.23|11.92
+Röhrenbach|2|48.65|15.50
+Rohrendorf bei Krems|2|48.42|15.66
+Rohr im Burgenland||47.12|16.17
+Rohr im Gebirge|2|47.89|15.74
+Rohr im Kremstal|6|48.07|14.19
+Roitham|6|48.02|13.82
+Röns|8|47.22|9.70
+Roppen|5|47.22|10.82
+Röschitz|2|48.67|15.89
+Rosegg|1|46.59|14.02
+Rosenau am Sonntagberg|2|48.01|14.74
+Rosental an der Kainach|4|47.05|15.12
+Rotenturm an der Pinka||47.25|16.25
+Röthelstein|4|47.32|15.37
+Röthis|8|47.29|9.65
+Rottenmann|4|47.53|14.36
+Ruden|1|46.66|14.78
+Rudersdorf||47.05|16.12
+Rufling|6|48.28|14.22
+Rum|5|47.28|11.45
+Ruprechtshofen|2|48.14|15.28
+Rust||47.80|16.67
+Rüstorf|6|48.04|13.79
+Rutzenham|6|48.06|13.72
+Saalbach|3|47.39|12.64
+Saalfelden am Steinernen Meer|3|47.43|12.85
+Sachsenburg|1|46.83|13.36
+Salla|4|47.10|14.97
+Sallingberg|2|48.47|15.23
+Salzburg|3|47.80|13.04
+Sammersdorf|6|48.18|14.17
+Sankt Aegidi|6|48.48|13.74
+Sankt Aegyd am Neuwalde|2|47.85|15.57
+Sankt Andrä|1|46.77|14.82
+Sankt Andrä am Zicksee||47.78|16.94|4
+Sankt Andrä im Lungau|3|47.15|13.78
+Sankt Andrä vor dem Hagenthale|2|48.32|16.21
+Sankt Anna am Aigen|4|46.83|15.97
+Sankt Anton im Montafon|8|47.12|9.87
+Sankt Bartholomä|4|47.05|15.26
+Sankt Blasen|4|47.08|14.30
+Sankt Corona am Wechsel|2|47.58|16.00
+Sankt Dionysen|6|48.22|14.25
+Sankt Florian|6|48.21|14.38
+Sankt Gallen|4|47.69|14.62
+Sankt Gallenkirch|8|47.02|9.97
+Sankt Georgen am Fillmannsbach|6|48.13|13.01
+Sankt Georgen am Leithagebirge||47.85|16.55
+Sankt Georgen am Ybbsfelde|2|48.13|14.95
+Sankt Georgen an der Gusen|6|48.27|14.45
+Sankt Georgen an der Leys|2|48.03|15.23
+Sankt Georgen an der Stiefing|4|46.87|15.58
+Sankt Georgen bei Obernberg am Inn|6|48.29|13.33
+Sankt Georgen im Attergau|6|47.94|13.48
+Sankt Georgen ob Judenburg|4|47.21|14.50
+Sankt Georgen ob Murau|4|47.11|14.09
+Sankt Gilgen|3|47.77|13.37
+Sankt Gotthard im Mühlkreis|6|48.38|14.13
+Sankt Ilgen|4|47.55|15.17
+Sankt Jakob-Breitenau|4|47.39|15.43
+Sankt Jakob im Walde|4|47.47|15.78
+Sankt Jakob in Defereggen|5|46.92|12.33
+Sankt Johann|1|46.82|14.87
+Sankt Johann am Tauern|4|47.35|14.47
+Sankt Johann bei Herberstein|4|47.20|15.80
+Sankt Johann im Pongau|3|47.35|13.20
+Sankt Johann im Saggautal|4|46.70|15.40|1
+Sankt Johann in der Haide|4|47.28|16.03
+Sankt Johann in Tirol|5|47.52|12.42
+Sankt Josef (Weststeiermark)|4|46.91|15.34
+Sankt Katharein an der Laming|4|47.47|15.16
+Sankt Kathrein am Hauenstein|4|47.49|15.69
+Sankt Kathrein am Offenegg|4|47.30|15.58
+Sankt Lambrecht|4|47.07|14.30
+Sankt Leonhard|1|46.63|13.86
+Sankt Leonhard|3|47.73|13.05
+Sankt Leonhard|4|47.07|15.46
+Sankt Leonhard am Forst|2|48.14|15.28
+Sankt Leonhard am Hornerwald|2|48.60|15.53
+Sankt Lorenz|6|47.83|13.35
+Sankt Lorenzen am Wechsel|4|47.44|15.95
+Sankt Lorenzen bei Knittelfeld|4|47.25|14.90
+Sankt Lorenzen bei Scheifling|4|47.15|14.41
+Sankt Lorenzen im Mürztal|4|47.48|15.37
+Sankt Magdalen|1|46.62|13.88
+Sankt Marein bei Graz|4|47.02|15.68
+Sankt Marein bei Knittelfeld|4|47.27|14.86
+Sankt Marein bei Neumarkt|4|47.07|14.43
+Sankt Marein im Mürztal|4|47.47|15.37
+Sankt Margareten im Rosental|1|46.54|14.42
+Sankt Margarethen an der Raab|4|47.05|15.75
+Sankt Margarethen an der Sierning|2|48.16|15.49
+Sankt Margarethen bei Knittelfeld|4|47.22|14.87
+Sankt Margarethen im Burgenland||47.80|16.61
+Sankt Margarethen im Lungau|3|47.08|13.70
+Sankt Marien|6|48.15|14.28
+Sankt Martin (Klagenfurt am Wörthersee)|1|46.62|14.28
+Sankt Martin (Villach Stadt)|1|46.62|13.83
+Sankt Martin|4|47.45|15.28
+Sankt Martin|6|48.23|14.27
+Sankt Martin am Grimming|4|47.49|13.98
+Sankt Martin am Ybbsfelde|2|48.16|15.02
+Sankt Martin an der Raab||46.92|16.13
+Sankt Martin bei Lofer|3|47.57|12.70
+Sankt Martin im Innkreis|6|48.29|13.44
+Sankt Martin im Mühlkreis|6|48.42|14.04
+Sankt Martin im Sulmtal|4|46.76|15.30|1
+Sankt Michael im Burgenland||47.13|16.27
+Sankt Michael im Lungau|3|47.10|13.63
+Sankt Michael in Obersteiermark|4|47.34|15.02
+Sankt Nikolai im Sausal|4|46.82|15.45|1
+Sankt Nikolai im Sölktal|4|47.32|14.05
+Sankt Nikolai ob Draßling|4|46.81|15.66
+Sankt Oswald|2|48.27|15.03
+Sankt Oswald bei Freistadt|6|48.50|14.58
+Sankt Oswald bei Plankenwarth|4|47.09|15.28
+Sankt Oswald ob Eibiswald|4|46.71|15.15|1
+Sankt Pantaleon|2|48.21|14.57
+Sankt Pantaleon|6|48.01|12.89
+Sankt Paul im Lavanttal|1|46.70|14.88
+Sankt Peter|1|46.63|14.34
+Sankt Peter|4|47.05|15.47
+Sankt Peter am Hart|6|48.25|13.10
+Sankt Peter am Kammersberg|4|47.19|14.18
+Sankt Peter am Ottersbach|4|46.80|15.76
+Sankt Peter am Wimberg|6|48.50|14.08
+Sankt Peter-Freienstein|4|47.40|15.03
+Sankt Peter im Sulmtal|4|46.76|15.25|1
+Sankt Peter in der Au Markt|2|48.04|14.62
+Sankt Peter ob Judenburg|4|47.18|14.59
+Sankt Pölten|2|48.21|15.64
+Sankt Radegund bei Graz|4|47.18|15.49
+Sankt Roman|6|48.48|13.61
+Sankt Ruprecht|1|46.60|14.32
+Sankt Ruprecht an der Raab|4|47.15|15.66
+Sankt Stefan|1|46.81|14.85
+Sankt Stefan im Rosental|4|46.90|15.71
+Sankt Stefan ob Leoben|4|47.32|14.98
+Sankt Stefan ob Stainz|4|46.93|15.26
+Sankt Ulrich am Pillersee|5|47.53|12.57
+Sankt Ulrich am Waasen|4|46.93|15.53
+Sankt Ulrich bei Steyr|6|48.02|14.44
+Sankt Valentin|2|48.17|14.52
+Sankt Veit am Vogau|4|46.75|15.63
+Sankt Veit an der Glan|1|46.77|14.36
+Sankt Veit an der Gölsen|2|48.04|15.67
+Sankt Veit im Pongau|3|47.33|13.15
+Sankt Veit in Defereggen|5|46.93|12.43
+Sankt Wolfgang im Salzkammergut|6|47.74|13.45
+Sarleinsbach|6|48.55|13.90
+Satteins|8|47.22|9.67
+Sattledt|6|48.07|14.05
+Sautens|5|47.21|10.86
+Schachen bei Vorau|4|47.38|15.86
+Schachendorf||47.27|16.43
+Schäffern|4|47.48|16.11
+Schafwiesen|6|48.17|14.07
+Schalchen|6|48.12|13.16
+Schalchham|6|48.00|13.67
+Schandorf||47.24|16.42
+Schardenberg|6|48.52|13.50
+Schärding|6|48.45|13.44
+Schärding Vorstadt|6|48.45|13.44
+Scharndorf|2|48.09|16.80
+Scharnitz|5|47.39|11.26|2
+Scharnstein|6|47.90|13.96
+Schattendorf||47.71|16.51|4
+Schattwald|5|47.51|10.46|2
+Scheffau am Tennengebirge|3|47.59|13.22
+Scheffau am Wilden Kaiser|5|47.53|12.25
+Scheibbs|2|48.00|15.17
+Scheifling|4|47.15|14.41
+Schenkenfelden|6|48.50|14.36
+Schiefling am See|1|46.60|14.10
+Schildorn|6|48.15|13.46
+Schladming|4|47.39|13.69
+Schlaiten|5|46.88|12.65
+Schlatt|6|48.07|13.79
+Schleben|1|46.62|13.93
+Schleedorf|3|47.95|13.15
+Schleinbach|2|48.42|16.48
+Schlierbach|6|47.94|14.12
+Schlins|8|47.20|9.70
+Schlitters|5|47.38|11.84
+Schlüsslberg|6|48.22|13.87
+Schmirn|5|47.08|11.57|5
+Schnepfau|8|47.35|9.95
+Schnifis|8|47.22|9.73
+Schöder|4|47.18|14.10
+Schönau an der Triesting|2|47.93|16.25
+Schönbach|2|48.45|15.03
+Schönberg im Stubaital|5|47.18|11.42
+Schöndorf|6|48.00|13.66
+Schönering|6|48.30|14.16
+Schöngrabern|2|48.60|16.05
+Schönkirchen-Reyersdorf|2|48.35|16.69
+Schönwies|5|47.20|10.66
+Schoppernau|8|47.31|10.02
+Schörfling|6|47.95|13.60
+Schottwien|2|47.66|15.87
+Schrattenbach|2|47.78|15.99
+Schrattenberg|2|48.72|16.72
+Schrattenthal|2|48.72|15.91
+Schrems|2|48.79|15.07|3
+Schrems bei Frohnleiten|4|47.28|15.36
+Schrick|2|48.50|16.62
+Schröcken|8|47.26|10.09
+Schruns|8|47.08|9.92
+Schützen am Gebirge||47.85|16.62
+Schwadorf|2|48.07|16.58
+Schwanberg|4|46.76|15.21|1
+Schwanenstadt|6|48.06|13.78
+Schwarzach|8|47.45|9.76
+Schwarzach im Pongau|3|47.32|13.15
+Schwarzau am Steinfeld|2|47.73|16.17
+Schwarzau im Gebirge|2|47.81|15.71
+Schwarzau im Schwarzautal|4|46.88|15.66
+Schwarzenau|2|48.74|15.26
+Schwarzenbach|2|47.64|16.35
+Schwarzenbach an der Pielach|2|47.93|15.38
+Schwarzenberg|8|47.41|9.85
+Schwaz|5|47.35|11.71
+Schwechat|2|48.13|16.47
+Schweiggers|2|48.67|15.07
+Schweinbach|6|48.34|14.42
+Schwendau|5|47.20|11.86
+Schwendt|5|47.63|12.39
+Schwertberg|6|48.27|14.58
+Schwoich|5|47.55|12.14
+Sebersdorf|4|47.19|15.99
+Seckau|4|47.27|14.78
+See|5|47.08|10.47
+Seebach|1|46.62|13.87
+Seebenstein|2|47.70|16.14
+Seeboden|1|46.82|13.51
+Seefeld in Tirol|5|47.33|11.19
+Seeham|3|47.97|13.08
+Seekirchen am Wallersee|3|47.90|13.13
+Seewalchen|3|47.90|13.13
+Seewalchen|6|47.95|13.58
+Seggauberg|4|46.77|15.52
+Seibersdorf|2|47.96|16.52
+Seiersberg|4|47.00|15.40
+Seitenberg|1|46.75|14.09
+Seitenstetten Markt|2|48.03|14.65
+Sellrain|5|47.22|11.22
+Selzthal|4|47.55|14.31
+Semmering|2|47.63|15.83
+Semriach|4|47.22|15.40
+Senftenberg|2|48.45|15.54
+Serfaus|5|47.04|10.60
+Seyring|2|48.33|16.48
+Sibratsgfäll|8|47.43|10.04
+Siegendorf im Burgenland||47.78|16.54
+Siegersdorf bei Herberstein|4|47.21|15.78
+Sieggraben||47.65|16.38
+Sieghartskirchen|2|48.26|16.01
+Sierndorf|2|48.43|16.17
+Sierning|6|48.04|14.31
+Siezenheim|3|47.82|12.99
+Sigless||47.78|16.40
+Sigmundsherberg|2|48.68|15.75
+Silbertal|8|47.09|9.98
+Sillian|5|46.75|12.42|5
+Silz|5|47.27|10.93
+Simmering|7|48.18|16.43
+Sinabelkirchen|4|47.10|15.83
+Sistrans|5|47.23|11.45
+Sittersdorf|1|46.54|14.61
+Sitzendorf an der Schmida|2|48.60|15.94
+Soboth|4|46.68|15.08|1
+Söchau|4|47.03|16.02
+Södingberg|4|47.11|15.17
+Sölden|5|46.97|11.00
+Söll|5|47.50|12.19
+Sollenau|2|47.90|16.25
+Sommerein|2|47.98|16.65
+Sonnberg im Mühlkreis|6|48.46|14.31
+Sonntag|8|47.24|9.90
+Sonntagberg|2|48.00|14.76
+Sooss|2|47.98|16.22
+Spannberg|2|48.46|16.74
+Spielberg bei Knittelfeld|4|47.22|14.78
+Spielfeld|4|46.71|15.64
+Spillern|2|48.38|16.25
+Spital am Pyhrn|6|47.66|14.34
+Spital am Semmering|4|47.61|15.75
+Spittal an der Drau|1|46.80|13.50
+Spitz|2|48.37|15.41
+Spratzern|2|48.17|15.62
+Staatz|2|48.68|16.49
+Stadl an der Mur|4|47.08|13.97
+Stadl-Hausruck|6|48.08|13.85
+Stadl-Paura|6|48.08|13.87
+Stadl-Traun|6|48.08|13.86
+Stadtschlaining||47.32|16.28
+St. Agathen und Perau|1|46.61|13.86
+Stainach|4|47.53|14.11
+Stainz|4|46.89|15.27
+Stainz bei Straden|4|46.82|15.89
+Stall|1|46.89|13.04
+Stallehr|8|47.14|9.86
+Stallhof|4|46.88|15.28
+Stallhofen|4|47.05|15.22
+Stambach|4|47.33|15.93
+Stams|5|47.28|10.98
+Stans|5|47.37|11.72
+St Anton am Arlberg|5|47.13|10.26
+Stanzach|5|47.38|10.57
+Stanz bei Landeck|5|47.15|10.55
+Stattegg|4|47.13|15.42
+Stattersdorf|2|48.18|15.63
+Statzendorf|2|48.31|15.64
+Steeg|5|47.24|10.29
+Stegersbach||47.17|16.17
+Stein|4|47.00|16.09
+Steinabrückl|2|47.87|16.20
+Steinach am Brenner|5|47.08|11.47
+Steinakirchen am Forst|2|48.07|15.05
+Stein an der Donau|2|48.40|15.58
+Steinbach am Attersee|6|47.83|13.55
+Steinbrunn||47.83|16.42
+Steindorf am Ossiacher See|1|46.70|14.01
+Steinerkirchen an der Traun|6|48.08|13.96
+Steinfeld|1|46.76|13.25
+Steinfeld|6|47.71|13.63
+Steinhaus|6|48.12|14.02
+Stenzengreith|4|47.20|15.52
+Stephanshart|2|48.15|14.82
+Stetteldorf am Wagram|2|48.41|16.02
+Stetten|2|48.37|16.38
+Steuerberg|1|46.79|14.11
+Steyr|6|48.04|14.42
+Steyregg|6|48.29|14.37
+St. Georgen am Längsee|1|46.78|14.43
+Sticklberg|4|47.53|15.78
+Stinatz||47.20|16.13
+Stiwoll|4|47.10|15.22
+St. Martin of Tennengebirge|3|47.47|13.38
+Stockenboi|1|46.72|13.49
+Stockerau|2|48.38|16.22
+Stollhofen|2|48.35|15.76
+Stoob||47.53|16.48
+Stössing|2|48.12|15.81
+Stotzing||47.91|16.55
+Straden|4|46.81|15.87
+Strallegg|4|47.41|15.73
+Strass|2|48.47|15.73
+Strassen|5|46.75|12.48
+Strassengel|4|47.12|15.33
+Strassham|6|48.28|14.15
+Strasshof an der Nordbahn|2|48.32|16.67
+Strass im Zillertal|5|47.40|11.82
+Strasswalchen|3|47.98|13.26
+Stratzing|2|48.45|15.60
+Straßburg-Stadt|1|46.89|14.33
+Straßgang|4|47.03|15.40
+Straß in Steiermark|4|46.73|15.62
+Strem||47.04|16.41
+Strengberg|2|48.14|14.65
+Strengen|5|47.13|10.46
+Strobl|3|47.72|13.48
+Stronsdorf|2|48.65|16.30
+St. Ruprecht-Falkendorf|4|47.10|14.02
+Stubenberg|4|47.24|15.80
+Studenzen|4|47.01|15.75
+Stuhlfelden|3|47.29|12.53
+Stumm|5|47.29|11.89
+Stummerberg|5|47.28|11.92
+St. Veiter Vorstadt|1|46.63|14.31
+Sulz|8|47.29|9.65
+Sulzberg|8|47.52|9.91
+Sulztal an der Weinstraße|4|46.68|15.55
+Tadten||47.76|16.99|4
+Taiskirchen im Innkreis|6|48.26|13.57
+Tamsweg|3|47.13|13.81
+Tannheim|5|47.50|10.52|2
+Tarrenz|5|47.27|10.77
+Tattendorf|2|47.95|16.30
+Taufkirchen an der Trattnach|6|48.25|13.75
+Taugl|3|47.65|13.20
+Tauplitz|4|47.56|14.01
+Tausendblum|2|48.19|15.87
+Taxach|3|47.73|13.07
+Taxenbach|3|47.29|12.96
+Teesdorf|2|47.95|16.28
+Telfes im Stubai|5|47.17|11.37
+Telfs|5|47.31|11.07
+Terfens|5|47.32|11.64
+Ternberg|6|47.95|14.36
+Ternitz|2|47.72|16.04
+Teufenbach|4|47.13|14.36
+Thal|4|47.08|15.36
+Thalgau|3|47.84|13.25
+Thalheim bei Wels|6|48.15|14.03
+Thaur|5|47.29|11.48
+Thaya|2|48.85|15.29|3
+Theresienfeld|2|47.85|16.23
+Thiersee|5|47.59|12.12|2
+Thomasberg|2|47.57|16.13
+Thomatal|3|47.07|13.75
+Thörl|4|47.52|15.22
+Thumersbach|3|47.33|12.82
+Thüringen|8|47.20|9.77
+Thurn|5|46.85|12.77
+Tiefenbach|2|47.54|16.21
+Tiefgraben|6|47.87|13.31
+Tieschen|4|46.79|15.94
+Tillmitsch|4|46.81|15.52
+Tillmitsch Links der Laßnitz|4|46.81|15.52
+Timelkam|6|48.00|13.61
+Tobadill|5|47.13|10.51
+Tobaj||47.08|16.30
+Torren|3|47.60|13.15
+Traboch|4|47.38|14.99
+Tragwein|6|48.33|14.62
+Trahütten|4|46.83|15.16|1
+Traisen|2|48.04|15.61
+Traiskirchen|2|48.01|16.29
+Traismauer|2|48.35|15.73
+Trattenbach|2|47.60|15.87
+Traun|6|48.22|14.24
+Traunkirchen|6|47.84|13.79
+Trausdorf an der Wulka||47.81|16.56
+Trautmannsdorf an der Leitha|2|48.02|16.63
+Trautmannsdorf in Oststeiermark|4|46.88|15.88
+Trebesing|1|46.89|13.51
+Treglwang|4|47.47|14.59
+Tribuswinkel|2|48.01|16.27
+Trieben|4|47.49|14.49
+Triebendorf|4|47.12|14.23
+Trins|5|47.08|11.42
+Tristach|5|46.82|12.79
+Trofaiach|4|47.43|15.01
+Trössing|4|46.82|15.82
+Trumau|2|47.99|16.34
+Tschagguns|8|47.07|9.90
+Tschanigraben||47.01|16.32|4
+Tulbing|2|48.29|16.12
+Tulfes|5|47.26|11.53
+Tulln|2|48.33|16.06
+Tullnerbach-Lawies|2|48.19|16.09
+Turnau|4|47.56|15.34
+Türnitz|2|47.93|15.49
+Tux|5|47.16|11.73
+Tweng|3|47.18|13.60
+Übelbach|4|47.23|15.24
+Übersaxen|8|47.25|9.67
+Übersbach|4|47.02|16.06
+Uderns|5|47.32|11.87
+Ufer|6|48.25|14.50
+Ulrichsberg|6|48.67|13.91
+Ulrichskirchen|2|48.40|16.48
+Umhausen|5|47.14|10.93
+Ungenach|6|48.05|13.61
+Ungerdorf|4|47.08|15.67
+Unken|3|47.65|12.73|2
+Unterauersbach|4|46.87|15.77
+Unterbergla|4|46.81|15.32|1
+Unterdorf|3|47.84|13.23
+Untere Fellach|1|46.63|13.83
+Untereisenfeld|6|48.17|14.04
+Unterfladnitz|4|47.18|15.67
+Unterfrauenhaid||47.57|16.50
+Unterjosefstal|6|48.29|14.58
+Unterkohlstätten||47.38|16.32
+Unterlamm|4|46.98|16.06
+Unterlangkampfen|5|47.55|12.10
+Unternberg|3|47.11|13.74
+Unterperfuss|5|47.27|11.25
+Unterpremstätten|4|46.96|15.40
+Untersiebenbrunn|2|48.26|16.75
+Unterstinkenbrunn|2|48.67|16.35
+Untertauern|3|47.30|13.51
+Untertilliach|5|46.70|12.68
+Unterwagram|2|48.21|15.65
+Unterwaltersdorf|2|47.96|16.43
+Unterwart||47.26|16.23
+Utschtal|4|47.40|15.20
+Uttendorf|3|47.28|12.57
+Uttendorf|6|48.16|13.12
+Utzenaich|6|48.28|13.46
+Vals|5|47.05|11.53|5
+Vandans|8|47.10|9.87
+Vasoldsberg|4|47.02|15.56
+Veitsch|4|47.58|15.49
+Velden am Wörther See|1|46.61|14.04
+Velm|2|48.03|16.43
+Viechtwang|6|47.92|13.96
+Viehhausen|3|47.78|12.98
+Viehhofen|3|47.37|12.73
+Viehofen|2|48.23|15.64
+Vienna|7|48.21|16.37
+Viktorsberg|8|47.30|9.67
+Viktring|1|46.59|14.27
+Viktringer Vorstadt|1|46.62|14.31
+Villach|1|46.61|13.86
+Villacher Vorstadt|1|46.62|14.29
+Villach-Innere Stadt|1|46.61|13.85
+Vils|5|47.55|10.63
+Virgen|5|47.00|12.46
+Vitis|2|48.76|15.18|3
+Vöcklabruck|6|48.00|13.66
+Vöcklamarkt|6|48.00|13.48
+Vogau|4|46.73|15.61
+Voitsberg|4|47.04|15.15
+Volders|5|47.28|11.57
+Voldöpp|5|47.44|11.88
+Völkendorf|1|46.61|13.83
+Völkermarkt|1|46.66|14.63
+Völkermarkter Vorstadt|1|46.62|14.32
+Völs|5|47.25|11.33
+Vomp|5|47.33|11.68
+Vorau|4|47.41|15.89
+Vorchdorf|6|48.00|13.92
+Vorderhornbach|5|47.37|10.54|2
+Vordernberg|4|47.49|14.99
+Vorderthiersee|5|47.58|12.10|2
+Vösendorf|2|48.12|16.34
+Wagna|4|46.77|15.56
+Wagnergraben|3|48.02|13.02
+Wagnitz|4|46.98|15.47
+Wagrain|3|47.34|13.30
+Wagrain|6|48.01|13.67
+Währing|7|48.23|16.34
+Waidhofen an der Thaya|2|48.82|15.28|3
+Waidhofen an der Ybbs|2|47.96|14.77
+Waidmannsfeld|2|47.87|15.98
+Waidring|5|47.58|12.57
+Waiern|1|46.73|14.08
+Waizenkirchen|6|48.33|13.86
+Walchen|3|47.29|12.69
+Walchsee|5|47.65|12.32
+Wald am Schoberpaß|4|47.45|14.68
+Waldegg|2|47.87|16.05
+Waldenstein|2|48.73|15.01
+Waldhausen|2|48.52|15.26
+Waldhausen im Strudengau|6|48.27|14.95
+Wald im Pinzgau|3|47.25|12.23
+Walding|6|48.35|14.16
+Waldkirchen am Wesen|6|48.44|13.82
+Waldkirchen an der Thaya|2|48.93|15.35|3
+Waldneukirchen|6|48.00|14.26
+Waldprechting|3|47.90|13.12
+Waldzell|6|48.14|13.43
+Wallern an der Trattnach|6|48.23|13.95
+Wallern im Burgenland||47.73|16.94|4
+Wallsee|2|48.17|14.72
+Walpersbach|2|47.72|16.23
+Wals|3|47.78|12.97
+Walserberg|3|47.77|12.96
+Walserfeld|3|47.79|12.98
+Waltendorf|4|47.07|15.47
+Wang|2|48.05|15.03
+Wängle|5|47.49|10.69
+Warmbad-Judendorf|1|46.60|13.82
+Wartberg|4|47.53|15.48
+Wartberg an der Krems|6|47.99|14.12
+Wartberg ob der Aist|6|48.35|14.51
+Warth|2|47.65|16.12
+Warth|8|47.25|10.18
+Wartmannstetten|2|47.69|16.08
+Wasserburg|6|48.27|14.56
+Wattenberg|5|47.28|11.60
+Wattens|5|47.29|11.59
+Weer|5|47.30|11.64
+Weerberg|5|47.30|11.67
+Weibern|6|48.18|13.70
+Weichselbaum||46.94|16.19
+Weichstetten|6|48.12|14.32
+Weiden am See||47.93|16.87
+Weiden bei Rechnitz||47.30|16.35
+Weidling|2|48.29|16.31
+Weigelsdorf|2|47.95|16.40
+Weikendorf|2|48.34|16.77
+Weikersdorf am Steinfelde|2|47.81|16.14
+Weilbach|6|48.28|13.37
+Weiler|8|47.30|9.65
+Weinburg|2|48.11|15.53
+Weinburg am Saßbach|4|46.75|15.72
+Weingraben||47.51|16.36
+Weinzierl am Walde|2|48.43|15.43
+Weissach|5|47.57|12.16
+Weissenbach am Lech|5|47.44|10.64
+Weissenbach an der Triesting|2|47.98|16.04
+Weisskirchen an der Traun|6|48.16|14.12
+Weistrach|2|48.05|14.58
+Weiten|2|48.30|15.26
+Weitendorf|4|46.90|15.47
+Weitensfeld|1|46.85|14.19
+Weitersfeld|2|48.78|15.81|3
+Weitersfelden|6|48.48|14.73
+Weitra|2|48.70|14.88
+Weiz|4|47.22|15.62
+Weißenbach bei Liezen|4|47.57|14.20
+Weißenkirchen im Attergau|6|47.95|13.42
+Weißenkirchen in der Wachau|2|48.40|15.47
+Weißkirchen in Steiermark|4|47.15|14.74
+Wels|6|48.17|14.03
+Wendling|6|48.23|13.67
+Weng im Innkreis|6|48.24|13.18
+Wenns|5|47.17|10.73
+Weppersdorf||47.58|16.43
+Werfen|3|47.48|13.19
+Werfenweng|3|47.46|13.26
+Wernberg|1|46.62|13.93
+Werndorf|4|46.92|15.49
+Wernersdorf|4|46.72|15.21|1
+Wernstein am Inn|6|48.51|13.46
+Westendorf|5|47.43|12.21
+Wettmannstätten|4|46.83|15.39|1
+Wetzelsdorf|4|47.05|15.40
+Weyer|6|47.86|14.66
+Weyregg|6|47.90|13.57
+Wiener Neudorf|2|48.08|16.31
+Wiener Neustadt|2|47.80|16.23
+Wienersdorf|2|48.01|16.29
+Wies|4|46.72|15.27|1
+Wieselburg|2|48.13|15.13
+Wiesen||47.74|16.34
+Wiesfleck||47.38|16.15
+Wiesing|5|47.40|11.80
+Wiesmath|2|47.62|16.28
+Wildalpen|4|47.65|14.98
+Wildermieming|5|47.32|11.02
+Wildon|4|46.89|15.52
+Wildschönau|5|47.41|12.04
+Wilfersdorf|2|48.58|16.63
+Wilfleinsdorf|2|48.02|16.72
+Wilhelmsburg|2|48.11|15.61
+Willendorf am Steinfelde|2|47.79|16.06
+Wilten|5|47.26|11.39
+Wimpassing|6|48.17|13.98
+Wimpassing an der Leitha||47.92|16.43
+Wimpassing im Schwarzatale|2|47.70|16.03
+Wimsbach|6|48.07|13.90
+Winden am See||47.95|16.76
+Windhaag bei Freistadt|6|48.59|14.56|3
+Windhaag bei Perg|6|48.29|14.68
+Windhag|2|47.98|14.80
+Windigsteig|2|48.77|15.28|3
+Windischgarsten|6|47.72|14.33
+Winklarn|2|48.09|14.85
+Winklern|1|46.87|12.87
+Winklern bei Oberwölz|4|47.20|14.23
+Winzendorf|2|47.81|16.11
+Wippenham|6|48.22|13.38
+Wispl|6|48.16|14.00
+Wolfau||47.25|16.10
+Wolfern|6|48.08|14.37
+Wölfnitz|1|46.67|14.26
+Wolfpassing|2|48.08|15.06
+Wolfsbach|2|48.08|14.67
+Wolfsberg|1|46.84|14.84
+Wolfsberg im Schwarzautal|4|46.84|15.66
+Wolfsegg am Hausruck|6|48.11|13.67
+Wolfsgraben|2|48.16|16.12
+Wolfsthal|2|48.13|17.00
+Wolfurt|8|47.47|9.75
+Wolkersdorf im Weinviertel|2|48.38|16.52
+Wöllersdorf|2|47.87|16.17
+Wördern|2|48.33|16.21
+Wörgl|5|47.49|12.06
+Wörschach|4|47.55|14.15
+Wörterberg||47.22|16.10
+Wörth an der Lafnitz|4|47.21|16.08
+WÖS|6|48.17|14.04
+Wudmath|1|46.60|13.98
+Wulkaprodersdorf||47.80|16.50
+Wullersdorf|2|48.63|16.10
+Wundschuh|4|46.93|15.45
+Würflach|2|47.78|16.05
+Würmla|2|48.25|15.86
+Ybbs an der Donau|2|48.17|15.08
+Ybbsitz|2|47.95|14.89
+Ysper|2|48.29|15.06
+Zagersdorf||47.76|16.51
+Zams|5|47.16|10.59
+Zederhaus|3|47.16|13.51
+Zeillern|2|48.13|14.81
+Zeiselmauer|2|48.33|16.18
+Zell|5|47.58|12.15|2
+Zell am Moos|6|47.90|13.32
+Zell am Pettenfirst|6|48.08|13.60
+Zell am See|3|47.32|12.80
+Zell am Ziller|5|47.23|11.88
+Zell an der Pram|6|48.32|13.63
+Zell-Arzberg|2|47.95|14.79
+Zellberg|5|47.23|11.85
+Zellerndorf|2|48.70|15.96
+Zell-Markt|2|47.96|14.78
+Zeltweg|4|47.18|14.75
+Zerlach|4|46.95|15.65
+Zettling|4|46.95|15.43
+Zeutschach|4|47.07|14.37
+Ziersdorf|2|48.53|15.93
+Zillingdorf|2|47.85|16.33
+Zillingtal||47.81|16.41
+Zirl|5|47.27|11.24
+Zistersdorf|2|48.54|16.76
+Zöbern|2|47.51|16.13
+Zöblen|5|47.51|10.48|2
+Zurndorf||47.98|17.00
+Zwentendorf|2|48.35|15.91
+Zwettl an der Rodl|6|48.47|14.27
+Zwettl Stadt|2|48.61|15.17
+Zwölfaxing|2|48.11|16.46

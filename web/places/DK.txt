@@ -1,0 +1,446 @@
+Europe/Copenhagen|Europe/Stockholm
+Capital Region|Central Jutland|North Denmark|South Denmark|Zealand
+Aabenraa|3|55.04|9.42
+Aalborg|2|57.05|9.92
+Aars|2|56.80|9.51
+Åbybro|2|57.16|9.73
+Agerskov|3|55.13|9.14
+Åkirkeby||55.07|14.92
+Albertslund||55.66|12.36
+Ålbæk|2|57.59|10.40
+Ålbæk|3|55.49|8.64
+Ålestrup|2|56.69|9.49
+Alholm|4|54.66|11.72
+Allerød||55.87|12.36
+Allingåbro|1|56.46|10.32
+Allinge||55.28|14.80
+Ålsgårde||56.08|12.54|1
+Andrup|3|55.50|8.54
+Ans|1|56.31|9.59
+Arden|2|56.77|9.86
+Århus|1|56.16|10.21
+Årslev|3|55.30|10.46
+Årup|3|55.37|10.04
+Asnæs|4|55.81|11.50
+Assens|2|56.68|10.06
+Assens|3|55.27|9.90
+Assentoft|1|56.44|10.15
+Augustenborg|3|54.95|9.87
+Auning|1|56.43|10.38
+Avedøre||55.63|12.46
+Avlum|1|56.27|8.79
+Ballerup||55.73|12.36
+Beder|1|56.06|10.21
+Bellinge|3|55.34|10.32
+Billund|3|55.73|9.11
+Birkerød||55.85|12.43
+Bjerringbro|1|56.38|9.66
+Bjæverskov|4|55.46|12.04
+Blovstrød||55.87|12.39
+Bogense|3|55.57|10.09
+Bording Kirkeby|1|56.17|9.24
+Borup (Holbæk Kommune)|4|55.69|11.63
+Borup (Køge Kommune)|4|55.49|11.98
+Bramming|3|55.47|8.70
+Brande|1|55.94|9.13
+Bredebro|3|55.05|8.83
+Bredsten|3|55.70|9.38
+Brejning|3|55.67|9.67
+Brenderup|3|55.48|9.98
+Broager|3|54.89|9.67
+Brovst|2|57.10|9.52
+Brædstrup|1|55.97|9.61
+Brøndby Strand||55.62|12.42
+Brøndbyvester||55.65|12.41
+Brønderslev|2|57.27|9.94
+Brørup|3|55.48|9.02
+Buddinge||55.75|12.50
+Bullerup|3|55.43|10.47
+Byrum|2|57.26|11.00
+Bække|3|55.57|9.14
+Børkop|3|55.64|9.65
+Charlottenlund||55.75|12.57
+Christiansfeld|3|55.36|9.49
+Christianshavn||55.67|12.60
+Christiansø||55.32|15.19
+Copenhagen||55.68|12.57
+Dianalund|4|55.53|11.49
+Dragør||55.59|12.67
+Dronninglund|2|57.16|10.29
+Dronningmølle||56.09|12.39
+Dybbøl|3|54.91|9.74
+Ebeltoft|1|56.19|10.68
+Egebæk|3|55.28|8.73
+Egtved|3|55.62|9.31
+Ejby|3|55.43|9.93
+Ejby (Køge Kommune)|4|55.49|12.08
+Ejby (Lejre Kommune)|4|55.69|11.85
+Elling|2|57.48|10.48
+Esbjerg|3|55.47|8.45
+Eskilstrup|4|54.86|11.89
+Espergærde||55.99|12.55
+Faaborg|3|55.10|10.24
+Farsø|2|56.77|9.34
+Farum||55.81|12.36
+Faxe|4|55.26|12.12
+Faxe Ladeplads|4|55.22|12.17
+Fensmark|4|55.28|11.80
+Fjerritslev|2|57.09|9.27
+Fløng||55.66|12.19
+Forlev|4|55.37|11.26
+Framlev|1|56.16|10.01
+Fredensborg||55.98|12.40
+Fredericia|3|55.57|9.75
+Frederiksberg||55.68|12.53
+Frederiksberg|4|55.42|11.57
+Frederikshavn|2|57.44|10.54
+Frederikssund||55.84|12.07
+Frederiksværk||55.97|12.02
+Frejlev|2|57.01|9.82
+Fuglebjerg|4|55.31|11.55
+Gadstrup|4|55.57|12.09
+Galten|1|56.16|9.92
+Gammel Virum||55.79|12.47
+Gandrup|2|57.06|10.18
+Ganløse||55.79|12.26
+Gedved|1|55.93|9.85
+Gelsted|3|55.40|9.97
+Gevninge|4|55.65|11.96
+Gilleleje||56.12|12.31
+Gistrup|2|56.99|9.99
+Give|3|55.85|9.24
+Gjellerup (Aarhus Kommune)|1|56.16|10.13
+Gjellerup (Herning Kommune)|1|56.15|9.05
+Gjern|1|56.23|9.74
+Glamsbjerg|3|55.27|10.10
+Glostrup||55.67|12.40
+Glumsø|4|55.36|11.69
+Gram|3|55.29|9.05
+Gråsten|3|54.92|9.60
+Gredstedbro|3|55.40|8.74
+Grenaa|1|56.42|10.88
+Greve|4|55.58|12.30
+Grindsted|3|55.76|8.93
+Græsted||56.07|12.29
+Guderup|3|54.99|9.87
+Gundsømagle|4|55.74|12.15
+Gørding|3|55.47|8.80
+Gørlev|4|55.54|11.23
+Haarby|3|55.22|10.12
+Haderslev|3|55.25|9.49
+Hadsten|1|56.33|10.05
+Hadsund|2|56.71|10.12
+Hals|2|57.00|10.31
+Hammel|1|56.26|9.86
+Hammerum|1|56.13|9.06
+Hanstholm|2|57.12|8.62
+Harboøre|1|56.62|8.18
+Harlev|1|56.14|10.00
+Hårlev|4|55.35|12.23
+Hasle||55.18|14.71
+Haslev|4|55.32|11.96
+Hasselager|1|56.11|10.10
+Hatting|1|55.85|9.77
+Havdrup|4|55.54|12.12
+Hedehusene||55.65|12.20
+Hedensted|1|55.77|9.70
+Hellebæk||56.07|12.56
+Hellerup||55.73|12.57
+Helsinge||56.02|12.20
+Helsingør||56.04|12.61
+Herlev||55.72|12.44
+Herning|1|56.14|8.98
+Hillerød||55.93|12.30
+Hinnerup (Favrskov Kommune)|1|56.27|10.06
+Hinnerup (Skive Kommune)|1|56.73|9.06
+Hirtshals|2|57.59|9.96
+Hjallerup|2|57.16|10.15
+Hjordkær|3|55.03|9.31
+Hjortshøj|1|56.25|10.27
+Hjørring|2|57.46|9.98
+Hobro|2|56.64|9.79
+Holbæk|4|55.72|11.71
+Holeby|4|54.71|11.46
+Holstebro|1|56.36|8.62
+Holsted|3|55.51|8.92
+Holte||55.82|12.47
+Hornbæk||56.09|12.46
+Hornslet|1|56.32|10.32
+Hornsyld|1|55.76|9.86
+Horsens|1|55.86|9.85
+Humlebæk||55.96|12.53
+Hundested||55.96|11.85
+Hurup|2|56.75|8.42
+Hvide Sande|1|56.00|8.13
+Hvidovre||55.64|12.48
+Højby|3|55.33|10.44
+Højby|4|55.91|11.60
+Højer|3|54.96|8.70
+Høng|4|55.51|11.29
+Hørning (Randers Kommune)|1|56.41|10.20
+Hørning (Skanderborg Kommune)|1|56.09|10.04
+Hørsholm||55.88|12.50
+Høruphav|3|54.91|9.90
+Hørve|4|55.75|11.45
+Idestrup|4|54.74|11.96
+Ikast|1|56.14|9.16
+Indre By||55.68|12.57
+Ishøj||55.62|12.35
+Jelling|3|55.76|9.43
+Juelsminde|1|55.71|10.02
+Jyderup (Holbæk Kommune)|4|55.66|11.42
+Jyderup (Odsherred Kommune)|4|55.84|11.55
+Jyllinge|4|55.75|12.10
+Jægerspris||55.85|11.99
+Kalundborg|4|55.68|11.09
+Karise|4|55.31|12.20
+Karlebo||55.92|12.41
+Karup|1|56.31|9.17
+Kås|2|57.20|9.67
+Kerteminde|3|55.45|10.66
+Kibæk|1|56.03|8.86
+Kirke-Esbønderup||56.05|12.35
+Kirke Hvalsø|4|55.59|11.86
+Kjellerup|1|56.29|9.44
+Klarup|2|57.01|10.06
+Klinteby Frihed|4|55.20|11.60
+Klitmøller|2|57.04|8.49
+Knabstrup|4|55.66|11.55
+Kokkedal||55.91|12.50
+Kolding|3|55.49|9.47
+Kolt|1|56.11|10.07
+Kongens Lyngby||55.77|12.50
+Korsør|4|55.33|11.14
+Kruså|3|54.85|9.40
+Kvistgård||55.99|12.50
+Kværndrup|3|55.18|10.53
+Køge|4|55.46|12.18
+Langå|1|56.39|9.89
+Langeskov|3|55.36|10.58
+Låsby|1|56.15|9.81
+Lejre|4|55.60|11.97
+Lemvig|1|56.55|8.31
+Lillerød||55.87|12.35
+Lille Skensved|4|55.51|12.14
+Lind|1|56.11|8.98
+Lisbjerg|1|56.22|10.17
+Liseleje||56.01|11.97
+Lunderskov|3|55.48|9.30
+Lynge||55.84|12.28
+Lystrup (Aarhus Kommune)|1|56.24|10.24
+Lystrup (Norddjurs Kommune)|1|56.50|10.47
+Løgstrup|1|56.51|9.34
+Løgstør|2|56.96|9.26
+Løgten|1|56.27|10.31
+Løgumkloster|3|55.06|8.96
+Løjt Kirkeby|3|55.09|9.46
+Løkken|2|57.37|9.71
+Løsning|1|55.80|9.70
+Malling|1|56.04|10.20
+Måløv||55.76|12.32
+Mariager|2|56.65|9.98
+Maribo|4|54.78|11.50
+Mårslet|1|56.07|10.16
+Marstal|3|54.86|10.52
+Middelfart|3|55.51|9.73
+Morud|3|55.45|10.19
+Munkebo|3|55.46|10.55
+Mørkhøj||55.73|12.47
+Mørkøv|4|55.65|11.50
+Nakskov|4|54.83|11.14
+Neder Holluf|3|55.36|10.45
+Neder Vindinge|4|55.03|11.88
+Nexø||55.06|15.13
+Nibe|2|56.98|9.64
+Nivå||55.93|12.50
+Nordborg|3|55.06|9.74
+Nordby|3|55.45|8.40
+Nyborg|3|55.31|10.79
+Nykøbing Falster|4|54.77|11.87
+Nykøbing Mors|2|56.79|8.85
+Nykøbing Sjælland|4|55.92|11.67
+Nyråd|4|55.01|11.96
+Nysted|4|54.67|11.73
+Næstved|4|55.23|11.76
+Nødebo||55.98|12.35
+Nørager|2|56.71|9.63
+Nørre Åby|3|55.46|9.88
+Nørre Alslev|4|54.90|11.88
+Nørre Broby|3|55.25|10.23
+Nørre Nebel|3|55.78|8.30
+Nørresundby|2|57.06|9.92
+Odder|1|55.97|10.15
+Odense|3|55.40|10.39
+Oksbøl|3|55.63|8.29
+Osted|4|55.56|11.96
+Otterup|3|55.52|10.40
+Outrup|3|55.72|8.34
+Over Holluf|3|55.36|10.47
+Padborg|3|54.83|9.36
+Pandrup|2|57.22|9.68
+Præstø|4|55.12|12.04
+Ramløse||56.01|12.12
+Randers|1|56.46|10.04
+Ribe|3|55.33|8.77
+Ringe|3|55.24|10.48
+Ringkøbing|1|56.09|8.24
+Ringsted|4|55.44|11.79
+Roskilde|4|55.64|12.08
+Rudkøbing|3|54.94|10.71
+Ruds-Vedby|4|55.54|11.38
+Ry|1|56.09|9.77
+Ryomgård|1|56.38|10.50
+Ryslinge|3|55.24|10.54
+Rødby|4|54.69|11.39
+Rødbyhavn|4|54.66|11.36
+Rødding|3|55.37|9.06
+Rødekro|3|55.07|9.34
+Rødovre||55.68|12.45
+Rødvig|4|55.26|12.38
+Rønde|1|56.30|10.48
+Rønne||55.10|14.71
+Rønnede|4|55.26|12.02
+Sabro|1|56.21|10.03
+Sakskøbing|4|54.80|11.63
+Seden|3|55.43|10.44
+Silkeborg|1|56.17|9.55
+Sindal|2|57.47|10.20
+Skaerbaek|3|55.16|8.77
+Skagen|2|57.72|10.58
+Skals|1|56.56|9.40
+Skanderborg|1|56.03|9.93
+Skårup|3|55.09|10.69
+Skibby||55.75|11.96
+Skive|1|56.57|9.03
+Skjern|1|55.95|8.50
+Skodsborg||55.82|12.57
+Skovby|1|56.16|9.95
+Skovlunde||55.72|12.40
+Skælskør|4|55.25|11.29
+Skævinge||55.91|12.15
+Skødstrup|1|56.26|10.30
+Skørping|2|56.84|9.89
+Slagelse|4|55.40|11.35
+Slangerup||55.85|12.18
+Smørumnedre||55.74|12.30
+Snejbjerg|1|56.13|8.90
+Snoghøj|3|55.52|9.72
+Solbjerg|1|56.04|10.09
+Solrød|4|55.54|12.18
+Solrød Strand|4|55.53|12.22
+Sorø|4|55.43|11.56
+Spentrup|1|56.54|10.04
+Starup|3|55.24|9.54
+Stavnsholt||55.81|12.41
+Stavtrup|1|56.13|10.12
+Stege|4|54.99|12.28
+Stenlille|4|55.54|11.59
+Stenløse||55.77|12.20
+Stensved|4|55.00|12.03
+Stige|3|55.44|10.41
+Stilling|1|56.06|9.99
+Stoholm|1|56.48|9.15
+Store Heddinge|4|55.31|12.39
+Store Merløse|4|55.54|11.71
+Storvorde|2|57.00|10.10
+Strandby|2|57.49|10.50
+Strib|3|55.54|9.77
+Struer|1|56.49|8.59
+Strøby Egede|4|55.41|12.25
+Stubbekøbing|4|54.89|12.04
+Støvring|2|56.89|9.84
+Sulsted|2|57.16|9.96
+Sundby|4|54.77|11.85
+Sunds|1|56.21|9.01
+Svaneke||55.14|15.14
+Svebølle|4|55.65|11.29
+Svejbæk|1|56.13|9.63
+Svendborg|3|55.06|10.61
+Svenstrup (Mariagerfjord Kommune)|2|56.60|9.94
+Svenstrup (Ålborg Kommune)|2|56.97|9.85
+Svinninge (Holbæk Kommune)|4|55.72|11.47
+Svinninge (Odsherred Kommune)|4|55.88|11.61
+Svogerslev|4|55.63|12.01
+Sæby|2|57.33|10.52
+Søften|1|56.24|10.09
+Søllested|4|54.81|11.27
+Sønder Bjert|3|55.45|9.57
+Sønderborg|3|54.91|9.79
+Søndersø|3|55.49|10.26
+Søvang||55.57|12.62
+Taastrup||55.65|12.30
+Tarm|1|55.91|8.53
+Tårnby||55.63|12.60
+Tarp|3|55.53|8.46
+Tårs|2|57.38|10.12
+Taulov|3|55.55|9.62
+Them|1|56.09|9.55
+Thisted|2|56.96|8.69
+Thorsø|1|56.30|9.79
+Thurø By|3|55.05|10.66
+Thyborøn|1|56.70|8.21
+Tilst|1|56.19|10.11
+Tinglev|3|54.94|9.26
+Tistrup|3|55.72|8.61
+Tisvilde||56.06|12.10
+Tjæreborg|3|55.46|8.58
+Toftlund|3|55.19|9.07
+Tommerup|3|55.32|10.21
+Tommerup Stationsby|3|55.35|10.18
+Tranbjerg|1|56.10|10.14
+Tranebjerg|1|55.83|10.60
+Tranekær|3|55.00|10.84
+Trige|1|56.25|10.15
+Troense|3|55.03|10.64
+Trørød||55.84|12.54
+Tune|4|55.59|12.17
+Tylstrup|2|57.19|9.95
+Tølløse|4|55.61|11.77
+Tønder|3|54.93|8.87
+Tørring|1|55.85|9.48
+Uldum|1|55.85|9.59
+Ulfborg|1|56.27|8.32
+Ullerslev|3|55.36|10.65
+Ulstrup|1|56.39|9.79
+Undløse|4|55.60|11.59
+Vadum|2|57.12|9.86
+Valby||55.67|12.51
+Vallensbæk||55.62|12.39
+Vamdrup|3|55.43|9.28
+Vanløse||55.68|12.49
+Varde|3|55.62|8.48
+Vejen|3|55.48|9.14
+Vejle|3|55.71|9.54
+Veksø||55.75|12.24
+Vemb|1|56.34|8.34
+Vestbjerg|2|57.13|9.96
+Vester Hassing|2|57.07|10.13
+Vester-Skerninge|3|55.07|10.46
+Viborg|1|56.45|9.40
+Viby|1|56.12|10.15
+Viby|4|55.55|12.02
+Videbæk|1|56.09|8.63
+Vigerslev||55.66|12.48
+Vildbjerg|1|56.20|8.77
+Vindeby|3|55.04|10.61
+Vinderup|1|56.48|8.78
+Vindinge|4|55.62|12.14
+Vipperød|4|55.67|11.74
+Virklund|1|56.13|9.56
+Virum||55.79|12.45
+Vissenbjerg|3|55.38|10.14
+Vodskov|2|57.11|10.02
+Vojens|3|55.25|9.31
+Vorbasse|3|55.63|9.08
+Vordingborg|4|55.01|11.91
+Vrå|2|57.35|9.94
+Væggerløse|4|54.71|11.93
+Værløse||55.78|12.37
+Ærøskøbing|3|54.89|10.41
+Ølgod|3|55.81|8.63
+Ølsted||55.92|12.07
+Ølstykke||55.80|12.16
+Ørbæk|3|55.26|10.67
+Ørslev|4|55.04|11.97
+Ørum|1|56.48|9.63
+Østbirk|1|55.96|9.76

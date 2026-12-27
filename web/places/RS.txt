@@ -1,0 +1,438 @@
+Europe/Belgrade|Europe/Bucharest|Europe/Sarajevo|Europe/Zagreb|Europe/Skopje|Europe/Sofia
+Central Serbia|Vojvodina
+Ada|1|45.80|20.13
+Adorjan|1|46.00|20.04
+Aleksandrovac||43.46|21.05
+Aleksandrovo|1|45.64|20.59
+Aleksinac||43.54|21.71
+Alibunar|1|45.08|20.97
+Apatin|1|45.67|18.98|3
+Aradac|1|45.38|20.30
+Aranđelovac||44.31|20.56
+Arilje||43.75|20.10
+Bač|1|45.39|19.24
+Bačka Palanka|1|45.25|19.40
+Bačka Topola|1|45.82|19.63
+Bački Breg|1|45.92|18.93|3
+Bački Petrovac|1|45.36|19.59
+Bačko Gradište|1|45.53|20.03
+Bačko Petrovo Selo|1|45.71|20.08
+Badovinci||44.79|19.37
+Bajina Bašta||43.97|19.57|2
+Banatska Topola|1|45.67|20.47
+Banatski Despotovac|1|45.37|20.66
+Banatski Dvor|1|45.52|20.51
+Banatski Karlovac|1|45.05|21.02
+Banatsko Karađorđevo|1|45.59|20.56
+Banatsko Veliko Selo|1|45.82|20.61
+Banovo Polje||44.91|19.45
+Barajevo||44.58|20.42
+Baranda|1|45.08|20.44
+Barič||44.65|20.26
+Barice|1|45.18|21.08
+Bašaid|1|45.64|20.41
+Batočina||44.15|21.08
+Bavanište|1|44.82|20.88
+Bečej|1|45.62|20.03
+Bečmen||44.78|20.21
+Bela Crkva|1|44.90|21.42
+Bela Palanka||43.22|22.31
+Belegiš|1|45.02|20.33
+Belgrade||44.80|20.47
+Belo Blato|1|45.27|20.38
+Belotić||44.82|19.55
+Beočin|1|45.21|19.72
+Beška|1|45.13|20.07
+Biljača||42.35|21.74
+Blace||43.30|21.29
+Bočar|1|45.77|20.28
+Bogatić||44.84|19.48
+Bogojevo|1|45.53|19.13
+Bogosavac||44.72|19.60
+Bojnik||43.01|21.72
+Boka|1|45.36|20.83
+Boljevac||43.83|21.95
+Boljevci||44.72|20.22
+Bor||44.07|22.10
+Borča||44.87|20.45
+Bosilegrad||42.50|22.47
+Bosut|1|44.93|19.36
+Botoš|1|45.31|20.64
+Brasina||44.47|19.16|2
+Brdarica||44.55|19.77
+Bujanovac||42.46|21.77
+Bukor||44.50|19.57
+Buđanovci|1|44.89|19.86
+Čačak||43.89|20.35
+Čajetina||43.75|19.71
+Čelarevo|1|45.27|19.52
+Čenej|1|45.37|19.80
+Čenta|1|45.11|20.39
+Čestereg|1|45.56|20.53
+Ćićevac||43.72|21.44
+Čoka|1|45.94|20.14
+Čokešina||44.65|19.39
+Čortanovci|1|45.15|20.02
+Crepaja|1|45.01|20.64
+Crna Bara||44.87|19.39
+Crna Trava||42.81|22.30
+Crvenka|1|45.66|19.45
+Čukarica||44.78|20.42
+Ćuprija||43.93|21.37
+Čurug|1|45.47|20.07
+Debeljača|1|45.07|20.60
+Despotovac||44.09|21.45
+Despotovo|1|45.46|19.53
+Dimitrovgrad||43.01|22.78|5
+Dobanovci||44.83|20.22
+Dobrić||44.70|19.58
+Dobrica|1|45.21|20.85
+Doljevac||43.20|21.83
+Donji Dobrić||44.61|19.33
+Donji Milanovac||44.47|22.15
+Doroslovo|1|45.61|19.19
+Draginje||44.53|19.76
+Drenovac||44.87|19.71
+Dublje||44.80|19.51
+Duboka||44.52|21.76
+Ečka|1|45.32|20.44
+Elemir|1|45.44|20.30
+Erdevik|1|45.12|19.41
+Farkaždin|1|45.19|20.47
+Feketić|1|45.66|19.70
+Filmski Grad||44.76|20.44
+Futog|1|45.24|19.71
+Gadžin Han||43.22|22.03
+Gakovo|1|45.90|19.06
+Gardinovci|1|45.20|20.14
+Gložan|1|45.28|19.57
+Glušci||44.89|19.55
+Golubac||44.65|21.63|1
+Golubinci|1|44.99|20.06
+Gornja Bukovica||44.34|19.79
+Gornji Breg|1|45.92|20.02
+Gornji Milanovac||44.03|20.46
+Grabovac||44.60|20.09
+Grabovci|1|44.76|19.84
+Grocka||44.67|20.72
+Gudurica|1|45.17|21.44
+Hajdučica|1|45.25|20.96
+Hetin|1|45.66|20.79|1
+Hrtkovci|1|44.88|19.76
+Idvor|1|45.19|20.51
+Ilandža|1|45.17|20.92
+Inđija|1|45.05|20.08
+Irig (Srem)|1|45.10|19.86
+Ivanjica||43.58|20.23
+Izbište|1|45.02|21.18
+Iđoš|1|45.83|20.32
+Jadranska Lešnica||44.59|19.35
+Jagodina||43.98|21.26
+Jajinci||44.74|20.49
+Jakovo||44.75|20.26
+Janošik|1|45.17|21.01
+Jarak|1|44.92|19.75
+Jarebice||44.54|19.42
+Jarkovac|1|45.27|20.76
+Jaša Tomić|1|45.45|20.86
+Jazovo|1|45.90|20.22
+Jelenča||44.73|19.73
+Jermenovci|1|45.19|21.05
+Jevremovac||44.72|19.66
+Joševa||44.59|19.41
+Kać|1|45.30|19.94
+Kamenica||44.34|19.72
+Kanjiža|1|46.07|20.05
+Kikinda|1|45.83|20.47
+Kisač|1|45.35|19.73
+Kladovo||44.61|22.61
+Klek|1|45.42|20.48
+Klenak|1|44.79|19.71
+Klenje||44.81|19.44
+Knić||43.93|20.72
+Knićanin|1|45.19|20.32
+Knjazevac||43.57|22.26
+Koceljeva||44.47|19.81
+Kolut|1|45.89|18.93|3
+Konak|1|45.32|20.91
+Kosjerić||44.00|19.91
+Kovačica|1|45.11|20.62
+Kovilj|1|45.23|20.02
+Kovin|1|44.75|20.98
+Kozjak||44.59|19.28
+Kozjak|1|45.18|20.86
+Kragujevac||44.02|20.92
+Krajišnik|1|45.45|20.73
+Kraljevo||43.73|20.69
+Krčedin|1|45.14|20.13
+Krivaja||44.55|19.59
+Krupanj||44.37|19.36
+Kruševac||43.58|21.33
+Kučevo||44.48|21.67
+Kula|1|45.61|19.53
+Kulpin|1|45.40|19.59
+Kumane|1|45.54|20.23
+Kupinovo|1|44.71|20.05
+Kupusina|1|45.74|19.01
+Kuršumlija||43.14|21.27
+Kuštilj|1|45.03|21.38
+Lagja e Poshtme||42.39|21.73
+Lajkovac||44.37|20.17
+Lapovo||44.18|21.10
+Lazarevac||44.39|20.26
+Lazarevo|1|45.39|20.54
+Laznica||44.24|21.81
+Lebane||42.92|21.74
+Ledinci|1|45.19|19.81
+Leskovac||43.00|21.95
+Lešnica||44.65|19.31
+Lipnički Šor||44.58|19.27
+Lipolist||44.70|19.50
+Ljig||44.23|20.24
+Ljubovija||44.19|19.38|2
+Ljukovo|1|45.03|20.03
+Lok|1|45.22|20.21
+Lokve|1|45.15|21.03
+Lovćenac|1|45.68|19.69
+Loznica||44.53|19.24
+Lučani||43.86|20.14
+Lugavčina||44.52|21.07
+Lukićevo|1|45.34|20.50
+Mačvanska Mitrovica|1|44.97|19.59
+Maglić|1|45.36|19.53
+Majdanpek||44.43|21.95
+Majur||44.77|19.66
+Mala Ivanča||44.59|20.62
+Mala Moštanica||44.64|20.31
+Mali Iđoš|1|45.71|19.67
+Mali Požarevac||44.56|20.65
+Mali Zvornik||44.37|19.11
+Malo Crniće||44.56|21.29
+Margita|1|45.22|21.18
+Medveđa||42.84|21.58
+Melenci|1|45.52|20.32
+Merošina||43.28|21.72
+Metković||44.86|19.55
+Međa|1|45.54|20.81|1
+Mihajlovo|1|45.47|20.42
+Mionica||44.25|20.08
+Miratovac||42.26|21.66|4
+Mladenovac||44.44|20.70
+Mokrin|1|45.93|20.41
+Mol|1|45.76|20.13
+Mošorin|1|45.30|20.17
+Nakovo|1|45.88|20.57
+Negotin||44.23|22.53|1
+Neuzina|1|45.34|20.71
+Nikinci|1|44.85|19.82
+Nikolinci|1|45.05|21.07
+Niš||43.32|21.90
+Niška Banja||43.30|22.01
+Nova Crnja|1|45.67|20.61
+Nova Pazova|1|44.94|20.22
+Nova Varoš||43.46|19.81
+Novi Banovci|1|44.96|20.28
+Novi Bečej|1|45.60|20.14
+Novi Beograd||44.81|20.42
+Novi Itebej|1|45.56|20.70|1
+Novi Karlovci|1|45.08|20.18
+Novi Kneževac|1|46.05|20.10
+Novi Kozarci|1|45.78|20.62
+Novi Pazar||43.14|20.51
+Novi Sad|1|45.25|19.84
+Novi Slankamen|1|45.13|20.24
+Novi Žednik|1|45.94|19.67
+Novo Miloševo|1|45.72|20.30
+Novo Selo||44.67|19.34
+Obrenovac||44.65|20.20
+Obrovac|1|45.32|19.35
+Odžaci|1|45.51|19.26
+Opovo|1|45.05|20.43
+Orlovat|1|45.24|20.58
+Osečina||44.37|19.60
+Osječenik||43.15|19.86
+Ostojićevo|1|45.89|20.17
+Ostružnica||44.73|20.32
+Ovča||44.88|20.53
+Padej|1|45.83|20.16
+Padina|1|45.12|20.73
+Padinska Skela||44.94|20.43
+Palić|1|46.11|19.76
+Palilula||44.81|20.52
+Pančevo|1|44.87|20.64
+Paraćin||43.86|21.41
+Pavliš|1|45.11|21.24
+Pećinci|1|44.91|19.97
+Perlez|1|45.21|20.38
+Petkovica||44.67|19.44
+Petrovac||44.38|21.42
+Petrovaradin|1|45.25|19.88
+Pirot||43.15|22.59
+Pirot Centralni Trg||43.16|22.59
+Plandište|1|45.23|21.12
+Platičevo|1|44.82|19.79
+Pocerski Pričinović||44.72|19.71
+Požarevac||44.62|21.19
+Požega||43.85|20.04
+Preljina||43.91|20.41
+Preševo||42.31|21.65
+Priboj||43.58|19.53|2
+Prigrevica|1|45.68|19.09
+Prijepolje||43.39|19.65|2
+Prislonica||43.95|20.44
+Prnjavor||44.70|19.39
+Progar||44.72|20.16
+Prokuplje||43.23|21.59
+Putinci|1|44.99|19.97
+Rača||44.23|20.98
+Radenka||44.58|21.76|1
+Radenković|1|44.92|19.50
+Radojevo|1|45.75|20.79|1
+Radovnica||42.43|22.23
+Rajince||42.38|21.70
+Rakovica||44.74|20.44
+Ralja||44.57|20.56
+Raška||43.29|20.62
+Ratkovo|1|45.46|19.34
+Ravni Topolovac|1|45.46|20.57
+Ravnje|1|44.94|19.42
+Ravno Selo|1|45.45|19.62
+Ražanj||43.67|21.55
+Rekovac||43.86|21.09
+Ribari||44.71|19.42
+Ripanj||44.64|20.52
+Ritopek||44.74|20.65
+Riđica|1|45.99|19.11
+Rudnik||44.14|20.49
+Ruma|1|45.01|19.82
+Rumenka|1|45.29|19.74
+Rumska||44.57|19.59
+Rušanj||44.68|20.45
+Ruski Krstur|1|45.56|19.42
+Rusko Selo|1|45.76|20.57
+Šabac||44.75|19.69
+Sajan|1|45.84|20.28
+Šajkaš|1|45.27|20.09
+Sakule|1|45.15|20.49
+Salaš Crnobarski||44.83|19.39
+Salaš Noćajski|1|44.95|19.59
+Samoljica||42.38|21.74
+Samoš|1|45.20|20.77
+Sanad|1|45.98|20.11
+Šašinci|1|44.97|19.74
+Savski Venac||44.78|20.45
+Sečanj|1|45.37|20.77
+Sefkerin|1|45.01|20.48
+Seleuš|1|45.13|20.91
+Senta|1|45.93|20.08
+Ševarice||44.87|19.66
+Ševica||44.51|21.72
+Šid|1|45.13|19.23
+Šimanovci|1|44.87|20.09
+Sinošević||44.62|19.64
+Sivac|1|45.70|19.38
+Sjenica||43.27|20.00
+Smederevo||44.66|20.93
+Smederevska Palanka||44.37|20.96
+Soko Banja||43.64|21.87
+Sokolovica||43.22|20.32
+Sokolovo Brdo||43.14|19.81
+Sombor|1|45.77|19.11
+Sonta|1|45.59|19.10
+Sopot||44.52|20.57
+Srbobran|1|45.55|19.80
+Sremčica||44.68|20.39
+Sremska Kamenica|1|45.22|19.84
+Sremska Mitrovica|1|44.98|19.61
+Sremski Karlovci|1|45.20|19.93
+Srpska Crnja|1|45.73|20.69|1
+Srpski Itebej|1|45.57|20.71|1
+Stajićevo|1|45.29|20.46
+Stanišić|1|45.94|19.17
+Stara Pazova|1|44.98|20.16
+Starčevo|1|44.81|20.71
+Stari Banovci|1|44.98|20.28
+Stari Grad||44.82|20.46
+Stari Lec|1|45.28|20.96
+Stari Žednik|1|45.95|19.63
+Stepanovićevo|1|45.41|19.70
+Stepojevac||44.51|20.30
+Štitar||44.79|19.60
+Stubline||44.57|20.13
+Subotica|1|46.10|19.67
+Sumulicë||42.39|21.73
+Surčin||44.79|20.28
+Surduk|1|45.07|20.33
+Surdulica||42.69|22.17
+Sutjeska|1|45.38|20.70
+Svilajnac||44.23|21.20
+Svrljig||43.41|22.12
+Tabanović||44.82|19.64
+Taraš|1|45.47|20.20
+Temerin|1|45.41|19.89
+Titel|1|45.21|20.29
+Toba|1|45.69|20.56
+Tomaševac|1|45.27|20.62
+Topola||44.25|20.68
+Torak|1|45.51|20.61
+Torda|1|45.58|20.46
+Trgovište||42.36|22.08
+Tršić||44.50|19.26
+Trstenik||43.62|21.00
+Turija||44.52|21.64
+Tutin||42.99|20.33
+Ub||44.46|20.07
+Ugrinovci||44.88|20.19
+Uljma|1|45.04|21.15
+Umka||44.68|20.30
+Uzdin|1|45.21|20.62
+Užice||43.86|19.85
+Uzveće||44.88|19.60
+Valjevo||44.28|19.90
+Varna||44.68|19.65
+Varvarin||43.72|21.36
+Velika Greda|1|45.24|21.03
+Velika Ivanča||44.43|20.58
+Velika Moštanica||44.66|20.35
+Velika Plana||44.33|21.08
+Veliki Gaj|1|45.29|21.17|1
+Veliko Gradište||44.76|21.52
+Veliko Središte|1|45.18|21.40
+Veternik|1|45.25|19.76
+Vilovo|1|45.25|20.16
+Vinča||44.76|20.62
+Višnjićevo|1|44.97|19.29
+Vladičin Han||42.71|22.06
+Vladimirci||44.61|19.79
+Vladimirovac|1|45.03|20.87
+Vlajkovac|1|45.07|21.20
+Vlasotince||42.97|22.13
+Vojka|1|44.94|20.15
+Vojvoda Stepa|1|45.69|20.66|1
+Voždovac||44.78|20.48
+Vračar||44.79|20.47
+Vranić||44.60|20.33
+Vranje||42.55|21.90
+Vranjska Banja||42.55|21.99
+Vrbas|1|45.57|19.64
+Vrčin||44.67|20.59
+Vrdnik|1|45.12|19.79
+Vrnjačka Banja||43.63|20.90
+Vršac|1|45.12|21.30
+Žabalj|1|45.37|20.06
+Žabari||44.36|21.21
+Žagubica||44.20|21.79
+Zaječar||43.90|22.26
+Zemun||44.85|20.40
+Žitište|1|45.48|20.55
+Žitorađa||43.19|21.71
+Zlatibor||43.73|19.70
+Zmajevo|1|45.45|19.69
+Zminjak||44.76|19.47
+Zrenjanin|1|45.38|20.38
+Zuce||44.70|20.56
+Žujince||42.32|21.70
+Zvečka||44.64|20.16
+Zvezdara||44.77|20.53
+Ðurići||43.85|19.41|2
+Ðurđevo|1|45.33|20.07

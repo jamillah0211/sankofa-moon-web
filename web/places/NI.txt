@@ -1,0 +1,168 @@
+America/Managua|America/Tegucigalpa|America/Costa_Rica
+Boaco Department|Carazo Department|Chinandega Department|Chontales Department|Estelí Department|Granada Department|Jinotega Department|León Department|Madriz Department|Managua Department|Masaya Department|Matagalpa Department|North Caribbean Coast|Nueva Segovia Department|Rivas Department|Río San Juan Department|South Caribbean Coast
+Achuapa|7|13.05|-86.59
+Acoyapa|3|11.97|-85.17
+Alamikambang|12|13.50|-84.22
+Altagracia|14|11.57|-85.58
+Belén|14|11.50|-85.89
+Bluefields|16|12.01|-83.76
+Boaco||12.47|-85.66
+Boca de Sábalos|15|11.05|-84.47|2
+Bocana de Paiwas|16|12.79|-85.12
+Bonanza|12|14.03|-84.60
+Buenos Aires|14|11.47|-85.82
+Camoapa||12.38|-85.51
+Cárdenas|14|11.20|-85.51|2
+Catarina|10|11.91|-86.07
+Chichigalpa|2|12.57|-87.03
+Chinandega|2|12.63|-87.13
+Cinco Pinos|2|13.23|-86.87|1
+Ciudad Antigua|13|13.64|-86.31|1
+Ciudad Darío|11|12.73|-86.12
+Ciudad Sandino|9|12.16|-86.34
+Comalapa|3|12.28|-85.51
+Condega|4|13.37|-86.40
+Corinto|2|12.48|-87.17
+Dipilto|13|13.72|-86.51|1
+Diriá|5|11.88|-86.06
+Diriamba|1|11.86|-86.24
+Diriomo|5|11.88|-86.05
+Dolores|1|11.86|-86.22
+El Almendro|15|11.68|-84.70
+El Ayote|16|12.50|-84.82
+El Coral|3|11.92|-84.65
+El Crucero|9|11.99|-86.31
+El Cuá|6|13.37|-85.67
+El Jicaral|7|12.73|-86.38
+El Jícaro|13|13.72|-86.14
+El Realejo|2|12.54|-87.17
+El Rosario|1|11.83|-86.17
+El Sauce|7|12.89|-86.54
+El Tortuguero|16|12.82|-84.20
+El Viejo|2|12.66|-87.17
+Esquipulas|11|12.66|-85.79
+Estelí|4|13.09|-86.36
+Granada|5|11.93|-85.95
+Grey Town|15|10.95|-83.73|2
+Jalapa|13|13.92|-86.12
+Jinotega|6|13.09|-86.00
+Jinotepe|1|11.85|-86.20
+Jiquilillo|2|12.75|-87.45
+Juigalpa|3|12.11|-85.37
+Karawala|16|12.93|-83.58
+Kukra Hill|16|12.24|-83.75
+La Concepción|10|11.94|-86.19
+La Concordia|6|13.20|-86.17
+La Conquista|1|11.73|-86.19
+La Cruz de Río Grande|16|13.11|-84.19
+La Dalia|11|13.14|-85.74
+La Libertad|3|12.22|-85.17
+La Paz Centro|7|12.34|-86.68
+La Paz de Carazo|1|11.82|-86.13
+Larreynaga|7|12.68|-86.57
+Las Praderas|6|13.35|-85.94
+Las Sabanas|8|13.34|-86.62
+La Trinidad|4|12.97|-86.24
+León|7|12.44|-86.88
+LLano de La Cruz|6|13.12|-86.01
+Los Copeles|3|12.21|-85.31
+Macuelizo|13|13.65|-86.61|1
+Malpaisillo|7|12.59|-86.68
+Managua|9|12.13|-86.25
+Masachapa|9|11.79|-86.51
+Masatepe|10|11.91|-86.14
+Masaya|10|11.97|-86.10
+Matagalpa|11|12.93|-85.92
+Mateare|9|12.24|-86.43
+Matiguás|11|12.84|-85.46
+Momotombo|7|12.40|-86.62
+Morrito|15|11.62|-85.08
+Moyogalpa|14|11.54|-85.70
+Mozonte|13|13.66|-86.44|1
+Muelle de los Bueyes|16|12.07|-84.54
+Mulukukú|12|13.18|-84.96
+Murra|13|13.76|-86.02
+Muy Muy|11|12.76|-85.63
+Nagarote|7|12.27|-86.56
+Nandaime|5|11.76|-86.05
+Nandasmo|10|11.92|-86.12
+Nindirí|10|12.00|-86.12
+Niquinohomo|10|11.91|-86.09
+Nueva Guinea|16|11.69|-84.46
+Nuevo Renacer|7|12.48|-86.48
+Ocotal|13|13.63|-86.47|1
+Palacagüina|8|13.46|-86.41
+Pantasma|6|13.36|-85.94
+Pearl City|16|12.34|-83.67
+Poneloya|7|12.38|-87.04
+Posoltega|2|12.54|-86.98
+Potosí|14|11.49|-85.86
+Prinzapolka|12|13.41|-83.56
+Pueblo Nuevo|4|13.38|-86.48
+Puerto Cabezas|12|14.04|-83.39
+Puerto Morazán|2|12.85|-87.17
+Puerto Sandino|7|12.20|-86.76
+Quezalguaque|7|12.51|-86.90
+Quilalí|13|13.57|-86.03
+Rama|16|12.16|-84.22
+Rancho Grande|11|13.24|-85.56
+Río Blanco|11|12.93|-85.22
+Rivas|14|11.44|-85.83
+San Carlos|15|11.13|-84.78|2
+San Dionisio|11|12.76|-85.85
+San Fernando|13|13.68|-86.31|1
+San Francisco de Cuapa|3|12.27|-85.38
+San Francisco del Norte|2|13.20|-86.77|1
+San Francisco Libre|9|12.50|-86.30
+San Isidro|11|12.93|-86.20
+San Jorge|14|11.46|-85.80
+San José de Bocay|6|13.54|-85.54
+San José de Cusmapa|8|13.29|-86.66
+San José de los Remates||12.60|-85.76
+San Juan de Limay|4|13.18|-86.61
+San Juan del Sur|14|11.25|-85.87
+San Juan de Oriente|10|11.91|-86.07
+San Juan de Río Coco|8|13.54|-86.16
+San Lorenzo||12.38|-85.67
+San Lucas|8|13.41|-86.61
+San Marcos|1|11.91|-86.20
+San Miguelito|15|11.40|-84.90
+San Nicolás|4|12.93|-86.35
+San Pedro del Norte|2|13.28|-86.88|1
+San Pedro de Lóvago|3|12.13|-85.12
+San Rafael del Norte|6|13.21|-86.11
+San Rafael del Sur|9|11.85|-86.44
+San Ramón|11|12.92|-85.84
+San Sebastián de Yalí|6|13.31|-86.19
+Santa Lucía||12.53|-85.71
+Santa Maía de Pantasma|6|13.35|-85.94
+Santa María|13|13.75|-86.71|1
+Santa Rosa del Peñón|7|12.80|-86.37
+Santa Teresa|1|11.80|-86.16
+Santo Domingo|3|12.26|-85.08
+Santo Tomás|3|12.07|-85.09
+Santo Tomás del Norte|2|13.19|-86.92|1
+Sébaco|11|12.85|-86.10
+Siuna|12|13.73|-84.78
+Somotillo|2|13.04|-86.91
+Somoto|8|13.48|-86.58
+South End|16|12.17|-83.04
+Telica|7|12.52|-86.86
+Telpaneca|8|13.53|-86.29
+Terrabona|11|12.73|-85.96
+Teustepe||12.42|-85.80
+Ticuantepe|9|12.02|-86.20
+Tipitapa|9|12.20|-86.10
+Tisma|10|12.08|-86.02
+Tola|14|11.44|-85.94
+Tonalá|2|12.77|-87.13
+Totogalpa|8|13.56|-86.49
+Valle San Francisco|9|12.52|-86.29
+Villa El Carmen|9|11.98|-86.51
+Villanueva|2|12.96|-86.82
+Villa Sandino|3|12.05|-84.99
+Waslala|12|13.34|-85.37
+Waspán|12|14.74|-83.97
+Wiwilí|13|13.63|-85.83
+Wiwilí de Jinotega|6|13.61|-85.82
+Yalagüina|8|13.48|-86.49

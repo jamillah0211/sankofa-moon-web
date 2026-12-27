@@ -1,0 +1,212 @@
+America/Santo_Domingo|America/Port-au-Prince|America/Puerto_Rico
+Azua Province|Baoruco Province|Barahona Province|Dajabón|Duarte Province|El Seíbo|Elías Piña|Espaillat Province|Hato Mayor Province|Hermanas Mirabal|Independencia|La Altagracia Province|La Romana|La Vega|María Trinidad Sánchez|Monseñor Nouel|Monte Cristi Province|Monte Plata Province|Nacional|Pedernales Province|Peravia|Puerto Plata|Samaná|San Cristóbal|San José de Ocoa|San Juan Province|San Pedro de Macorís|Santiago Province|Santiago Rodríguez|Santo Domingo Province|Sánchez Ramírez|Valverde Province
+Agua Santa del Yuna|4|19.15|-69.80
+Altamira|21|19.68|-70.84
+Amina|31|19.55|-71.00
+Arenoso|4|19.19|-69.86
+Arroyo Salado|14|19.50|-69.90
+Azua||18.45|-70.73
+Baitoa|27|19.33|-70.70
+Bajos de Haina|23|18.42|-70.03
+Baní|20|18.28|-70.33
+Bánica|6|19.08|-71.71|1
+Bayaguana|17|18.75|-69.64
+Bella Vista|18|18.46|-69.95
+Boca Chica|29|18.45|-69.60
+Boca de Yuma|11|18.38|-68.61
+Bohechío|25|18.78|-70.99
+Bonao|15|18.94|-70.41
+Cabarete|21|19.75|-70.41
+Cabral|2|18.25|-71.22
+Cabrera|14|19.64|-69.90
+Cachón|2|18.25|-71.19
+Cambita Garabitos|23|18.45|-70.20
+Cana Chapetón|16|19.61|-71.26|1
+Canoa|2|18.35|-71.16
+Castañuelas|16|19.71|-71.50|1
+Castillo|4|19.21|-70.03
+Cayetano Germosén|7|19.34|-70.48
+Cercado Abajo|25|18.73|-71.52
+Cevicos|30|19.00|-69.98
+Ciudad Nueva|18|18.47|-69.89
+Comendador|6|18.88|-71.70|1
+Constanza|13|18.91|-70.74
+Cotuí|30|19.05|-70.15
+Cristóbal|10|18.29|-71.29
+Cristo Rey|18|18.50|-69.93
+Dajabón|3|19.55|-71.71|1
+Don Juan|17|18.83|-69.95
+Duvergé|10|18.38|-71.52
+El Cacao|23|18.53|-70.30
+El Carril|23|18.45|-70.03
+El Factor|14|19.32|-69.89
+El Guayabal||18.75|-70.84
+El Llano|6|18.82|-71.63|1
+El Palmar|1|18.41|-71.25
+El Peñón|2|18.30|-71.18
+El Pino|3|19.44|-71.48|1
+El Puerto|26|18.78|-69.47
+El Valle|8|18.98|-69.38
+Enriquillo|2|17.90|-71.23
+Ensanche Luperón|18|18.50|-69.90
+Esperalvillo|17|18.82|-70.04
+Esperanza|31|19.58|-70.98
+Estebanía||18.46|-70.64
+Estero Hondo|21|19.83|-71.17
+Fantino|30|19.12|-70.30
+Fundación|2|18.29|-71.18
+Galván|1|18.50|-71.34
+Gaspar Hernández|7|19.63|-70.28
+Gonzalo|17|18.95|-69.75
+Guananico|21|19.73|-70.92
+Guatapanal|31|19.51|-70.92
+Guayabal|10|18.60|-71.64
+Guayabo Dulce|8|18.65|-69.28
+Guayacanes|26|18.42|-69.46
+Guaymate|12|18.59|-68.98
+Guerra|29|18.56|-69.70
+Hatillo Palma|16|19.66|-71.19
+Hato Mayor del Rey|8|18.77|-69.26
+Hondo Valle|6|18.72|-71.70
+Hostos|4|19.18|-70.02
+Imbert|21|19.75|-70.83
+Jaibón|31|19.61|-71.15
+Jamao al Norte|7|19.64|-70.45
+Jaquimeyes|2|18.31|-71.16
+Jarabacoa|13|19.12|-70.64
+Jicomé|31|19.65|-70.95
+Jima Abajo|13|19.13|-70.38
+Jimaní|10|18.49|-71.85
+Joba Arriba|7|19.57|-70.27
+Juan Adrián|15|18.76|-70.34
+Juancho|19|17.86|-71.29
+Juan de Herrera|25|18.87|-71.24
+Juan López Abajo|7|19.43|-70.50
+Juan Santiago|6|18.70|-71.59
+Juncalito Abajo|27|19.22|-70.82
+La Agustina|18|18.50|-69.93
+La Canela|27|19.47|-70.82
+La Caya|31|19.70|-71.12
+La Ciénaga|2|18.07|-71.11
+La Descubierta|10|18.57|-71.73
+La Entrada|14|19.55|-69.91
+Laguna Salada|31|19.65|-71.08
+La Julia|18|18.47|-69.93
+La Romana|12|18.42|-68.97
+Las Charcas||18.45|-70.62
+Las Guáranas|4|19.19|-70.21
+Las Matas de Farfán|25|18.87|-71.52|1
+Las Matas de Santa Cruz|16|19.67|-71.50|1
+Las Salinas|2|18.27|-71.32
+Las Terrenas|22|19.31|-69.54
+La Uvilla|1|18.36|-71.21
+La Vega|13|19.22|-70.53
+Licey al Medio|27|19.43|-70.60
+Loma de Cabrera|3|19.43|-71.60|1
+Los Botados|17|18.73|-70.00
+Los Hidalgos|21|19.73|-71.03
+Los Llanos|26|18.62|-69.50
+Los Ríos|1|18.52|-71.59
+Luperón|21|19.89|-70.96
+Maizal|31|19.64|-71.03
+Majagual|17|19.04|-69.84
+Mao|31|19.55|-71.08
+Matanzas|20|18.24|-70.42
+Matayaya|25|18.89|-71.59|1
+Mella|10|18.36|-71.42
+Miches|5|18.98|-69.05
+Moca|7|19.39|-70.52
+Monción|28|19.41|-71.15
+Monte Llano|21|19.73|-70.60
+Monte Plata|17|18.81|-69.78
+Nagua|14|19.38|-69.85
+Neiba|1|18.49|-71.42
+Nizao|20|18.25|-70.21
+Otra Banda|11|18.65|-68.66
+Oviedo|19|17.80|-71.40
+Padre Las Casas||18.73|-70.94
+Palmar Arriba|27|19.54|-70.74
+Palmar de Ocoa||18.30|-70.59
+Paraíso|2|17.99|-71.17
+Partido|3|19.48|-71.55|1
+Paya|20|18.26|-70.30
+Pedernales|19|18.04|-71.75
+Pedro Corto|25|18.85|-71.41|1
+Pedro García|27|19.59|-70.65
+Pedro Sánchez|5|18.86|-69.11
+Pedro Santana|6|19.11|-71.69|1
+Pepillo Salcedo|16|19.70|-71.75|1
+Peralta||18.58|-70.77
+Pescadería|2|18.27|-71.17
+Piedra Blanca|15|18.84|-70.32
+Pimentel|4|19.18|-70.11
+Pizarrete|20|18.30|-70.23
+Polo|2|18.08|-71.29
+Postrer Río|10|18.54|-71.64
+Pueblo Viejo||18.40|-70.77
+Puerto Plata|21|19.79|-70.69
+Punta Cana|11|18.58|-68.40|2
+Quisqueya|26|18.56|-69.41
+Ramón Santana|26|18.54|-69.18
+Restauración|3|19.32|-71.69|1
+Rincón|13|19.12|-70.41
+Río Grande|21|19.67|-70.77
+Río Limpio|6|19.25|-71.53|1
+Río San Juan|14|19.64|-70.08
+Río Verde Arriba|13|19.32|-70.57
+Sabana Buey|20|18.27|-70.52
+Sabana de la Mar|8|19.06|-69.39
+Sabana del Puerto|15|19.07|-70.42
+Sabana Grande de Boyá|17|18.94|-69.79
+Sabana Grande de Palenque|23|18.26|-70.15
+Sabana Iglesia|27|19.32|-70.76
+Sabana Yegua||18.72|-71.02
+Salcedo|9|19.38|-70.42
+Salsipuedes|9|19.41|-70.38
+Salvaleón de Higüey|11|18.62|-68.71
+Samaná|22|19.20|-69.33
+San Carlos|18|18.48|-69.89
+Sánchez|22|19.23|-69.61
+San Cristóbal|23|18.42|-70.11
+San Fernando de Monte Cristi|16|19.85|-71.65|1
+San Francisco de Macorís|4|19.29|-70.25
+San Gregorio de Nigua|23|18.38|-70.05
+San Ignacio de Sabaneta|28|19.48|-71.34|1
+San José de Las Matas|27|19.34|-70.94
+San José de Ocoa|24|18.55|-70.51
+San Juan de la Maguana|25|18.81|-71.23
+San Pedro de Macorís|26|18.45|-69.31
+San Rafael del Yuma|11|18.43|-68.67
+Santa Cruz de Barahona|2|18.21|-71.10
+Santa Cruz de El Seibo|5|18.76|-69.04
+Santiago de los Caballeros|27|19.45|-70.69
+Santo Domingo|18|18.47|-69.89
+Santo Domingo Este|29|18.49|-69.85
+Santo Domingo Oeste|29|18.50|-70.00
+San Víctor Arriba|7|19.48|-70.54
+Sosúa|21|19.75|-70.52
+Tábara Arriba||18.57|-70.88
+Tamayo|1|18.39|-71.20
+Tamboril|27|19.49|-70.61
+Tenares|9|19.37|-70.35
+Tireo Arriba|13|18.94|-70.69
+Vallejuelo|25|18.65|-71.33
+Veragua Arriba|7|19.58|-70.33
+Vicente Noble|2|18.38|-71.18
+Villa Altagracia|23|18.67|-70.17
+Villa Bisonó|27|19.56|-70.88
+Villa Consuelo|18|18.48|-69.90
+Villa Elisa|16|19.69|-71.27|1
+Villa Francisca|18|18.48|-69.89
+Villa González|27|19.54|-70.79
+Villa Isabela|21|19.82|-71.06
+Villa Jaragua|1|18.49|-71.48
+Villa La Mata|30|19.02|-70.27
+Villa Riva|4|19.18|-69.91
+Villarpando||18.66|-71.04
+Villa Tapia|9|19.30|-70.42
+Villa Vásquez|16|19.74|-71.45|1
+Yaguate|23|18.34|-70.18
+Yamasá|17|18.77|-70.03
+Yayas de Viajama||18.61|-70.93
+Zona Colonial|18|18.47|-69.89

@@ -1,0 +1,23 @@
+America/Antigua
+Barbuda|Saint George Parish|Saint John Parish|Saint Mary Parish|Saint Paul Parish|Saint Peter Parish|Saint Philip Parish
+All Saints|5|17.07|-61.79
+Barbuda Parish||17.62|-61.78
+Bolands|3|17.07|-61.87
+Codrington||17.64|-61.82
+Falmouth|4|17.03|-61.78
+Freetown|6|17.05|-61.70
+Jacks Hill|2|17.11|-61.86
+Liberta|4|17.04|-61.79
+New Winthorpes|1|17.15|-61.81
+Parham|5|17.10|-61.77
+Piggotts|1|17.12|-61.80
+Potters Village|2|17.11|-61.82
+Saint John’s|2|17.12|-61.84
+St. George Parish|1|17.12|-61.80
+St. Mary Parish|3|17.07|-61.87
+St. Paul Parish|4|17.02|-61.77
+St. Peter Parish|6|17.08|-61.71
+St. Philip Parish|6|17.05|-61.73
+Sugar Factory|2|17.09|-61.82
+Swetes|4|17.05|-61.80
+Willikies|6|17.09|-61.71

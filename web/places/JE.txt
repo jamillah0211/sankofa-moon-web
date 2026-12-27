@@ -1,0 +1,8 @@
+Europe/Guernsey|Europe/Jersey
+|St Clement|St Helier|St John|St Martîn|Trinity
+Le Hocq|1|49.17|-2.06|1
+Saint Helier|2|49.19|-2.10|1
+Saint John|3|49.25|-2.14
+St Lawrence||49.22|-2.14|1
+St Martin|4|49.22|-2.05
+Trinity|5|49.23|-2.09

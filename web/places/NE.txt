@@ -1,0 +1,76 @@
+Africa/Niamey|Africa/Lagos|Africa/Ouagadougou|Africa/Ndjamena|Africa/Bamako
+Agadez|Diffa|Dosso Region|Maradi Region|Niamey|Tahoua Region|Tillabéri Region|Zinder Region
+Abala|6|14.94|3.43
+Abalak|5|15.45|6.28
+Adérbissinat||15.63|7.89
+Agadez||16.97|7.99
+Aguié|3|13.51|7.78
+Alaghsas||17.02|8.02
+Arlit||18.74|7.39
+Ayorou|6|14.73|0.92
+Bagaroua|5|14.64|4.35
+Baléyara|6|13.78|2.95
+Bani Bangou|6|15.04|2.70|4
+Bankilaré|6|14.58|0.73
+Bélbéji|7|14.68|7.98
+Bermo|3|14.71|6.62
+Bilma||18.69|12.92
+Birnin Gaouré|2|13.08|2.91
+Birni N Konni|5|13.80|5.25
+Bosso|1|13.70|13.31|3
+Bouza|5|14.42|6.04
+Dakoro|3|14.51|6.76
+Damagaram Takèr|7|14.14|9.48
+Diffa|1|13.32|12.61
+Dioundiou|2|12.62|3.54
+Dogondoutchi|2|13.64|4.03
+Dosso|2|13.05|3.19
+Dungas|7|13.06|9.34|1
+Fachi||18.10|11.59
+Falmey|2|12.60|2.85
+Filingué|6|14.35|3.32
+Gaya|2|11.88|3.45
+Gazaoua|3|13.53|7.91
+Gothèye|6|13.86|1.57
+Goudoumaria|1|13.71|11.19
+Gouré|7|13.98|10.27
+Guidan Roumdji|3|13.66|6.70
+Iferouâne||19.06|8.42
+Illéla|5|14.46|5.24
+I-n-Gall||16.79|6.93
+I-n-Ouagar|5|14.93|5.98
+Kantché|7|13.54|8.46
+Keïta|5|14.76|5.77
+Kollo|6|13.30|2.34
+Loga|2|13.61|3.24
+Madaoua|5|14.07|5.96
+Madarounfa|3|13.31|7.16
+Magaria|7|13.00|8.91|1
+Maïné Soroa|1|13.21|12.02
+Malbaza|5|13.93|5.52
+Maradi|3|13.50|7.10
+Matamey|7|13.42|8.47
+Mayahi|3|13.96|7.67
+Méhana|6|14.39|1.13
+Mirriah|7|13.71|9.15
+Ngourti|1|15.33|13.20
+Nguigmi|1|14.25|13.11
+Niamey|4|13.51|2.11
+Ouallam|6|14.32|2.09
+Say|6|13.10|2.37
+Tahoua|5|14.89|5.27
+Takiéta|7|13.68|8.53
+Tanout|7|14.97|8.89
+Tasker|7|15.12|10.70
+Tassara|5|16.80|5.64
+Tchin Tabaradèn|5|15.90|5.80
+Tchirozérine||17.22|7.76
+Téra|6|14.01|0.75
+Tessaoua|3|13.76|7.99
+Tibiri|2|13.11|4.00
+Tibiri|3|13.56|7.05
+Tillabéri|6|14.21|1.45
+Tillia|5|16.12|4.79
+Torodi|6|13.12|1.80|2
+Youri Kourtéré|6|13.33|2.25
+Zinder|7|13.81|8.99

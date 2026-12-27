@@ -1,0 +1,96 @@
+Africa/Maputo|Africa/Harare|Africa/Johannesburg
+Cabo Delgado Province|Gaza Province|Inhambane Province|Manica|Maputo City|Maputo Province|Nampula|Niassa Province|Sofala|Tete|Zambezia Province
+Alto Molocue|10|-15.64|37.69
+Angoche|6|-16.23|39.91
+Bairro 25 de Junho A|4|-25.90|32.56
+Bairro 25 de Junho B|4|-25.90|32.58
+Beira|8|-19.84|34.84
+Bela Vista|5|-26.34|32.67|2
+Bilene|1|-25.27|33.24
+Boane|5|-26.04|32.33
+Búzi|8|-19.86|34.47
+Caia|8|-17.82|35.34
+Caniçado|1|-24.42|32.94
+Catandica|3|-18.06|33.17|1
+Chibuto|1|-24.69|33.53
+Chimoio|3|-19.12|33.48
+Chinde|10|-18.58|36.46
+Chiúre||-13.38|39.78
+Chokwé|1|-24.53|32.98
+Cuamba|7|-14.80|36.54
+Dondo|8|-19.61|34.74
+Gondola|3|-19.09|33.65
+Gorongosa|8|-18.68|34.07
+Gurúè|10|-15.47|36.98
+Homoíne|2|-23.88|35.15
+Iapala|6|-15.03|38.04
+Ibo||-12.34|40.59
+Inhambane|2|-23.86|35.38
+Inhaminga|8|-18.42|35.02
+Inharrime|2|-24.48|35.03
+Inhassoro|2|-21.53|35.20
+Insaca|7|-15.20|35.87
+Lichinga|7|-13.31|35.24
+Luabo|10|-18.39|36.11
+Machipanda|3|-18.99|32.74|1
+Macia|1|-25.03|33.10
+Macomia||-12.25|40.12
+Maganja|10|-17.31|37.51
+Magude|5|-25.02|32.65
+Malema|6|-14.95|37.42
+Mandimba|7|-14.35|35.65
+Manhiça|5|-25.40|32.81
+Manica|3|-18.93|32.88
+Manjacaze|1|-24.72|33.86
+Maputo|4|-25.97|32.58
+Marracuene|5|-25.74|32.68
+Marromeu|8|-18.29|35.95
+Marrupa|7|-13.19|37.50
+Massinga|2|-23.33|35.38
+Matola|5|-25.96|32.46
+Maxixe|2|-23.86|35.35
+Meconta|6|-14.99|39.85
+Messica|3|-18.99|33.08
+Metangula|7|-12.70|34.82
+Micolene|6|-16.73|39.23
+Milange|10|-16.10|35.77
+Moamba|5|-25.60|32.25
+Moatize|9|-16.12|33.73
+Mocímboa||-11.32|40.35
+Mocímboa da Praia||-11.35|40.35
+Mocuba|10|-16.84|36.99
+Monapo|6|-14.92|40.30
+Montepuez||-13.13|39.00
+Morrumbala|10|-17.33|35.58
+Morrumbene|2|-23.66|35.34
+Mossuril|6|-14.97|40.66
+Mozambique|6|-15.03|40.73
+Mueda||-11.66|39.55
+Murrupula|6|-15.46|38.68
+Mutuáli|6|-14.87|37.00
+Nacala|6|-14.56|40.69
+Namaacha|5|-25.98|32.02
+Namacurra|10|-17.49|37.03
+Namapa-erati|6|-13.71|39.83
+Nametil|6|-15.72|39.34
+Namialo|6|-14.92|39.98
+Nampula|6|-15.12|39.27
+Nhamatanda|8|-19.27|34.21
+Nhamayabué|9|-17.42|35.07
+Nova Mambone|2|-20.99|35.02
+Pebane|10|-17.26|38.13
+Pemba||-12.97|40.52
+Ponta d'Ouro|5|-26.85|32.89|2
+Quelimane|10|-17.88|36.89
+Quissico|2|-24.72|34.74
+Ressano Garcia|5|-25.44|32.00
+Ribáuè|6|-14.94|38.32
+Sanga|7|-12.91|35.05
+Songo|9|-15.60|32.76
+Tete|9|-16.16|33.59
+Ulongué|9|-14.72|34.36
+Vila Eduardo Mondlane|1|-22.08|31.68|1
+Vilankulo|2|-22.00|35.32
+Xai-Xai|1|-25.05|33.64
+Xilembene|1|-24.69|33.26
+Xinavane|5|-25.16|32.80

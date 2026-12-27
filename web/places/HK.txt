@@ -1,0 +1,327 @@
+Asia/Hong_Kong|Asia/Shanghai
+|Central and Western|Eastern District|Islands|Kowloon City|Kwai Tsing District|Kwun Tong District|North District|Sai Kung District|Sha Tin|Sham Shui Po District|Southern District|Tai Po|Tsuen Wan|Tuen Mun|Wan Chai|Wong Tai Sin District|Yau Tsim Mong District|Yuen Long
+Aberdeen|11|22.25|114.15
+Aberdeen Centre|11|22.25|114.15
+Admiralty|1|22.28|114.16
+Aldrich Bay|2|22.28|114.22
+Aldrich Garden|2|22.28|114.23
+Ap Lei Chau Estate|11|22.24|114.15
+Aqua Marine|10|22.33|114.15
+Baguio Villa|11|22.26|114.13
+Banyan Garden|10|22.33|114.15
+Bedford Garden|2|22.29|114.20
+Braemar Hill|2|22.28|114.20
+Braemar Hill Mansions|2|22.29|114.20
+Broadview Court|11|22.24|114.17
+Butterfly|14|22.38|113.96
+Causeway Bay|2|22.28|114.19
+Celestial Heights|4|22.32|114.19
+Central|1|22.28|114.16
+Chai Wan Estate|2|22.26|114.24
+Chak On Estate|10|22.34|114.16
+Charming Garden|17|22.31|114.16
+Cheerful Garden|2|22.26|114.25
+Che Ha|12|22.43|114.26
+Chek Chue|11|22.22|114.21
+Cheung Chau|3|22.21|114.03
+Cheung Sha Wan|10|22.33|114.16
+Cheung Sha Wan Estate|10|22.33|114.16
+Chi Fu Fa Yuen|11|22.26|114.14
+Choi Fai Estate|16|22.34|114.22
+Choi Hung|16|22.34|114.21
+Choi Hung Estate|16|22.34|114.21
+Choi Wan|16|22.33|114.21
+Choi Wan Estate (I & II)|16|22.33|114.21
+Chong Chien Court - Wyler Gardens|4|22.32|114.19
+Chuk Yuen|16|22.35|114.19
+Chuk Yuen North Estate|16|22.35|114.19
+Chuk Yuen South Estate|16|22.34|114.19
+Chun Man Court|4|22.32|114.18
+City Garden|2|22.29|114.19
+City One|9|22.39|114.20
+Cosmopolitan Estate|17|22.32|114.16
+Cullinan West|10|22.33|114.15
+Discovery Bay|3|22.30|114.02
+Discovery Park|13|22.38|114.11
+Fairview Park|18|22.47|114.05
+Fanling|7|22.49|114.14
+Fortress Garden|2|22.29|114.19
+Fortress Hill|2|22.29|114.19
+Fortune Estate|10|22.34|114.15
+Fo Tan|9|22.40|114.19
+Fu Cheong Estate|10|22.33|114.15
+Fu Keung Court|16|22.34|114.18
+Fuk Loi|13|22.37|114.11
+Fullview Garden|2|22.26|114.25
+Fung Tak Estate|16|22.34|114.20
+Fung Wah Estate|2|22.26|114.23
+Fu Shan Estate|16|22.34|114.21
+Galaxia|16|22.34|114.20
+Grand Promenade|2|22.28|114.22
+Grand View Garden|16|22.34|114.21
+Grand Waterfront|4|22.32|114.19
+Greenwood Terrace|2|22.27|114.23
+Hang Hau|8|22.32|114.27
+Happy Valley|15|22.27|114.19
+Harbour Green|17|22.32|114.16
+Harbour Place|4|22.30|114.19
+Harmony Garden|2|22.27|114.25
+Ha Tsuen|18|22.45|113.99
+Healthy Gardens|2|22.29|114.20
+Healthy Village|2|22.29|114.21
+Heng Fa Chuen|2|22.28|114.24
+Hing Man Estate|2|22.27|114.23
+Hing Tung Estate|2|22.28|114.22
+Hing Wah Estate (I & II)|2|22.26|114.24
+Hoi Fu Court|17|22.32|114.16
+Hoi Lai Estate|10|22.33|114.15
+Hoi Lok Court|10|22.33|114.15
+Hoi Tat Estate|10|22.33|114.15
+Hoi Ying Estate|10|22.33|114.15
+Hok Yuen|4|22.31|114.19
+Ho Man Tin|4|22.32|114.18
+Ho Man Tin Estate|4|22.31|114.18
+Hong Kong||22.28|114.17
+Hong Kong Island||22.26|114.18
+Hong Lok Yuen|12|22.46|114.16
+Hung Hom|4|22.31|114.19
+Hung Hom Estate|4|22.31|114.19
+Hung Shui Kiu|18|22.43|113.99
+Island Harbourview|17|22.32|114.16
+Island Resort|2|22.27|114.25
+Jardine's Lookout|15|22.27|114.19
+Jat Min Chuen|9|22.38|114.19
+Jordan|17|22.31|114.17
+Kadoorie|4|22.32|114.18
+Kai Ching Estate|4|22.33|114.20
+Kai Tak|4|22.32|114.20
+Kai Tak Garden|16|22.34|114.19
+Kai Tsui Court|2|22.26|114.25
+Ka Lung Court|11|22.25|114.14
+Kam Tin|18|22.44|114.06
+Kam Ying|9|22.42|114.24
+Kau Wa Keng|5|22.35|114.14
+Ka Wai Chuen|4|22.31|114.19
+Keng Hau|9|22.37|114.17
+Kennedy Town|1|22.28|114.13
+Kingsford Terrace|16|22.34|114.21
+King Shan Court|16|22.34|114.21
+Kornhill|2|22.28|114.22
+Kornhill Garden|2|22.29|114.22
+Kowloon||22.32|114.18
+Kowloon Bay|6|22.33|114.21
+Kowloon City|4|22.33|114.19
+Kowloon City Centre|4|22.33|114.19
+Kowloon Tong|4|22.33|114.18
+Kowloon West End|4|22.33|114.19
+Kwai Chung|5|22.37|114.14
+Kwong Yuen|9|22.38|114.21
+Kwun Lung Lau|1|22.28|114.13
+Kwun Tong|6|22.31|114.22
+Laguna City|6|22.31|114.23
+Laguna Verde|4|22.31|114.19
+Laguna Verde (Estate)|4|22.31|114.19
+Lai Kok Estate|10|22.33|114.16
+Lai On Estate|10|22.33|114.16
+Lai Tak Tsuen|2|22.28|114.19
+Lai Tsui Court|10|22.33|114.16
+Lam Tin|6|22.31|114.24
+Lau Fau Shan|3|22.28|113.93
+Lee On|9|22.43|114.24
+Lei Cheng Uk Estate|10|22.34|114.16
+Leighton Hill|15|22.28|114.18
+Lei King Wan|2|22.28|114.22
+Lei Tung|11|22.24|114.16
+Lei Tung Estate|11|22.24|114.16
+Liberte|10|22.33|114.15
+LOHAS Park|8|22.29|114.27
+Lok Fu|16|22.34|114.19
+Lok Fu Estate|16|22.34|114.19
+Lok Hin Terrace|2|22.26|114.24
+Lok Man Sun Chuen|4|22.32|114.19
+Lower Wong Tai Sin Estate (I & II)|16|22.34|114.19
+Luk Yeung|13|22.37|114.12
+Lung Poon Court|16|22.34|114.20
+Manhattan Hill|10|22.33|114.14
+Mantin Heights|4|22.32|114.18
+Ma On Shan|9|22.41|114.24
+Ma Tau Kok|4|22.32|114.19
+Ma Tau Wai|4|22.32|114.19
+Ma Tau Wai Estate|4|22.32|114.19
+Ma Wan|3|22.35|114.06
+Mei Foo|10|22.34|114.14
+Mei Foo Sun Chuen|10|22.34|114.14
+Mei King Mansion|4|22.32|114.19
+Mei Tung Estate|16|22.33|114.19
+Metro Harbour|17|22.32|114.16
+Metropole Building|2|22.29|114.20
+Mid Levels|1|22.28|114.15
+Ming Wah Dai Ha|2|22.28|114.23
+Mong Kok|17|22.32|114.17
+Mount Davis|1|22.28|114.12
+Mount Parker|2|22.27|114.22
+Mui Wo Kau Tsuen|3|22.27|113.99
+Nai Chung|9|22.43|114.26
+Nam Cheong|10|22.33|114.15
+Nam Cheong Estate|10|22.33|114.16
+Nam Fung Sun Chuen|2|22.28|114.21
+Nam Shan Estate|10|22.33|114.17
+New Jade Garden|2|22.26|114.24
+New Territories||22.42|114.11
+Ngong Ping|3|22.26|113.90|1
+Oi Man Estate|4|22.31|114.18
+Oi Tung Estate|2|22.28|114.23
+Olympic|17|22.32|114.16
+One Kai Tak|4|22.33|114.20
+On Wo Yuen|4|22.32|114.19
+Pak Shek Kok|9|22.43|114.20
+Pak Tin Estate|10|22.34|114.17
+Parc Oasis|10|22.33|114.17
+Park Avenue|17|22.32|114.16
+Pat Heung|18|22.45|114.09
+Peng Chau|3|22.28|114.03
+Ping Shan|18|22.44|114.01
+Pok Fu Lam|11|22.27|114.13
+Pokfulam Gardens|11|22.26|114.14
+Pok Hong|9|22.38|114.20
+Prince Edward|4|22.32|114.18
+Prosperous Garden|17|22.31|114.17
+Provident Centre|2|22.29|114.20
+Pui O|3|22.25|113.98
+Quarry Bay|2|22.29|114.21
+Queen's Terrace|1|22.29|114.15
+Residence Bel-air|11|22.25|114.13
+Rhythm Garden|16|22.34|114.20
+Royal Peninsula|4|22.30|114.18
+Sai Kung|8|22.38|114.27
+Sai Wan|1|22.28|114.13
+Sai Wan Ho|2|22.28|114.22
+Sai Ying Pun|1|22.29|114.14
+Sam Shing|14|22.38|113.98
+San Po Kong|16|22.34|114.20
+San Tin|9|22.37|114.18
+San Tin|18|22.50|114.07
+San Tung Chung Hang|3|22.28|113.94
+Sau Mau Ping|6|22.32|114.23
+Sham Shui Po|10|22.33|114.16
+Sham Tseng|13|22.37|114.05
+Shap Pat Heung|18|22.42|114.04
+Sha Tau Kok|7|22.55|114.22
+Sha Tin|9|22.38|114.18
+Sha Tin Pass Estate|16|22.35|114.20
+Sha Tin Wai|9|22.38|114.20
+Shau Kei Wan|2|22.28|114.23
+Shek Kip Mei|10|22.33|114.17
+Shek Kip Mei Estate|10|22.33|114.17
+Shek Lei|5|22.37|114.14
+Shek O|11|22.23|114.25
+Shek Pai Wan Estate|11|22.25|114.16
+Shek Wai Kok|13|22.38|114.12
+Sheung Shui|7|22.52|114.12
+Shouson Hill|11|22.25|114.18
+Shuen Wan|12|22.47|114.21
+Shui Chuen O|9|22.37|114.20
+Siu Chik Sha|8|22.30|114.27
+Siu Hei|14|22.37|113.97
+Siu Lek Yuen|9|22.38|114.21
+Siu Sai Wan Estate|2|22.26|114.25
+Sky Tower|4|22.32|114.19
+Sok Kwu Wan|3|22.20|114.13
+So Kwun Wat|14|22.38|114.01
+So Kwun Wat Tsuen|14|22.38|114.00
+Sorrento|17|22.31|114.16
+So Uk|10|22.34|114.16
+So Uk Estate|10|22.34|114.16
+South Horizons|11|22.24|114.15
+South Horizons (Estate)|11|22.24|114.15
+South Wave Court|11|22.24|114.17
+Sung Wong Toi|4|22.32|114.19
+Sun Tin Wai|9|22.37|114.19
+Tai Hang|2|22.28|114.19
+Tai Hang Estate (East & West)|10|22.33|114.17
+Tai Kok Tsui|17|22.32|114.16
+Tai Koo|2|22.28|114.22
+Taikoo Shing|2|22.29|114.22
+Tai Mei Tuk|12|22.47|114.23
+Tai Mong Tsai|8|22.40|114.30
+Tai O|3|22.26|113.86|1
+Tai On Lau|2|22.28|114.22
+Tai Po|12|22.45|114.17
+Tai Shui Hang|9|22.41|114.22
+Tai Wai|9|22.37|114.18
+Tai Wo|12|22.45|114.16
+Tai Wo Hau|5|22.37|114.12
+Tai Yuen Estate|12|22.46|114.17
+Tak Long Estate|4|22.33|114.20
+The Belcher's|1|22.28|114.13
+The Central Park|17|22.32|114.16
+The Latitude|16|22.33|114.20
+The Long Beach|17|22.32|114.16
+The Merton|1|22.28|114.13
+The Pacifica|10|22.33|114.15
+The Peak|1|22.26|114.16
+The Waterfront|17|22.30|114.16
+Ting Kau|13|22.37|114.08
+Ting Kok|12|22.47|114.22
+Tin Hau|2|22.28|114.19
+Tin Ma Court|16|22.34|114.19
+Tin Shui Wai|18|22.46|114.00
+Tin Wan|11|22.25|114.15
+Tin Wan Estate|11|22.25|114.15
+Tiu Keng Leng|6|22.30|114.25
+To Kwa Wan|4|22.32|114.19
+Tseung Kwan O|8|22.33|114.25
+Tsim Sha Tsui|4|22.30|114.17
+Tsing Yi Town|5|22.35|114.10
+Tsuen Wan|13|22.37|114.11
+Tsui Chuk Garden|16|22.35|114.19
+Tsui Wan Estate|2|22.27|114.24
+Tsz Ching Estate|16|22.35|114.20
+Tsz Hong Estate|16|22.35|114.20
+Tsz Man Estate|16|22.35|114.20
+Tsz Wan Shan|16|22.35|114.20
+Tuen Mun|14|22.39|113.97
+Tuen Mun San Hui|14|22.40|113.98
+Tung Chun Court|2|22.28|114.22
+Tung Chung|3|22.29|113.94
+Tung Hei Court|2|22.28|114.22
+Tung Tao Court|2|22.28|114.23
+Tung Tau Estate|16|22.33|114.19
+Tung Tau Tsuen|18|22.45|114.03
+Tung Wui Estate|16|22.33|114.19
+Tung Yuk Court|2|22.28|114.23
+Un Chau Estate|10|22.34|114.16
+Upper Wong Tai Sin Estate|16|22.34|114.19
+Victoria|1|22.29|114.14
+Victoria Park|2|22.28|114.19
+Wah Fu|11|22.25|114.14
+Wah Kwai|11|22.25|114.14
+Wah Kwai Estate|11|22.25|114.14
+Wan Chai|15|22.28|114.17
+Wang Tau Hom|4|22.34|114.19
+Wang Tau Hom Estate|16|22.34|114.19
+Wan Tsui Estate|2|22.26|114.24
+Whampoa|4|22.31|114.19
+Whampoa Estate|4|22.31|114.19
+Whampoa Garden|4|22.31|114.19
+Wing Cheong Estate|10|22.33|114.16
+Wo Che|9|22.39|114.19
+Wong Chuk Hang|11|22.24|114.17
+Wong Tai Sin|16|22.35|114.18
+Wu Kai Sha|9|22.43|114.24
+Wu King|14|22.38|113.97
+Yau Ma Tei|17|22.31|114.17
+Yau Tong|6|22.30|114.24
+Yau Yat Chuen|10|22.33|114.17
+Yeung Uk Tsuen|13|22.45|114.02
+Yiu Tung Estate|2|22.28|114.22
+Yu Chui|9|22.38|114.21
+Yue Fai Court|11|22.25|114.16
+Yue Kwong Chuen|11|22.25|114.16
+Yuen Long|18|22.45|114.03
+Yuen Long Kau Hui|18|22.45|114.03
+Yuen Long San Hui|18|22.43|114.03
+Yue On Court|11|22.24|114.16
+Yuet Wu|14|22.38|113.97
+Yue Wan Estate|2|22.27|114.24
+Yung Shue Wan|3|22.23|114.11

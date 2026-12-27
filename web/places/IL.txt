@@ -1,0 +1,432 @@
+Asia/Jerusalem|Asia/Hebron|Asia/Beirut
+|Central District|Haifa|Jerusalem|Judea and Samaria Area|Northern District|Southern District|Tel Aviv
+Abū Ghaush|3|31.81|35.11
+Abū Sinān|5|32.96|35.17
+Acre|5|32.93|35.08
+‘Adi|5|32.78|35.17
+Afiqim|5|32.68|35.58
+Afula|5|32.61|35.29
+Aẖi‘ezer|1|31.98|34.87
+Aẖisamakh|1|31.94|34.91
+Aẖituv|1|32.39|34.99
+Aẖuzzat Baraq|5|32.64|35.34
+Al-Bi‘na|5|32.93|35.27
+Al Buţayḩah|5|32.91|35.63
+Al Khushnīyah|5|33.00|35.81
+Allon HaGalil|5|32.76|35.22
+AlSayid Tribe|6|31.28|34.92
+‘Ara-‘Ar‘ara|2|32.50|35.09
+Arad|6|31.26|35.21
+‘Aramsha|5|33.09|35.23|2
+‘Ar‘ara BaNegev|6|31.16|35.02
+Ariel|4|32.11|35.18|1
+Ar Rayna|5|32.72|35.32
+‘Arugot|6|31.74|34.77
+Ashdod|6|31.79|34.65
+Ashkelon|6|31.67|34.57
+Atlit|2|32.69|34.94
+‘Atsmon Segev|5|32.87|35.25
+Ayyelet HaShaẖar|5|33.02|35.58
+Azor|7|32.02|34.81
+‘Azriqam|6|31.75|34.70
+Baẖan|1|32.35|35.02
+Bāqa el Gharbīya|2|32.42|35.04|1
+Bareqet|1|32.02|34.94
+Bar Yoẖay|5|33.00|35.45
+Basma|2|32.53|35.10
+Basmat Ṭab‘ūn|5|32.74|35.16
+Bat H̱efer|1|32.33|35.01
+Bat Yam|7|32.02|34.75
+Be'er Ganim|6|31.70|34.61
+Be’eri|6|31.42|34.49
+Be’er Ora|6|29.71|34.99
+Be’erotayim|1|32.32|34.98
+Beersheba|6|31.25|34.79
+Be’er Toviyya|6|31.74|34.72
+Be’er Ya‘aqov|1|31.94|34.84
+Beit Horon||31.88|35.13
+Beit Jann|5|32.96|35.38
+Ben Zakkay|1|31.86|34.73
+Berekhya|6|31.67|34.63
+Beror H̱ayil|6|31.56|34.65
+Bet Alfa|5|32.52|35.43
+Bet ‘Arif|1|32.00|34.93
+Bet Dagan|1|32.00|34.83
+Bet El‘azari|1|31.84|34.80
+Bet ‘Ezra|6|31.74|34.66
+Bet HaGaddi|6|31.43|34.61
+Bet HaShitta|5|32.55|35.44
+Bet H̱ashmonay|1|31.89|34.92
+Bet H̱ilqiyya|1|31.79|34.81
+Bet Qama|6|31.45|34.76
+Bet She’an|5|32.50|35.50
+Bet Shemesh|3|31.73|34.99
+Bet Yehoshua‘|1|32.26|34.86
+Bet Yitsẖaq|1|32.33|34.89
+Bet Yitsẖaq Sha’ar H̱efer|1|32.33|34.89
+Bet Zayit|3|31.78|35.16
+Binyamina-Giv‘at ‘Ada|2|32.52|34.94
+Binyamina-Giv'at Ada|2|32.52|34.95
+Bīr el Maksūr|5|32.78|35.22
+Bir Hadaj|6|31.02|34.71
+Biẕẕaron|6|31.79|34.73
+Bne Darom|1|31.82|34.69
+Bne Dror|1|32.26|34.90
+Bnei Ayish|1|31.79|34.76
+Bnei Brak|7|32.08|34.83
+Bne Re’em|1|31.77|34.79
+Bne Tsiyon|1|32.22|34.87
+Bu'ayna-Nujaydat|5|32.81|35.37
+Bu‘eina|5|32.81|35.36
+Buqei‘a|5|32.98|35.33
+Burgeta|1|32.32|34.96
+Bustan HaGalil|5|32.95|35.08
+Caesarea|2|32.52|34.90
+Dabbūrīya|5|32.69|35.37
+Dafna|5|33.23|35.64
+Daliyat al Karmel|2|32.69|35.05
+Deir el Asad|5|32.94|35.26
+Deir Ḥannā|5|32.86|35.36
+Dimona|6|31.07|35.03
+Dolev||31.93|35.13
+Drijat|6|31.30|35.08
+Dvira|6|31.41|34.83
+‘Eilabun|5|32.84|35.40
+Eilat|6|29.56|34.95
+‘Ein Māhil|5|32.72|35.35
+‘Ein Naqūbā|3|31.79|35.12
+‘Ein Qunīya|5|33.24|35.73
+‘Ein Rāfa|3|31.79|35.12
+Ein Sarid|1|32.27|34.93
+Ein Vered|1|32.27|34.93
+El‘ad|1|32.05|34.96
+El‘azar|3|31.66|35.14
+Elishama‘|1|32.15|34.93
+El Mazra‘a|5|32.98|35.10
+Elon|5|33.06|35.22|2
+Elyakhin|1|32.41|34.92
+Emunim|6|31.74|34.68
+‘En Ayyala|2|32.63|34.94
+‘En Boqeq|6|31.20|35.36
+‘En Dor|5|32.66|35.42
+‘En Ya‘aqov|5|33.01|35.23
+Esh Sheikh Dannūn|5|32.99|35.15
+Eshta’ol|3|31.78|35.01
+Eṭ Ṭaiyiba|1|32.27|35.01
+Eṭ Ṭīra|1|32.23|34.95
+Even Shemu’el|6|31.58|34.76
+Even Yehuda|1|32.27|34.89
+Fassūta|5|33.05|35.31|2
+Fīq|5|32.78|35.70
+Furaydis|2|32.60|34.95
+Ganei Tikva|1|32.06|34.87
+Gan Ner|5|32.53|35.34
+Gan Yavne|1|31.79|34.71
+Gedera|1|31.81|34.78
+Gesher HaZiv|5|33.04|35.11
+Geva‘ Karmel|2|32.66|34.96
+Ghajar|5|33.27|35.62
+Gilat|6|31.33|34.65
+Gilon|5|32.90|35.23
+Gimzo|1|31.93|34.94
+Giv‘at Avni|5|32.78|35.44
+Givatayim|7|32.07|34.81
+Giv‘at Brenner|1|31.87|34.80
+Giv‘at Ela|5|32.72|35.24
+Giv`at H̱ananya|3|31.77|35.23
+Giv‘at H̱ayyim Iẖud|1|32.40|34.93
+Giv‘at H̱ayyim Me’uẖad|1|32.39|34.93
+Giv‘ati|6|31.73|34.68
+Giv'at Shmuel|7|32.08|34.85
+Giv‘at Ye‘arim|3|31.79|35.09
+Giv'on HaHadasha||31.85|35.16
+Giv'ot Bar|6|31.36|34.76
+Hadera|2|32.44|34.90
+H̱adid|1|31.97|34.93
+H̱agor|1|32.14|34.95
+Haifa|2|32.81|35.00
+H̱amam|5|32.83|35.49
+Har Adar|3|31.83|35.13
+Harduf|5|32.76|35.17
+H̱arish|2|32.46|35.05
+Hashmonaim|4|31.93|35.02
+H̱atsor HaGlilit|5|32.98|35.54
+HaZor‘im|5|32.75|35.50
+H̱emed|1|32.02|34.84
+H̱erut|1|32.24|34.91
+Herzliya|7|32.17|34.83
+Herzliya Pituah|7|32.17|34.80
+H̱ispin|5|32.85|35.79
+Hod HaSharon|1|32.16|34.89
+H̱olon|7|32.01|34.78
+H̱osen|5|33.00|35.30
+Hosha‘ya|5|32.76|35.29
+H̱ulda|1|31.83|34.88
+H̱ura|6|31.30|34.94
+Ḥurfeish|5|33.02|35.35
+I‘billīn|5|32.82|35.19
+Ibṭīn|2|32.76|35.11
+Iksāl|5|32.68|35.32
+‘Ilūṭ|5|32.72|35.26
+‘Isfiyā|2|32.72|35.07
+Jaffa|7|32.05|34.75
+Jaljūlya|1|32.15|34.96
+Jatt|2|32.40|35.04
+Jerusalem|3|31.77|35.22
+Jīsh|5|33.02|35.45
+Jisr ez Zarqā|2|32.54|34.91
+Judeida Makr|5|32.93|35.16
+Jūlis|5|32.94|35.18
+Ka‘abiyya-Tabbash-H̱ajajra|5|32.75|35.18
+Kabri|5|33.02|35.15
+Kābūl|5|32.87|35.21
+Kadima Zoran|1|32.28|34.92
+Kafr Barā|1|32.13|34.97
+Kafr Kammā|5|32.72|35.44
+Kafr Kannā|5|32.75|35.34
+Kafr Mandā|5|32.81|35.26
+Kafr Miṣr|5|32.65|35.42
+Kafr Qari‘|2|32.51|35.05
+Kafr Qāsim|1|32.11|34.98
+Kammana|5|32.91|35.35
+Karmé Yosef|1|31.85|34.92
+Karmi’el|5|32.91|35.30
+Katzrin||32.99|35.69
+Kaukab Abū el Hījā|5|32.83|35.25
+Kefar Vitqin|1|32.38|34.88
+Kfar Bilu|1|31.88|34.82
+Kfar H̱abad|1|31.99|34.85
+Kfar HaRo’e|1|32.39|34.91
+Kfar Hess|1|32.25|34.94
+Kfar H̱ittim|5|32.80|35.50
+Kfar Menaẖem|6|31.73|34.84
+Kfar NaOranim||31.92|35.04
+Kfar Netter|1|32.27|34.87
+Kfar Pines|2|32.48|35.00
+Kfar Rosh HaNiqra|5|33.09|35.12|2
+Kfar Saba|1|32.17|34.91
+Kfar Shmaryahu|7|32.19|34.82
+Kfar Sirkin|1|32.08|34.93
+Kfar Tavor|5|32.69|35.42
+Kfar Vradim|5|32.99|35.28
+Kfar Warburg|6|31.72|34.72
+Kfar Yasif|5|32.95|35.16
+Kfar Yona|1|32.32|34.94
+Khirbat Abu Tulūl|6|31.14|34.91
+Kiryat Gat|6|31.61|34.76
+Kiryat Ono|7|32.06|34.86
+Kisra - Sume'a|5|32.97|35.30
+Kokhav HaShaẖar|3|31.96|35.35|1
+Kokhav Michael Sobell|6|31.63|34.67
+Kokhav Ya’ir|1|32.23|35.00
+Kuseifa|6|31.25|35.09
+Lahavot H̱aviva|2|32.39|35.01
+Lapid|1|31.92|35.03
+Laqiyya|6|31.32|34.86
+Lehavim|6|31.37|34.82
+Lod|1|31.95|34.89
+Ma‘agan Mikha’el|2|32.56|34.92
+Maale Iron|5|32.55|35.18
+maalot Tarshīhā|5|33.02|35.27
+Mabbu‘im|6|31.45|34.65
+Ma‘galim|6|31.40|34.60
+Maggal|2|32.39|35.03
+Maghār|5|32.89|35.41
+Majd el Kurūm|5|32.92|35.25
+Manshīyet Zabda|5|32.71|35.19
+Ma’or|2|32.42|35.01
+Matan|1|32.16|34.97
+Matsliaẖ|1|31.91|34.87
+Matsuva|5|33.06|35.16|2
+Mazkeret Batya|1|31.85|34.85
+Mazor|1|32.05|34.92
+Mefallesim|6|31.50|34.56
+Megadim|2|32.73|34.96
+Meisir|2|32.44|35.04|1
+Meitar|6|31.33|34.94
+Menaẖemya|5|32.66|35.56
+Merkaz Shapira|6|31.70|34.71
+Metula|5|33.28|35.58
+Mevasseret Tsiyyon|3|31.80|35.15
+Mevo Betar|3|31.72|35.11
+Midreshet Ben-Gurion|6|30.85|34.78
+Migdal|5|32.84|35.50
+Migdal Ha‘Emeq|5|32.68|35.24
+Mi‘ilyā|5|33.03|35.26
+Mikhmoret|1|32.41|34.87
+Mishmar Ha‘Emeq|5|32.61|35.14
+Mishmar HaNegev|6|31.36|34.72
+Mishmarot|2|32.49|34.99
+Mishmeret|1|32.23|34.92
+Mitspe Aviv|5|32.84|35.20
+Mitspe Netofa|5|32.80|35.39
+Mitzpe Ramon|6|30.61|34.80
+Miẕpé Yeriẖo|3|31.82|35.39|1
+Modiin Ilit|3|31.93|35.04
+Modi‘in Makkabbim Re‘ut|1|31.89|35.02
+Moledet|5|32.59|35.44
+Moreshet|5|32.83|35.23
+Motsa ‘Illit|3|31.79|35.16
+Muqeibila|5|32.51|35.30|1
+Muṣmuṣ|2|32.55|35.16
+Na'ale||31.96|35.07
+Na‘an|1|31.88|34.86
+Naẖal Teqoa‘|3|31.65|35.23|1
+Nahariyya|5|33.01|35.10
+Naḥf|5|32.93|35.32
+Nā‘ūra|5|32.61|35.39
+Nayn|5|32.63|35.35
+Nazareth|5|32.70|35.30
+Naẕerat ‘Illit|5|32.71|35.32
+Neẖalim|1|32.06|34.91
+Nehora|6|31.62|34.70
+Neẖusha|3|31.63|34.95|1
+Nes Harim|3|31.75|35.06
+Nesher|2|32.77|35.04
+Ness Ziona|1|31.93|34.80
+Netanya|1|32.33|34.86
+Netivot|6|31.42|34.59
+Neve Yamin|1|32.17|34.94
+Neve Yaraq|1|32.13|34.92
+Nili||31.96|35.05
+Nir Gallim|6|31.83|34.68
+Nir Tsvi|1|31.95|34.86
+Nitsane ‘Oz|1|32.31|35.00
+Niẕẕan|6|31.74|34.63
+Nof Ayalon|1|31.87|34.99
+Nofit|2|32.76|35.15
+Nordiya|1|32.31|34.90
+Ofaqim|6|31.31|34.62
+‘Olesh|1|32.33|34.99
+‘Omer|6|31.26|34.85
+Ora|3|31.76|35.16
+Or Akiva|2|32.51|34.92
+Or Yehuda|7|32.03|34.85
+Pardés H̱anna Karkur|2|32.47|34.98
+Pardesiya|1|32.31|34.91
+Petaẖ Tiqva|1|32.09|34.89
+Poria Illit|5|32.73|35.55
+Poriyya|5|32.74|35.54
+Qalansuwa|1|32.28|34.98
+Qidron|1|31.81|34.80
+Qiryat Ata|2|32.81|35.11
+Qiryat Bialik|2|32.83|35.09
+Qiryat ‘Eqron|1|31.86|34.82
+Qiryat HaYovel|3|31.77|35.17
+Qiryat Mal’akhi|6|31.73|34.75
+Qiryat Motsqin|2|32.84|35.08
+Qiryat Shmona|5|33.21|35.57
+Qiryat Tiv‘on|2|32.71|35.13
+Qiryat Yam|2|32.85|35.07
+Qiryat Ye‘arim|3|31.80|35.10
+Ra'anana|1|32.18|34.87
+Rahat|6|31.40|34.76
+Rama|5|32.94|35.37
+Ramat Gan|7|32.08|34.81
+Ramat HaKovesh|1|32.22|34.94
+Ramat HaSharon|7|32.15|34.84
+Ramat HaShofet|5|32.61|35.10
+Ramat Yishay|5|32.70|35.16
+Ramat Yoẖanan|2|32.79|35.12
+Ramla|1|31.93|34.86
+Ramot Menashe|5|32.60|35.06
+Regba|5|32.98|35.10
+Reẖovot|1|31.89|34.81
+Rekhasim|2|32.75|35.10
+Reshafim|5|32.48|35.48
+Revava||32.12|35.13|1
+Riẖaniya|5|33.05|35.49|2
+Rinnatya|1|32.04|34.93
+Rishon LeTsiyyon|1|31.97|34.79
+Rishpon|1|32.20|34.82
+Rosh Ha‘Ayin|1|32.10|34.95
+Rosh Pinna|5|32.97|35.54
+Rumat al-Hayb|5|32.78|35.30
+Rummāna|5|32.79|35.31
+Safed|5|32.96|35.50
+Sājūr|5|32.94|35.34
+Sakhnīn|5|32.87|35.30
+Salama|5|32.89|35.37
+Ṣandala|5|32.52|35.32
+Savyon|1|32.05|34.88
+Sde H̱emed|1|32.16|34.94
+Sde Neẖemya|5|33.19|35.62
+Sderot|6|31.52|34.60
+Sde ‘Uziyyahu|6|31.76|34.68
+Sde Warburg|1|32.20|34.91
+Sde Ya‘aqov|5|32.70|35.14
+Sdot Yam|2|32.49|34.89
+Segev Shalom|6|31.20|34.84
+Sha‘ab|5|32.89|35.24
+Sha‘alvim|1|31.87|34.99
+Sha‘ar Efrayim|1|32.29|35.00
+Shave Tsiyyon|5|32.98|35.08
+Shefar‘am|5|32.81|35.17
+Shefayim|1|32.22|34.83
+Shibli|5|32.69|35.39
+Shibli–Umm al-Ghanam|5|32.69|35.40
+Shimshit|5|32.73|35.25
+Shlomi|5|33.07|35.15|2
+Shoham|1|32.00|34.95
+Shoresh|3|31.80|35.07
+Shtulim|6|31.77|34.68
+Sitriyya|1|31.89|34.84
+Sūlam|5|32.61|35.33
+Taiyiba|5|32.60|35.44
+Tal El|5|32.93|35.18
+Talmon|4|31.94|35.14
+Tal Shaẖar|3|31.80|34.90
+Tamra|5|32.85|35.20
+Tel ‘Adashim|5|32.66|35.30
+Tel Aviv|7|32.08|34.78
+Tel Mond|1|32.25|34.92
+Tel Qatsir|5|32.71|35.62
+Tel Sheva‘|6|31.25|34.86
+Tel Yitsẖaq|1|32.25|34.87
+Tiberias|5|32.79|35.53
+Tifraẖ|6|31.33|34.68
+Timrat|5|32.70|35.22
+Tirabin al-Sana|6|31.34|34.74
+Tirat Karmel|2|32.76|34.97
+Tirat Yehuda|1|32.01|34.93
+Tselafon|3|31.80|34.93
+Tsippori|5|32.75|35.28
+Tsofit|1|32.19|34.92
+Tsrufa|2|32.65|34.95
+Tsur Hadassa|3|31.72|35.10
+Tsuri’el|5|33.01|35.31
+Tsur Itshak|1|32.24|35.00
+Tsur Moshe|1|32.30|34.91
+Tūbā Zangarīya|5|32.97|35.59
+Udim|1|32.26|34.85
+Umm Batin|6|31.28|34.88
+Umm el Faḥm|2|32.52|35.15
+Umm el Quṭūf|2|32.47|35.06
+‘Uzayr|5|32.79|35.32
+West Jerusalem|3|31.78|35.22
+Yad Binyamin|1|31.80|34.82
+Yad Rambam|1|31.90|34.90
+Yāfā|5|32.69|35.28
+Yagur|2|32.74|35.08
+Yanuah Jat|5|32.98|35.24
+Yanuh-Jat|5|32.99|35.25
+Yarẖiv|1|32.15|34.97
+Yashresh|1|31.92|34.85
+Yavné|1|31.88|34.74
+Yavne’el|5|32.71|35.50
+Yehud Monosson|1|32.03|34.89
+Yehud-Monosson|7|32.03|34.88
+Yeroẖam|6|30.99|34.93
+Yesud HaMa‘ala|5|33.06|35.61
+Yif‘at|5|32.68|35.22
+Yinnon|6|31.74|34.78
+Yirkā|5|32.95|35.21
+Yoqneam|5|32.65|35.11
+Yoqne‘am ‘Illit|5|32.65|35.09
+Yuvallim|5|32.88|35.27
+Zalafa|2|32.55|35.19
+Zarzir|5|32.73|35.21
+Zekharya|3|31.71|34.94
+Zemer|1|32.36|35.04
+Zetan|1|31.98|34.89
+Zikhron Ya‘aqov|2|32.57|34.95

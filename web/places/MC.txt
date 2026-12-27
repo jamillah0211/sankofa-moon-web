@@ -1,0 +1,14 @@
+Europe/Monaco
+Municipality of Monaco
+Fontvieille||43.73|7.42
+Jardin Exotique||43.73|7.41
+La Condamine||43.73|7.42
+La Rousse||43.75|7.43
+Larvotto||43.74|7.43
+Les Révoires||43.73|7.41
+Mareterra||43.74|7.43
+Monaco||43.74|7.42
+Monaco-Ville||43.73|7.42
+Moneghetti||43.74|7.42
+Monte-Carlo||43.74|7.43
+Saint-Roman||43.75|7.43

@@ -1,0 +1,204 @@
+Europe/Skopje|Europe/Tirane|Europe/Athens|Europe/Belgrade
+|Arachinovo|Berovo|Bitola|Bogdanci|Bogovinje|Bosilovo|Brvenica|Centar Zhupa|Chashka|Chucher Sandevo|Debar|Debarca|Delchevo|Demir Hisar|Demir Kapija|Dojran|Dolneni|Gevgelija|Gostivar|Grad Skopje|Gradsko|Ilinden|Jegunovce|Karbinci|Kavadarci|Kichevo|Kochani|Konche|Kratovo|Kriva Palanka|Krivogashtani|Krushevo|Kumanovo|Lipkovo|Lozovo|Makedonska Kamenica|Makedonski Brod|Mavrovo and Rostuša|Mogila|Negotino|Novaci|Novo Selo|Ohrid|Pehchevo|Petrovec|Plasnica|Prilep|Probishtip|Radovish|Rankovce|Resen|Rosoman|Shtip|Sopište|Staro Nagorichane|Struga|Strumica|Studenichani|Sveti Nikole|Tearce|Tetovo|Valandovo|Vasilevo|Veles|Vevchani|Vinica|Vrapchishte|Zelenikovo|Zhelino|Zrnovci|Češinovo-Obleševo
+Bansko|57|41.38|22.74
+Batinci|58|41.92|21.48
+Bedinje|33|42.14|21.70
+Belčišta|12|41.30|20.83
+Beranci|39|41.16|21.36
+Berovo|2|41.70|22.86
+Bistrica|3|40.98|21.37
+Bitola|3|41.03|21.34
+Blatec|66|41.84|22.58
+Bogdanci|4|41.20|22.58|2
+Bogomila|9|41.59|21.47
+Bogovinje|5|41.92|20.92
+Bojane|20|42.00|21.19
+Bosilovo|6|41.44|22.73
+Brvenica|7|41.97|20.98
+Bučin|32|41.27|21.32
+Bukovik|20|41.97|21.24
+Bulacani|20|42.07|21.50
+Butel|20|42.03|21.45
+Čair|20|42.02|21.44
+Capari|3|41.06|21.18
+Čaška|9|41.65|21.66
+Cegrane|19|41.84|20.98
+Čelopek|7|41.93|21.01
+Centar Župa|8|41.48|20.56|1
+Češinovo|71|41.87|22.29
+Chucher-Sandevo|10|42.10|21.38
+Cresevo|20|42.05|21.51
+Crnilište|17|41.53|21.41
+Debar|11|41.52|20.52
+Delcevo|13|41.97|22.77
+Delogožda|56|41.26|20.72
+Demir Hisar|14|41.22|21.20
+Demir Kapija|15|41.41|22.24
+Desovo|17|41.46|21.49
+Dobarce|69|41.96|21.09
+Dobri Dol|67|41.87|20.89
+Dobrošte|61|42.10|21.08
+Dobruševo|39|41.17|21.48
+Dolna Banjica|19|41.79|20.91
+Dolneni|17|41.42|21.45
+Dolno Količani|58|41.89|21.49
+Dolno Orizari|3|41.05|21.38
+Dolno Palčište|5|41.97|20.93
+Dolno Srpci|39|41.17|21.36
+Dračevo|20|41.94|21.52
+Drugovo|26|41.48|20.93
+Džepčište|61|42.03|21.00
+Forino|19|41.82|20.96
+Gevgelija|18|41.14|22.50|2
+Gjorče Petro|20|42.01|21.35
+Golema Rečica|61|41.99|20.95
+Gorno Orizari|3|41.05|21.35
+Gorno Orizari|64|41.69|21.73
+Gorobinci|59|41.88|21.88
+Gostivar|19|41.80|20.91
+Gradec|66|41.85|22.51
+Gradec|67|41.90|20.90
+Gradsko|21|41.58|21.94
+Grčec|20|41.99|21.33
+Grnčari|51|41.02|21.05
+Gurgurnica|7|41.85|21.11
+Ilinden|22|41.99|21.58
+Ilovica|6|41.47|22.80
+Ivankovci|64|41.85|21.82
+Izvor|34|42.20|21.58
+Jakimovo|66|41.90|22.51
+Jankovec|51|41.11|21.01
+Jegunovce|23|42.07|21.12
+Kadino|22|41.97|21.60
+Kamenjane|5|41.95|20.93
+Kanatlarci|47|41.21|21.50
+Karbinci|24|41.82|22.23
+Kavadarci|25|41.43|22.01
+Kičevo|26|41.51|20.96
+Kisela Voda|20|41.95|21.50
+Kochani|27|41.92|22.41
+Konče|28|41.50|22.39
+Kondovo|20|42.01|21.31
+Kosel|43|41.17|20.84
+Krani|51|40.94|21.11
+Kratovo|29|42.08|22.18
+Kriva Palanka|30|42.20|22.33|3
+Krivogashtani|31|41.34|21.33
+Krusevo|32|41.37|21.25
+Krušopek|20|42.00|21.34
+Kuklis|57|41.41|22.67
+Kukurečani|3|41.10|21.32
+Kumanovo|33|42.13|21.72
+Labunista|56|41.27|20.60|1
+Larce|69|41.93|21.13
+Lažani|17|41.44|21.32
+Lipkovo|34|42.16|21.59
+Lisičani|46|41.46|21.05
+Ljubin|20|42.00|21.31
+Logovardi|3|41.03|21.41
+Lojane|34|42.23|21.67
+Lozovo|35|41.78|21.91
+Lukovo|56|41.35|20.61|1
+Makedonska Kamenica|36|42.02|22.59
+Makedonski Brod|37|41.51|21.22
+Marino|22|41.99|21.59
+Markov Grad|47|41.36|21.53
+Matejce|34|42.13|21.60
+Mešeišta|12|41.24|20.77
+Miladinovci|22|41.98|21.65
+Miletino|7|41.91|21.02
+Miravci|18|41.31|22.44
+Mislesevo|56|41.19|20.71
+Mogila|39|41.11|21.38
+Monospitovo|6|41.42|22.75
+Morani|58|41.91|21.55
+Murtino|57|41.42|22.73
+Negotino|40|41.48|22.09
+Negotino|67|41.88|20.88
+Nerašte|60|42.11|21.11
+Novaci|41|41.04|21.46
+Novo Selo|42|41.42|22.88
+Oblesevo|71|41.88|22.33
+Obršani|31|41.28|21.36
+Ognjaci||41.92|21.58
+Ohrid|43|41.12|20.80
+Oktisi|56|41.23|20.61|1
+Oraovica|49|41.63|22.51
+Orashac||42.06|21.80
+Orizari|20|41.92|22.45
+Otlja|34|42.14|21.59
+Pehčevo|44|41.76|22.89
+Pirava|62|41.32|22.53
+Pirok|61|41.91|20.91
+Plasnica|46|41.47|21.12
+Podareš|49|41.61|22.54
+Poroj|61|42.03|20.99
+Prilep|47|41.35|21.55
+Probishtip|48|42.00|22.18
+Pršovce|60|42.08|21.06
+Radishani|20|42.06|21.45
+Radolista|56|41.16|20.62|1
+Radovis|49|41.64|22.46
+Rankovce|50|42.17|22.12
+Resen|51|41.09|21.01
+Romanovci|33|42.09|21.69
+Rosoman|52|41.52|21.95
+Rostusa|38|41.61|20.60
+Rusinovo|2|41.69|22.81
+Samokov|37|41.68|21.15
+Saraj|20|42.00|21.33
+Sedlarevo|69|41.88|21.13
+Sekirnik|6|41.44|22.80
+Selce|61|42.03|20.94
+Shtip|53|41.75|22.20
+Šipkovica|61|42.03|20.92
+Skopje|20|42.00|21.43
+Slatino|60|42.07|21.04
+Slepče|14|41.23|21.18
+Sopište|54|41.96|21.43
+Sopotnica|14|41.30|21.15
+Srbica|26|41.59|21.03
+Srbinovo|19|41.71|20.96
+Sredno Konjari|45|41.96|21.71
+Star Dojran|16|41.19|22.72|2
+Stojakovo|4|41.16|22.58|2
+Strelci|26|41.54|21.01
+Strimnica|69|41.97|21.04
+Struga|56|41.18|20.68
+Strumica|57|41.44|22.64
+Studeničani|58|41.92|21.53
+Sušica|42|41.44|22.84
+Šuto Orizare|20|42.04|21.43
+Sveti Nikole|59|41.87|21.95
+Tearce|60|42.08|21.05
+Tetovo|61|42.01|20.97
+Topolčani|47|41.23|21.43
+Tuin|26|41.62|21.05
+Usje|20|41.96|21.46
+Vaksince|34|42.21|21.66
+Valandovo|62|41.32|22.56
+Vasilevo|63|41.47|22.65
+Vataša|25|41.42|22.02
+Veles|64|41.72|21.77
+Velesta|56|41.24|20.64
+Veljusa|57|41.48|22.57
+Vevčani|65|41.24|20.59|1
+Vinica|66|41.88|22.51
+Vizbegovo|20|42.04|21.41
+Vladimirovo|2|41.71|22.79
+Vraneštica|26|41.44|21.03
+Vrapčište|67|41.83|20.89
+Vratnica|23|42.14|21.12
+Vrutok|19|41.77|20.84
+Zajas|26|41.61|20.94
+Zelenikovo|68|41.88|21.59
+Zelino|69|41.98|21.06
+Žitoše|17|41.42|21.29
+Zletovo|48|41.99|22.24
+Zrnovci|70|41.86|22.44
+Арачиново|1|42.03|21.56
+Идризово|20|41.96|21.58
+Петровец|45|41.94|21.61
+Слупчане|34|42.17|21.63
+Старо Нагоричане|55|42.20|21.83
+Јурумлери|20|41.97|21.56

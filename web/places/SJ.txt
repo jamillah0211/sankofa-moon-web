@@ -1,0 +1,4 @@
+Arctic/Longyearbyen|Europe/Oslo
+Jan Mayen|Svalbard
+Longyearbyen|1|78.22|15.65
+Olonkinbyen||70.92|-8.72|1

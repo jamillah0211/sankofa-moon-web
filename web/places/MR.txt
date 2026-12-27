@@ -1,0 +1,87 @@
+Africa/Nouakchott|Africa/Dakar|Africa/El_Aaiun|Africa/Bamako
+|Adrar|Assaba|Brakna|Dakhlet Nouadhibou|Gorgol|Guidimaka|Hodh Ech Chargi|Hodh El Gharbi|Inchiri|Nouakchott North|Nouakchott South|Nouakchott West|Tagant|Tiris Zemmour|Trarza
+Akjoujt|9|19.74|-14.39
+Aleg|3|17.05|-13.91
+Amourj|7|16.11|-7.21
+Arafat|11|18.05|-15.97
+Atar|1|20.52|-13.05
+Ayoun El Atrous|8|16.66|-9.61
+Bababé|3|16.34|-13.95|1
+Bagodine|3|16.24|-13.72|1
+Barkéwol|2|16.64|-12.50
+Basseknou|7|15.87|-5.95
+Bir Mogran|14|25.23|-11.58|2
+Bîr Mogreïn|14|25.22|-11.58|2
+Bogué|3|16.59|-14.26|1
+Bouanzé|6|15.82|-12.23
+Bougadoum|7|15.87|-7.37
+Bouhdida|3|16.93|-14.00
+Boulenouar|4|21.29|-16.52|2
+Bouly|6|15.32|-11.80
+Bousteila|7|15.58|-8.09
+Boutilimitt|15|17.55|-14.70
+Çangarâfa|3|17.59|-12.84
+Chingueṭṭi|1|20.46|-12.36
+Choum|1|21.30|-13.07
+Dar el Barka|3|16.68|-14.70|1
+Dar Naim|10|18.11|-15.93
+Diaguily|6|14.85|-12.39|1
+Diogountourou|6|14.77|-12.25|1
+Djiguenni|7|15.73|-8.67
+Djowol|5|16.06|-13.37|1
+El ’Ayoûn|2|15.56|-11.18
+’Elb el Jmel|3|17.01|-13.97
+Elghabra|2|16.65|-12.67
+El Ghayra|13|17.20|-12.24
+El Ghediya|13|17.83|-11.58
+El Medda|1|19.92|-13.32
+Fderîck|14|22.68|-12.71
+Fondé Elimane|3|16.32|-13.92|1
+Ganki Un|5|16.21|-13.24|1
+Guerou|2|17.08|-12.04
+Hamoud|2|15.64|-11.52
+Hassi Chegar|6|15.37|-12.09
+Kaédi|5|16.15|-13.51|1
+Kankossa|2|15.94|-11.53
+KeurMassène|15|16.54|-16.21
+Kiffa|2|16.62|-11.40
+Kobenni|8|15.82|-9.37
+Ksar|12|18.10|-15.96
+Lexeiba Un|5|16.23|-13.14|1
+Maghama|5|15.51|-12.85
+Magṭa‘ Laḥjar|3|17.51|-13.09
+Mbagne|3|16.14|-13.79|1
+Mbera|7|15.86|-5.79
+Mboutt|5|16.02|-12.58
+Mederdra|15|16.92|-15.66
+Mônguel|5|16.42|-13.14|1
+Moudjeria|13|17.88|-12.33
+Nbeika|13|17.98|-12.25
+Ndiago|15|16.17|-16.51
+Néma|7|16.62|-7.26
+Nouadhibou|4|20.94|-17.04
+Nouakchott||18.09|-15.98
+Nouâmghâr|4|19.36|-16.51
+Ouadane|1|20.93|-11.62
+Ouâd Nâga|15|17.95|-15.70
+Ouad Naga|15|17.97|-15.52
+Oualata|7|17.30|-7.02
+Oujeft|1|19.96|-13.06
+Ould Yenjé|6|15.54|-11.71
+R'kiz|15|16.92|-15.24
+Rosso|15|16.51|-15.81|1
+Sagné|5|15.20|-12.79
+Sélibaby|6|15.16|-12.18
+Tachott Brana|6|15.43|-12.27
+Taguilalett|15|17.04|-15.52
+Tamchekett|8|17.24|-10.67
+Tékane|15|16.60|-15.35|1
+Tembedgha|7|16.24|-8.17
+Tevragh Zeina|12|18.10|-15.99
+Tîchît|13|18.44|-9.49
+Tidjikja|13|18.56|-11.43
+Ṭinṭâne|8|16.39|-10.17
+Vassala|7|15.56|-5.52|3
+Wali Djantang|5|15.33|-12.87
+Woumpou|6|15.13|-12.73
+Zouérat|14|22.74|-12.47

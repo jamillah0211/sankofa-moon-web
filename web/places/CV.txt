@@ -1,0 +1,143 @@
+Atlantic/Cape_Verde
+|Boa Vista|Brava|Maio|Mosteiros|Paul|Porto Novo|Praia|Ribeira Brava|Ribeira Grande|Ribeira Grande de Santiago|Sal|Santa Catarina|Santa Catarina do Fogo|Santa Cruz|São Domingos|São Filipe|São Lourenço dos Órgãos|São Miguel|São Salvador do Mundo|São Vicente|Tarrafal|Tarrafal de São Nicolau
+Achada da Água Funda|7|14.95|-23.49
+Achada Eugénio Lima|7|14.93|-23.52
+Achada Fatima|14|15.14|-23.53
+Achada Fazenda|14|15.12|-23.52
+Achada Grande Frente|7|14.92|-23.50
+Achada Grande Trás|7|14.92|-23.49
+Achada Leitão|19|15.10|-23.62
+Achada Lem|12|15.14|-23.68
+Achada Limpo|7|14.94|-23.50
+Achada Mato/Covão Mendes|7|14.93|-23.50
+Achada Monte|18|15.23|-23.64
+Achada Riba|12|15.09|-23.67
+Achada Santo Antonio|7|14.91|-23.52
+Achada Tenda|21|15.25|-23.66
+Achadinha|7|14.93|-23.51
+África 70|11|16.76|-22.94
+Alto Mira|6|17.10|-25.22
+Alto Santo Cruz|11|16.77|-22.94
+Assomada|12|15.10|-23.68
+Atrás do Cemitério|20|16.87|-24.99
+Bairro Craveiro Lopes|7|14.92|-23.51
+Bairro Novo I|11|16.76|-22.94
+Bairro Novo II|11|16.75|-22.93
+Bela Vista|7|14.93|-23.52
+Bela Vista|20|16.88|-24.97
+Berlim|6|17.02|-25.07
+Boa Entrada|12|15.12|-23.67
+Bom Sossego|1|16.18|-22.92
+Calabaceira|7|14.93|-23.51
+Calhau|20|16.85|-24.87
+Calheta|3|15.23|-23.21
+Calheta de São Miguel|18|15.19|-23.59
+Campinho|20|16.88|-24.99
+Cancelo|14|15.15|-23.57
+Centro Histórico|16|14.90|-24.50
+Chã da Silva|14|15.12|-23.55
+Chã de Alecrim|20|16.90|-24.99
+Chã de Monte Sossego|20|16.88|-24.99
+Chã de Pedras|9|17.13|-25.11
+Cha de Tanque|12|15.09|-23.70
+Chão Bom|21|15.26|-23.74
+Chão de Matias|11|16.76|-22.94
+Cidade Velha|10|14.92|-23.61
+City Center of Mindelo|20|16.89|-24.99
+Coqueiro Castelão|7|14.94|-23.50
+Cova do Minhoto|7|14.91|-23.53
+Cova Figueira|13|14.89|-24.29
+Cruz João Évora|20|16.89|-24.98
+Cumbem|12|15.09|-23.67
+Cutelinho|18|15.14|-23.53
+Espargos|11|16.76|-22.94
+Fazenda|7|14.93|-23.51
+Fernando Pau|20|16.87|-24.98
+Figueira das Naus|12|15.18|-23.73
+Fonteana|12|15.12|-23.68
+Fonte Filipe|20|16.89|-24.98
+Fonte Francês|20|16.88|-24.98
+Fonte Inês|20|16.89|-24.98
+Fundura|12|15.17|-23.70
+Garça de Cima|9|17.11|-25.16
+Gil Bispo|12|15.11|-23.66
+Horta Seca|20|16.87|-24.98
+Hortelã de Baixo|11|16.76|-22.94
+Hortelã de Cima|11|16.75|-22.94
+Igreja|4|15.03|-24.33
+Imobiliária Fundiária e Habitat|11|16.75|-22.94
+Janela|5|17.12|-24.99
+João Teves|17|15.07|-23.59
+Lem Cachorro|7|14.93|-23.51
+Lem Ferreira|7|14.92|-23.50
+Madeiralzinho|20|16.90|-24.99
+Mindelo|20|16.89|-24.98
+Montagarro|7|14.95|-23.51
+Monte Sossego|20|16.88|-24.99
+Nhagar||15.10|-23.67
+Nova Sintra|2|14.87|-24.70
+Paiol|7|14.93|-23.51
+Palmarejo|7|14.91|-23.53
+Palmarejo Grande|7|14.92|-23.54
+Palmeira|11|16.76|-22.98
+Pedra Badejo|14|15.14|-23.53
+Pedra Rolada|20|16.88|-24.97
+Pensamento|7|14.93|-23.52
+Picos|19|15.08|-23.63
+Picos Acima|19|15.07|-23.65
+Platô|7|14.92|-23.51
+Pombas|5|17.15|-25.02
+Ponta de Água|7|14.94|-23.51
+Ponta do Sol|9|17.20|-25.09
+Ponta Verde|16|15.20|-23.60
+Ponta Verde (Sao Lourenco)|16|14.98|-24.46
+Porto Novo|6|17.02|-25.06
+Praia|7|14.93|-23.51
+Principal|18|15.20|-23.67
+Queimada Guincho|4|15.04|-24.33
+Rabil|1|16.13|-22.89
+Relva|4|14.98|-24.30
+Ribeira Bote|20|16.88|-24.98
+Ribeira Brava|8|16.62|-24.30
+Ribeira da Barca|12|15.14|-23.76
+Ribeira da Prata|21|15.23|-23.75
+Ribeira de Craquinha|20|16.87|-24.98
+Ribeira de Julião|20|16.86|-24.98
+Ribeira Funda|11|16.76|-22.95
+Ribeira Grande|9|17.18|-25.07
+Ribeirão Chiqueiro|15|15.01|-23.52
+Ribeirao Manuel|12|15.11|-23.71
+Ribeirinha|20|16.89|-24.98
+Rincão|12|15.06|-23.76
+Rui Vaz|7|15.04|-23.60
+Safende|7|14.94|-23.52
+Salamansa|20|16.90|-24.94
+Salinas|14|15.13|-23.53
+Salineiro|10|14.94|-23.60
+Sal Rei|1|16.18|-22.92
+Santa Cruz|14|15.13|-23.56
+Santa Filomena|16|14.90|-24.49
+Santa Maria|11|16.60|-22.91
+Santa Maria Centro|11|16.60|-22.90
+São Domingos|15|15.02|-23.56
+São Filipe|16|14.90|-24.50
+São Filipe Praia|7|14.96|-23.52
+São Francisco|7|14.98|-23.49
+São Martinho Pequeno|7|14.95|-23.56
+São Paulo|11|16.60|-22.90
+São Pedro|20|16.83|-25.07
+São Pedro Latada|7|14.94|-23.52
+Simão Ribeiro|7|14.94|-23.53
+Tarrafal|21|15.28|-23.75
+Tarrafal de São Nicolau|22|16.57|-24.36
+Terra Branca|7|14.92|-23.52
+Tira Chapeu|7|14.91|-23.52
+Tira Chapeu Industrial|7|14.92|-23.52
+Vale Palmarejo|7|14.92|-23.55
+Várzea|15|14.92|-23.51
+Veneza|18|15.19|-23.60
+Vila do Maio|3|15.14|-23.21
+Vila Nova|7|14.93|-23.51
+Vila Nova/Lombo Tanque|20|16.89|-24.98
+Zona Militar|20|16.90|-24.99
+Zona Tenda|14|15.14|-23.54

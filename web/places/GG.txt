@@ -1,0 +1,13 @@
+Europe/Guernsey
+|Alderney|Castel|Forest|Saint Andrew|Saint Saviour|St Martin|St Peter Port|St Pierre du Bois|St Sampson|Torteval
+Castel|2|49.47|-2.60
+Forest Parish|3|49.43|-2.60
+Saint Andrew|4|49.44|-2.58
+Saint Peter Port|7|49.46|-2.54
+Saint Pierre du Bois Parish|8|49.45|-2.64
+Saint Sampson|9|49.48|-2.52
+Saint Saviour|5|49.46|-2.64
+St Anne|1|49.72|-2.21
+St Martin|6|49.44|-2.55
+Torteval|10|49.43|-2.65
+Vale Parish||49.49|-2.52

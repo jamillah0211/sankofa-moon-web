@@ -1,0 +1,39 @@
+America/Nassau|America/Grand_Turk
+Acklins|Berry Islands|Bimini|Black Point|Cat Island|Central Abaco|Central Eleuthera|Crooked Island and Long Cay|East Grand Bahama|Exuma|Freeport|Grand Cay|Harbour Island|Hope Town|Inagua|Long Island|Mangrove Cay|Mayaguana|Moore’s Island|New Providence|North Abaco|North Andros|North Eleuthera|Ragged Island|Rum Cay|San Salvador|South Abaco|South Andros|South Eleuthera|Spanish Wells|West Grand Bahama
+Abraham’s Bay|17|22.37|-72.97|1
+Alice Town|2|25.73|-79.30
+Andros Town|21|24.71|-77.77
+Arthur’s Town|4|24.62|-75.67
+Black Point|3|24.09|-76.39
+Bullocks Harbour|1|25.75|-77.87
+Clarence Town|15|23.10|-74.98
+Cockburn Town|25|24.05|-74.53
+Colonel Hill|7|22.75|-74.20
+Cooper’s Town|20|26.87|-77.51
+Duncan Town|23|22.19|-75.73
+Dunmore Town|12|25.50|-76.64
+Eight Mile Rock|30|26.52|-78.78
+Freeport|10|26.53|-78.70
+Freetown|28|24.78|-76.28
+George Town|9|23.52|-75.79
+Governor’s Harbour|6|25.17|-76.23
+Grand Cay|11|27.22|-78.33
+Hard Bargain|18|26.32|-77.57
+High Rock|8|26.63|-78.28
+Hope Town|13|26.54|-76.96
+Kemps Bay|27|24.03|-77.53
+Killarney|19|25.05|-77.42
+Lucaya|10|26.53|-78.67
+Mangrove Cay|16|24.26|-77.66
+Marsh Harbour|5|26.54|-77.06
+Masons Bay||22.54|-73.88
+Matthew Town|14|20.95|-73.67
+Nassau|19|25.06|-77.34
+Port Nelson|24|23.65|-74.84
+Rock Sound|28|24.87|-76.16
+San Andros|21|25.07|-78.05
+Sandy Point|26|26.02|-77.39
+Spanish Wells|29|25.55|-76.76
+Treasure Cay|20|26.68|-77.29
+Upper Bogue|22|25.45|-76.67
+West End|30|26.69|-78.98

@@ -1,0 +1,26 @@
+Africa/Mbabane|Africa/Johannesburg|Africa/Maputo
+Hhohho Region|Lubombo Region|Manzini Region|Shiselweni
+Bhunya|2|-26.54|31.01
+Big Bend|1|-26.79|31.94|1
+Bulembu||-25.95|31.13|1
+Darkton||-26.23|31.03
+Ezulwini|1|-26.40|31.17
+Hlathikhulu|3|-26.98|31.33
+Hluti|3|-27.22|31.59|1
+Kubuta|3|-26.88|31.48
+Kwaluseni|2|-26.48|31.33
+Lavumisa|3|-27.31|31.89|1
+Lobamba||-26.47|31.20
+Malkerns|2|-26.53|31.19
+Manzini|2|-26.50|31.38
+Mbabane||-26.32|31.13
+Mhlambanyatsi|2|-26.45|31.05
+Mhlume|1|-26.03|31.81
+Nhlangano|3|-27.11|31.20
+Nsoko|1|-27.03|31.94|1
+Ntfonjeni||-25.83|31.33
+Piggs Peak||-25.96|31.25
+Sidvokodvo|2|-26.63|31.42
+Siteki|1|-26.45|31.95|1
+Thunzini|1|-25.96|31.73
+Vuvulane|1|-26.07|31.88|2

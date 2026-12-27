@@ -1,0 +1,15 @@
+Europe/San_Marino|Europe/Rome
+Acquaviva|Borgo Maggiore|Chiesanuova|Domagnano|Faetano|Fiorentino|Montegiardino|San Marino|Serravalle
+Acquaviva||43.95|12.42
+Borgo Maggiore|1|43.94|12.45
+Cailungo|1|43.95|12.45
+Dogana|8|43.98|12.49
+Domagnano|3|43.95|12.47
+Faetano|4|43.93|12.50|1
+Fiorentino|5|43.91|12.46
+Monte Giardino|6|43.91|12.48|1
+Murata|7|43.92|12.45
+Poggio di Chiesanuova|2|43.90|12.42|1
+San Marino|7|43.94|12.45
+Serravalle|8|43.97|12.48
+Valdragone|1|43.94|12.46

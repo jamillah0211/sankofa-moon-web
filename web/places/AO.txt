@@ -1,0 +1,561 @@
+Africa/Luanda|Africa/Lubumbashi|Africa/Kinshasa|Africa/Windhoek|Africa/Gaborone|Africa/Brazzaville
+|Bengo|Benguela|Bíe|Cabinda|Cuando Province|Cuanza Norte|Cubango|Cunene|Huambo|Huíla|Icolo e Bengo Province|Kwanza Sul|Luanda|Luanda Norte|Lunda Sul|Malanje|Moxico|Namibe|Uíge|Zaire
+Aldeía Nova|6|-8.61|15.11
+Alfândega|19|-7.54|15.84
+Alto Chicapa|15|-10.93|19.15
+Alto Cuito|17|-13.43|18.87
+Alto Hama|9|-12.23|15.55
+Ambiula|19|-7.44|14.65
+Amboíva|12|-11.53|14.74
+Ambriz|1|-7.85|13.11
+Andulo|3|-11.49|16.70
+Assango|12|-10.98|14.41
+Atóme|12|-11.75|14.50
+Babaera|2|-12.90|14.80
+Baía Farta|2|-12.60|13.20
+Bailundo|9|-12.20|15.87
+Bailundo|16|-9.57|15.99
+Baixo Longa|7|-15.71|18.64
+Balombo|2|-12.35|14.77
+Bambi|10|-14.05|15.57
+Banga|6|-8.73|15.17
+Banza Damba|19|-6.89|15.02
+Barra do Cuanza|13|-9.31|13.14
+Barra do Dande|1|-8.47|13.37
+Bela Vista|1|-7.81|13.80
+Belize|4|-4.65|12.77
+Belo Horizonte|3|-11.91|16.90
+Bembe|19|-7.03|14.31
+Benfica|13|-8.94|13.16
+Bengo|19|-8.24|15.89
+Benguela|2|-12.58|13.40
+Bentiaba|18|-14.26|12.39
+Béu|19|-6.23|15.47
+Bibala|18|-14.77|13.35
+Bimbe|9|-11.82|15.83
+Bindo|6|-8.15|15.21
+Biópio|2|-12.47|13.74
+Boa Entrada|12|-10.87|14.33
+Bocoio|2|-12.47|14.14
+Bolongongo|6|-8.46|15.25
+Bolonguera|2|-13.54|13.58
+Bom Jesus|1|-9.17|13.57
+Bondo Caíla|7|-17.32|18.35|3
+Botera|12|-11.62|14.26
+Buco|16|-9.56|16.15
+Buco Zau|4|-4.77|12.55
+Buela|20|-5.92|14.55
+Buenga-Sul|19|-6.95|15.86
+Bula Atumba|1|-8.67|14.80
+Bungo|19|-7.44|15.39
+Caála|9|-12.85|15.56
+Cabinda|4|-5.56|12.19
+Cabiri|1|-8.92|13.66
+Cabo Ledo|1|-9.66|13.24
+Cabolombo|13|-8.99|13.18
+Cabombo|16|-8.21|16.64
+Cabuta|12|-9.84|14.86
+Cachimo|14|-8.35|21.33
+Cachingues|3|-13.07|16.75
+Cacimbas|18|-14.07|13.59
+Cacolo|15|-10.15|19.27
+Cacoma|9|-12.60|15.21
+Caconda|10|-13.74|15.06
+Cacongo|4|-5.24|12.14
+Cacuaco|13|-8.78|13.37
+Cacula|10|-14.50|14.12
+Caculama|16|-9.48|16.85
+Caculo Cabaça|6|-8.75|15.27
+Caculo Cahango|1|-9.30|14.07
+Cacuso|16|-9.42|15.75
+Cafunfo|14|-8.77|18.00
+Cage Mazumbo|1|-8.30|14.34
+Cahama|8|-16.29|14.31
+Caianda|17|-11.01|23.53|1
+Caiave|2|-12.84|13.99
+Caieie|3|-12.21|16.99
+Caimbambo|2|-13.02|14.00
+Cainde|18|-15.50|13.37
+Caiongo|19|-7.74|15.91
+Caita|14|-7.80|20.70
+Caitou|18|-14.48|13.08
+Caiuera|3|-11.92|17.26
+Caiundo|7|-15.70|17.46
+Calai|7|-17.89|19.77
+Calandula|16|-9.09|15.95
+Calandula|17|-13.47|19.62
+Calima|9|-12.88|15.83
+Calonamba|10|-13.77|15.09
+Caluango|14|-8.27|19.70
+Caluca|20|-6.78|14.11
+Calucinga|3|-11.32|16.20
+Calulo|12|-10.00|14.90
+Calumbo|1|-9.15|13.42
+Calunda|17|-12.12|23.48
+Caluquembe|10|-13.87|14.43
+Camabatela|6|-8.19|15.37
+Camacupa|3|-12.02|17.48
+Camama|13|-8.94|13.27
+Camame|6|-8.99|14.99
+Camanongue|17|-11.44|20.16
+Camatambo|19|-6.51|15.32
+Camaxilo|14|-8.34|18.91
+Cambamba|19|-8.17|14.77
+Cambândua|3|-12.51|17.32
+Cambaxe|16|-9.40|16.49
+Camboio|2|-12.93|14.10
+Cambondo|6|-9.16|14.66
+Cambo Suinginge|16|-8.81|16.79
+Cambuengo|9|-11.61|16.09
+Cambundi|16|-7.47|17.04|2
+Cambundi Catembo|16|-10.08|17.55
+Cameia|17|-11.69|20.84
+Cameia (Cameia)|17|-11.56|20.78
+Camissombo|14|-8.16|20.66
+Camucuio|18|-14.11|13.24
+Camuine|2|-13.76|14.34
+Canacassala|1|-8.16|14.12
+Cangamba|17|-13.70|19.86
+Cangandala|16|-9.78|16.43
+Cangola|19|-7.96|15.86
+Cangombe|17|-14.44|20.04
+Cangote|3|-12.73|16.63
+Cangumbe|17|-11.96|19.20
+Canhamela|2|-13.26|14.09
+Canhoca|6|-9.25|14.68
+Canjala|2|-12.01|13.97
+Canzar|14|-7.62|21.56
+Capaia|14|-8.34|20.22
+Capangombe|18|-15.10|13.14
+Capelongo|10|-14.88|15.08
+Capenda Camulemba|14|-9.42|18.44
+Capolo|12|-10.39|13.99
+Capunda|12|-11.13|14.47
+Capunda|16|-10.68|17.37
+Capunda Cavilongo|10|-14.97|13.98
+Capupa|2|-13.44|14.28
+Cariamba|6|-8.60|15.20
+Cariango|12|-10.58|15.33
+Caribo|16|-9.65|16.67
+Cassai-Sul|15|-10.59|21.97
+Cassamba|17|-13.13|20.30
+Cassanguidi|14|-7.48|21.30|1
+Cassanje|12|-11.06|14.95
+Cassanje Calucala|14|-8.91|17.64
+Casseche|19|-7.58|14.96
+Cassengo|15|-9.68|20.40
+Cassinga|10|-15.12|16.09
+Cassoneca|1|-9.24|13.85
+Cassongo|17|-12.11|20.29
+Cassongue|12|-11.85|15.05
+Cassumbe|3|-11.14|16.60
+Catabola|3|-12.15|17.28
+Catata|9|-13.40|15.42
+Catchiungo|9|-12.57|16.23
+Cateco Cangola|16|-8.46|15.83
+Catengue|2|-13.03|13.74
+Catete|11|-9.11|13.69
+Catumbela|2|-12.43|13.55
+Caungula|14|-8.42|18.64
+Cavunga|6|-8.92|14.65
+Caxicane|1|-9.22|13.73
+Caxinga|16|-9.54|17.02
+Caxito|1|-8.58|13.66
+Cazage|15|-11.07|20.70
+Cazenga|13|-8.84|13.28
+Cazombo|6|-8.73|15.37
+Cazombo|17|-11.90|22.90
+Cazuangongo|1|-8.19|14.47
+Cela|12|-11.42|15.12
+Cêrca|6|-9.06|14.57
+Chela|9|-12.30|15.43
+Chiaca|9|-12.71|14.84
+Chiange|10|-15.74|13.89
+Chibemba|10|-15.75|14.08
+Chibia|10|-15.18|13.70
+Chicala|3|-12.80|17.06
+Chicomba|10|-14.13|14.92
+Chicuma|2|-12.19|14.13
+Chicungo|10|-14.88|14.19
+Chiéde|8|-17.17|15.99
+Chila|2|-12.07|14.49
+Chilata|9|-13.26|15.16
+Chiluage|15|-9.52|21.80
+Chindumbo|2|-11.95|14.47
+Chingo|18|-14.22|12.90
+Chinguanja|7|-15.03|16.94
+Chinguar|3|-12.56|16.34
+Chinhama|9|-13.10|16.43
+Chinjenje|9|-12.93|14.99
+Chinjenje (Chinjenje)|9|-12.82|14.93
+Chipeta|3|-12.26|17.13
+Chipindo|10|-13.81|15.79
+Chissamba|3|-12.17|17.33
+Chissuata|8|-15.35|16.88
+Chitado|8|-17.31|13.91|3
+Chitato|14|-7.34|20.82|1
+Chitembo|3|-13.55|16.63
+Chiuca|3|-11.50|18.55
+Chiúme|17|-15.14|21.18
+Chivaúlo|3|-11.64|16.46
+Chongoroi|2|-13.57|13.94
+Conda|12|-11.11|14.34
+Condé|12|-10.85|14.68
+Cota|16|-9.27|16.10
+Coxe|1|-8.48|14.79
+Cuale|16|-8.35|16.16
+Cuangar|7|-17.61|18.62|3
+Cuango Calumbo|19|-7.68|15.11
+Cuango-Luzamba|14|-9.15|18.04
+Cuanza|3|-11.99|17.66
+Cubal|2|-13.04|14.25
+Cubal do Lumbo|2|-12.31|14.13
+Cuchi|7|-14.65|16.90
+Cucumbi|15|-10.28|19.05
+Cuemba|3|-12.15|18.08
+Cuilo|14|-8.24|19.53
+Cuilo Camboso|19|-5.92|16.51
+Cuilo Futa|19|-6.43|15.73
+Cuilo Pombo|19|-7.20|15.72
+Cuima|9|-13.25|15.64
+Cuímba|20|-6.12|14.62
+Cuíto|3|-12.38|16.93
+Cuíto Cuanavale|5|-15.17|19.17
+Culamagia|16|-9.80|16.90
+Cumbira|9|-12.18|15.14
+Cünga diá Samba|19|-8.10|14.95
+Cunga Palanga|16|-10.37|17.04
+Cunhinga|3|-12.23|16.78
+Cunjamba|5|-15.37|20.14
+Cunje|3|-12.34|16.95
+Cunjo|12|-11.16|14.56
+Cusse|10|-13.51|15.18
+Cutato|3|-12.38|16.44
+Cutato|7|-14.37|16.49
+Cutenda|10|-14.37|15.07
+Cutuile|5|-15.12|21.00
+Cuvango|10|-14.47|16.29
+Cuvelai|8|-15.66|15.80
+Dala|3|-13.78|16.72
+Dala|15|-11.03|20.20
+Dala Cachibo|12|-10.47|14.65
+Damba|19|-6.68|15.13
+Dambi|19|-7.77|15.17
+Dando|3|-11.24|17.42
+Dange ya Menha|6|-9.53|14.65
+Demba Chio|1|-9.85|14.04
+Dimuca|19|-7.89|15.51
+Dinde|10|-14.27|13.69
+Dinge|4|-5.00|12.33
+Dirico|5|-17.98|20.78
+Dombe Grande|2|-12.95|13.10
+Dombo wa Zanga|16|-8.56|15.89
+Dondo (Cambambe)|6|-9.68|14.43
+Dondo (Lucala)|6|-9.05|15.32
+Dongo|10|-14.60|15.72
+Dumba Cambango|16|-10.35|17.43
+Dumbi|12|-11.69|14.85
+Dundo|14|-7.37|20.82|1
+Ebo|12|-11.05|14.72
+Ecunna|9|-12.68|15.51
+Egito Praia|2|-11.96|13.76
+Evale|8|-16.55|15.74
+Funda|1|-8.84|13.55
+Gabela|12|-10.85|14.38
+Galanga|9|-12.06|15.14
+Galangue|10|-13.79|16.11
+Gama|1|-8.57|13.48
+Gamba|3|-11.75|17.11
+Ganda|2|-13.02|14.64
+Gangula|12|-11.01|13.91
+Golfe|13|-8.87|13.26
+Golungo Alto|6|-9.13|14.77
+Gombe|1|-8.12|14.29
+Gungo|12|-11.81|14.15
+Gungue|10|-13.73|15.41
+Hengue|9|-11.65|15.65
+Hoji ya Henda|13|-8.81|13.29
+Hoque|10|-14.66|13.90
+Huambo|9|-12.78|15.74
+Huila|10|-15.05|13.54
+Humbe|8|-16.69|14.90
+Humpata|10|-15.01|13.38
+Iambala|2|-13.37|14.50
+Icoca|19|-6.20|16.20
+Impulo|10|-13.90|13.68
+Ingombota|13|-8.82|13.23
+Inhuca|4|-4.85|12.40
+Iona|18|-16.88|12.57|3
+Iongo|14|-9.21|17.75
+Jamba|5|-17.50|22.67|4
+Jamba Cueio||-15.42|17.98
+Jamba Mineira|10|-14.69|16.03
+Jau|10|-15.22|13.51
+Kikolo|13|-8.78|13.33
+Kilamba|13|-8.85|13.28
+Kima Kieza|13|-8.83|13.30
+Kiwaba Nzoji|16|-8.95|16.51
+Kunda dya Baze|16|-8.91|17.05
+Lago Dilolo|17|-11.50|22.01
+Lemba|16|-8.77|17.24
+Lêmboa|19|-6.85|14.92
+Lépi|9|-12.87|15.39
+Léua|17|-11.66|20.45
+Liambo|4|-5.56|12.28
+Liangongo|17|-11.66|20.69
+Lobito|2|-12.36|13.54
+Lola|18|-14.30|13.61
+Lombe|16|-9.49|16.15
+Londuimbali|9|-12.24|15.32
+Longa|7|-14.61|18.48
+Longonjo|9|-12.91|15.25
+Lonhe|12|-10.83|15.55
+Lóvua|14|-7.34|20.17|2
+Lóvua do Zambeze|17|-11.56|23.55
+Luacano|17|-11.22|21.65
+Luali|4|-5.09|12.47
+Luanda|13|-8.84|13.23
+Luando|3|-11.62|18.47
+Luangue|14|-9.54|19.61
+Luau|17|-10.71|22.22
+Lubalo|14|-9.15|19.28
+Lubango|10|-14.92|13.49
+Lúbia|3|-11.02|17.10
+Lucala|6|-9.27|15.25
+Lucapa|14|-8.42|20.74
+Lucira|18|-13.87|12.52
+Lucunga|19|-7.57|15.28
+Lucusse|17|-12.52|20.82
+Luena|17|-11.78|19.92
+Luengue|5|-16.70|20.26
+Lufico|20|-6.37|13.51
+Luia|14|-8.17|21.55
+Luiana|5|-17.51|22.73|4
+Luinga|6|-8.47|15.61
+Luma Cassai|15|-11.23|19.78
+Lumbala|17|-14.10|21.44
+Lumbala Caquengue|17|-12.64|22.59
+Lumbala Nguimbo|17|-14.13|21.38
+Lunge|9|-12.21|16.11
+Lupire|5|-14.64|19.60
+Luquembo|16|-10.74|17.72
+Luremo|14|-8.52|17.83
+Lutembo|17|-13.49|21.37
+Lutuai|17|-12.66|20.13
+Luvaca|20|-5.98|14.77
+Luvemba|9|-11.96|15.44
+Luvo|20|-5.85|14.08
+Luvuei|17|-13.07|21.17
+Mabaia|19|-6.96|14.79
+Mabubas|1|-8.52|13.69
+Maca Mombolo|2|-12.14|14.70
+Macocola|19|-6.98|16.14
+Macolo|19|-7.08|16.73
+Macondo|17|-12.58|23.76
+Madimba|20|-6.57|14.37
+Maianga|13|-8.85|13.24
+Malanje|16|-9.54|16.34
+Malembo|4|-5.34|12.19
+Malengue|3|-13.92|16.82
+Mamué|18|-13.80|13.12
+Mangando|16|-8.05|17.13
+Maquela do Zombo|19|-6.06|15.11
+Marimba|16|-8.36|17.02
+Massabi|4|-4.97|12.08
+Massangano|6|-9.63|14.26
+Massango|19|-8.03|16.34
+Massau|19|-7.23|16.92|2
+Matala|10|-14.73|15.03
+Mateus|19|-7.57|15.12
+Máua|6|-8.28|15.31
+Maué|7|-16.92|19.31
+Mauengue|10|-14.35|14.26
+Mavengue||-17.14|19.62
+Mavinga|5|-15.79|20.36
+Mbanji ya Ngola|16|-8.44|16.67
+Mbanza Kongo|20|-6.27|14.24
+Mbave|9|-12.44|15.89
+Menongue|7|-14.66|17.69
+Micanda|16|-8.51|16.36
+Miconje|4|-4.45|12.88|5
+Milando|16|-8.82|17.55
+Milunga|19|-6.92|16.35
+Moma|16|-10.35|17.50
+Mona Quimbundo|15|-9.92|20.01
+Môngua|8|-16.73|15.35
+Monte Belo|2|-12.42|14.39
+Mossamedes|18|-15.20|12.15
+Mpala|20|-6.14|13.74
+Muangueji|15|-9.61|20.42
+Mucaba|19|-7.26|15.08
+Muconda|15|-10.59|21.32
+Mucope|8|-16.39|14.89
+Mucusso|5|-18.02|21.43
+Mufuma|16|-9.11|17.05
+Muié|17|-14.36|20.41
+Muinha|3|-11.86|17.51
+Mulenvos|13|-8.87|13.33
+Mulondo|10|-15.64|15.20
+Mumbondo|1|-10.20|14.12
+Mumbué|3|-13.90|17.30
+Mundundo|9|-13.02|15.07
+Munenga|12|-10.02|14.64
+Mungo|9|-11.83|16.24
+Munhango|3|-12.16|18.56
+Mupa|8|-16.18|15.75
+Muquixe|16|-9.50|16.65
+Muriege|15|-9.91|21.21
+Mussende|12|-10.51|16.02
+Musserra|20|-7.62|13.04
+Mussulo|13|-8.94|13.08
+Mussuma Mitete|17|-14.20|21.91
+Mussungue|14|-7.41|20.79|1
+Mutumbo|3|-13.18|17.40
+Muvulege|14|-8.98|18.77
+Muxaluando|1|-8.12|14.29
+Muxima|1|-9.52|13.96
+Namacunde|8|-17.31|15.85
+Nana Candundo|17|-11.52|23.02
+Nancova|7|-16.39|18.99
+Naulila|8|-17.20|14.68|3
+Navegantes|2|-12.59|13.39
+N'dalatando|6|-9.30|14.91
+Necuto|4|-4.95|12.62
+Negage|19|-7.76|15.27
+Negola|10|-14.14|14.49
+Nehone|8|-16.64|16.03
+Nharêa|3|-11.48|16.96
+Ninda|17|-14.81|21.38
+Nóqui|20|-5.88|13.43
+Nova Esperança|19|-6.73|15.89
+Nova Vida|13|-8.91|13.22
+Nsosso|19|-6.90|15.32
+Nzagi|6|-8.39|15.30
+Nzaji|14|-7.69|21.36
+N'zeto|20|-7.23|12.87
+Ombala yo Mungu|8|-17.08|15.13
+Oncócua|8|-16.66|13.42
+Ondjiva|8|-17.07|15.73
+Otchindjau|8|-16.50|13.92
+Palanca|10|-15.04|13.45
+Pambangala|12|-11.71|15.25
+Pango Aluquém|1|-8.71|14.46
+Panguíla|1|-8.69|13.45
+Paredes|1|-8.61|14.67
+Pedra do Feitiço|20|-5.92|12.96|2
+Piri|1|-8.53|14.44
+Porto Amboim|12|-10.73|13.77
+Praia Bebe|2|-12.41|13.50
+Pungo a Ndongo|16|-9.67|15.59
+Puri|19|-7.69|15.65
+Quela|16|-9.26|17.07
+Quêlo|20|-6.44|12.74
+Quenha|12|-10.15|15.45
+Quêssua|16|-9.47|16.29
+Quiage|1|-8.51|14.95
+Quiangombe|6|-9.08|15.25
+Quibala|12|-10.73|14.98
+Quibala Norte|20|-7.19|13.86
+Quibaxe|1|-8.50|14.59
+Quibocolo|19|-6.27|15.07
+Quicabo|1|-8.31|13.83
+Quicombo|12|-11.32|13.82
+Quiculungo|6|-8.52|15.31
+Quicunzo|1|-8.18|14.45
+Quifangondo|13|-8.77|13.43
+Quihita|10|-15.38|13.96
+Quihuhu|16|-7.75|16.59
+Quilenda|12|-11.47|14.13
+Quilenda (Quilenda)|12|-10.64|14.34
+Quilengues|10|-14.08|14.08
+Quilombo dos Dembos|6|-8.91|14.72
+Quilombo quía Puto|6|-9.08|14.71
+Quimbango|16|-10.96|17.57
+Quimbele|19|-6.52|16.22
+Quindeje|20|-7.16|13.64
+Quinguengue|16|-7.64|16.96
+Quinzau|20|-6.87|12.76
+Quipedro|19|-6.90|15.88
+Quipeio|9|-12.43|15.50
+Quipungo|10|-14.82|14.54
+Quiquiemba|6|-8.34|14.91
+Quirima|16|-10.90|18.08
+Quirimbo|12|-10.67|14.26
+Quissecula|12|-11.39|15.09
+Quisseque|19|-7.88|15.22
+Quissongo|12|-10.04|15.08
+Quitapa|14|-10.30|18.20
+Quitexe|19|-7.94|15.04
+Quivuenga|19|-7.09|14.85
+Quixico|1|-7.99|14.42
+Quixinge|1|-9.96|14.42
+Ramiros|13|-9.06|13.05
+Rangel|13|-8.83|13.26
+Ringoma|3|-12.40|17.54
+Rito|7|-16.69|19.09
+Rivungo|5|-16.33|22.04
+Sacandica|19|-5.98|15.96
+Sachinemuna|3|-11.65|17.97
+Sacomar|18|-15.12|12.15
+Samba|13|-8.88|13.20
+Samba Cajú|6|-8.76|15.41
+Samba Lucala|6|-8.99|15.58
+Sambizanga|13|-8.79|13.28
+Sambo|9|-13.06|16.12
+Samboto|9|-13.32|16.01
+Sande|3|-12.31|17.35
+Sanga|12|-11.13|15.43
+Santa Clara|12|-10.19|15.43
+Sanza Pombo|19|-7.31|16.00
+São Pedro da Quilemba|6|-9.68|14.79
+Saurimo|15|-9.66|20.39
+Sautar|16|-11.19|18.44
+Savate|7|-16.83|17.96
+Sende|4|-5.64|12.21
+Sequele|1|-8.81|13.46
+Serra de Canda|20|-6.30|14.79
+Sessa|17|-13.91|20.80
+Soma Cuanza|3|-13.51|17.36
+Sombo|15|-8.74|20.98
+Songo|19|-7.35|14.85
+Soqueco|16|-9.26|15.81
+Soyo|20|-6.13|12.37
+Sumbe|12|-11.21|13.84
+Tabi|1|-8.18|13.36
+Talatona|13|-8.92|13.19
+Tando Zinze|4|-5.37|12.50|2
+Tango|6|-8.09|15.63
+Tchicuaqueia|10|-14.62|14.30
+Tchimporo-Yonde|8|-16.32|16.70
+Terreiro|6|-8.43|15.11
+Tombôco|20|-6.81|13.33
+Tômbua|18|-15.80|11.84
+Uaba|10|-13.87|14.89
+Uamba|19|-7.32|16.17
+Uando Mucaba|19|-7.05|15.00
+Úcua|1|-8.65|14.16
+Ucuma|9|-12.85|15.06
+Ucuma (Ucuma)|9|-12.96|15.06
+Ucu Seles|12|-11.41|14.31
+Uíge|19|-7.61|15.06
+Umpulo|3|-12.70|17.69
+Ussoque|9|-12.35|15.10
+Viana|13|-8.91|13.37
+Viangombe|2|-13.03|14.13
+Vila Flor|13|-8.98|13.31
+Virei|18|-15.73|12.95
+Vissati|7|-14.21|16.74
+Vista Alegre|19|-7.61|15.76
+Viti Vivali|10|-14.44|14.04
+Waku Kungo|12|-11.36|15.12
+Xamavera|5|-17.90|20.44
+Xá Muteba|14|-9.52|17.81
+Xandel|16|-9.39|17.19
+Xangongo|8|-16.74|14.97
+Xassengue|15|-10.46|18.53
+Xinge|14|-9.78|19.14
+Xipundo|5|-16.67|22.22
+Zala|1|-7.84|14.06
+Zango|13|-9.01|13.38
+Zenza do Itombe|6|-9.29|14.21
+Zone (Zona) E|2|-12.57|13.41

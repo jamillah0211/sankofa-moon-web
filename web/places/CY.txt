@@ -1,0 +1,104 @@
+Asia/Nicosia|Asia/Famagusta
+|Ammochostos|Keryneia|Larnaka|Limassol|Nicosia|Pafos
+Acherítou|1|35.10|33.86|1
+Áchna|1|35.06|33.78|1
+Ágios Dométios|5|35.17|33.34
+Ágios Týchon|3|34.73|33.14
+Aglantziá|5|35.15|33.40
+Aigialoúsa|1|35.54|34.19|1
+Akáki|5|35.13|33.13
+Alámpra|5|34.99|33.40
+Aradíppou|3|34.95|33.59
+Aredioú|5|35.05|33.20
+Argáka|6|35.07|32.49
+Astromerítis|5|35.14|33.04
+Athíenou|3|35.06|33.54|1
+Avgórou|1|35.04|33.84
+Ayia Napa|1|34.98|34.00
+Chlórakas|6|34.80|32.41
+Dáli|5|35.02|33.42
+Derýneia|1|35.06|33.96
+Dhromolaxia|3|34.88|33.59
+Égkomi|1|35.16|33.88|1
+Emba|6|34.81|32.42
+Ergátes|5|35.05|33.24
+Erími|4|34.68|32.92
+Famagusta|1|35.12|33.94|1
+Frénaros|1|35.04|33.92
+Géri|5|35.11|33.42
+Germasógeia|4|34.72|33.08
+Geroskipou|6|34.76|32.45
+Geroskípou (quarter)|6|34.76|32.45
+Kakopetriá|5|34.99|32.90
+Kálo Chorió|3|34.93|33.54
+Káto Defterá|5|35.08|33.28
+Káto Lakatámeia|5|35.12|33.33
+Káto Polemídia|4|34.70|32.99
+Káto Pýrgos|5|35.18|32.69
+Kissonerga|6|34.82|32.40
+Kíti|3|34.85|33.58
+Klírou|5|35.02|33.18
+Kofínou|3|34.82|33.39
+Kokkinotrimithiá|5|35.15|33.20
+Koloni|6|34.75|32.47
+Kolossi|3|34.67|32.93
+Konia|6|34.79|32.46
+Kórnos|3|34.92|33.40
+Kyperoúnta|4|34.94|32.98
+Kyrenia|2|35.34|33.32|1
+Lápithos|2|35.34|33.17|1
+Larnaca|3|34.92|33.63
+Léfka|5|35.11|32.85
+Lefkónoiko|1|35.26|33.73|1
+Leonárisso|1|35.47|34.14|1
+Limassol|4|34.68|33.04
+Liopétri|1|35.01|33.89
+Livádia|3|34.96|33.63
+Lýmpia|5|35.00|33.46
+Lythrodóntas|5|34.95|33.30
+Mámmari|5|35.18|33.20|1
+Meládeia|6|34.99|32.51
+Meneou|3|34.86|33.59
+Méniko|5|35.11|33.14
+Mesógi|6|34.82|32.46
+Mórfou|5|35.20|32.99|1
+Mosfilotí|3|34.95|33.43
+Mouttagiáka|4|34.72|33.10
+Nicosia|5|35.17|33.35
+Ormidhia|3|34.99|33.78
+Páchna|4|34.78|32.79
+Páno Defterá|5|35.08|33.27
+Páno Polemídia|4|34.71|32.99
+Paphos|6|34.78|32.42
+Paralímni|1|35.04|33.98
+Parekklisha|4|34.75|33.16
+Pégeia|6|34.88|32.38
+Peléndri|4|34.90|32.97
+Péra|5|35.03|33.25
+Pérgamos|3|35.04|33.71|1
+Peristeróna|5|35.13|33.08
+Perivólia|3|34.83|33.58
+Pissoúri|4|34.67|32.70
+Polémi|6|34.89|32.51
+Pólis|6|35.03|32.43
+Protaras|1|35.01|34.06
+Psevdás|3|34.94|33.46
+Psimolofou|5|35.06|33.26
+Pýla|3|35.00|33.69
+Pyrgos|4|34.74|33.18
+Rizokárpaso|1|35.60|34.38|1
+Sotíra|4|34.71|32.86
+Stróvolos|5|35.15|33.33
+Tála|6|34.84|32.43
+Tersefánou|3|34.85|33.55
+Trachóni||34.66|32.97
+Tríkomo|1|35.29|33.89|1
+Tróodos|4|34.92|32.88
+Troúlloi|3|35.03|33.62
+Tsáda|6|34.84|32.47
+Tsada - Tremithousa - Tala (Borders)|6|34.83|32.45
+Tséri|5|35.07|33.32
+Voróklini|3|34.98|33.66
+Xylofágou|3|34.98|33.85
+Xylotymbou|3|35.02|33.74
+Ýpsonas|4|34.69|32.96

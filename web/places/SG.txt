@@ -1,0 +1,118 @@
+Asia/Singapore|Asia/Kuala_Lumpur
+
+Admiralty||1.44|103.80
+Alexandra Estate||1.29|103.82
+Anak Bukit||1.34|103.77
+Ang Mo Kio New Town||1.38|103.84
+Bangkit||1.38|103.77
+Bedok New Town||1.33|103.94
+Bencoolen||1.30|103.85
+Bishan New Town||1.35|103.85
+Boon Lay||1.31|103.69
+Braddell Heights Estate||1.35|103.87
+Brickworks Estate||1.29|103.81
+Bugis||1.30|103.85
+Bukit Batok New Town||1.36|103.76
+Bukit Ho Swee Estate||1.29|103.83
+Bukit Mandai Village||1.41|103.76
+Bukit Merah Estate||1.28|103.82
+Bukit Panjang New Town||1.38|103.76
+Bukit Timah||1.33|103.79
+Bulim||1.37|103.72
+Changi Village||1.39|103.99
+Choa Chu Kang New Town||1.38|103.75
+Clementi Housing Estate||1.32|103.76
+Dairy Farm||1.37|103.77
+Dover||1.30|103.78
+Eunos||1.32|103.90
+Faber Hills||1.32|103.76
+Fajar||1.38|103.77
+Farrer Park||1.31|103.85
+Geylang||1.32|103.89
+Ghim Moh||1.31|103.79
+HarbourFront||1.27|103.82
+Henderson Estate||1.29|103.82
+Hillcrest Park||1.33|103.81
+Holland Drive||1.31|103.79
+Holland Village||1.31|103.79
+Hong Kah||1.36|103.72
+Hougang New Town||1.36|103.89
+Institution Hill||1.30|103.83
+Jelebu||1.38|103.76
+Jurong East||1.33|103.74
+Jurong Town||1.33|103.72
+Jurong West||1.35|103.72
+Kaki Bukit Estate||1.34|103.91
+Kallang||1.33|103.87
+Kampong Java Teban||1.33|103.73
+Kampong Loyang||1.38|103.96
+Kampong Pasir Ris||1.38|103.93
+Kampong Potong Pasir||1.33|103.87
+Kampong Ubi||1.32|103.90
+Kampong Ulu Pandan||1.35|103.75
+Kangkar||1.38|103.90
+Keat Hong Village||1.38|103.74
+Kembangan||1.32|103.91
+Kent Ridge||1.29|103.78
+Lam San Village||1.38|103.73
+Lavender||1.31|103.86
+Leedon Park||1.32|103.79
+Leonie Hill||1.30|103.83
+Loyang||1.38|103.97
+Lucky Hills||1.33|103.95
+MacPherson||1.33|103.88
+Margaret Drive||1.30|103.81
+Marina Bay||1.28|103.86
+Marine Parade||1.30|103.91
+Marsiling||1.43|103.77
+Matilda Estate||1.40|103.90
+Mount Emily Park||1.30|103.85
+Mount Vernon||1.34|103.90
+Nature Reserve||1.37|103.78
+Newton||1.31|103.84
+Novena||1.32|103.84
+One North||1.30|103.79
+One Tree Hill||1.30|103.83
+Outram Park||1.28|103.84
+Oxley||1.30|103.84
+Pandan Valley||1.32|103.78
+Pasir Panjang||1.29|103.77
+Pasir Ris New Town||1.37|103.95
+Paya Lebar||1.35|103.89
+Peng Siang||1.38|103.74
+Punggol||1.41|103.91
+Queenstown Estate||1.29|103.80
+Radin Mas||1.27|103.82
+River Valley||1.30|103.84
+Rochor||1.30|103.85
+Saujana||1.38|103.77
+Sembawang Estate||1.45|103.83
+Sembawang Hills Estate||1.37|103.83
+Sengkang New Town||1.39|103.89
+Senja||1.39|103.76
+Sennett Estate||1.33|103.87
+Sentosa||1.25|103.83
+Serangoon||1.36|103.90
+Serangoon Garden||1.36|103.86
+Serangoon New Town||1.35|103.87
+Simei New Town||1.34|103.96
+Singapore||1.29|103.85
+Somapah||1.34|103.96
+Sungai Simpang||1.44|103.83
+Tai Seng||1.34|103.90
+Tampines Estate||1.36|103.94
+Tampines New Town||1.35|103.95
+Tanglin||1.32|103.82
+Tanglin Halt||1.30|103.80
+Teck Whye||1.38|103.75
+Telok Blangah||1.27|103.81
+Thomson||1.35|103.84
+Tiong Bahru Estate||1.28|103.83
+Toa Payoh New Town||1.34|103.85
+Ulu Bedok||1.33|103.93
+West Coast Village||1.32|103.75
+Woodlands||1.44|103.79
+Woodlands North Coast||1.45|103.78|1
+Yew Tee||1.40|103.75
+Yio Chu Kang||1.39|103.85
+Yishun New Town||1.43|103.83

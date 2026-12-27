@@ -1,0 +1,24 @@
+Africa/El_Aaiun|Africa/Nouakchott|Africa/Casablanca
+
+Amgala||26.29|-11.14
+Bir Anzarane||23.89|-14.54
+Bir Ganduz||21.60|-16.45
+Bir Ghandouz||22.05|-16.75
+Boujdour||26.13|-14.49
+Bu Craa||26.35|-12.78
+Dakhla||23.68|-15.96
+Daoura||27.46|-12.99|2
+Dchira||27.03|-13.05
+El Aargub||23.61|-15.87
+El Marsa||27.10|-13.42
+Foum el Oued||27.17|-13.40
+Haouza||27.10|-11.01
+Jraifia||24.91|-14.82
+Laayoune||27.14|-13.19
+La Güera||20.83|-17.09|1
+Lemsid||26.54|-13.84
+Meharrize||26.15|-11.07|1
+Oum Dreyga||24.10|-13.30
+Tichla||21.58|-14.97
+Tifariti||26.16|-10.56|1
+Uad Damran||27.46|-12.99|2

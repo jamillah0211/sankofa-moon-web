@@ -1,0 +1,575 @@
+Asia/Karachi|Asia/Kabul|Asia/Tehran|Asia/Kolkata
+Azad Kashmir|Balochistan|Gilgit-Baltistan|Islamabad|Khyber Pakhtunkhwa|Punjab|Sindh
+Abbottabad|4|34.15|73.21
+Abdul Khel|4|32.40|70.91
+Adilpur|6|27.94|69.32
+Ahmadpur East|5|29.14|71.26
+Ahmadpur Sial|5|30.68|71.74
+Akora Khattak|4|34.00|72.13
+Alahabad|5|30.88|74.06
+Aliabad|2|36.31|74.62
+Alik Ghund|1|30.49|67.52
+Alipur|3|33.65|73.18
+Alipur|5|29.38|70.91
+Alizai|4|33.54|70.35
+Alpurai|4|34.92|72.63
+Amangarh|4|34.01|71.93
+Amirabad|4|34.19|73.09
+Arbora|4|34.46|73.06
+Arif Wala|1|26.32|66.30
+Arifwala|5|30.29|73.07
+Ashanagro Koto|4|34.11|72.25
+Athhmuqam||34.59|73.91
+Athmuqam||34.57|73.90
+Attock City|5|33.77|72.36
+Awaran|1|26.46|65.23
+Baddomalhi|5|31.99|74.66
+Badin|6|24.66|68.84
+Baffa|4|34.44|73.22
+Bagarji|6|27.75|68.76
+Bāgh||33.98|73.78
+Bagh|5|31.19|72.35
+Bahawalnagar (Bahāwalnagar District)|5|30.00|73.25
+Bahawalnagar (Okāra District)|5|30.55|73.39
+Bahawalpur|5|29.40|71.68
+Bakhri Ahmad Khan|5|30.74|70.84
+Bandhi|6|26.59|68.30
+Banian|5|32.62|73.99
+Bannu|4|32.99|70.60
+Barishal|2|36.32|74.70
+Barkhan|1|29.90|69.53
+Basirpur|5|30.58|73.84
+Basra|5|32.37|72.70
+Basti Dosa|5|30.79|70.87
+Basti Imam Din Nagar|5|30.41|71.99
+Bat Khela|4|34.62|71.97
+Battagram|4|34.68|73.02
+Batwar Salarzai|4|34.93|71.51
+Begowala|5|32.44|74.27
+Bela|1|26.23|66.31
+Berani|6|25.78|68.81
+Bhag|1|29.04|67.82
+Bhagowal|5|32.44|74.67
+Bhakkar|5|31.63|71.06
+Bhalwal|5|32.27|72.90
+Bhan|6|26.56|67.72
+Bhata|5|33.42|73.30
+Bhaun|5|32.86|72.76
+Bhawana|5|31.57|72.65
+Bhera|5|32.48|72.91
+Bhimber||32.97|74.08
+Bhiria|6|26.91|68.19
+Bhit Shah|6|25.81|68.49
+Bhopalwala|5|32.43|74.36
+Bozdar Wada|6|27.18|68.64
+Bulri|6|24.87|68.33
+Buni|4|36.27|72.26
+Burewala|5|30.17|72.65
+Chak|6|27.86|68.83
+Chak Azam Sahu|5|30.75|73.03
+Chak Eighty-eight -Six Right|5|30.72|73.08
+Chak Eighty Three Twelve L|5|30.28|72.50
+Chak Fifty-six -Four Right|5|30.74|73.09
+Chak Five Hundred Seventy-five|5|31.55|73.83
+Chak Hundred One|5|30.64|72.93
+Chak Jhumra|5|31.57|73.18
+Chak Ninety-eight -Nine Left|5|30.59|73.11
+Chak Ninety-nine -Nine Left|5|30.62|73.12
+Chak Ninety-nine -Six Right|5|30.64|73.00
+Chak One Hundred Eighteen Nine Left|5|30.48|73.06
+Chak One Hundred Eight -Nine Left|5|30.56|73.09
+Chak One Hundred Eighty-eight Nine A Left|5|30.62|72.96
+Chak One Hundred Eighty-five A Nine Left|5|30.56|72.93
+Chak One Hundred Eighty-seven Nine Left|5|30.61|72.96
+Chak One Hundred Eighty-six Nine Left|5|30.59|72.95
+Chak One Hundred Fifty-three -Nine Left|5|30.45|72.99
+Chak One Hundred Forty Nine Left|5|30.50|72.99
+Chak One Hundred Forty-one Nine Left|5|30.52|72.96
+Chak One Hundred Forty-three Nine Left|5|30.53|72.94
+Chak One Hundred Forty-two Nine Left|5|30.55|72.95
+Chak One Hundred Four -Nine Left|5|30.60|73.03
+Chak One Hundred Four Seven Right|5|30.62|72.82
+Chak One Hundred -Nine Left|5|30.59|73.09
+Chak One Hundred Ninety Nine A Left|5|30.63|72.92
+Chak One Hundred Seventeen Nine Left|5|30.50|73.08
+Chak One Hundred Six -Nine Left|5|30.57|73.05
+Chak One Hundred Ten -Nine Left|5|30.56|73.14
+Chak One Hundred Thirty-eight Nine Left|5|30.56|72.97
+Chak One Hundred Thirty-nine Nine Left|5|30.53|72.99
+Chak One Hundred Thirty-two -Nine Left|5|30.62|73.01
+Chak One Hundred Three Seven Right|5|30.62|72.84
+Chak One Hundred Twelve -Nine Left|5|30.54|73.14
+Chak One Hundred Twenty Nine Left|5|30.43|73.05
+Chak One Hundred Twenty-nine -Nine Left|5|30.57|73.01
+Chak One Hundred Twenty-one Nine Left|5|30.43|73.01
+Chak Pindi|5|32.60|73.97
+Chaksawari||33.26|73.79
+Chak Seventy-five - Five Right|5|30.73|73.25
+Chak Sixty-eight-Four Right|5|30.75|73.20
+Chak Sixty-five A Gugera Distributary|5|30.82|73.23
+Chak Thirty-one -Eleven Left|5|30.42|72.70
+Chak Three Ten Left|5|30.58|72.88
+Chakwal|5|32.93|72.85
+Chaman|1|30.92|66.45|1
+Chamber|6|25.29|68.81
+Charhoi||33.30|73.95
+Charsadda|4|34.15|71.74
+Chawinda|5|32.34|74.71
+Cherat Cantonement|4|33.82|71.89
+Chhor|6|25.51|69.78
+Chichawatni|5|30.53|72.69
+Chilas|2|35.41|74.10
+Chiniot|5|31.72|72.98
+Chishtian|5|29.80|72.86
+Chitral|4|35.85|71.79
+Choa Saidan Shah|5|32.72|72.99
+Chowki Jamali|1|28.02|67.92
+Chuhar Jamali|6|24.39|67.99
+Chuhar Kana|5|31.75|73.80
+Chunian|5|30.97|73.98
+Dadhar|1|29.47|67.65
+Dadu|6|26.73|67.78
+Daggar|4|34.51|72.48
+Daharki|6|28.05|69.70
+Daira Din Panah|5|30.57|70.94
+Dajal|5|29.56|70.38
+Dalbandin|1|28.89|64.41
+Dambudas|2|35.60|75.22
+Dandot RS|5|32.64|72.97
+Daromehar|6|24.79|68.18
+Darya Khan|5|31.78|71.10
+Darya Khan Marri|6|26.68|68.29
+Daska|5|32.32|74.35
+Dasu|4|35.29|73.29
+Datta Khel|4|32.91|69.74
+Daud Khel|5|32.88|71.57
+Daulatpur|6|26.50|67.97
+Daultala|5|33.19|73.14
+Daur|6|26.46|68.32
+Dayal||33.31|73.70
+Dera Allahyar|1|28.37|68.35
+Dera Bugti|1|29.04|69.16
+Dera Ghazi Khan|5|30.05|70.64
+Dera Ismail Khan|4|31.83|70.90
+Dera Murad Jamali|1|28.55|68.22
+Dhanot|5|29.58|71.75
+Dhaunkal|5|32.41|74.14
+Dhirkot||34.04|73.58
+Dhoro Naro|6|25.50|69.57
+Digri|6|25.16|69.11
+Dijkot|5|31.22|73.00
+Dil Sher Brohi|6|28.05|68.07
+Dinan Bashnoian Wala|5|29.77|73.27
+Dinga|5|32.64|73.72
+Dipalpur|5|30.67|73.65
+Diplo|6|24.47|69.58
+Dittewal|5|32.60|73.99
+Doaba|4|33.42|70.74
+Dokri|6|27.37|68.10
+Dregun|4|34.60|73.59
+Duki|1|30.15|68.57
+Dullewala|5|31.83|71.44
+Dunga Bunga|5|29.75|73.24
+Dunyapur|5|29.80|71.74
+Dursh Khela|4|35.00|72.45
+Eidghah|2|35.35|74.86
+Eminabad|5|32.04|74.26
+Faisalabad|5|31.42|73.09
+Faqirwali|5|29.47|73.03
+Faruka|5|31.89|72.41
+Fatehjang|5|33.56|72.64
+Fatehpur||33.49|74.11
+Fatehpur|5|31.18|71.20
+Fazilpur|5|32.18|75.07
+Fort Abbas|5|29.19|72.86
+Gadani|1|25.12|66.73
+Gahkuch|2|36.18|73.76
+Gambat|6|27.35|68.52
+Gandakha|1|28.01|67.85
+Gandava|1|28.61|67.49
+Garhi Dupatta||34.23|73.62
+Garhi Khairo|6|28.06|67.98
+Garhiyasin|6|27.91|68.51
+Garh Maharaja|5|30.83|71.90
+Gharo|6|24.74|67.59
+Ghauspur|6|28.14|69.08
+Ghotki|6|28.00|69.32
+Gilgit|2|35.92|74.31
+Gojra|5|31.15|72.68
+Goth Faridabad|6|27.46|68.23
+Goth Garelo|6|27.44|68.08
+Goth Phulji|6|26.88|67.68
+Goth Radhan|6|27.20|67.95
+Goth Shams Pir|6|24.84|66.92
+Gujar Khan|5|33.25|73.30
+Gujranwala|5|32.16|74.19
+Gujrat|5|32.57|74.08
+Gulishah Kach|4|32.67|70.34
+Gwadar|1|25.12|62.33
+Hadali|5|32.64|74.57
+Hafizabad|5|32.07|73.69
+Hajira||33.77|73.89
+Haji Shah|5|33.88|72.33
+Hala|6|25.81|68.42
+Hangu|4|33.53|71.06
+Harappa|5|30.63|72.87
+Haripur|4|34.00|72.93
+Harnai|1|30.10|67.94
+Harnoli|5|32.28|71.55
+Harunabad|5|29.61|73.14
+Hasilpur|5|29.69|72.55
+Hattiān Bāla||34.17|73.73
+Hattian Bala||34.17|73.74
+Havelian|4|34.05|73.16
+Haveli Lakha|5|30.45|73.69
+Hazro City|5|33.91|72.49
+Hingorja|6|27.21|68.42
+Hub|1|25.03|66.89
+Hujra Shah Muqim|5|30.74|73.82
+Hyderabad|6|25.40|68.38
+Inzari|4|34.67|71.39
+Islamabad|3|33.72|73.04
+Islamgarh||33.19|73.84
+Islamkot|6|24.70|70.18
+Jacobabad|6|28.28|68.44
+Jaglot|2|35.69|74.62
+Jahangira|4|33.96|72.22
+Jahanian|5|30.04|71.82
+Jahanian Shah|5|31.81|72.28
+Jalalpur Jattan|5|32.64|74.21
+Jalalpur Pirwala|5|29.51|71.22
+Jamgah|5|33.90|72.29
+Jampur|5|29.64|70.60
+Jamrud|4|34.00|71.38
+Jām Sāhib|6|26.30|68.63
+Jamshoro|6|25.44|68.28
+Jand|5|33.43|72.02
+Jandiala Sher Khan|5|31.82|73.92
+Jaranwala|5|31.33|73.42
+Jati|6|24.35|68.27|3
+Jatoi Shimali|5|29.52|70.84
+Jauharabad|5|32.29|72.28
+Jhang City|5|31.31|72.33
+Jhang Sadr|5|31.27|72.32
+Jhawarian|5|32.36|72.62
+Jhelum|5|32.93|73.73
+Jhol|6|25.96|68.89
+Jiwani|1|25.05|61.75|2
+Johi|6|26.69|67.61
+Kabal|4|34.79|72.28
+Kabirwala|5|30.40|71.86
+Kadhan|6|24.48|68.99
+Kahna Nau|5|31.37|74.37
+Kahror Pakka|5|29.62|71.91
+Kahuta|5|33.59|73.39
+Kakad Wari Dir Upper|4|35.00|72.07
+Kalabagh|5|32.96|71.55
+Kalaswala|5|32.20|74.65
+Kalat|1|29.03|66.59
+Kaleke Mandi|5|31.98|73.60
+Kallar Kahar|5|32.78|72.70
+Kalur Kot|5|32.16|71.27
+Kamalia|5|30.73|72.65
+Kamar Mushani|5|32.84|71.36
+Kambar|6|27.59|68.00
+Kamoke|5|31.98|74.22
+Kamra (Attock District)|5|33.85|72.39
+Kamra (Rawalpindi District)|5|33.75|73.51
+Kandhkot|6|28.25|69.18
+Kandiari|6|26.92|68.52
+Kandiaro|6|27.06|68.21
+Kanganpur|5|30.76|74.12
+Karachi|6|24.86|67.01
+Karachi University Employees Co-operative Housing Society|6|24.96|67.12
+Karak|4|33.12|71.09
+Karaundi|6|26.90|68.41
+Karimabad|2|36.33|74.66
+Kario Ghanwar|6|24.81|68.60
+Karor|5|31.22|70.95
+Kashmor|6|28.43|69.58
+Kasur|5|31.12|74.45
+Kaure Shah Zerin|5|30.84|73.11
+Keshupur|5|32.26|72.50
+Keti Bandar|6|24.14|67.45
+Khadan Khak|1|30.75|67.71
+Khadro|6|26.15|68.72
+Khai Gala||33.85|73.83
+Khairpur|6|28.06|69.70
+Khairpur Mir’s|6|27.53|68.76
+Khairpur Nathan Shah|6|27.09|67.73
+Khairpur Tamewah|5|29.58|72.24
+Khalabat|4|34.06|72.89
+Khandowa|5|32.74|72.73
+Khanewal|5|30.30|71.93
+Khangah Dogran|5|31.83|73.62
+Khangarh|5|29.91|71.16
+Khanpur|5|28.65|70.66
+Khanpur Mahar|6|27.84|69.41
+Khaplu|2|35.16|76.33
+Khar|4|34.74|71.53
+Kharan|1|28.58|65.42
+Kharian|5|32.82|73.89
+Khewra|5|32.65|73.01
+Khuiratta||33.36|74.03
+Khurarianwala|5|31.50|73.27
+Khushāb|5|32.30|72.35
+Khuzdar|1|27.81|66.61
+Kohat|4|33.58|71.45
+Kohlu|1|29.90|69.23
+Kot Addu|5|30.47|70.97
+Kot Diji|6|27.34|68.71
+Kot Ghulam Muhammad|5|32.33|74.55
+Kot Khaira|5|31.19|72.25
+Kotlai|4|34.79|72.24
+Kotli||33.52|73.90
+Kotli Loharan|5|32.59|74.49
+Kot Malik Barkhurdar|1|30.20|66.99
+Kot Mumin|5|32.19|73.03
+Kot Radha Kishan|5|31.17|74.10
+Kot Rajkour|5|32.41|74.63
+Kotri|6|25.37|68.31
+Kot Samaba|5|28.55|70.47
+Kot Sultan|5|30.77|70.93
+Kulachi|4|31.93|70.46
+Kundian|5|32.46|71.48
+Kunjah|5|32.53|73.97
+Kunri|6|25.18|69.57
+Kuri Dulal|5|33.38|73.26
+Kurkali Sindh Pakistan|6|25.94|68.82
+Lachi|4|33.38|71.34
+Ladhewala Waraich|5|32.16|74.12
+Lahore|5|31.56|74.35
+Lakhi|6|27.85|68.70
+Lakki|4|32.61|70.91
+Lala Musa|5|32.70|73.96
+Lalian|5|31.82|72.80
+Landi Kotal|4|34.10|71.14
+Larkana|6|27.56|68.21
+Lawa|5|32.70|71.93
+Layyah|5|30.96|70.94
+Liliani|5|32.20|72.95
+Lodhran|5|29.53|71.63
+Lollianwala|5|32.66|73.56
+Loralai|1|30.37|68.60
+Mach|1|29.86|67.33
+Madeji|6|27.75|68.45
+Mailsi|5|29.80|72.17
+Malakand|4|34.57|71.93
+Malakwal|5|32.55|73.21
+Malakwal City|5|32.55|73.21
+Malir Cantonment|6|24.94|67.21
+Mamu Kanjan|5|30.83|72.80
+Mananwala|5|31.59|73.69
+Mandi Bahauddin|5|32.59|73.49
+Mangla|5|31.89|72.38
+Manhala|5|31.53|74.55
+Manjhand|6|25.91|68.24
+Mankera|5|31.39|71.44
+Mansehra|4|34.33|73.20
+Mardan|4|34.20|72.05
+Mastung|1|29.80|66.85
+Matiari|6|25.60|68.45
+Matli|6|25.04|68.66
+Mehar|6|27.18|67.82
+Mehmand Chak|5|32.79|73.82
+Mian Channun|5|30.44|72.36
+Mian Sahib|6|28.15|68.64
+Mianwali|5|32.58|71.53
+Minchinabad|5|30.16|73.57
+Mingora|4|34.78|72.36
+Miran Shah|4|33.00|70.07
+Mirdad Muafi|5|30.68|72.93
+Miro Khan|6|27.76|68.09
+Mirpur Bhtoro|6|24.73|68.26
+Mirpur Khas|6|25.53|69.01
+Mirpur Mathelo|6|28.02|69.55
+Mirpur Sakro|6|24.55|67.63
+Mirwah Gorchani|6|25.31|69.05
+Mitha Tiwana|5|32.25|72.11
+Mithi|6|24.74|69.80
+Model Town|5|31.48|74.33
+Moro|6|26.66|68.00
+Moza Shahwala|5|30.81|70.85
+Mughalabad|5|33.90|73.43
+Muhammad Moryal Sahito Jo Goth|6|27.17|68.40
+Muhammad Pur|5|30.71|73.02
+Multan|5|30.20|71.48
+Muridke|5|31.80|74.26
+Murree|5|33.91|73.39
+Musa Banda/Musa khan kallay|4|34.03|72.48
+Musa Khel Bazar|1|30.86|69.82
+Mustafabad|5|30.89|73.50
+Muzaffarābād||34.37|73.47
+Muzaffargarh|5|30.07|71.19
+Nabisar|6|25.07|69.64
+Nagir|2|36.28|74.72
+Nankana Sahib|5|31.45|73.71
+Nao Mian Sahib|6|28.15|68.64
+Narang Mandi|5|31.90|74.52
+Narowal|5|32.10|74.87
+Narwanwala|5|31.39|73.58
+Nasirabad|6|27.38|67.92
+Naudero|6|27.67|68.36
+Naukot|6|24.86|69.40
+Naushahra Virkan|5|31.96|73.97
+Naushahro Firoz|6|26.84|68.12
+Nawabshah|6|26.24|68.40
+Nazir Town|5|33.31|73.48
+New Badah|6|27.34|68.03
+New Mirpur City||33.15|73.75
+Nok Kundi|1|28.83|62.75
+Noorabad|4|34.25|71.97
+Noorabad|6|27.85|69.54
+Nowshera|4|34.02|71.98
+Nowshera Cantonment|4|34.00|72.00
+Nowshera Kalan|4|34.02|71.97
+Nushki|1|29.55|66.02
+Oghi|4|34.50|73.01
+Okara|5|30.81|73.45
+Ormara|1|25.21|64.64
+Pabbi|4|34.01|71.79
+Pad Idan|6|26.77|68.30
+Paharpur|4|32.11|70.97
+Pakistan Employees Cooperative Housing Society|6|24.87|67.06
+Pakpattan|5|30.34|73.39
+Pallandri||33.72|73.68
+Panjgur|1|26.97|64.09
+Pano Aqil|6|27.86|69.11
+Parachinar|4|33.90|70.10
+Pasni|1|25.26|63.47
+Pasrur|5|32.26|74.66
+Patan|4|35.11|73.01
+Pattoki|5|31.02|73.85
+Peshawar|4|34.01|71.58
+Phalia|5|32.43|73.58
+Phool Nagar|5|31.20|73.95
+Phulra|4|34.34|73.06
+Pind Dadan Khan|5|32.59|73.04
+Pindi Bhattian|5|31.90|73.27
+Pindi Gheb|5|33.24|72.26
+Pir Jo Goth|6|27.59|68.62
+Pir Mahal|5|30.77|72.43
+Pishin|1|30.58|66.99
+Pithoro|6|25.51|69.38
+Qabula|5|30.18|73.07
+Qadirpur Ran|5|30.29|71.67
+Qila Abdullah|1|30.73|66.66
+Qila Saifullah|1|30.70|68.36
+Qubo Saeed Khan|6|27.87|67.71
+Quetta|1|30.18|67.00
+Rabwah|5|31.76|72.91
+Rahim Yar Khan|5|28.42|70.30
+Raiwind|5|31.25|74.22
+Raja Jang|5|31.22|74.25
+Rajanpur|5|29.10|70.33
+Rajo Khanani|6|24.98|68.85
+Ranipur|6|27.29|68.51
+Rasulnagar|5|32.33|73.78
+Ratodero|6|27.80|68.29
+Rawalakot||33.86|73.76
+Rawalpindi|5|33.60|73.05
+Renala Khurd|5|30.88|73.60
+Risalpur Cantonment|4|34.06|71.99
+Rohri|6|27.69|68.90
+Rojhan|5|28.69|69.95
+Rustam|6|27.97|68.80
+Saddiqabad|5|28.31|70.13
+Sahiwal (Sahiwal District)|5|30.67|73.10
+Sahiwal (Sargodha District)|5|31.97|72.33
+Saidpur|3|33.74|73.07
+Saidu Sharif|4|34.75|72.36
+Sakrand|6|26.14|68.27
+Samaro|6|25.28|69.40
+Sambrial|5|32.48|74.35
+Sanghar|6|26.05|68.95
+Sangla Hill|5|31.72|73.38
+Sanjwal|5|33.76|72.43
+Sann|6|26.04|68.14
+Sarai Alamgir|5|32.90|73.76
+Sarai Naurang|4|32.83|70.78
+Sarai Sidhu|5|30.59|71.97
+Sargodha|5|32.09|72.67
+Sarni|4|34.32|73.05
+Sehnsa||33.51|73.75
+Sehwan|6|26.42|67.86
+Setharja Old|6|27.21|68.47
+Shabqadar|4|34.22|71.55
+Shahdad Kot|6|27.85|67.91
+Shahdadpur|6|25.93|68.62
+Shahkot|5|31.57|73.49
+Shahpur|5|32.27|72.47
+Shahpur Chakar|6|26.15|68.65
+Shahr Sultan|5|29.58|71.02
+Shakargarh|5|32.26|75.16
+Sharifabad|5|33.43|73.36
+Sharqpur Sharif|5|31.46|74.10
+Shekhupura|5|31.71|73.99
+Shigar|2|35.42|75.74
+Shikarpur|6|27.96|68.64
+Shingli Bala|4|34.68|72.98
+Shinpokh|4|34.33|71.18|1
+Shooli Bazar|1|25.57|62.14
+Shorkot|4|31.91|70.88
+Shujaabad|5|29.88|71.29
+Sialkot|5|32.49|74.53
+Sibi|1|29.54|67.88
+Sillanwali|5|31.83|72.54
+Sinjhoro|6|26.03|68.81
+Sita Road|6|27.03|67.85
+Skardu|2|35.30|75.63
+Sobhodero|6|27.30|68.40
+Sodhri|5|32.46|74.18
+Sohbatpur|1|28.52|68.54
+Sook Kalan|5|32.60|74.15
+Sukheke Mandi|5|31.87|73.51
+Sukkur|6|27.70|68.86
+Surab|1|28.49|66.26
+Surkhpur|5|32.72|74.45
+Swabi|4|34.12|72.47
+Taftan|1|28.95|61.59
+Talagang|5|33.07|71.93
+Talagang (Chakwal District)|5|32.93|72.42
+Talamba|5|30.53|72.24
+Talhar|6|24.88|68.81
+Tandlianwala|5|31.03|73.13
+Tando Adam|6|25.77|68.66
+Tando Allahyar|6|25.46|68.72
+Tando Bago|6|24.79|68.97
+Tando Jam|6|25.43|68.53
+Tando Mitha Khan|6|26.00|69.20
+Tando Muhammad Khan|6|25.12|68.54
+Tangi|4|34.30|71.65
+Tangwani|6|28.28|69.00
+Tank|4|32.22|70.38
+Taunsa|5|30.70|70.65
+Thal|4|35.48|72.24
+Thamewali|5|32.78|71.78
+Tharu Shah|6|26.94|68.12
+Thatta|6|24.75|67.92
+Thul|6|28.24|68.78
+Tibbi Jay Singh|5|30.88|73.22
+Timargara|4|34.83|71.84
+Toba Tek Singh|5|30.97|72.48
+Tolti|2|35.03|76.09
+Topi|4|34.07|72.62
+Tordher|4|33.99|72.29
+Turbat|1|26.00|63.05
+Ubauro|6|28.16|69.73
+Umarkot|6|25.36|69.74
+Upper Dir|4|35.21|71.88
+Usta Muhammad|1|28.18|68.04
+Uthal|1|25.81|66.62
+Utmanzai|4|34.19|71.76
+Vihari|5|30.04|72.36
+Wah Cantt|5|33.77|72.75
+Wana|4|32.30|69.57
+Warah|6|27.45|67.80
+Washuk|1|27.73|64.81
+Wazirabad|5|32.44|74.12
+Yazman|5|29.12|71.74
+Yougu|2|35.18|76.16
+Zafarwal|5|32.34|74.90
+Zahir Pir|5|28.81|70.52
+Zaida|4|34.06|72.47
+Zhob|1|31.34|69.45
+Ziarat|1|30.38|67.73

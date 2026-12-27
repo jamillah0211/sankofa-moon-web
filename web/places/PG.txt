@@ -1,0 +1,54 @@
+Pacific/Port_Moresby|Pacific/Bougainville|Pacific/Guadalcanal
+Bougainville|Central Province|Chimbu Province|East New Britain Province|East Sepik Province|Eastern Highlands Province|Enga Province|Gulf Province|Hela Province|Jiwaka Province|Madang Province|Manus Province|Milne Bay Province|Morobe Province|National Capital|New Ireland|Oro Province|Sandaun Province|Southern Highlands Province|West New Britain Province|Western Highlands Province|Western Province
+Aitape|17|-3.14|142.35
+Alotau|12|-10.32|150.46
+Ambunti|4|-4.22|142.82
+Angoram Village|4|-4.05|144.07
+Arawa||-6.23|155.57|1
+Bereina|1|-8.63|146.51
+Buka||-5.43|154.67|1
+Bulolo|13|-7.20|146.64
+Daru|21|-9.08|143.21
+Finschhafen|13|-6.60|147.85
+Goroka|5|-6.08|145.39
+Ialibu|18|-6.28|143.99
+Ihu|7|-7.90|145.39
+Kainantu|5|-6.29|145.87
+Kandrian|19|-6.21|149.55
+Kavieng|15|-2.57|150.80
+Kerema|7|-7.96|145.77
+Kieta||-6.21|155.63|2
+Kimbe|19|-5.55|150.14
+Kiunga|21|-6.12|141.29
+Kokoda|16|-8.88|147.74
+Kokopo|3|-4.34|152.27
+Kulumadau|12|-9.09|152.72
+Kundiawa|2|-6.02|144.97
+Kurumul|9|-5.86|144.63
+Kwikila|1|-9.82|147.66
+Lae|13|-6.72|147.00
+Lelefiru|7|-8.08|146.06
+Londolovit|15|-3.07|152.64
+Lorengau|11|-2.03|147.27
+Madang|10|-5.22|145.79
+Mendi|18|-6.15|143.66
+Minj|9|-5.91|144.69
+Morehead|21|-8.71|141.64
+Mount Hagen|20|-5.86|144.23
+Namatanai|15|-3.66|152.44
+Panguna||-6.32|155.48|1
+Popo|7|-8.18|146.28
+Popondetta|16|-8.77|148.23
+Porgera|6|-5.46|143.15
+Port Moresby|14|-9.48|147.15
+Rabaul|3|-4.20|152.16
+Rauna|20|-5.74|144.29
+Samarai|12|-10.61|150.66
+Silo Number 1|7|-8.04|145.88
+Tabubil|21|-5.27|141.23
+Tari|8|-5.84|142.95
+Uritai|7|-8.21|146.14
+Vanimo|17|-2.68|141.30
+Wabag|6|-5.49|143.72
+Wau|13|-7.34|146.72
+Wewak|4|-3.55|143.63

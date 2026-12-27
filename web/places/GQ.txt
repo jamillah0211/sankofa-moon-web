@@ -1,0 +1,28 @@
+Africa/Malabo|Africa/Douala|Africa/Libreville
+Annobon|Bioko Norte|Bioko Sur|Centro Sur|Djibloho|Kié-Ntem|Litoral|Wele-Nzas
+Abaamang|7|1.68|10.63
+Aconibe|7|1.30|10.94
+Acurenam|3|1.03|10.65
+Añisoc|7|1.87|10.77
+Aual||-1.45|5.63
+Ayene|7|1.86|10.69
+Bata|6|1.86|9.77
+Bicurga|3|1.58|10.47
+Bitica|6|1.43|9.62
+Ciudad de la Paz|4|1.59|10.82
+Cogo|6|1.08|9.69
+Ebebiyin|5|2.15|11.33|1
+Evinayong|3|1.44|10.55
+Luba|2|3.46|8.55
+Machinda|6|1.88|9.95|1
+Malabo|1|3.76|8.78
+Mbini|6|1.58|9.61
+Mikomeseng|5|2.14|10.61|1
+Mongomo|7|1.63|11.31|2
+Ncue|5|2.02|10.47|1
+Nsang|5|2.02|10.95|1
+Nsok|7|1.13|11.27|2
+Rebola|1|3.72|8.83
+Río Campo|6|2.34|9.82|1
+San Antonio de Palé||-1.41|5.63
+Santiago de Baney|1|3.70|8.91

@@ -1,0 +1,620 @@
+Europe/Bratislava|Europe/Warsaw|Europe/Vienna|Europe/Budapest|Europe/Prague
+Banská Bystrica Region|Bratislava Region|Košice Region|Nitra Region|Prešov Region|Trenčín Region|Trnava Region|Žilina Region
+Abraham||48.52|18.62
+Abrahám|6|48.25|17.62
+Alekšince|3|48.37|17.95
+Andovce|3|47.99|18.11
+Báb|3|48.31|17.87
+Badín||48.66|19.12
+Báhoň|1|48.31|17.45
+Bajč|3|47.93|18.21
+Bánov|3|48.05|18.19
+Bánovce nad Bebravou|5|48.72|18.26
+Banská Belá||48.47|18.93
+Banská Bystrica||48.74|19.15
+Banská Štiavnica||48.45|18.91
+Bardejov|4|49.29|21.27
+Bátorove Kosihy|3|47.83|18.42
+Beladice|3|48.34|18.29
+Belá nad Cirochou|4|48.97|22.11
+Beluša|5|49.06|18.33
+Bernolákovo|1|48.20|17.30
+Biely Kostol|6|48.37|17.53
+Bíňa|3|47.92|18.64
+Blatné|1|48.27|17.42
+Bohdanovce nad Trnavou|6|48.43|17.54
+Bojnice|5|48.79|18.59
+Boleráz|6|48.47|17.49
+Bolešov|5|48.99|18.16
+Borovce|6|48.57|17.75
+Borský Mikuláš|6|48.63|17.21
+Borský Svätý Jur|6|48.61|17.05
+Bošáca|5|48.83|17.84
+Bošany|5|48.58|18.25
+Branč|3|48.22|18.14
+Bratislava|1|48.15|17.11
+Bratislava - Vajnory|1|48.21|17.21
+Brekov|4|48.91|21.84
+Breza|7|49.39|19.38
+Brezno||48.80|19.64
+Brezová pod Bradlom|5|48.66|17.54
+Brodské|6|48.69|17.01
+Brusno||48.79|19.38
+Brusno|5|48.77|18.72
+Budmerice|1|48.36|17.41
+Bystrany|2|48.95|20.76
+Bystričany|5|48.66|18.52
+Bytča|7|49.22|18.56
+Bzince pod Javorinou|5|48.79|17.77
+Cabaj-Čápor|3|48.24|18.03
+Čachtice|5|48.71|17.79
+Čadca|7|49.44|18.79
+Čakajovce|3|48.37|18.04
+Čalovec|3|47.82|17.99
+Čaňa|2|48.61|21.33
+Čáry|6|48.66|17.09
+Častá|1|48.40|17.36
+Čata|3|47.95|18.65
+Čataj|1|48.27|17.48
+Čečejovce|2|48.59|21.07
+Čechynce|3|48.25|18.16
+Čeľadice|3|48.33|18.24
+Čenkovce|6|48.11|17.43
+Čereňany|5|48.64|18.49
+Cerová|5|48.57|18.52
+Cerová|6|48.59|17.38
+Chminianska Nová Ves|4|49.00|21.08
+Chocholná-Velčice|5|48.87|17.95
+Chorvátsky Grob|1|48.23|17.29
+Chorvátsky Grob - Čierna Voda|1|48.22|17.23
+Chrenovec-Brusno|5|48.78|18.73
+Chtelnica|6|48.57|17.62
+Číčov|3|47.77|17.77
+Čierna Voda|6|48.13|17.65
+Čierne|7|49.49|18.82|1
+Čierne Kľačany|3|48.35|18.42
+Čierny Balog||48.75|19.65
+Cífer|6|48.32|17.49
+Cigeľ|5|48.71|18.64
+Čilizská Radvaň|6|47.83|17.70
+Dechtice|6|48.55|17.60
+Dedinka pri Dunaji|1|48.18|17.35
+Detva||48.56|19.42
+Devín|1|48.17|16.98|2
+Devínska Nová Ves|1|48.21|16.98
+Diakovce|3|48.13|17.84
+Dlhé diely|1|48.15|17.05
+Dobšiná|2|48.82|20.37
+Dohňany|5|49.15|18.29
+Dojč|6|48.68|17.25
+Doľany|1|48.42|17.38
+Dolná Breznica|5|49.08|18.26
+Dolná Krupá|6|48.48|17.55
+Dolná Streda|6|48.27|17.75
+Dolná Súča|5|48.96|18.03
+Dolné Kočkovce|5|49.09|18.33
+Dolné Obdokovce|3|48.31|18.21
+Dolné Orešany|6|48.44|17.43
+Dolné Vestenice|5|48.70|18.40
+Dolný Kubín|7|49.21|19.30
+Dolný Štál|6|47.93|17.72
+Domaša|3|48.01|18.66
+Drietoma|5|48.89|17.95
+Družstevná pri Hornáde|2|48.79|21.24
+Dubnica nad Váhom|5|48.96|18.17
+Dubová|1|48.37|17.34
+Dubovany|6|48.53|17.73
+Dúbravka|1|48.19|17.04
+Dudince||48.17|18.89
+Dulovce|3|47.87|18.27
+Dunajská Lužná|1|48.08|17.26
+Dunajská Streda|6|47.99|17.61
+Dvory nad Žitavou|3|47.99|18.27
+Farná|3|48.01|18.51
+Fiľakovo||48.27|19.82
+Fričovce|4|49.02|20.96
+Gabčíkovo|6|47.89|17.58
+Gajary|1|48.47|16.93
+Galanta|6|48.19|17.73
+Gánovce|4|49.03|20.33
+Gbelany|7|49.21|18.84
+Gbelce|3|47.85|18.51
+Gbely|6|48.72|17.12
+Geča|2|48.63|21.31
+Gelnica|2|48.86|20.94
+Gemerská Hôrka|2|48.53|20.38
+Gemerská Poloma|2|48.72|20.48
+Gerlachov|4|49.32|21.12
+Giraltovce|4|49.11|21.52
+Golianovo|3|48.27|18.19
+Hájske|3|48.25|17.87
+Hamuliakovo|1|48.04|17.25
+Handlová|5|48.73|18.76
+Hanušovce nad Topľou|4|49.03|21.50
+Harichovce|2|48.96|20.58
+Hažlín|4|49.30|21.42
+Hertník|4|49.21|21.24
+Hlohovec|6|48.43|17.80
+Hnúšťa||48.57|19.95
+Holíč|6|48.81|17.16
+Holice|6|47.99|17.48
+Horná Kráľová|3|48.25|17.91
+Horná Poruba|5|48.94|18.30
+Horná Potôň|6|48.04|17.49
+Horná Súča|5|48.97|17.98
+Horné Orešany|6|48.47|17.44
+Horné Saliby|6|48.12|17.76
+Horné Srnie|5|48.99|18.10
+Horný Bar|6|47.95|17.46
+Horný Vadičov|7|49.28|18.89
+Hostie|3|48.45|18.44
+Hranovnica|4|48.99|20.31
+Hriňová||48.58|19.53
+Hrnčiarovce nad Parnou|6|48.34|17.57
+Hrochoť||48.66|19.31
+Hrubá Borša|1|48.18|17.48
+Hrubý Šúr|1|48.17|17.42
+Hruštín|7|49.32|19.35
+Humenné|4|48.94|21.92
+Huncovce|4|49.12|20.38
+Hurbanovo|3|47.87|18.19
+Hviezdoslavov|6|48.07|17.35
+Hybe|7|49.04|19.83
+Ihľany|4|49.18|20.54
+Ilava|5|49.00|18.24
+Imeľ|3|47.90|18.14
+Ivanka pri Dunaji|1|48.19|17.26
+Ivanka pri Nitre|3|48.24|18.12
+Ivanovce|5|48.83|17.91
+Iža|3|47.75|18.23
+Jablonec|1|48.33|17.45
+Jablonica|6|48.61|17.42
+Jablonové|1|48.35|17.10
+Jakubov|1|48.42|16.93
+Jarok|3|48.28|17.96
+Jarovce|1|48.06|17.11
+Jarovnice|4|49.06|21.06
+Jaslovské Bohunice|6|48.48|17.65
+Jasov|2|48.68|20.98
+Jelenec|3|48.38|18.22
+Jelka|6|48.15|17.51
+Jelšava||48.63|20.24
+Jurské|4|49.20|20.53
+Kalinkovo|1|48.06|17.25
+Kálna|3|48.20|18.52
+Kamenec pod Vtáčnikom|5|48.67|18.55
+Kamenica nad Cirochou|4|48.93|22.00
+Kameničná|3|47.82|18.04
+Kamenín|3|47.89|18.64
+Kamenný Most|3|47.85|18.66
+Kanianka|5|48.82|18.59
+Karlova Ves|1|48.15|17.06
+Kátlovce|6|48.52|17.61
+Kavečany|2|48.78|21.21
+Kecerovce|2|48.83|21.41
+Kežmarok|4|49.14|20.43
+Kľačno|5|48.92|18.66
+Klasov|3|48.28|18.26
+Klenovec||48.60|19.89
+Klokočov|2|48.81|22.03
+Kľušov|4|49.25|21.26
+Kolárovice|7|49.27|18.53
+Kolárovo|3|47.92|17.98
+Kolíňany|3|48.36|18.20
+Kolta|3|48.02|18.41
+Komárno (Okres Komárno)|3|47.76|18.12
+Komárno (Okres Nové Zámky)|3|48.12|18.32
+Komjatice|3|48.16|18.17
+Komjatná|7|49.15|19.24
+Kopčany|6|48.79|17.11
+Koš|5|48.74|18.59
+Košeca|5|49.01|18.26
+Košecké Podhradie|5|48.97|18.31
+Košice|2|48.71|21.26
+Kostolište|1|48.45|16.98
+Kostolné Kračany|6|47.98|17.58
+Kotešová|7|49.24|18.60
+Kováčová||48.60|19.10
+Krakovany|6|48.61|17.75
+Kráľová nad Váhom|3|48.17|17.84
+Kráľová pri Senci|1|48.20|17.45
+Kráľovičove Kračany|6|47.99|17.55
+Kráľovský Chlmec|2|48.42|21.98
+Krasňany|7|49.21|18.89
+Krásnohorské Podhradie|2|48.65|20.60
+Krásno nad Kysucou|7|49.40|18.83
+Kremnica||48.71|18.92
+Krížovany nad Dudváhom|6|48.33|17.67
+Krížová Ves|4|49.19|20.49
+Krompachy|2|48.91|20.88
+Krupina||48.36|19.06
+Kružlov|4|49.31|21.13
+Kuchyňa|1|48.41|17.16
+Kurima|4|49.23|21.45
+Kútniky|6|47.97|17.67
+Kúty|6|48.66|17.03
+Kvetoslavov|6|48.06|17.34
+Kysucké Nové Mesto|7|49.30|18.78
+Kysucký Lieskovec|7|49.34|18.82
+Láb|1|48.37|16.98
+Ladce|5|49.04|18.29
+Lakšárska Nová Ves|6|48.58|17.19
+Lamač|1|48.19|17.05
+Lazany|5|48.82|18.62
+Lazy pod Makytou|5|49.23|18.21|4
+Lednické Rovne|5|49.07|18.28
+Lehnice|6|48.06|17.46
+Lehota|3|48.31|17.99
+Lehota pod Vtáčnikom|5|48.69|18.60
+Lenartov|4|49.31|21.02
+Lendak|4|49.23|20.36|1
+Leopoldov|6|48.45|17.76
+Levice|3|48.22|18.61
+Levoča|4|49.02|20.59
+Liesek|7|49.36|19.67
+Lietava|7|49.17|18.68
+Likavka|7|49.09|19.31
+Limbach|1|48.29|17.22
+Lipany|4|49.15|20.96
+Liptovské Sliače|7|49.06|19.39
+Liptovský Hrádok|7|49.04|19.72
+Liptovský Mikuláš|7|49.08|19.62
+Lomnička|4|49.25|20.57|1
+Lozorno|1|48.33|17.04
+Ľubica|4|49.12|20.45
+Ľubietová||48.75|19.36
+Lubina|5|48.78|17.74
+Ľubotice|4|49.01|21.27
+Lučenec||48.33|19.67
+Lúčky|7|49.13|19.40
+Lukáčovce|3|48.40|17.94
+Lužianky|3|48.35|18.03
+Lysá pod Makytou|5|49.20|18.20
+Machulince|3|48.41|18.43
+Majcichov|6|48.28|17.63
+Makov|7|49.37|18.48
+Malachov||48.71|19.09
+Malacky|1|48.44|17.02
+Malá Maňa|3|48.15|18.26
+Malcov|4|49.30|21.06
+Malé Leváre|1|48.50|16.98
+Malinovo|1|48.15|17.30
+Malý Lapáš|3|48.30|18.18
+Marcelová|3|47.79|18.28
+Margecany|2|48.89|21.01
+Marianka|1|48.25|17.06
+Markušovce|2|48.91|20.63
+Maršová-Rašov|7|49.18|18.51
+Martin|7|49.07|18.92
+Medné|5|49.09|18.29
+Medzev|2|48.70|20.89
+Medzibrod||48.79|19.35
+Medzilaborce|4|49.27|21.90
+Melčice-Lieskové|5|48.84|17.91
+Michal na Ostrove|6|48.02|17.52
+Michalovce|2|48.75|21.92
+Mikušovce|5|49.06|18.21
+Miloslavov|1|48.11|17.30
+Mnichova Lehota|5|48.84|18.06
+Mníšek nad Hnilcom|2|48.80|20.80
+Moča|3|47.76|18.41
+Močenok|3|48.23|17.93
+Modra|1|48.33|17.31
+Modrany|3|47.82|18.35
+Modrý Kameň||48.24|19.33
+Mojmírovce|3|48.21|18.07
+Moldava nad Bodvou|2|48.61|21.00
+Moravské Lieskové|5|48.82|17.80
+Moravský Svätý Ján|6|48.59|17.00
+Mošovce|7|48.91|18.88
+Most pri Bratislave|1|48.14|17.27
+Mútne|7|49.46|19.32
+Mužla|3|47.79|18.60
+Myjava|5|48.76|17.57
+Nálepkovo|2|48.84|20.62
+Námestovo|7|49.41|19.48
+Nána|3|47.81|18.70
+Neded|3|48.02|17.96
+Nedožery-Brezany|5|48.82|18.64
+Nemce||48.76|19.19
+Nemšová|5|48.97|18.12
+Nesluša|7|49.32|18.74
+Nesvady|3|47.93|18.13
+Nitra|3|48.31|18.08
+Nitrianske Hrnčiarovce|3|48.33|18.13
+Nitrianske Pravno|5|48.87|18.63
+Nižná|7|49.31|19.52
+Nová Baňa||48.42|18.64
+Nová Bystrica|7|49.34|19.01
+Nová Dedinka|1|48.19|17.36
+Nová Dubnica|5|48.93|18.15
+Nováky|5|48.71|18.53
+Nová Lesná|4|49.12|20.27
+Nová ľubovňa|4|49.27|20.68
+Nová Ves nad Žitavou|3|48.29|18.32
+Nové Mesto nad Váhom|5|48.76|17.83
+Nové Sady|3|48.42|17.98
+Nové Zámky|3|47.99|18.16
+Novoť|7|49.43|19.27
+Nový Život|6|48.11|17.47
+Obid|3|47.78|18.65
+Obyce|3|48.43|18.46
+Ochodnica|7|49.35|18.79
+Ohrady|6|47.98|17.70
+Okoč|6|47.89|17.81
+Okoličná na Ostrove|3|47.80|17.92
+Olešná|7|49.42|18.68
+Omšenie|5|48.90|18.23
+Opatovce nad Nitrou|5|48.76|18.57
+Opoj|6|48.30|17.64
+Oravská Lesná|7|49.37|19.18
+Oravská Polhora|7|49.53|19.44
+Oravské Veselé|7|49.47|19.38
+Oravský Podzámok|7|49.26|19.36
+Orechová Potôň|6|48.02|17.54
+Oščadnica|7|49.44|18.88
+Ostrov|6|48.63|17.77
+Palárikovo|3|48.04|18.07
+Papradno|5|49.23|18.41
+Partizánske|5|48.63|18.38
+Pata|6|48.28|17.82
+Pavlovce nad Uhom|2|48.61|22.07
+Petrova Ves|6|48.72|17.16
+Petrovice|7|49.26|18.52
+Petržalka|1|48.12|17.13
+Pezinok|1|48.29|17.27
+Piešťany|6|48.59|17.83
+Plavecký Štvrtok|1|48.38|17.00
+Plešivec|2|48.55|20.40
+Plevník-Drienové|5|49.17|18.50
+Pobedim|5|48.65|17.80
+Podbrezová||48.81|19.53
+Podhorany|4|49.24|20.48|1
+Podolínec|4|49.26|20.54|1
+Podunajské Biskupice|1|48.13|17.21
+Podvysoká|7|49.41|18.66
+Pohranice|3|48.33|18.18
+Pohronský Ruskov|3|47.97|18.66
+Polomka||48.85|19.85
+Poltár||48.43|19.79
+Poniky||48.71|19.29
+Poprad|4|49.06|20.30
+Poproč|2|48.71|20.98
+Poruba|5|48.83|18.59
+Považská Bystrica|5|49.12|18.42
+Povina|7|49.31|18.81
+Prakovce|2|48.82|20.90
+Pravenec|5|48.86|18.65
+Predmier|7|49.20|18.53
+Prešov|4|49.00|21.24
+Pribeta|3|47.90|18.32
+Pribylina|7|49.10|19.79
+Prievidza|5|48.77|18.63
+Pruské|5|49.03|18.21
+Pružina|5|49.02|18.48
+Púchov|5|49.12|18.33
+Pusté Úľany|6|48.23|17.57
+Rabča|7|49.49|19.48|1
+Radoľa|7|49.29|18.79
+Radošovce|6|48.77|17.28
+Rajec|7|49.09|18.64
+Rajecké Teplice|7|49.13|18.69
+Raková|7|49.44|18.74
+Rakúsy|4|49.19|20.38
+Ráztočno|5|48.77|18.76
+Reca|1|48.23|17.45
+Revúca||48.68|20.12
+Richnava|2|48.93|20.92
+Rimavská Sobota||48.38|20.02
+Rišňovce|3|48.37|17.89
+Rohovce|6|48.00|17.41
+Rohožník|1|48.46|17.17
+Rosina|7|49.18|18.77
+Rovinka|1|48.10|17.24
+Rožňava|2|48.66|20.54
+Rudina|7|49.29|18.74
+Rudinská|7|49.31|18.72
+Rudňany|2|48.88|20.68
+Rusovce|1|48.05|17.14
+Ružindol|6|48.37|17.49
+Ružomberok|7|49.07|19.31
+Sabinov|4|49.10|21.10
+Šahy|3|48.07|18.95
+Šajdíkove Humence|6|48.65|17.27
+Šaľa|3|48.15|17.88
+Šamorín|6|48.03|17.31
+Šaštín-Stráže|6|48.64|17.15
+Sebedražie|5|48.73|18.62
+Sečovce|2|48.70|21.66
+Sekule|6|48.60|17.00
+Selce||48.76|19.20
+Selec|5|48.78|17.99
+Selice|3|48.10|17.96
+Senec|1|48.22|17.40
+Senica|6|48.68|17.37
+Šenkvice|1|48.30|17.35
+Sereď|6|48.29|17.73
+Šintava|6|48.28|17.76
+Skalica|6|48.84|17.23
+Skalité|7|49.50|18.90|1
+Skalka nad Váhom|5|48.93|18.07
+Sládkovičovo|6|48.20|17.64
+Sl’ažany|3|48.39|18.33
+Sliač||48.62|19.14
+Slovenská Ľupča||48.77|19.28
+Slovenská Ves|4|49.22|20.43|1
+Slovenské Nové Mesto|2|48.40|21.67|3
+Slovenský Grob|1|48.26|17.27
+Smižany|2|48.95|20.52
+Smolenice|6|48.50|17.43
+Snežnica|7|49.27|18.79
+Snina|4|48.99|22.15
+Soblahov|5|48.86|18.07
+Sobotište|6|48.74|17.41
+Sobrance|2|48.74|22.18
+Sokolce|3|47.85|17.83
+Sokolníky|3|48.38|18.11
+Sološnica|1|48.47|17.23
+Šoporňa|6|48.25|17.82
+Špačince|6|48.44|17.61
+Spišská Belá|4|49.19|20.46
+Spišská Nová Ves|2|48.94|20.56
+Spisska Sobota|4|49.06|20.32
+Spišská Stará Ves|4|49.38|20.36|1
+Spišské Podhradie|4|49.00|20.75
+Spišské Vlachy|2|48.95|20.80
+Spišský Štiavnik|4|48.99|20.36
+Stakčín|4|49.00|22.23
+Stará Bystrica|7|49.35|18.95
+Stará Ľubovňa|4|49.30|20.69
+Stará Turá|5|48.78|17.69
+Staré Mesto|1|48.15|17.09
+Staškov|7|49.42|18.69
+Štefanov|6|48.68|17.20
+Štiavnik|7|49.24|18.47
+Štitáre|3|48.35|18.16
+Strážske|2|48.87|21.84
+Štrba|4|49.06|20.08
+Strekov|3|47.90|18.42
+Streženice|5|49.11|18.31
+Stropkov|4|49.20|21.65
+Studienka|1|48.53|17.14
+Stupava|1|48.27|17.03
+Štúrovo|3|47.79|18.72
+Štvrtok na Ostrove|6|48.10|17.35
+Sučany|7|49.10|18.99
+Suchá nad Parnou|6|48.41|17.49
+Šurany|3|48.09|18.18
+Svätoplukovo|3|48.23|18.06
+Svätý Anton||48.42|18.94
+Svätý Jur|1|48.25|17.22
+Svätý Peter|3|47.84|18.25
+Svederník|7|49.27|18.65
+Svidník|4|49.31|21.57
+Svinná|5|48.79|18.16
+Svit|4|49.06|20.21
+Svodín|3|47.91|18.50
+Svrčinovec|7|49.48|18.80|1
+Tekovské Lužany|3|48.10|18.54
+Tekovské Nemce|3|48.36|18.53
+Telgárt||48.85|20.19
+Teplička nad Váhom|7|49.22|18.80
+Terchová|7|49.26|19.03
+Tesárske Mlyňany|3|48.33|18.35
+Tešedíkovo|3|48.11|17.85
+Tisovec||48.68|19.94
+Tlmače|3|48.29|18.53
+Tomášikovo|6|48.08|17.69
+Tomášov|1|48.14|17.34
+Topoľčany|3|48.56|18.17
+Topoľčianky|3|48.42|18.41
+Topoľníky|6|47.97|17.79
+Tornaľa||48.42|20.33
+Trebatice|6|48.60|17.75
+Trebišov|2|48.63|21.72
+Trenčianska Turná|5|48.85|18.02
+Trenčianske Jastrabie|5|48.80|18.11
+Trenčianske Stankovce|5|48.84|17.99
+Trenčianske Teplice|5|48.91|18.17
+Trenčín|5|48.89|18.04
+Trhová Hradská|6|47.99|17.76
+Trhovište|2|48.70|21.80
+Trnava|6|48.38|17.59
+Trnovec nad Váhom|3|48.15|17.93
+Trstená|7|49.36|19.61
+Trstice|6|48.01|17.81
+Trstín|6|48.53|17.47
+Turany|7|49.12|19.04
+Turčianske Kľačany|7|49.12|18.95
+Turčianske Teplice|7|48.86|18.86
+Tureň|1|48.19|17.39
+Turňa nad Bodvou|2|48.60|20.88
+Turzovka|7|49.40|18.62
+Tužina|5|48.89|18.62
+Tvrdošín|7|49.34|19.56
+Tvrdošovce|3|48.09|18.07
+Udavské|4|48.98|21.97
+Unín|6|48.73|17.21
+Valaliky|2|48.64|21.30
+Valaská||48.81|19.57
+Varín|7|49.20|18.87
+Vechec|4|48.87|21.63
+Veľká Ida|2|48.60|21.17
+Veľká Lomnica|4|49.11|20.36
+Veľká Mača|6|48.24|17.69
+Veľké Blahovo|6|48.00|17.58
+Veľké Dvorníky|6|48.00|17.66
+Veľké Janíkovce|3|48.28|18.14
+Veľké Kapušany|2|48.55|22.08
+Veľké Kostoľany|6|48.51|17.72
+Veľké Leváre|1|48.50|17.00
+Veľké Ludince|3|47.96|18.51
+Veľké Orvište|6|48.62|17.79
+Veľké Rovné|7|49.29|18.58
+Veľké Úľany|6|48.17|17.58
+Veľké Zálužie|3|48.31|17.94
+Veľký Biel|1|48.21|17.36
+Veľký Cetín|3|48.22|18.19
+Veľký Krtíš||48.21|19.35
+Veľký Kýr|3|48.18|18.16
+Veľký Lapáš|3|48.29|18.18
+Veľký Meder|6|47.86|17.77
+Veľký Šariš|4|49.04|21.20
+Veselé|6|48.55|17.73
+Viničné|1|48.27|17.30
+Vinné|2|48.81|21.97
+Vinosady|1|48.31|17.29
+Višňové|7|49.16|18.78
+Vištuk|1|48.33|17.40
+Vlčany|3|48.03|17.95
+Vlkanová||48.67|19.15
+Voderady|6|48.28|17.56
+Vozokany|3|48.57|17.99
+Vráble|3|48.24|18.31
+Vrakúň|6|47.94|17.60
+Vrakuňa|1|48.14|17.21
+Vranov nad Topľou|4|48.89|21.68
+Vrbov|4|49.09|20.43
+Vrbovce|5|48.80|17.47
+Vrbové|6|48.62|17.72
+Vrútky|7|49.11|18.92
+Výborná|4|49.23|20.40|1
+Výčapy-Opatovce|3|48.41|18.08
+Vydrany|6|48.02|17.59
+Vyšné Ružbachy|4|49.30|20.57|1
+Vysoká nad Kysucou|7|49.38|18.54
+Vysoká pri Morave|1|48.33|16.91
+Vysoké Tatry|4|49.14|20.24
+Záhorská Ves|1|48.38|16.85|2
+Zákamenné|7|49.39|19.29
+Zákopčie|7|49.41|18.73
+Zálesie|1|48.17|17.27
+Zálesie|4|49.33|20.39|1
+Zamarovce|5|48.91|18.05
+Zámutov|4|48.90|21.56
+Žarnovica||48.48|18.72
+Zavar|6|48.35|17.67
+Závod|1|48.54|17.03
+Zbehy|3|48.37|18.02
+Zborov|4|49.37|21.31
+Zborov nad Bystricou|7|49.38|18.89
+Ždiar|4|49.27|20.26|1
+Žehra|2|48.98|20.79
+Zeleneč|6|48.33|17.60
+Želiezovce|3|48.05|18.65
+Zemianska Olča|3|47.81|17.87
+Zemianske Kostoľany|5|48.69|18.53
+Zemné|3|47.98|17.99
+Zemplínska Široká|2|48.69|21.98
+Žiar nad Hronom||48.59|18.85
+Žihárec|3|48.07|17.89
+Žilina|7|49.22|18.74
+Žirany|3|48.38|18.18
+Zlaté Klasy|6|48.12|17.42
+Zlaté Moravce|3|48.39|18.40
+Zohor|1|48.32|16.98
+Zuberec|7|49.26|19.61
+Zubrohlava|7|49.45|19.51
+Župčany|4|49.01|21.16
+Zvolen||48.57|19.15
+Zvončín|6|48.40|17.51

@@ -1,0 +1,5 @@
+Pacific/Fakaofo|Pacific/Pago_Pago
+Atafu|Fakaofo|Nukunonu
+Atafu Village||-8.54|-172.52
+Fale old settlement|1|-9.39|-171.25|1
+Nukunonu|2|-9.20|-171.85

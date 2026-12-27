@@ -1,0 +1,96 @@
+Asia/Vientiane|Asia/Bangkok|Asia/Phnom_Penh
+Attapu|Bokeo|Bolikhamsai|Champasak Province|Houaphan|Khammouane Province|Loungnamtha|Luang Prabang Province|Oudômxai|Phôngsali|Salavan Province|Savannakhet Province|Vientiane|Vientiane Prefecture|Xaisomboun|Xiagnabouli|Xiangkhoang|Xékong
+Achiang (1)|10|16.28|106.92
+Attapeu||14.81|106.83|2
+Ban Acholaosa|9|21.32|102.16
+Ban Achung|10|16.28|106.89
+Ban Antoum||14.75|107.27
+Ban Bachiang|3|15.25|105.93
+Ban Botèn|6|21.18|101.67
+Ban Boun-Nua|9|21.64|101.90
+Ban Dansavan|11|16.62|106.58
+Ban Dansavan|12|18.44|102.56
+Ban Dônghén|11|16.70|105.28
+Ban Fangdèng||14.81|106.93
+Ban Hatgnao||14.68|106.58|2
+Ban Hatxao|7|20.57|102.61
+Ban Houakhoua|1|20.25|100.45
+Ban Houayxay|1|20.27|100.42
+Ban Kèngkok|11|16.44|105.20
+Ban Khangviang|16|19.59|103.30
+Ban Khoan|1|20.35|100.09|1
+Ban Lak Xao|2|18.19|104.97
+Ban Laongam|10|15.47|106.17
+Ban Lixingxô|9|21.37|102.20
+Ban Mahaxai|5|17.42|105.20
+Ban Muang-Èt|4|20.81|104.00|1
+Ban Muang-Nan|7|19.50|101.88
+Ban Nahin|2|18.24|104.21
+Ban Nakay-Tai|5|17.75|105.13
+Ban Nalaotay|11|16.57|104.77
+Ban Nambak|7|20.63|102.45
+Ban Namnga|9|21.17|102.73
+Ban Napè|2|18.31|105.07|1
+Ban Nasang|11|16.90|104.77|1
+Ban Nongdeun|11|16.62|104.78
+Ban Pakla|8|20.87|102.11
+Ban Phônsavang-Nua|11|16.59|104.76|1
+Ban Simuangngam|1|20.31|100.17|1
+Ban Siphôm|15|19.56|100.77|1
+Ban Thakham|11|16.90|104.79|1
+Ban Thatèng|17|15.43|106.38
+Ban Vanghin|15|19.34|101.76
+Ban Vangluang|14|18.57|103.03
+Ban Vangthoum|15|18.25|101.35
+Ban Xamtai|4|19.99|104.63
+Ban Xénô|11|16.68|104.99
+Ban Xèpôn|11|16.68|106.24
+Ban Xiang-Ngeun|7|19.76|102.18
+Borikhan|2|18.56|103.73|1
+Champasak|3|14.89|105.88|2
+Dak Cheung|17|15.47|107.27
+Donethat|1|20.26|100.16|1
+Homyen|1|20.25|100.14|1
+Houay Nga Na Song|9|21.15|102.72
+Huameung|4|20.15|103.86
+Khoa|9|21.08|102.51
+Lamam|17|15.42|106.69
+Luang Namtha|6|20.95|101.40
+Luang Prabang|7|19.89|102.15
+Muang Hinboun|5|17.59|104.60
+Muang Hôngsa|15|19.70|101.34
+Muang Kasi|12|19.23|102.25
+Muang Kènthao|15|17.73|101.40|1
+Muang Khamkeut|2|18.23|104.73
+Muang Không|3|14.12|105.85|2
+Muang Long|6|20.97|100.82
+Muang Mok|16|18.91|104.01
+Muang Nalè|6|20.53|101.45
+Muang Phin|11|16.53|106.02
+Muang Phôn-Hông|12|18.50|102.42
+Muang Phônsavan|16|19.45|103.19
+Muang Sanakham|12|17.91|101.67
+Muang Sing|6|21.19|101.15
+Muang Xay|8|20.69|101.98
+Muang Xon|4|20.46|103.35
+Oudomsouk|5|17.71|105.15
+Pakkading|2|18.32|103.99|1
+Pakse|3|15.12|105.80
+Pakxan|2|18.39|103.66|1
+Pakxong|3|15.18|106.23
+Phôngsali|9|21.68|102.10
+Phônthong|3|15.10|105.65
+Sainyabuli|15|19.26|101.71
+Salavan|10|15.72|106.42
+Sanaxy||15.02|107.26
+Savannakhet|11|16.57|104.76
+Sekong|17|15.35|106.72
+Thakhèk|5|17.41|104.83
+Vang Vieng|12|18.92|102.45
+Viangxai|4|20.41|104.22
+Viengthong|4|20.33|103.41
+Viengxay|4|20.34|104.34
+Vientiane|13|17.97|102.60
+Xam Nua|4|20.42|104.05
+Xamtay|4|19.95|104.52
+Xaysetha||14.81|106.93

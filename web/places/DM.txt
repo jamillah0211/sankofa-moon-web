@@ -1,0 +1,20 @@
+America/Dominica
+Saint Andrew Parish|Saint David Parish|Saint George Parish|Saint John Parish|Saint Joseph Parish|Saint Luke Parish|Saint Mark Parish|Saint Patrick Parish|Saint Paul Parish|Saint Peter Parish
+Berekua|7|15.23|-61.32
+Calibishie||15.59|-61.35
+Castle Bruce|1|15.44|-61.26
+Colihaut|9|15.48|-61.46
+La Plaine|7|15.33|-61.25
+Mahaut|8|15.36|-61.40
+Marigot||15.54|-61.28
+Massacre|8|15.35|-61.39
+Pointe Michel|5|15.26|-61.37
+Pont Cassé|8|15.37|-61.35
+Portsmouth|3|15.58|-61.46
+Rosalie|1|15.37|-61.27
+Roseau|2|15.30|-61.39
+Saint Joseph|4|15.41|-61.42
+Salisbury|4|15.44|-61.44
+Soufrière|6|15.23|-61.36
+Wesley||15.57|-61.32
+Woodford Hill||15.58|-61.33

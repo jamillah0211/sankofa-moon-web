@@ -1,0 +1,138 @@
+America/Montevideo|America/Sao_Paulo|America/Argentina/Cordoba
+Artigas|Canelones|Cerro Largo|Colonia|Durazno Department|Flores Department|Florida|Lavalleja|Maldonado|Montevideo Department|Paysandú Department|Rivera Department|Rocha Department|Río Negro Department|Salto Department|San José Department|Soriano|Tacuarembó Department|Treinta y Tres Department
+25 de Agosto|6|-34.41|-56.40
+25 de Mayo|6|-34.19|-56.34
+Aceguá|2|-31.87|-54.16|1
+Aguas Corrientes|1|-34.52|-56.39
+Aiguá|8|-34.20|-54.76
+Alejandro Gallinal|6|-33.86|-55.54
+Artigas||-30.40|-56.47
+Atlántida|1|-34.77|-55.76
+Baltasar Brum||-30.72|-57.33
+Barra de Carrasco|1|-34.88|-56.03
+Barros Blancos|1|-34.75|-56.00
+Belén|14|-30.79|-57.78
+Bella Unión||-30.26|-57.60
+Blanquillo|4|-32.77|-55.63
+Canelones|1|-34.52|-56.28
+Cardal|6|-34.29|-56.39
+Cardona|16|-33.87|-57.37
+Carmelo|3|-34.00|-58.28
+Castillos|12|-34.20|-53.86
+Casupá|6|-34.10|-55.65
+Cebollatí|12|-33.27|-53.79
+Chui|12|-33.70|-53.46
+Colonia del Sacramento|3|-34.46|-57.84
+Colonia Nicolich|1|-34.82|-56.02
+Colonia Valdense|3|-34.34|-57.26
+Costa Azul|12|-34.63|-54.15
+Cuareim||-30.23|-57.57|1
+Curtina|17|-32.15|-56.12
+Delta del Tigre|15|-34.76|-56.36
+Dolores|16|-33.53|-58.22
+Durazno|4|-33.38|-56.52
+Ecilda Paullier|15|-34.36|-57.05
+Empalme Olmos|1|-34.70|-55.89
+Estación Porvenir|10|-32.37|-57.85
+Florencio Sánchez|3|-33.88|-57.37
+Florida|6|-34.10|-56.21
+Fraile Muerto|2|-32.52|-54.53
+Fray Bentos|13|-33.12|-58.31
+Fray Marcos|6|-34.19|-55.73
+General Enrique Martínez|12|-33.20|-53.81
+Guichón|10|-32.36|-57.20
+Isidoro Noblía|2|-31.96|-54.12
+Joaquín Suárez|1|-34.74|-56.03
+José Batlle y Ordóñez|7|-33.47|-55.12
+José Enrique Rodó|16|-33.70|-57.53
+José Pedro Varela|7|-33.45|-54.54
+Juanicó|1|-34.59|-56.25
+Juan L. Lacaze|3|-34.42|-57.45
+La Floresta|1|-34.76|-55.68
+La Paloma|4|-32.73|-55.58
+La Paloma|12|-34.66|-54.16
+La Paz|1|-34.76|-56.23
+Lascano|12|-33.67|-54.21
+Las Piedras||-30.26|-57.58
+Las Piedras|1|-34.73|-56.22
+Las Toscas|1|-34.73|-55.72
+Libertad|15|-34.63|-56.62
+Los Cerrillos|1|-34.60|-56.36
+Maldonado|8|-34.90|-54.95
+Marindia|1|-34.77|-55.82
+Mariscala|7|-34.04|-54.78
+Melo|2|-32.37|-54.16
+Mercedes|16|-33.25|-58.03
+Migues|1|-34.49|-55.63
+Minas|7|-34.38|-55.24
+Minas de Corrales|11|-31.57|-55.47
+Montes|1|-34.49|-55.56
+Montevideo|9|-34.90|-56.19
+Nueva Helvecia|3|-34.30|-57.23
+Nueva Palmira|3|-33.87|-58.41
+Nuevo Berlín|13|-32.98|-58.06
+Ombúes de Lavalle|3|-33.94|-57.81
+Pajas Blancas|9|-34.80|-56.33
+Palmitas|16|-33.51|-57.80
+Pan de Azúcar|8|-34.78|-55.24
+Pando|1|-34.72|-55.96
+Paso de Carrasco|1|-34.86|-56.05
+Paso de los Toros|17|-32.82|-56.52
+Paysandú|10|-32.32|-58.08
+Piedras Coloradas|10|-32.37|-57.61
+Piriápolis|8|-34.86|-55.27
+Porvenir|10|-32.39|-57.97
+Progreso|1|-34.67|-56.22
+Pueblo Centenario|4|-32.87|-56.47
+Pueblo Sequeira||-30.99|-56.87
+Puimayen|7|-33.77|-53.41
+Punta del Este|8|-34.95|-54.93
+Puntas de Valdéz|15|-34.59|-56.70
+Quebracho|10|-31.94|-57.90
+Rafael Perazza|15|-34.52|-56.80
+Río Branco|2|-32.60|-53.39
+Rivera|11|-30.91|-55.55
+Rocha|12|-34.48|-54.33
+Rodríguez|15|-34.38|-56.54
+Rosario|3|-34.32|-57.35
+Salinas|1|-34.78|-55.84
+Salto|14|-31.39|-57.96
+San Antonio|1|-34.45|-56.08
+San Bautista|1|-34.44|-55.96
+San Carlos|8|-34.79|-54.92
+San Félix|10|-32.35|-58.10
+San Gregorio de Polanco|17|-32.62|-55.83
+San Jacinto|1|-34.54|-55.87
+San Javier|13|-32.67|-58.13|2
+San José de Mayo|15|-34.34|-56.71
+San Ramón|1|-34.29|-55.96
+Santa Bernardina|4|-33.35|-56.52
+Santa Catalina|16|-33.79|-57.49
+Santa Clara de Olimar|18|-32.92|-54.94
+Santa Lucía|1|-34.45|-56.39
+Santa Rosa|1|-34.50|-56.04
+Santa Teresa|3|-34.43|-57.72
+Santiago Vázquez|9|-34.79|-56.35
+Sarandí del Yi|4|-33.35|-55.63
+Sarandí Grande|6|-33.73|-56.33
+Sauce|1|-34.65|-56.06
+Soca|1|-34.68|-55.70
+Solís de Mataojo|7|-34.60|-55.47
+Tacuarembó|17|-31.72|-55.98
+Tala|1|-34.34|-55.76
+Tambores|17|-31.88|-56.24
+Tarariras|3|-34.27|-57.62
+Toledo|1|-34.74|-56.09
+Tomás Gomensoro||-30.43|-57.44
+Tranqueras|11|-31.20|-55.75
+Treinta y Tres|18|-33.23|-54.39
+Trinidad|5|-33.52|-56.90
+Tupambaé|2|-32.83|-54.77
+Velázquez|12|-34.04|-54.28
+Vergara|18|-32.94|-53.94
+Vichadero|11|-31.78|-54.69
+Villa Constitución|14|-31.07|-57.85
+Villa del Carmen|4|-33.24|-56.01
+Villa Sara|18|-33.25|-54.42
+Villa Soriano|16|-33.40|-58.32
+Young|13|-32.70|-57.63

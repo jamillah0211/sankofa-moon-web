@@ -1,0 +1,3024 @@
+Europe/Warsaw|Europe/Prague|Europe/Bratislava|Europe/Kyiv|Europe/Minsk|Europe/Berlin|Europe/Kaliningrad
+Greater Poland|Kujawsko-Pomorskie|Lesser Poland|Lower Silesia|Lublin|Lubusz|Mazovia|Opole Voivodeship|Podlasie|Pomerania|Silesia|Subcarpathia|Warmia-Masuria|West Pomerania|Łódź Voivodeship|Świętokrzyskie
+Abramów|4|51.46|22.32
+Adamów|4|51.74|22.26
+Adamowizna|6|52.08|20.62
+Adamówka|11|50.26|22.70
+Albigowa|11|50.01|22.22
+Aleksandrów|4|50.47|22.89
+Aleksandrów|14|51.27|19.99
+Aleksandrowice|10|49.81|19.01
+Aleksandrów Kujawski|1|52.88|18.69
+Aleksandrów Łódzki|14|51.82|19.30
+Alwernia|2|50.06|19.54
+Andrespol|14|51.73|19.64
+Andrychów|2|49.85|19.34
+Aniołki|9|54.36|18.63
+Annopol|4|50.89|21.86
+Augustów|8|53.84|22.98
+Augustówka|6|51.99|21.50
+Babiak||52.35|18.67
+Babica|11|49.93|21.87
+Babice (Powiat chrzanowski)|2|50.07|19.45
+Babice (Powiat oświęcimski)|2|50.06|19.20
+Babimost|5|52.16|15.83
+Baborów|7|50.16|17.99
+Baboszewo|6|52.68|20.26
+Bachowice|2|49.96|19.49
+Baćkowice|15|50.79|21.23
+Bąków|10|49.89|18.71
+Balice|2|50.09|19.79
+Baligród|11|49.33|22.29
+Balin|2|50.17|19.38
+Banie|13|53.10|14.66
+Banie Mazurskie|12|54.25|22.04
+Banino|9|54.39|18.41
+Baniocha|6|52.02|21.14
+Baranów||51.26|18.00
+Baranów|4|51.56|22.14
+Baranowo||52.44|16.79
+Baranowo|6|53.18|21.30
+Baranów Sandomierski|11|50.50|21.54
+Barciany|12|54.22|21.35
+Barcin|1|52.87|17.95
+Barczewo|12|53.83|20.69
+Bardo|3|50.51|16.74
+Barlinek|13|52.99|15.22
+Bartniczka|1|53.25|19.60
+Bartoszyce|12|54.25|20.81
+Baruchowo|1|52.49|19.26
+Barwałd Górny|2|49.86|19.62
+Barwałd Średni|2|49.87|19.59
+Barwice|13|53.74|16.36
+Batorz|4|50.85|22.49
+Bażanowice|10|49.74|18.70
+Bałtów|15|51.02|21.54
+Bębło|2|50.18|19.79
+Bęczarka|2|49.88|19.87
+Będków|14|51.59|19.75
+Bedlno|14|52.21|19.58
+Będzin|10|50.33|19.13
+Bejsce|15|50.24|20.60
+Belsk Duży|6|51.83|20.81
+Bemowo|6|52.25|20.91
+Beskidzkie|10|49.81|19.02
+Besko|11|49.59|21.95
+Bestwina|10|49.90|19.06
+Bestwinka|10|49.93|19.07
+Bełchatów|14|51.37|19.36
+Bełk|10|50.13|18.72
+Bełsznica|10|49.98|18.36
+Bełżec|4|50.38|23.44
+Bełżyce|4|51.17|22.28
+Biała|6|52.61|19.65
+Biała|7|50.39|17.66
+Białaczów|14|51.30|20.30
+Biała Krakowska|10|49.82|19.05
+Biała Piska|12|53.61|22.06
+Biała Podlaska|4|52.03|23.12
+Biała Północ|10|49.84|19.06
+Biała Rawska|14|51.81|20.47
+Biała Róża|14|51.26|19.55
+Biała Śródmieście|10|49.82|19.05
+Biała Wschód|10|49.83|19.06
+Białe Błota|1|53.10|17.92
+Białka|2|49.69|19.67
+Białka Tatrzańska|2|49.39|20.11
+Białobrzegi (Powiat białobrzeski)|6|51.65|20.95
+Białobrzegi (Powiat legionowski)|6|52.44|21.05
+Białobrzegi|11|50.10|22.32
+Białogard|13|54.01|15.99
+Białośliwie||53.10|17.13
+Białowieża|8|52.70|23.87
+Białołeka|6|52.32|20.97
+Biały Bór|13|53.90|16.84
+Biały Dunajec|2|49.37|20.01
+Białystok|8|53.13|23.16
+Biecz|2|49.74|21.26
+Bielany (Powiat sokołowski)|6|52.34|22.25
+Bielany (Warszawa)|6|52.29|20.94
+Bielany Wrocławskie|3|51.04|16.97
+Bielawa|3|50.69|16.62
+Bielawy|14|52.08|19.66
+Bielice|13|53.20|14.73
+Bieliny|11|50.44|22.30
+Bieliny|15|50.85|20.94
+Bielsk|6|52.67|19.80
+Bielsko-Biala|10|49.82|19.05
+Bielsko Południe|10|49.81|19.04
+Bielsk Podlaski|8|52.77|23.19
+Bieńczyce|2|50.09|20.03
+Bieniewice|6|52.18|20.56
+Bieńkówka|2|49.78|19.77
+Bierawa|7|50.28|18.24
+Bierdzany|7|50.82|18.16
+Bieruń|10|50.09|19.09
+Bieruń Nowy|10|50.07|19.18
+Bierutów|3|51.12|17.55
+Bierzwnik|13|53.04|15.66
+Bieżuń|6|52.96|19.89
+Binarowa|2|49.76|21.23
+Bircza|11|49.69|22.48
+Biskupice Radłowskie|2|50.12|20.86
+Biskupiec (Powiat nowomiejski)|12|53.50|19.35
+Biskupiec (Powiat olsztyński)|12|53.86|20.96
+Biskupin|3|51.10|17.10
+Biskupin-Sępolno-Dąbie-Bartoszowice|3|51.11|17.09
+Biszcza|4|50.40|22.65
+Bisztynek|12|54.09|20.90
+Biłgoraj|4|50.54|22.72
+Blachownia|10|50.78|18.96
+Bledzew|5|52.52|15.41
+Blizanów||51.90|18.01
+Blizne|11|49.75|21.97
+Bliżyn|15|51.11|20.76
+Bobolice|13|53.96|16.59
+Bobowa|2|49.71|20.95
+Bobowo|9|53.88|18.56
+Bobrowice|5|51.95|15.09
+Bobrowniki|1|52.78|18.96
+Bobrowniki|10|50.38|18.99
+Bobrowniki|14|52.06|20.02
+Bobrowo|1|53.29|19.27
+Bochnia|2|49.97|20.43
+Boćki|8|52.65|23.04
+Bodzanów|6|52.50|20.03
+Bodzechów|15|50.91|21.44
+Bodzentyn|15|50.94|20.96
+Bogatynia|3|50.91|14.96
+Bogdaniec|5|52.69|15.07
+Bogoria|15|50.65|21.26
+Boguchwała|11|49.98|21.95
+Boguszów-Gorce|3|50.76|16.20
+Boguty-Pianki|6|52.72|22.42
+Bojadła|5|51.95|15.81
+Bojano|9|54.47|18.38
+Bojanów|11|50.43|21.95
+Bojanowo||51.71|16.75
+Bojanowo Stare||51.99|16.58
+Bojszowy|10|50.06|19.10
+Bojszowy Nowe|10|50.05|19.05
+Bolechowice|2|50.15|19.79
+Bolęcin|2|50.12|19.48
+Boleszkowice|13|52.72|14.57
+Bolesław|2|50.30|19.48
+Bolesławiec|3|51.26|15.57
+Bolesławiec|14|51.20|18.19
+Bolimów|14|52.08|20.16
+Bolków|3|50.92|16.10
+Bolszewo|9|54.62|18.18
+Boniewo|1|52.47|18.89
+Borek|2|50.02|20.53
+Borek|3|51.08|17.01
+Borek Wielkopolski||51.92|17.24
+Borki|4|51.72|22.52
+Borkowice|6|51.32|20.68
+Borne Sulinowo|13|53.58|16.53
+Boronów|10|50.67|18.91
+Borowa|11|50.39|21.35
+Borowie|6|51.95|21.77
+Borowno|10|50.93|19.27
+Borucin|10|50.01|18.16|1
+Borzechów|4|51.09|22.28
+Borzęcin|2|50.07|20.71
+Borzęta|2|49.86|19.98
+Borzytuchom|9|54.20|17.37
+Bozkow|3|50.51|16.58
+Bralin||51.29|17.90
+Branice|7|50.05|17.79|1
+Braniewo|12|54.38|19.82|6
+Brańsk|8|52.74|22.84
+Brańszczyk|6|52.63|21.59
+Brąszewice|14|51.50|18.45
+Brdów||52.35|18.73
+Brenna|10|49.73|18.90
+Brenno||51.92|16.21
+Brętowo|9|54.37|18.57
+Brochów|6|52.32|20.26
+Brodnica||52.14|16.89
+Brodnica|1|53.26|19.40
+Brody|2|49.87|19.70
+Brody|5|51.79|14.77
+Brody|15|51.02|21.22
+Brody-Parcele|6|52.48|20.75
+Brodła|2|50.04|19.59
+Brójce|5|52.32|15.67
+Brojce|13|53.96|15.36
+Brójce|14|51.66|19.65
+Brok|6|52.70|21.86
+Broniszewice||51.97|17.82
+Bronów|10|49.88|18.92
+Brudzeń Duży|6|52.67|19.50
+Brudzew||52.10|18.60
+Brusy|9|53.88|17.72
+Brwinów|6|52.14|20.72
+Brzączowice|2|49.87|20.04
+Brzeg|7|50.86|17.47
+Brzeg Dolny|3|51.27|16.71
+Brześć Kujawski|1|52.61|18.90
+Brzesko|2|49.97|20.61
+Brzeszcze|2|49.98|19.15
+Brzezinka|2|50.04|19.19
+Brzeziny|14|51.80|19.75
+Brzeziny|15|50.77|20.57
+Brzeziny Śląskie|10|50.35|18.98
+Brzeźnica (Powiat bocheński)|2|49.96|20.49
+Brzeźnica (Powiat wadowicki)|2|49.96|19.62
+Brzeźnica|11|50.10|21.48
+Brzeźnio|14|51.49|18.62
+Brzeźno Gdańskie|9|54.40|18.63
+Brzostek|11|49.88|21.41
+Brzóza Królewska|11|50.24|22.33
+Brzóza Stadnicka|11|50.20|22.28
+Brzozie|1|53.33|19.60
+Brzozów|11|49.70|22.02
+Brzuze|1|53.05|19.26
+Brzyska|11|49.82|21.39
+Buczek|14|51.50|19.16
+Buczkowice|10|49.73|19.07
+Budziszewice|14|51.67|19.94
+Budzów|2|49.78|19.67
+Budzów|3|50.59|16.71
+Budzyń||52.89|16.99
+Bujaków|10|49.85|19.19
+Buk||52.36|16.52
+Bukowiec|1|53.43|18.24
+Bukowina Tatrzańska|2|49.34|20.11
+Bukowno|2|50.26|19.46
+Bukowsko|11|49.48|22.06
+Bulkowo|6|52.54|20.12
+Bulowice|2|49.88|19.29
+Burzenin|14|51.46|18.83
+Busko-Zdrój|15|50.47|20.72
+Bychawa|4|51.02|22.53
+Byczyna|7|51.11|18.21
+Bydgoszcz|1|53.12|18.01
+Bystra (Powiat gorlicki)|2|49.66|21.09
+Bystra (Powiat suski)|2|49.65|19.78
+Bystra|10|49.76|19.06
+Bystrzyca|3|50.96|17.40
+Bystrzyca Kłodzka|3|50.30|16.64
+Bytnica|5|52.15|15.17
+Bytom|10|50.35|18.93
+Bytom Odrzański|5|51.73|15.82
+Bytoń|1|52.56|18.60
+Bytów|9|54.17|17.49
+Błaszki|14|51.65|18.43
+Błażowa|11|49.89|22.10
+Błędów|6|51.78|20.70
+Błonie|6|52.20|20.62
+Cedry Wielkie|9|54.25|18.85
+Cedynia|13|52.88|14.20
+Cegłów|6|52.15|21.74
+Cekcyn|1|53.57|18.01
+Celestynów|6|52.06|21.39
+Ceranów|6|52.63|22.23
+Cerkwica|13|54.01|15.11
+Cewice|9|54.44|17.73
+Chąśno|14|52.20|19.94
+Chałupki|10|49.93|18.32
+Chęciny|15|50.80|20.46
+Chełm|4|51.14|23.47
+Chełm|9|54.34|18.62
+Chełmek|2|50.10|19.25
+Chełmiec|2|49.63|20.66
+Chełmno|1|53.35|18.43
+Chełm Śląski|10|50.11|19.20
+Chełmża|1|53.18|18.60
+Chlewiska|6|51.24|20.77
+Chmielnik|11|49.97|22.15
+Chmielnik|15|50.61|20.75
+Chmielno|9|54.33|18.10
+Chmielowice|7|50.65|17.87
+Choceń|1|52.49|19.01
+Chocianów|3|51.42|15.90
+Chociwel|13|53.47|15.33
+Chocz||51.98|17.87
+Choczewo|9|54.74|17.89
+Chocznia|2|49.87|19.45
+Chodecz|1|52.41|19.03
+Chodel|4|51.11|22.13
+Chodów||52.25|19.01
+Chodzież||53.00|16.92
+Chojna|13|52.96|14.43
+Chojnice|9|53.70|17.56
+Chojnów|3|51.27|15.94
+Chorkówka|11|49.65|21.67
+Choroń|10|50.68|19.26
+Choroszcz|8|53.14|22.99
+Chorzele|6|53.26|20.90
+Chorzów|10|50.31|18.97
+Choszczno|13|53.17|15.42
+Chotcza|6|51.24|21.78
+Chróścice|7|50.78|17.81
+Chróścina|7|50.62|17.37
+Chrościna|7|50.67|17.82
+Chrostkowo|1|52.94|19.25
+Chruszczobród|10|50.41|19.33
+Chrzanów|2|50.14|19.40
+Chrzanów|4|50.77|22.60
+Chrząstowice|7|50.67|18.07
+Chrzypsko Wielkie||52.63|16.23
+Chwaszczyno|9|54.44|18.42
+Chwałowice|11|50.77|21.89
+Chybie|10|49.90|18.83
+Chynów|6|51.90|21.08
+Chyżne|2|49.43|19.67|2
+Chłapowo|9|54.80|18.37
+Ciasna|10|50.75|18.61
+Ciechanów|6|52.88|20.62
+Ciechanowiec|8|52.68|22.50
+Ciechocin|1|53.06|18.93
+Ciechocinek|1|52.88|18.80
+Ciechów|3|51.13|16.57
+Ciecierzyn|4|51.32|22.61
+Cięcina|10|49.60|19.14
+Cielądz|14|51.72|20.34
+Cielmice|10|50.09|19.02
+Ciepielów|6|51.25|21.57
+Cieplice Śląskie Zdrój|3|50.87|15.68
+Ciepłowody|3|50.67|16.91
+Cieszanów|11|50.25|23.13
+Cieszków|3|51.63|17.36
+Cieszyn|10|49.75|18.63
+Ciężkowice|2|49.79|20.97
+Cisek|7|50.28|18.20
+Cisiec|10|49.59|19.11
+Cisna|11|49.21|22.33|2
+Cisownica|10|49.72|18.76
+Ćmielów|15|50.89|21.51
+Cmolas|11|50.30|21.74
+Cybinka|5|52.19|14.80
+Cyców|4|51.30|23.14
+Cynków|10|50.56|19.12
+Czajków||51.49|18.33
+Czaniec|10|49.85|19.25
+Czaplinek|13|53.56|16.23
+Czapury||52.32|16.91
+Czarków|10|50.02|18.91
+Czarna (Powiat bieszczadzki)|11|49.33|22.66|3
+Czarna (Powiat dębicki)|11|50.07|21.26
+Czarna (Powiat łańcucki)|11|50.11|22.18
+Czarna Białostocka|8|53.31|23.28
+Czarna Dąbrówka|9|54.36|17.56
+Czarna Góra|2|49.38|20.13
+Czarna Woda|9|53.84|18.10
+Czarne|9|53.68|16.94
+Czarnia|6|53.36|21.20
+Czarnków||52.90|16.56
+Czarnochowice|2|50.00|20.07
+Czarnocin|14|51.59|19.68
+Czarnocin|15|50.34|20.52
+Czarnowąsy|7|50.73|17.90
+Czarnożyły|14|51.29|18.56
+Czarny Bór|3|50.77|16.13
+Czarny Dunajec|2|49.44|19.85
+Czastary|14|51.26|18.32
+Czaszyn|11|49.45|22.22
+Czchów|2|49.84|20.68
+Czechowice-Dziedzice|10|49.91|19.00
+Czeladź|10|50.32|19.08
+Czemierniki|4|51.67|22.64
+Czempiń||52.14|16.76
+Czeremcha|8|52.52|23.35
+Czermin||51.95|17.75
+Czermin|11|50.34|21.33
+Czernica|3|51.05|17.25
+Czernica|10|50.08|18.40
+Czernice Borowe|6|53.03|20.72
+Czernichów|2|49.99|19.68
+Czernichów|10|49.75|19.21
+Czerniejewo||52.43|17.49
+Czerniewice|1|52.51|19.09
+Czerniewice|14|51.65|20.16
+Czernikowo|1|52.95|18.94
+Czersk|9|53.80|17.98
+Czerwieńsk|5|52.01|15.42
+Czerwin|6|52.95|21.76
+Czerwińsk Nad Wisłą|6|52.40|20.31
+Czerwionka-Leszczyny|10|50.15|18.68
+Czerwonak||52.46|16.98
+Czerwonka|6|52.89|21.21
+Czerwonka|12|53.92|20.90
+Częstochowa|10|50.80|19.12
+Czudec|11|49.94|21.84
+Czułów|2|50.06|19.70
+Czyżew|8|52.80|22.31
+Czyżowice|10|49.98|18.40
+Człopa|13|53.09|16.12
+Człuchów|9|53.67|17.36
+Dąbie||52.09|18.82
+Dąbie|3|51.11|17.08
+Dąbie|5|52.01|15.15
+Dąbie|13|53.40|14.68
+Dąbrowa|1|52.75|17.94
+Dąbrowa|7|50.68|17.75
+Dąbrowa Białostocka|8|53.65|23.35
+Dąbrowa Chełmińska|1|53.18|18.31
+Dąbrowa Górnicza|10|50.33|19.20
+Dąbrowa Tarnowska|2|50.17|20.99
+Dąbrowa Zielona|10|50.84|19.56
+Dąbrowice|14|52.31|19.08
+Dąbrówka|6|52.48|21.30
+Dąbrówno|12|53.43|20.04
+Dalachów|7|51.08|18.58
+Daleszyce|15|50.80|20.81
+Dalików|14|51.88|19.12
+Damasławek||52.84|17.50
+Damnica|9|54.50|17.27
+Darłówko|13|54.44|16.38
+Darłowo|13|54.42|16.41
+Daszewice||52.30|16.96
+Daszyna|14|52.16|19.18
+Dębe Wielkie|6|52.20|21.44
+Dębica|11|50.05|21.41
+Dęblin|4|51.56|21.85
+Dębnica Kaszubska|9|54.38|17.16
+Dębno|2|49.97|20.72
+Dębno|11|50.20|22.52
+Dębno|13|52.74|14.70
+Dębów|11|50.04|22.44
+Dębowa Kłoda|4|51.59|23.01
+Dębowa Łąka|1|53.26|19.10
+Dębowiec|10|49.81|18.72
+Dębowiec|11|49.68|21.46
+Debrzno|9|53.54|17.24
+Deszczno|5|52.67|15.32
+Dmosin|14|51.92|19.76
+Dobczyce|2|49.88|20.09
+Dobiegniew|5|52.97|15.75
+Dobieszowice|10|50.40|19.01
+Dobra||51.92|18.62
+Dobra|2|49.72|20.25
+Dobra (Powiat policki)|13|53.49|14.39
+Dobra (Powiat łobeski)|13|53.59|15.31
+Dobre|1|52.68|18.58
+Dobre|6|52.32|21.68
+Dobre Miasto|12|53.99|20.40
+Dobrodzień|7|50.73|18.45
+Dobroń|14|51.64|19.25
+Dobroszyce|3|51.27|17.34
+Dobrzany|13|53.36|15.43
+Dobrzeń Wielki|7|50.77|17.85
+Dobrzyca||51.87|17.60
+Dobrzyniewo Duże|8|53.20|23.01
+Dobrzyń nad Wisłą|1|52.64|19.32
+Dolice|13|53.19|15.20
+Dolne Przedmieście|10|49.83|19.04
+Dolsk||51.98|17.06
+Domanice|6|52.04|22.18
+Domaniewice|14|52.01|19.80
+Domaradz|11|49.79|21.95
+Domaszowice|7|51.04|17.89
+Domaszowice|15|50.87|20.68
+Domecko|7|50.62|17.86
+Dominowo||52.29|17.36
+Dopiewo||52.36|16.68
+Dorohusk|4|51.15|23.80|3
+Doruchów||51.42|18.08
+Dołhobyczów|4|50.59|24.04|3
+Drawno|13|53.22|15.76
+Drawsko||52.85|16.03
+Drawsko Pomorskie|13|53.53|15.81
+Drelów|4|51.91|22.87
+Drezdenko|5|52.84|15.83
+Drobin|6|52.74|19.99
+Drogomyśl|10|49.87|18.76
+Drohiczyn|8|52.40|22.66
+Drużbice|14|51.46|19.39
+Drzetowo-Grabowo|13|53.45|14.58
+Drzewica|14|51.45|20.48
+Drzycim|1|53.51|18.31
+Dubiecko|11|49.83|22.39
+Dubienka|4|51.05|23.89
+Duczki|6|52.36|21.29
+Dukla|11|49.56|21.68
+Duszniki||52.45|16.41
+Duszniki-Zdrój|3|50.40|16.39|1
+Dwikozy|15|50.74|21.79
+Dydnia|11|49.69|22.17
+Dygowo|13|54.13|15.72
+Dynów|11|49.82|22.23
+Dys|4|51.32|22.59
+Dywity|12|53.84|20.48
+Dziadkowice|8|52.56|22.92
+Dziadowa Kłoda|3|51.24|17.71
+Działdowo|12|53.24|20.17
+Działoszyce|15|50.37|20.35
+Działoszyn|14|51.12|18.87
+Dziećmorowice|3|50.77|16.35
+Dzięgielów|10|49.72|18.70
+Dziekanów Leśny|6|52.35|20.85
+Dziemiany|9|54.01|17.77
+Dziergowice|7|50.24|18.29
+Dzierzążnia|6|52.63|20.23
+Dzierzgoń|9|53.92|19.35
+Dzierzgowo|6|53.15|20.66
+Dzierzkowice|4|50.96|22.07
+Dzierżoniów|3|50.73|16.65
+Dziewin|2|50.08|20.45
+Dzikowiec|11|50.27|21.84
+Dzików Stary|11|50.25|22.93
+Dziwnów|13|54.03|14.77
+Dźwierzuty|12|53.70|20.96
+Dzwola|4|50.70|22.57
+Długie|11|49.58|22.04
+Długomiłowice|7|50.28|18.15
+Długosiodło|6|52.76|21.59
+Długołęka|3|51.18|17.19
+Dłutów|14|51.56|19.39
+Elbląg|12|54.15|19.41
+Elizówka|4|51.30|22.58
+Ełk|12|53.83|22.36
+Fabianki|1|52.72|19.11
+Fajsławice|4|51.10|22.96
+Fałków|15|51.14|20.11
+Filipów|8|54.18|22.62
+Filipowice|2|50.16|19.57
+Firlej|4|51.56|22.51
+Fordon|1|53.15|18.17
+Frampol|4|50.67|22.67
+Fredropol|11|49.70|22.75
+Frombork|12|54.36|19.68
+Frydek|10|50.00|19.07
+Frydman|2|49.45|20.23
+Frydrychowice|2|49.90|19.42
+Frysztak|11|49.84|21.61
+Gąbin|6|52.40|19.74
+Gać|11|50.03|22.36
+Gądów Mały|3|51.12|16.99
+Gądów-Popowice Południowe|3|51.13|16.97
+Gaj|3|51.08|17.04
+Gajowice|3|51.10|17.00
+Galewice|14|51.34|18.26
+Garbatka-Letnisko|6|51.48|21.61
+Garbów|4|51.36|22.33
+Garcz|9|54.35|18.10
+Gardawice|10|50.12|18.80
+Gardeja|9|53.61|18.95
+Garwolin|6|51.90|21.61
+Gąsawa|1|52.77|17.76
+Gąsocin|6|52.74|20.71
+Gaszowice|10|50.11|18.43
+Gaworzyce|3|51.63|15.88
+Gałków Mały|14|51.73|19.71
+Gdańsk|9|54.35|18.65
+Gdów|2|49.91|20.20
+Gdynia|9|54.52|18.53
+Gidle|14|50.96|19.47
+Giebułtów|2|50.15|19.88
+Giedlarowa|11|50.23|22.41
+Gielniów|6|51.40|20.48
+Gierałtowice|2|49.94|19.39
+Gierałtowice|10|50.22|18.73
+Gierzwałd|12|53.54|20.09
+Gierłoż|12|54.08|21.50
+Gietrzwałd|12|53.75|20.24
+Gilowice (Powiat pszczyński)|10|50.00|19.10
+Gilowice (Powiat żywiecki)|10|49.71|19.31
+Gizałki||52.04|17.77
+Giżycko|12|54.04|21.76
+Glinojeck|6|52.82|20.29
+Gliwice|10|50.30|18.68
+Gniazdów|10|50.60|19.11
+Gniechowice|3|50.99|16.83
+Gniew|9|53.84|18.82
+Gniewino|9|54.72|18.02
+Gniewkowo|1|52.89|18.41
+Gnieżdżewo|9|54.75|18.38
+Gniezno||52.53|17.58
+Gnojnik|2|49.89|20.61
+Gnojno|15|50.60|20.85
+Goczałkowice Zdrój|10|49.94|18.97
+Godów|10|49.92|18.48
+Godzianów|14|51.90|20.04
+Godziszka|10|49.71|19.08
+Godziszów|4|50.75|22.50
+Godziszów Pierwszy|4|50.76|22.48
+Gogolin|7|50.49|18.02
+Golcowa|11|49.77|22.03
+Golczewo|13|53.82|14.98
+Goleniów|13|53.56|14.83
+Goleszów|10|49.74|18.74
+Golina (Powiat Koniński)||52.24|18.09
+Golina (Powiat jarociński)||51.91|17.48
+Golub-Dobrzyń|1|53.11|19.05
+Gomunice|14|51.17|19.49
+Goniądz|8|53.49|22.74
+Góra|3|51.67|16.53
+Góra|10|49.98|19.10
+Goraj|4|50.72|22.67
+Góra Kalwaria|6|51.98|21.22
+Góra Świętej Małgorzaty|14|52.06|19.32
+Górażdże|7|50.53|18.01
+Gorenice|2|50.21|19.62
+Górki|11|49.64|22.04
+Górki Wielkie|10|49.78|18.83
+Gorlice|2|49.66|21.16
+Gorliczyna|11|50.09|22.49
+Górne Przedmieście|10|49.82|19.03
+Górno|11|50.28|22.14
+Górno|15|50.85|20.83
+Górowo Iławeckie|12|54.29|20.49
+Gorzków|4|50.95|23.01
+Gorzkowice|14|51.22|19.60
+Górzno|1|53.20|19.64
+Górzno|6|51.85|21.71
+Gorzów Śląski|7|51.03|18.42
+Gorzów Wielkopolski|5|52.73|15.23
+Górzyca|5|52.49|14.66
+Gorzyce|10|49.96|18.40
+Gorzyce (Powiat przeworski)|11|50.13|22.58
+Gorzyce (Powiat tarnobrzeski)|11|50.67|21.84
+Gorzyce Wielkie||51.64|17.73
+Gorzyczki|10|49.95|18.40
+Gościcino|9|54.60|18.15
+Gościeradów|4|50.87|22.01
+Gościno|13|54.05|15.65
+Gostycyn|1|53.49|17.81
+Gostyń||51.88|17.01
+Gostyń|10|50.11|18.88
+Gostynin|6|52.43|19.46
+Goszczanów|14|51.79|18.51
+Goszczyn|6|51.73|20.85
+Gowarczów|15|51.28|20.44
+Goworowo|6|52.90|21.56
+Gózd|6|51.38|21.38
+Gozdnica|5|51.44|15.10
+Gozdowo|6|52.72|19.69
+Gołańcz||52.94|17.30
+Gołdap|12|54.31|22.30
+Gołkowice|10|49.91|18.51
+Gołuchów||51.85|17.93
+Gołymin-Ośrodek|6|52.81|20.87
+Grabica|14|51.48|19.53
+Grabiszyn|3|51.09|16.98
+Grabiszynek|3|51.09|16.99
+Grabiszyn-Grabiszynek|3|51.09|16.98
+Grabów|14|52.13|19.00
+Grabowiec|4|50.82|23.55
+Grabów nad Prosną||51.51|18.12
+Grabownica Starzeńska|11|49.66|22.08
+Grabowo Kościerskie|9|54.17|18.15
+Grajewo|8|53.65|22.46
+Granica|6|52.13|20.80
+Granowo||52.22|16.53
+Grębków|6|52.27|21.91
+Grębocice|3|51.60|16.17
+Gręboszów|2|50.25|20.78
+Grębów|11|50.57|21.87
+Gródek|1|53.50|18.36
+Grodków|7|50.70|17.38
+Grodziec||52.04|18.06
+Grodziec|10|49.80|18.87
+Grodzisk Mazowiecki|6|52.10|20.63
+Grodzisko Dolne|11|50.16|22.46
+Grodzisko Górne|11|50.19|22.44
+Grodzisk Wielkopolski||52.23|16.37
+Grojec (Powiat chrzanowski)|2|50.09|19.56
+Grojec (Powiat oświęcimski)|2|49.98|19.24
+Grójec|6|51.86|20.87
+Gromadka|3|51.36|15.76
+Gromnik|2|49.84|20.96
+Gronowo Elbląskie|12|54.09|19.31
+Gronowo Górne|12|54.14|19.46
+Grudki|8|53.09|23.67
+Grudusk|6|53.06|20.62
+Grudziądz|1|53.48|18.75
+Grunwaldzkie|10|49.82|19.06
+Gruszów Wielki|2|50.19|21.03
+Gruta|1|53.45|18.96
+Grybów|2|49.62|20.95
+Gryfice|13|53.92|15.20
+Gryfino|13|53.25|14.49
+Gryfów Śląski|3|51.03|15.42
+Grzechynia|2|49.71|19.65
+Grzegorzew||52.20|18.73
+Grzegórzki|2|50.06|19.97
+Grzęska|11|50.08|22.45
+Grzmiąca|13|53.84|16.44
+Grzybowa Góra|15|51.13|20.96
+Grzybowo|13|54.16|15.49
+Gubin|5|51.95|14.73
+Guzów|6|52.12|20.34
+Gwoźnica Górna|11|49.83|22.00
+Gzy|6|52.74|20.94
+Głogoczów|2|49.89|19.87
+Głogów|3|51.66|16.08
+Głogówek|7|50.35|17.86
+Głogów Małopolski|11|50.15|21.96
+Główczyce|9|54.62|17.37
+Głowno|14|51.96|19.72
+Głubczyce|7|50.20|17.83
+Głuchów|11|50.08|22.27
+Głuchów|14|51.78|20.08
+Głuchołazy|7|50.32|17.38
+Głuszyca|3|50.69|16.37
+Głuszyca Górna|3|50.67|16.38
+Haczów|11|49.66|21.90
+Hajnówka|8|52.74|23.58
+Halinów|6|52.23|21.36
+Handzlówka|11|50.00|22.22
+Hańsk|4|51.41|23.40
+Harasiuki|11|50.48|22.47
+Harbutowice|2|49.81|19.78
+Hażlach|10|49.81|18.65
+Hałcnów|10|49.85|19.10
+Hel|9|54.60|18.80
+Henryków|3|50.65|17.01
+Herby|10|50.75|18.89
+Hornówek|6|52.29|20.81
+Horodło|4|50.89|24.04|3
+Horyniec-Zdrój|11|50.19|23.36
+Hrubieszów|4|50.81|23.89
+Huby|3|51.09|17.04
+Humniska|11|49.68|22.05
+Husów|11|49.98|22.29
+Huta Stara B|10|50.74|19.13
+Hyżne|11|49.92|22.18
+Imielin|10|50.15|19.19
+Imielno|15|50.59|20.45
+Inowrocław|1|52.80|18.26
+Inowłódz|14|51.53|20.22
+Ińsko|13|53.44|15.55
+Inwałd|2|49.86|19.39
+Istebna|10|49.56|18.91
+Iwaniska|15|50.73|21.28
+Iwierzyce|11|50.03|21.75
+Iwkowa|2|49.82|20.59
+Iwonicz-Zdrój|11|49.56|21.79
+Izabelin|6|52.30|20.82
+Izabelin C|6|52.30|20.80
+Izbica|4|50.89|23.15
+Izbica Kujawska|1|52.42|18.76
+Izbicko|7|50.57|18.16
+Izdebnik|2|49.87|19.77
+Iława|12|53.60|19.57
+Iłów|6|52.34|20.03
+Iłowa|5|51.50|15.20
+Iłowo -Osada|12|53.17|20.29
+Iłża|6|51.16|21.24
+Jabłoń|4|51.73|23.09
+Jabłoń Dąbrowa|8|52.91|22.70
+Jabłonica Polska|11|49.70|21.90
+Jabłonka|2|49.48|19.69
+Jabłonka|11|49.69|22.12
+Jabłonna||52.21|16.21
+Jabłonna|4|51.09|22.59
+Jabłonna|6|52.38|20.92
+Jabłonna Lacka|6|52.48|22.44
+Jabłonowo Pomorskie|1|53.39|19.16
+Jadów|6|52.48|21.63
+Jadowniki|2|49.96|20.64
+Jadowniki Mokre|2|50.17|20.73
+Jagiełła|11|50.09|22.57
+Jagodno|3|51.05|17.06
+Jakubów|6|52.22|21.68
+Jakubowice Murowane|4|51.27|22.63
+Janikowo|1|52.75|18.11
+Jankowice|10|50.00|18.99
+Jankowice Rybnickie|10|50.04|18.55
+Janków Przygodzki||51.60|17.79
+Janów|8|53.47|23.23
+Janowice|2|49.89|20.86
+Janowice|10|49.88|19.09
+Janowice Wielkie|3|50.88|15.92
+Janowiec|4|51.32|21.89
+Janowiec Wielkopolski|1|52.76|17.49
+Janów Lubelski|4|50.71|22.41
+Janów Podlaski|4|52.19|23.21
+Januszkowice|7|50.39|18.14
+Jaraczewo||51.97|17.30
+Jarczów|4|50.42|23.59
+Jarnołtów-Jerzmanowo|3|51.12|16.87
+Jarocin||51.97|17.50
+Jarocin|11|50.56|22.32
+Jaroszowice|2|49.86|19.52
+Jaroszowiec|2|50.34|19.60
+Jarosław|11|50.02|22.68
+Jasień|2|49.97|20.57
+Jasień|5|51.75|15.01
+Jasienica|2|49.82|19.84
+Jasienica|6|52.41|21.41
+Jasienica|10|49.81|18.92
+Jasienica|13|53.59|14.54
+Jasienica Rosielna|11|49.75|21.94
+Jasieniec|6|51.82|20.94
+Jasionów|11|49.66|21.98
+Jaśliska|11|49.44|21.81|2
+Jastarnia|9|54.70|18.68
+Jastków|4|51.30|22.44
+Jastrowie||53.42|16.82
+Jastrząb|6|51.25|20.95
+Jastrząb|10|50.67|19.18
+Jastrzębia|2|49.80|20.88
+Jastrzębia|6|51.50|21.24
+Jastrzębia Góra|9|54.83|18.31
+Jastrzębie Zdrój|10|49.96|18.57
+Jasło|11|49.75|21.47
+Jawor|3|51.05|16.19
+Jawornik|2|49.86|19.89
+Jawornik|11|49.85|21.89
+Jawornik Polski|11|49.89|22.29
+Jaworze|10|49.79|18.95
+Jaworzno|10|50.21|19.27
+Jaworzyna Śląska|3|50.91|16.43
+Jaworzynka|10|49.54|18.87
+Jedlicze|11|49.72|21.65
+Jedlina-Zdrój|3|50.72|16.35
+Jedlińsk|6|51.51|21.12
+Jedlnia-Letnisko|6|51.43|21.34
+Jednorożec|6|53.14|21.05
+Jędrzejów|15|50.64|20.30
+Jedwabne|8|53.29|22.30
+Jedwabno|12|53.53|20.73
+Jejkowice|10|50.11|18.47
+Jelcz|3|51.02|17.32
+Jelcz Laskowice|3|51.02|17.32
+Jelenia Góra|3|50.90|15.73
+Jeleśnia|10|49.64|19.33
+Jemielnica|7|50.55|18.38
+Jemielno|3|51.52|16.54
+Jenin|5|52.70|15.10
+Jerzmanowice|2|50.21|19.75
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec|3|51.12|16.86
+Jeżewo|1|53.51|18.49
+Jeziorany|12|53.98|20.75
+Jeziora Wielkie|1|52.53|18.27
+Jeziorzany|4|51.60|22.28
+Jeżów|14|51.81|19.97
+Jeżowe|11|50.37|22.13
+Jeżów Sudecki|3|50.94|15.74
+Jodłowa|11|49.87|21.28
+Jodłówka|2|49.99|20.55
+Jodłówka|11|49.89|22.47
+Jodłówka-Wałki|2|50.05|21.13
+Joniec|6|52.60|20.58
+Jonkowo|12|53.83|20.31
+Jordanów|2|49.65|19.83
+Jordanów Śląski|3|50.86|16.87
+Józefosław|6|52.10|21.05
+Józefów|4|50.48|23.05
+Józefów (Powiat otwocki)|6|52.14|21.24
+Józefów (Powiat warszawski zachodni)|6|52.19|20.70
+Józefów nad Wisłą|4|51.04|21.83
+Jugów|3|50.63|16.52
+Juszczyn|2|49.69|19.69
+Juszczyna|10|49.63|19.22
+Jutrosin||51.65|17.17
+Kabaty|6|52.13|21.08
+Kaczory||53.10|16.88
+Kaczyce|10|49.83|18.59
+Kadzidło|6|53.23|21.46
+Kalej|10|50.84|18.98
+Kalety|10|50.56|18.89
+Kaliska|9|53.91|18.22
+Kalisz||51.76|18.09
+Kalisz Pomorski|13|53.30|15.91
+Kalwaria Zebrzydowska|2|49.87|19.68
+Kamesznica|10|49.56|19.02
+Kamień|2|50.01|19.59
+Kamień|11|50.34|22.14
+Kamienica|2|49.58|20.35
+Kamienica|7|50.45|16.95
+Kamienica|10|49.80|19.02
+Kamienica Polska|10|50.67|19.12
+Kamieniec||52.17|16.46
+Kamieniec Wrocławski|3|51.07|17.18
+Kamieniec Ząbkowicki|3|50.53|16.88
+Kamień Krajeński|1|53.53|17.52
+Kamienna Góra|3|50.78|16.03
+Kamiennik|7|50.57|17.15
+Kamień Pomorski|13|53.97|14.77
+Kamieńsk|14|51.20|19.50
+Kamionka|4|51.47|22.46
+Kamionka Wielka|2|49.57|20.82
+Kampinos|6|52.27|20.46
+Kamyk|10|50.90|19.03
+Kańczuga|11|49.98|22.41
+Kaniów|10|49.94|19.05
+Kaniów|15|50.99|20.66
+Karczew|6|52.08|21.25
+Karczmiska|4|51.23|21.98
+Kargowa|5|52.07|15.86
+Karlino|13|54.04|15.88
+Karnice|13|54.03|15.05
+Karniewo|6|52.84|20.99
+Karpackie|10|49.80|19.03
+Karpacz|3|50.78|15.76
+Karsin|9|53.91|17.92
+Kartuzy|9|54.33|18.20
+Karłowice|3|51.14|17.05
+Karłowice-Różanka|3|51.14|17.04
+Kasina Wielka|2|49.73|20.14
+Kaszów|2|50.04|19.72
+Katowice|10|50.26|19.02
+Kąty Wrocławskie|3|51.03|16.77
+Kawęczyn||51.91|18.53
+Kawęczyn Nowy|14|51.89|20.25
+Kazanów|6|51.28|21.47
+Kazimierza Wielka|15|50.27|20.49
+Kazimierz Biskupi||52.31|18.17
+Kazimierz Dolny|4|51.32|21.96
+Kaźmierz||52.51|16.58
+Kałuszyn|6|52.21|21.81
+Kcynia|1|52.99|17.49
+Kędzierzyn-Koźle|7|50.35|18.23
+Kępice|9|54.24|16.89
+Kępie Żaleszańskie|11|50.64|21.88
+Kępno||51.28|17.99
+Kęsowo|1|53.56|17.72
+Kętrzyn|12|54.08|21.38
+Kęty|2|49.88|19.22
+Kielanówka|11|50.03|21.93
+Kielce|15|50.87|20.63
+Kiernozia|14|52.27|19.87
+Kietrz|7|50.08|18.00
+Kiełczów|3|51.14|17.18
+Kiełpin|6|52.36|20.86
+Kije|15|50.61|20.57
+Kikół|1|52.91|19.12
+Kisielice|12|53.61|19.26
+Kiszkowo||52.59|17.27
+Klecza Dolna|2|49.88|19.54
+Kleczew||52.37|18.18
+Kleczków|3|51.13|17.03
+Klembów|6|52.41|21.33
+Klenica|5|51.99|15.78
+Kleszczele|8|52.57|23.33
+Kleszczewo||52.33|17.17
+Kleszczów|14|51.22|19.30
+Klikuszowa|2|49.52|19.98
+Klimontów|2|50.23|20.32
+Klimontów|15|50.66|21.46
+Klonowa|14|51.42|18.42
+Kluczbork|7|50.97|18.22
+Klucze|2|50.34|19.56
+Kluki|14|51.34|19.24
+Kluszkowce|2|49.45|20.30
+Klwów|6|51.53|20.64
+Knurów|10|50.22|18.65
+Knyszyn|8|53.31|22.92
+Kobiernice|10|49.85|19.22
+Kobierzyce|3|50.97|16.94
+Kobiór|10|50.06|18.93
+Kobyla Góra||51.38|17.84
+Kobylanka|2|49.67|21.22
+Kobylanka|13|53.34|14.87
+Kobylin||51.72|17.23
+Kobylnica||52.45|17.08
+Kobylnica|9|54.44|17.00
+Kobyłka|6|52.34|21.20
+Kochanowice|10|50.71|18.75
+Kocierzew Południowy|14|52.22|20.02
+Kock|4|51.64|22.44
+Koczała|9|53.90|17.07
+Kodeń|4|51.91|23.60|4
+Kokoszki|9|54.36|18.49
+Kokotów|2|50.01|20.08
+Kolbudy|9|54.27|18.47
+Kolbuszowa|11|50.24|21.78
+Koleczkowo|9|54.49|18.34
+Kolno|8|53.41|21.93
+Kolonia Opacz|6|52.18|20.90
+Kolonowskie|7|50.65|18.38
+Kolsko|5|51.96|15.96
+Koluszki|14|51.74|19.82
+Komańcza|11|49.34|22.06
+Komarówka Podlaska|4|51.80|22.94
+Komarów-Osada|4|50.63|23.48
+Komorniki||52.34|16.81
+Komorów|6|52.15|20.82
+Komorowice Krakowskie|10|49.87|19.05
+Komorowice Śląskie|10|49.85|19.03
+Komprachcice|7|50.64|17.83
+Konary||51.66|17.04
+Kończyce|11|50.43|22.15
+Kończyce Małe|10|49.86|18.63
+Kończyce Wielkie|10|49.84|18.64
+Koniaków|10|49.55|18.95
+Koniecpol|10|50.77|19.69
+Konieczkowa|11|49.84|21.93
+Konin||52.22|18.25
+Konopiska|10|50.73|19.01
+Konotop|5|51.93|15.90
+Końskie|15|51.19|20.41
+Końskowola|4|51.41|22.05
+Konstancin-Jeziorna|6|52.09|21.12
+Konstantynów|4|52.21|23.09
+Konstantynów Łódzki|14|51.75|19.33
+Kopernika|10|49.82|19.01
+Koprzywnica|15|50.59|21.58
+Korbielów|10|49.57|19.35|2
+Korczew|6|52.35|22.61
+Korczyna|11|49.72|21.81
+Korfantów|7|50.49|17.60
+Kórnik||52.25|17.09
+Kornowac|10|50.07|18.33
+Koronowo|1|53.31|17.94
+Korsze|12|54.17|21.14
+Kortowo|12|53.76|20.46
+Korytnica|6|52.41|21.85
+Korzenna|2|49.69|20.84
+Kosakowo|9|54.59|18.48
+Kościan||52.09|16.65
+Kościelec||52.17|18.57
+Kościelec|10|50.90|19.22
+Kościelisko|2|49.29|19.89
+Kościerzyna|9|54.12|17.98
+Kosina|11|50.07|22.33
+Kosów Lacki|6|52.60|22.15
+Kostomłoty Drugie|15|50.93|20.57
+Kostomłoty Pierwsze|15|50.92|20.59
+Kostrzyn||52.40|17.23
+Kostrzyn nad Odrą|5|52.59|14.65
+Koszalin|13|54.19|16.17
+Koszarawa|10|49.64|19.40
+Koszęcin|10|50.63|18.84
+Koszyce|2|49.97|20.94
+Koszyce Wielkie|2|49.98|20.95
+Kotla|3|51.75|16.04
+Kotlin||51.92|17.65
+Kotuń|6|52.18|22.07
+Kowal|1|52.53|19.15
+Kowala|6|51.33|21.07
+Kowale|3|51.13|17.10
+Kowale|9|54.31|18.56
+Kowale Oleckie|12|54.16|22.42
+Kowale-Popiele|3|51.13|17.10
+Kowalewo Pomorskie|1|53.15|18.90
+Kowary|3|50.79|15.84
+Kowiesy|14|51.89|20.42
+Kozanów|3|51.14|16.97
+Koziegłowy|10|50.60|19.16
+Kozielice|13|53.11|14.82
+Kozienice|6|51.58|21.55
+Koźle|7|50.34|18.14
+Koźminek||51.80|18.34
+Koźmin Wielkopolski||51.83|17.45
+Kozubszczyzna|4|51.22|22.43
+Kożuchów|5|51.75|15.59
+Kozy|10|49.85|19.15
+Kozłów|2|50.48|20.02
+Kozłowo|12|53.31|20.29
+Kołaczkowo||52.22|17.62
+Kołaczyce|11|49.81|21.43
+Kołbaskowo|13|53.34|14.44
+Kołbiel|6|52.06|21.48
+Kołczygłowy|9|54.24|17.23
+Koło||52.20|18.64
+Kołobrzeg|13|54.18|15.58
+Kraczkowa|11|50.04|22.17
+Krajenka||53.30|16.99
+Kraków|2|50.06|19.94
+Krakowiec-Górki Zachodnie|9|54.36|18.75
+Kramarzówka|11|49.86|22.50
+Kramsk||52.26|18.42
+Krapkowice|7|50.48|17.97
+Krasiczyn|11|49.78|22.65
+Krasne|6|52.92|20.97
+Krasne|11|50.06|22.09
+Kraśniczyn|4|50.93|23.35
+Kraśnik|4|50.92|22.23
+Krasnobród|4|50.55|23.21
+Krasnopol|8|54.12|23.20
+Krasnosielc|6|53.03|21.16
+Krasnystaw|4|50.98|23.17
+Krasocin|15|50.89|20.12
+Kraszewice||51.52|18.22
+Krempna|11|49.51|21.50
+Krobia||51.77|16.98
+Kroczyce|10|50.56|19.57
+Krokowa|9|54.78|18.16
+Krościenko nad Dunajcem|2|49.44|20.43
+Krościenko Wyżne|11|49.68|21.83
+Krośnica|2|49.45|20.34
+Krośnice|3|51.48|17.36
+Krośniewice|14|52.26|19.17
+Krosno||52.22|16.83
+Krosno|11|49.69|21.77
+Krosno Odrzańskie|5|52.05|15.10
+Krotoszyn||51.70|17.44
+Kruklanki|12|54.09|21.92
+Krupski Młyn|10|50.57|18.62
+Kruszwica|1|52.68|18.33
+Krynica Morska|9|54.38|19.44
+Krynica-Zdrój|2|49.42|20.96|2
+Krynice|4|50.59|23.38
+Krynki|8|53.26|23.77|4
+Kryry|10|50.02|18.81
+Kryspinów|2|50.04|19.80
+Krzanowice|10|50.02|18.12|1
+Krzczonów|2|49.74|19.92
+Krzczonów|4|51.01|22.71
+Krzęcin|2|49.94|19.74
+Krzęcin|13|53.08|15.49
+Krzeczów|2|49.99|20.49
+Krzeczowice|11|49.99|22.46
+Krzemienica|11|50.06|22.18
+Krzemieniewo||51.86|16.83
+Krzepice|10|50.97|18.73
+Krzeszów|2|49.76|19.49
+Krzeszów|3|50.73|16.07
+Krzeszów|11|50.40|22.34
+Krzeszowice|2|50.14|19.63
+Krzeszyce|5|52.58|15.01
+Krzyki|3|51.07|16.99
+Krzyki-Partynice|3|51.06|17.00
+Krzykosy||52.11|17.37
+Krzymów||52.19|18.43
+Krzynowłoga Mała|6|53.16|20.79
+Krzyszkowice|2|49.88|19.92
+Krzywaczka|2|49.89|19.83
+Krzywcza|11|49.80|22.55
+Krzywda|4|51.80|22.20
+Krzywiń||51.96|16.82
+Krzyżanów|14|52.18|19.46
+Krzyżanowice|10|49.98|18.27
+Krzyżowa|10|49.59|19.34
+Krzyżowice|10|49.99|18.67
+Krzyż Wielkopolski||52.88|16.01
+Ksawerów|14|51.68|19.40
+Książenice|10|50.16|18.60
+Książki|1|53.33|19.07
+Książ Wielkopolski||52.06|17.24
+Księże|3|51.08|17.09
+Księże Małe-Księże Wielkie|3|51.07|17.09
+Księżomierz|4|50.91|21.99
+Księżpol|4|50.42|22.74
+Kuczbork-Osada|6|53.09|20.05
+Kudowa-Zdrój|3|50.44|16.24|1
+Kuków|2|49.73|19.48
+Kunice|3|51.22|16.25
+Kunice Żarskie|5|51.60|15.16
+Kunów|15|50.96|21.28
+Kup|7|50.81|17.88
+Kurów|4|51.39|22.19
+Kuryłówka|11|50.30|22.47
+Kurzętnik|12|53.40|19.58
+Kuślin||52.36|16.32
+Kutno|14|52.23|19.36
+Kuźnia Raciborska|10|50.20|18.31
+Kuźnica|8|53.51|23.65
+Kuźniki|3|51.12|16.95
+Kwaczała|2|50.06|19.49
+Kwidzyn|9|53.72|18.93
+Kwilcz||52.56|16.09
+Kłaj|2|49.99|20.30
+Kłecko||52.63|17.43
+Kłobuck|10|50.90|18.94
+Kłoczew|4|51.72|21.96
+Kłodawa||52.25|18.91
+Kłodawa|5|52.79|15.21
+Kłodzko|3|50.43|16.66
+Kłomnice|10|50.92|19.36
+Lachowice|2|49.72|19.47
+Lądek||52.21|17.93
+Lądek-Zdrój|3|50.34|16.88|1
+Laliki|10|49.53|19.01
+Lanckorona|2|49.84|19.72
+Lasek|2|49.51|19.98
+Laskowa|2|49.76|20.45
+Laszki|11|50.02|22.90
+Latowicz|6|52.03|21.81
+Lębork|9|54.54|17.75
+Lecka|11|49.88|22.01
+Lędziny|10|50.14|19.13
+Legionowo|6|52.40|20.93
+Legnica|3|51.21|16.16
+Legnickie Pole|3|51.14|16.24
+Lelkowo|12|54.32|20.22
+Lelów|10|50.68|19.63
+Leńcze|2|49.90|19.74
+Lesko|11|49.47|22.33
+Leśna|3|51.02|15.26
+Leśna|10|49.67|19.13
+Leśna Podlaska|4|52.13|23.03
+Leśnica|2|49.40|20.06
+Leśnica|7|50.43|18.19
+Leśnica-Ratyń-Pustki|3|51.14|16.85
+Leszczyny|10|49.80|19.06
+Leszno||51.84|16.57
+Leszno|6|52.26|20.59
+Lesznowola|6|52.09|20.93
+Letnica|9|54.39|18.65
+Lewin Brzeski|7|50.75|17.62
+Lewin Kłodzki|3|50.41|16.29|1
+Leżajsk|11|50.26|22.42
+Lgota Wielka|14|51.15|19.33
+Libertów|2|49.97|19.89
+Libiąż|2|50.10|19.32
+Licheń Stary||52.31|18.36
+Lidzbark|12|53.26|19.83
+Lidzbark Warmiński|12|54.13|20.58
+Ligota|10|49.90|18.95
+Limanowa|2|49.71|20.42
+Linia|9|54.45|17.93
+Liniewo|9|54.08|18.23
+Lipa Piotrowska|3|51.17|16.99
+Lipce Reymontowskie|14|51.90|19.94
+Lipiany|13|53.00|14.97
+Lipie|10|51.01|18.80
+Lipinki|2|49.67|21.29
+Lipinki Łużyckie|5|51.64|15.00
+Lipka||53.50|17.25
+Lipkowo|12|54.00|22.56
+Lipnica|9|54.00|17.41
+Lipnica|11|50.29|21.89
+Lipnica Mała|2|49.52|19.63
+Lipnica Wielka (Powiat nowosądecki)|2|49.70|20.87
+Lipnica Wielka (Powiat nowotarski)|2|49.47|19.64
+Lipnik|2|49.79|20.08
+Lipnik|10|49.82|19.07
+Lipnik|15|50.73|21.49
+Lipno||51.92|16.57
+Lipno|1|52.84|19.18
+Lipowa|10|49.68|19.09
+Lipowiec Kościelny|6|53.10|20.18
+Lipsk|8|53.73|23.40
+Lipsko|6|51.16|21.65
+Lipusz|9|54.10|17.78
+Lisewo|1|53.30|18.69
+Lisewo Malborskie|9|54.10|18.83
+Lisia Góra|2|50.08|21.04
+Lisków||51.83|18.40
+Liszki|2|50.04|19.77
+Liw|6|52.38|21.97
+Lniano|1|53.53|18.21
+Lubaczów|11|50.16|23.12
+Lubań|3|51.12|15.29
+Lubanie|1|52.75|18.92
+Lubartów|4|51.46|22.61
+Lubasz||52.85|16.52
+Lubawa|12|53.50|19.75
+Lubawka|3|50.70|16.00
+Lubenia|11|49.93|21.93
+Lubiana|9|54.11|17.87
+Lubichowo|9|53.85|18.40
+Lubicz Dolny|1|53.03|18.75
+Lubicz Górny|1|53.03|18.77
+Lubień|2|49.72|19.98
+Lubień Kujawski|1|52.41|19.16
+Lubiewo|1|53.47|18.03
+Lubin|3|51.40|16.20
+Lubiszyn|5|52.78|14.95
+Lublewo Gdańskie|9|54.28|18.50
+Lublin|4|51.25|22.57
+Lubliniec|10|50.67|18.68
+Lubniewice|5|52.52|15.25
+Lubochnia|14|51.61|20.05
+Lubomia|10|50.04|18.31
+Lubomierz|2|49.61|20.20
+Lubomierz|3|51.01|15.51
+Lubomino|12|54.07|20.24
+Luboń||52.35|16.89
+Lubowidz|6|53.12|19.85
+Lubraniec|1|52.54|18.83
+Lubrza|5|52.30|15.44
+Lubrza|7|50.34|17.63
+Lubsko|5|51.78|14.97
+Lubsza|7|50.92|17.52
+Lubycza Królewska|4|50.34|23.52
+Ludwikowice Kłodzkie|3|50.62|16.46
+Ludwin|4|51.35|22.91
+Ludźmierz|2|49.47|19.98
+Luszowice|2|50.17|19.40
+Lutocin|6|52.98|19.77
+Lutomiersk|14|51.75|19.21
+Lutoryż|11|49.97|21.91
+Lutowiska|11|49.25|22.69|3
+Lututów|14|51.37|18.43
+Luzino|9|54.57|18.11
+Lwówek||52.45|16.18
+Lwówek Śląski|3|51.11|15.59
+Lyski|10|50.12|18.39
+Maciejowice|6|51.69|21.55
+Majdan Królewski|11|50.38|21.75
+Maków|14|51.95|20.05
+Maków Mazowiecki|6|52.86|21.10
+Maków Podhalański|2|49.73|19.68
+Malanów||51.95|18.39
+Malbork|9|54.04|19.03
+Malczyce|3|51.22|16.49
+Malec|2|49.92|19.25
+Malta|5|52.60|15.03
+Manasterz|11|49.94|22.35
+Maniowy|2|49.46|20.26
+Marciszów|3|50.84|16.02
+Margonin||52.97|17.09
+Marianowo|13|53.38|15.27
+Marki|6|52.32|21.10
+Markowa|11|50.03|22.33
+Markuszów|4|51.37|22.26
+Markłowice|10|50.02|18.52
+Marszowice|3|51.17|16.88
+Maślice|3|51.16|16.93
+Maślice Małe|3|51.15|16.94
+Maślice Wielkie|3|51.16|16.93
+Maszewo|5|52.07|14.91
+Maszewo|13|53.50|15.06
+Maszewo Duże|6|52.58|19.63
+Maszkienice|2|49.99|20.69
+Masłów|15|50.90|20.72
+Matarnia|9|54.39|18.47
+Mazańcowice|10|49.86|18.98
+Mała Wieś|6|52.46|20.10
+Małdyty|12|53.92|19.74
+Małkinia Górna|6|52.69|22.03
+Małogoszcz|15|50.81|20.26
+Małomice|5|51.56|15.45
+Mały Płock|8|53.30|22.03
+Mędrzechów|2|50.28|20.95
+Medyka|11|49.81|22.92
+Meszna|10|49.75|19.06
+Mętków|2|50.05|19.38
+Mełgiew|4|51.23|22.78
+Miączyn|4|50.74|23.50
+Miasteczko Krajeńskie||53.10|17.00
+Miasteczko Śląskie|10|50.50|18.94
+Miastko|9|54.00|16.98
+Miastków Kościelny|6|51.88|21.83
+Michalowo|12|53.73|19.37
+Michałów (Powiat tomaszowski)|4|50.55|23.60
+Michałów (Powiat zamojski)|4|50.74|23.02
+Michałów|15|50.50|20.46
+Michałowice|2|50.16|19.98
+Michałowice|6|52.17|20.88
+Michałowo|8|53.03|23.61
+Michałów-Reginów|6|52.42|20.97
+Michów|4|51.53|22.31
+Miechów|2|50.36|20.03
+Miechów Charsznica|2|50.40|19.95
+Miedziana Góra|15|50.94|20.55
+Miedzichowo||52.38|15.96
+Miedzna|6|52.47|22.09
+Miedźna|10|49.98|19.05
+Miedzno|10|50.97|18.98
+Międzybórz|3|51.40|17.67
+Międzybrodzie Bialskie|10|49.79|19.20
+Międzychód||52.60|15.90
+Międzylesie|3|50.15|16.67|1
+Międzylesie|5|52.14|15.38
+Międzyrzec Podlaski|4|51.99|22.78
+Międzyrzecz|5|52.44|15.58
+Międzyrzecze Dolne|10|49.85|18.95
+Międzyrzecze Górne|10|49.84|18.94
+Międzyzdroje|13|53.93|14.45
+Miejsce Piastowe|11|49.63|21.79
+Miejska Górka||51.66|16.96
+Miękinia|2|50.16|19.61
+Miękinia|3|51.19|16.74
+Mielec|11|50.29|21.42
+Mieleszyn||52.67|17.50
+Mielno|13|54.26|16.06
+Mieroszów|3|50.67|16.19
+Mierzęcice|10|50.45|19.13
+Mierzyn|13|53.43|14.47
+Mieścisko||52.74|17.33
+Mieszka I|10|49.83|19.03
+Mieszkowice|13|52.79|14.49
+Miętne|6|51.92|21.57
+Mikołajki|12|53.80|21.57
+Mikołajki Pomorskie|9|53.85|19.17
+Mikołów|10|50.17|18.90
+Mikstat||51.53|17.97
+Mikuszowice|10|49.78|19.05
+Mikuszowice Krakowskie|10|49.79|19.08
+Milanów|4|51.70|22.89
+Milanówek|6|52.12|20.67
+Milejczyce|8|52.52|23.13
+Milejów|4|51.23|22.92
+Milicz|3|51.53|17.27
+Milówka|10|49.56|19.09
+Mińsk Mazowiecki|6|52.18|21.57
+Mircze|4|50.65|23.90
+Mirków|3|51.16|17.17
+Mirocin|11|50.04|22.56
+Mirosławiec|13|53.34|16.09
+Mirów|6|51.20|21.03
+Mirsk|3|50.97|15.39
+Mirzec|15|51.13|21.06
+Miłakowo|12|54.01|20.07
+Miłkowice|3|51.26|16.07
+Miłomłyn|12|53.76|19.84
+Miłoradz|9|54.01|18.92
+Miłosław||52.20|17.49
+Mnich|10|49.89|18.81
+Mników|2|50.06|19.73
+Mniów|15|51.01|20.48
+Mniszków|14|51.37|20.04
+Mochowo|6|52.77|19.56
+Modliborzyce|4|50.75|22.33
+Modlnica|2|50.13|19.86
+Modlniczka|2|50.12|19.86
+Mogielnica|6|51.69|20.72
+Mogilany|2|49.94|19.89
+Mogilno|1|52.66|17.96
+Mokobody|6|52.27|22.11
+Mokotów|6|52.19|21.03
+Mokrsko|14|51.18|18.49
+Mońki|8|53.40|22.80
+Morąg|12|53.92|19.93
+Morawica|15|50.75|20.62
+Mordy|6|52.21|22.52
+Moryń|13|52.86|14.39
+Mosina||52.25|16.85
+Mosty|9|54.61|18.50
+Mosty|13|53.55|14.96
+Moszczanka|7|50.30|17.49
+Moszczenica|2|49.74|21.09
+Moszczenica|14|51.50|19.72
+Mrągowo|12|53.86|21.31
+Mrocza|1|53.24|17.60
+Mrozów|3|51.19|16.79
+Mrozy (Powiat miński)|6|52.17|21.80
+Mrozy (Powiat żyrardowski)|6|52.02|20.37
+Mrzezino|9|54.65|18.43
+Mrzeżyno|13|54.14|15.29
+Mstów|10|50.83|19.29
+Mszana|10|49.97|18.53
+Mszana Dolna|2|49.67|20.08
+Mszana Górna|2|49.66|20.10
+Mszczonów|6|51.97|20.52
+Muchobór Mały|3|51.11|16.97
+Muchobór Wielki|3|51.10|16.94
+Murcki|10|50.20|19.04
+Murów|7|50.86|17.95
+Murowana Goślina||52.57|17.01
+Murzasichle|2|49.30|20.04
+Muszyna|2|49.36|20.90|2
+Mykanów|10|50.92|19.20
+Mysiadło|6|52.10|21.02
+Myślachowice|2|50.19|19.48
+Myślenice|2|49.83|19.94
+Myślibórz|13|52.92|14.87
+Myszków|10|50.58|19.32
+Myszyniec|6|53.38|21.35
+Mysłakowice|3|50.84|15.78
+Mysłowice|10|50.21|19.17
+Mława|6|53.11|20.38
+Młodzieszyn|6|52.30|20.20
+Młynary|12|54.19|19.72
+Młynarze|6|52.95|21.41
+Młyniska|9|54.38|18.63
+Nadarzyn|6|52.09|20.81
+Nadodrze|3|51.13|17.03
+Nagłowice|15|50.68|20.11
+Nakło|7|50.58|18.12
+Nakło|10|50.44|18.91
+Nakło nad Notecią|1|53.14|17.60
+Namysłów|7|51.08|17.72
+Naprawa|2|49.65|19.88
+Narew|8|52.91|23.52
+Narol|11|50.35|23.33
+Naruszewo|6|52.53|20.35
+Nasielsk|6|52.59|20.81
+Nawojowa|2|49.57|20.74
+Nałęczów|4|51.29|22.22
+Nędza|10|50.16|18.31
+Nekla||52.36|17.41
+Neuhof|12|54.12|20.54
+Nidek|2|49.90|19.32
+Nidzica|12|53.36|20.43
+Niebieszczany|11|49.50|22.16
+Niebocko|11|49.68|22.10
+Nieborów|14|52.08|20.07
+Niebylec|11|49.86|21.90
+Niechanowo||52.47|17.68
+Niechobrz|11|49.99|21.88
+Niedobczyce|10|50.07|18.50
+Niedomice|2|50.11|20.90
+Niedrzwica Duża|4|51.11|22.39
+Niedzica|2|49.41|20.30
+Niedźwiada|4|51.54|22.69
+Niedźwiada|11|49.99|21.52
+Niedźwiedź|2|49.62|20.08
+Niegowonice|10|50.39|19.42
+Nielisz|4|50.80|23.04
+Niemce|4|51.36|22.64
+Niemcza|3|50.72|16.84
+Niemodlin|7|50.64|17.62
+Nienadowa|11|49.83|22.43
+Nieporęt|6|52.43|21.03
+Niepołomice|2|50.04|20.22
+Nieszawa|1|52.83|18.90
+Nisko|11|50.52|22.14
+Niwiska|11|50.22|21.63
+Nowa Dęba|11|50.43|21.75
+Nowa Góra|2|50.17|19.59
+Nowa Ruda|3|50.58|16.50
+Nowa Sarzyna|11|50.32|22.34
+Nowa Sól|5|51.80|15.72
+Nowa Słupia|15|50.86|21.09
+Nowa Wieś|2|49.91|19.22
+Nowa Wieś Lęborska|9|54.56|17.73
+Nowa Wieś Wielka|1|52.97|18.09
+Nowa Wola|6|52.09|20.97
+Nowe|1|53.65|18.73
+Nowe Brzesko|2|50.13|20.38
+Nowe Grocholice|6|52.16|20.91
+Nowe Lipiny|6|52.36|21.27
+Nowe Miasteczko|5|51.69|15.73
+Nowe Miasto|6|52.66|20.63
+Nowe Miasto Lubawskie|12|53.42|19.60
+Nowe Miasto nad Pilicą|6|51.62|20.58
+Nowe Miasto nad Wartą||52.09|17.41
+Nowe Ostrowy|14|52.30|19.19
+Nowe Sioło|11|50.23|23.16
+Nowe Skalmierzyce||51.71|17.99
+Nowe Warpno|13|53.72|14.29|5
+Nowodwór|4|51.64|22.10
+Nowogard|13|53.67|15.12
+Nowogród|8|53.23|21.88
+Nowogród Bobrzański|5|51.80|15.24
+Nowogródek Pomorski|13|52.91|15.03
+Nowogrodziec|3|51.20|15.40
+Nowosielce|11|50.06|22.41
+Nowosielce-Gniewosz|11|49.57|22.07
+Nowy Duninów|6|52.58|19.48
+Nowy Dwór|3|51.11|16.96
+Nowy Dwór Gdański|9|54.21|19.12
+Nowy Dwór Mazowiecki|6|52.43|20.72
+Nowy Korczyn|15|50.30|20.81
+Nowy Port|9|54.40|18.67
+Nowy Sącz|2|49.62|20.70
+Nowy Staw|9|54.14|19.01
+Nowy Targ|2|49.48|20.03
+Nowy Tomyśl||52.32|16.13
+Nowy Wiśnicz|2|49.91|20.46
+Nowy Żmigród|11|49.60|21.52
+Nozdrzec|11|49.77|22.20
+Nur|6|52.67|22.32
+Nurzec-Stacja|8|52.46|23.09
+Nysa|7|50.47|17.33
+Obora|3|51.42|16.14
+Oborniki||52.65|16.81
+Oborniki Śląskie|3|51.30|16.91
+Obrazów|15|50.69|21.65
+Obrowo|1|52.97|18.88
+Obryte|6|52.72|21.25
+Obrzycko||52.70|16.53
+Obsza|4|50.32|22.96
+Ochaby|10|49.84|18.77
+Ochla|5|51.88|15.47
+Ochojno|2|49.95|19.97
+Ochota|6|52.22|20.99
+Ochotnica Dolna|2|49.53|20.34
+Ochotnica Górna|2|49.51|20.24
+Odolanów||51.57|17.67
+Odrzechowa|11|49.54|21.98
+Odrzykoń|11|49.74|21.74
+Odrzywół|6|51.52|20.56
+Ogrodzieniec|10|50.45|19.52
+Ojrzeń|6|52.77|20.54
+Okocim|2|49.95|20.60
+Okonek||53.54|16.85
+Oksa|15|50.73|20.10
+Olecko|12|54.03|22.51
+Oleśnica|3|51.21|17.39
+Oleśnica|15|50.45|21.06
+Olesno|2|50.20|20.93
+Olesno|7|50.88|18.42
+Oleszyce|11|50.17|23.03
+Oliwa|9|54.41|18.55
+Olkusz|2|50.28|19.57
+Olszana|2|49.57|20.52
+Olszanica|3|51.21|15.80
+Olszanica|11|49.48|22.44
+Olszanka|7|50.80|17.48
+Olszówka||52.19|18.86
+Olszówka|2|49.61|20.03
+Olsztyn|10|50.75|19.27
+Olsztyn|12|53.78|20.49
+Olsztynek|12|53.58|20.28
+Olszyna|3|51.07|15.37
+Olszynka|9|54.34|18.67
+Olza|10|49.95|18.34
+Opalenica||52.31|16.41
+Opatów||51.21|18.15
+Opatów|10|50.96|18.82
+Opatów|15|50.80|21.43
+Opatówek||51.74|18.22
+Opatowiec|15|50.24|20.72
+Opinogóra Górna|6|52.91|20.72
+Opoczno|14|51.38|20.28
+Opole|7|50.67|17.93
+Opole Lubelskie|4|51.15|21.97
+Oporów|14|52.26|19.56
+Orchowo||52.51|18.02
+Orla|8|52.71|23.33
+Orle|9|54.64|18.17
+Orneta|12|54.11|20.13
+Ornontowice|10|50.19|18.75
+Orońsko|6|51.31|20.99
+Orunia Górna-Gdańsk Południe|9|54.32|18.62
+Orunia-Św. Wojciech-Lipce|9|54.31|18.64
+Orzech|10|50.43|18.92
+Orzechówka|11|49.73|21.95
+Orzesze|10|50.16|18.78
+Orzysz|12|53.81|21.95
+Orły|11|49.87|22.80
+Osie|1|53.60|18.34
+Osięciny|1|52.63|18.72
+Osieck|6|51.97|21.42
+Osieczany|2|49.84|19.98
+Osieczna||51.90|16.68
+Osiedle Henrykowskie|3|51.09|17.05
+Osiedle Kosmonautów|3|51.13|16.96
+Osiedle-Nowiny|15|50.82|20.54
+Osiedle Powstańców Śląskich|3|51.09|17.02
+Osiek|1|52.93|18.81
+Osiek (Powiat olkuski)|2|50.24|19.60
+Osiek (Powiat oświęcimski)|2|49.95|19.26
+Osiek|3|51.37|16.23
+Osiek|9|53.72|18.49
+Osiek|15|50.52|21.44
+Osiek Jasielski|11|49.64|21.49
+Osiek Mały||52.28|18.60
+Osiek nad Notecią||53.12|17.29
+Osielec|2|49.68|19.78
+Osielsko|1|53.19|18.08
+Osina|13|53.60|15.01
+Osjaków|14|51.29|18.79
+Ośno Lubuskie|5|52.45|14.88
+Osobnica|11|49.71|21.40
+Osobowice-Rędzin|3|51.17|16.98
+Osowa|9|54.43|18.47
+Ostaszewo|9|54.21|18.95
+Ostrężnica|2|50.19|19.57
+Ostróda|12|53.70|19.96
+Ostroróg||52.63|16.45
+Ostroszowice|3|50.65|16.64
+Ostrów (Powiat jarosławski)|11|49.97|22.79
+Ostrów (Powiat ropczycko-sędziszowski)|11|50.10|21.59
+Ostrówek|4|51.58|22.61
+Ostrówek (Powiat wołomiński)|6|52.39|21.37
+Ostrówek (Powiat węgrowski)|6|52.55|21.76
+Ostrowiec Świętokrzyski|15|50.93|21.39
+Ostrowite||52.38|18.04
+Ostrowite|1|53.07|19.29
+Ostrów Lubelski|4|51.49|22.85
+Ostrów Mazowiecka|6|52.80|21.90
+Ostrowsko|2|49.48|20.10
+Ostrów Wielkopolski||51.66|17.81
+Ostrowy|14|52.30|19.17
+Ostrowy nad Okszą|10|50.98|19.05
+Ostrołęka|6|53.09|21.58
+Ostrzeszów||51.43|17.93
+Oświęcim|2|50.03|19.21
+Otmuchów|7|50.47|17.17
+Otrębusy|6|52.13|20.76
+Otwock|6|52.11|21.26
+Otyń|5|51.85|15.71
+Owczarnia|6|52.11|20.70
+Ożarów|14|51.14|18.51
+Ożarów|15|50.89|21.67
+Ożarowice|10|50.46|19.04
+Ożarów Mazowiecki|6|52.21|20.80
+Ozimek|7|50.68|18.21
+Ozorków|14|51.96|19.29
+Oława|3|50.95|17.29
+Ołbin|3|51.12|17.05
+Ołpiny|2|49.81|21.20
+Ołtaszyn|3|51.06|17.03
+Pabianice|14|51.66|19.35
+Pacanów|15|50.40|21.04
+Pacyna|6|52.30|19.71
+Paczków|7|50.46|17.01
+Padew Narodowa|11|50.44|21.50
+Pajęczno|14|51.14|19.00
+Pakość|1|52.80|18.09
+Pakosław||51.61|17.06
+Pakosławice|7|50.54|17.37
+Palcza|2|49.80|19.74
+Pamiątkowo||52.55|16.68
+Paniówki|10|50.23|18.78
+Panki|10|50.88|18.75
+Pantalowice|11|49.95|22.44
+Paprotnia (Powiat siedlecki)|6|52.30|22.47
+Paprotnia (Powiat sochaczewski)|6|52.21|20.42
+Paradyż|14|51.31|20.11
+Parchowo|9|54.21|17.67
+Parczew|4|51.64|22.90
+Partynice|3|51.07|17.01
+Parysów|6|51.98|21.68
+Parzęczew|14|51.95|19.21
+Pasym|12|53.65|20.79
+Paszowice|3|51.01|16.15
+Pasłęk|12|54.06|19.66
+Pątnów|14|51.14|18.62
+Pawlikowice|2|49.95|20.05
+Pawonków|10|50.69|18.58
+Pawłosiów|11|50.00|22.65
+Pawłów|15|50.96|21.12
+Pawłowice|10|49.96|18.72
+Pawłowice-Kłokoczyce|3|51.16|17.10
+Pawłowiczki|7|50.25|18.05
+Pcim|2|49.75|19.97
+Pecna||52.18|16.80
+Pęczniew|14|51.80|18.72
+Pelplin|9|53.93|18.70
+Pępowo||51.77|17.13
+Perlejewo|8|52.57|22.56
+Perzów||51.28|17.81
+Pewel Ślemieńska|10|49.69|19.33
+Pewel Wielka|10|49.67|19.37
+Pełczyce|13|53.04|15.30
+Piaseczno|6|52.08|21.02
+Piasek|10|50.01|18.95
+Piaski||51.88|17.07
+Piaski|4|51.14|22.85
+Piastów|6|52.18|20.84
+Piastowskie|10|49.82|19.02
+Piątek|14|52.07|19.48
+Piątnica|8|53.20|22.10
+Piechowice|3|50.85|15.60
+Piecki|12|53.76|21.34
+Piecki-Migowo|9|54.36|18.58
+Piekary|2|50.02|19.80
+Piekary Śląskie|10|50.38|18.93
+Piekielnik|2|49.48|19.77
+Piekoszów|15|50.88|20.46
+Pielgrzymowice|10|49.91|18.65
+Pieniężno|12|54.24|20.13
+Pieńsk|3|51.25|15.05
+Pierściec|10|49.83|18.81
+Pierzchnica|15|50.70|20.75
+Pieszyce|3|50.71|16.58
+Pietrowice Wielkie|10|50.08|18.09
+Pietrzykowice|10|49.70|19.16
+Pilawa|6|51.96|21.53
+Pilchowice|10|50.22|18.56
+Pilchowo|13|53.50|14.48
+Pilczyce|3|51.14|16.96
+Pilczyce-Kozanów-Popowice Północne|3|51.13|16.98
+Pilica|10|50.47|19.66
+Pilzno|11|49.98|21.29
+Pińczów|15|50.52|20.53
+Pionki|6|51.48|21.45
+Piotrków Kujawski|1|52.55|18.50
+Piotrków Trybunalski|14|51.41|19.70
+Pisarzowice|3|51.14|15.23
+Pisarzowice|10|49.88|19.15
+Piskorowice|11|50.24|22.53
+Pisz|12|53.63|21.81
+Piszczac|4|51.98|23.38
+Piwniczna-Zdrój|2|49.44|20.71|2
+Piła||53.15|16.74
+Piława Górna|3|50.68|16.74
+Plac Grunwaldzki|3|51.11|17.06
+Pleśna|2|49.93|20.95
+Pleszew||51.90|17.79
+Plewiska||52.37|16.81
+Pniewy||52.51|16.26
+Pniewy|6|51.91|20.75
+Pobiedziska||52.48|17.29
+Pobierowo|13|54.06|14.93
+Poddębice|14|51.89|18.96
+Podebłocie|6|51.64|21.74
+Podedwórze|4|51.69|23.20
+Podegrodzie|2|49.58|20.59
+Podgórzyn|3|50.83|15.68
+Podjuchy|13|53.36|14.60
+Podkowa Leśna|6|52.12|20.73
+Podwilk|2|49.55|19.74
+Podłęże|2|50.01|20.17
+Pogórska Wola|2|50.02|21.16
+Pogórze|9|54.56|18.48
+Pogórze|10|49.80|18.84
+Pogorzela||51.82|17.23
+Pogorzyce|2|50.10|19.42
+Pogrzebień|10|50.07|18.30
+Pogwizdów|10|49.80|18.60
+Pokój|7|50.90|17.84
+Pokrówka|4|51.09|23.46
+Pokrzywnica|6|52.62|21.02
+Polańczyk|11|49.37|22.42
+Polanica-Zdrój|3|50.40|16.51
+Polanka Wielka|2|49.99|19.33
+Polanów|13|54.12|16.69
+Polanowice-Poświętne-Ligota|3|51.16|17.04
+Police|13|53.55|14.57
+Policzna|6|51.46|21.63
+Polkowice|3|51.50|16.07
+Polska Cerekiew|7|50.23|18.13
+Polskich Skrzydeł|10|49.81|19.00
+Pomiechówek|6|52.47|20.73
+Poniatowa|4|51.18|22.13
+Poniec||51.76|16.81
+Ponikiew|2|49.83|19.47
+Popielów|7|50.83|17.74
+Popów|10|51.04|18.93
+Porąbka|10|49.82|19.22
+Porąbka Uszewska|2|49.94|20.69
+Poraj|10|50.68|19.22
+Poraż|11|49.49|22.23
+Poręba|2|49.80|20.02
+Poręba|10|50.49|19.34
+Poręba Spytkowska|2|49.94|20.55
+Poręba Wielka|2|50.01|19.28
+Poronin|2|49.34|20.00
+Poświętne|3|51.16|17.03
+Poświętne|6|52.33|21.42
+Poświętne|14|51.53|20.36
+Potęgowo|9|54.48|17.49
+Potok Górny|4|50.38|22.56
+Potok Wielki|4|50.79|22.22
+Potok Złoty|10|50.71|19.43
+Potworów|6|51.51|20.72
+Powidz||52.41|17.92
+Powstańców Śląskich Wschód|3|51.09|17.02
+Powstańców Śląskich Zachód-Centrum Południow|3|51.10|17.02
+Pozezdrze|12|54.14|21.86
+Poznań||52.41|16.93
+Połajewo||52.80|16.73
+Połaniec|15|50.43|21.28
+Połczyn-Zdrój|13|53.76|16.10
+Połomia|10|49.99|18.55
+Połomia|11|49.90|21.89
+Prabuty|9|53.76|19.21
+Pracze Odrzańskie-Janówek|3|51.19|16.91
+Praga Północ|6|52.25|21.03
+Praga Południe|6|52.24|21.09
+Praszka|7|51.05|18.45
+Prażmów|6|51.94|20.95
+Prochowice|3|51.27|16.37
+Promna|6|51.68|20.96
+Prostki|12|53.70|22.43
+Prószków|7|50.58|17.87
+Proszowice|2|50.19|20.29
+Pruchna|10|49.87|18.68
+Pruchnik|11|49.91|22.52
+Prudnik|7|50.32|17.57
+Prusice|3|51.37|16.96
+Pruszcz|1|53.33|18.20
+Pruszcz Gdański|9|54.26|18.64
+Pruszków|6|52.17|20.81
+Przasnysz|6|53.02|20.88
+Przechlewo|9|53.80|17.25
+Przecieszyn|2|49.98|19.17
+Przeciszów|2|50.01|19.38
+Przecław|11|50.19|21.48
+Przecław|13|53.37|14.47
+Przedbórz|14|51.09|19.87
+Przedecz||52.33|18.90
+Przedmieście Dubieckie|11|49.84|22.37
+Przedmieście Oławskie|3|51.10|17.05
+Przedmieście Świdnickie|3|51.10|17.03
+Przędzel|11|50.49|22.22
+Przeginia|2|50.24|19.69
+Przelewice|13|53.10|15.08
+Przemęt||52.01|16.30
+Przemków|3|51.53|15.79
+Przemyśl|11|49.78|22.77
+Przeróbka|9|54.37|18.68
+Przesmyki|6|52.27|22.58
+Przeworno|3|50.69|17.17
+Przeworsk|11|50.06|22.49
+Przewóz|5|51.48|14.95|5
+Przodkowo|9|54.38|18.29
+Przybiernów|13|53.76|14.79
+Przyborów|2|50.03|20.66
+Przyborów|5|51.80|15.77
+Przyborów|10|49.62|19.39
+Przybyszówka|11|50.05|21.93
+Przygodzice||51.59|17.82
+Przykona||51.98|18.61
+Przymorze Małe|9|54.41|18.58
+Przymorze Wielkie|9|54.41|18.60
+Przyrów|10|50.80|19.53
+Przysietnica|11|49.73|22.05
+Przystajń|10|50.88|18.69
+Przysucha|6|51.36|20.63
+Przyszowice|10|50.25|18.75
+Przytkowice|2|49.92|19.69
+Przytoczna|5|52.58|15.68
+Przytoczno|4|51.62|22.27
+Przytyk|6|51.47|20.91
+Przywidz|9|54.20|18.32
+Przyłęk|6|51.31|21.75
+Psary|2|50.17|19.53
+Psary|3|51.19|17.03
+Psary (Powiat będziński)|10|50.38|19.12
+Psary (Powiat lubliniecki)|10|50.61|18.97
+Psie Pole|3|51.15|17.04
+Psie Pole Południe-Kiełczów|3|51.15|17.13
+Psie Pole Zawidawie|3|51.15|17.11
+Pszczew|5|52.48|15.78
+Pszczółki|9|54.17|18.70
+Pszczyna|10|49.98|18.95
+Pszów|10|50.04|18.39
+Puchaczów|4|51.31|22.97
+Puck|9|54.72|18.41
+Puńców|10|49.72|18.66
+Puńsk|8|54.25|23.18
+Purda|12|53.71|20.71
+Puszcza Mariańska|6|51.98|20.35
+Puszczykowo||52.29|16.85
+Puławy|4|51.42|21.97
+Pułtusk|6|52.70|21.08
+Pyrzyce|13|53.15|14.89
+Pyskowice|10|50.40|18.63
+Pysznica|11|50.57|22.13
+Pyzdry||52.17|17.69
+Pławno|14|50.98|19.46
+Płaza|2|50.10|19.46
+Płock|6|52.55|19.71
+Płoniawy-Bramura|6|52.98|21.07
+Płońsk|6|52.62|20.38
+Płoty|13|53.80|15.27
+Płużnica|1|53.30|18.78
+Raba Wyżna|2|49.57|19.88
+Rąbino|13|53.87|15.94
+Rabka-Zdrój|2|49.61|19.97
+Rachanie|4|50.54|23.55
+Raciąż|6|52.78|20.12
+Raciążek|1|52.86|18.81
+Racibórz|10|50.09|18.22
+Raczki|8|53.99|22.78
+Rączna|2|50.01|19.77
+Racławice|2|50.19|19.68
+Racławice|11|50.51|22.17
+Racławice Śląskie|7|50.31|17.78
+Radecznica|4|50.75|22.83
+Radgoszcz|2|50.21|21.11
+Radków|3|50.50|16.40|1
+Radlin|10|50.05|18.48
+Radocza|2|49.92|19.47
+Radom|6|51.40|21.15
+Radomin|1|53.09|19.19
+Radomsko|14|51.07|19.44
+Radomyśl|11|50.68|21.94
+Radomyśl Wielki|11|50.20|21.28
+Radostowice|10|50.00|18.88
+Radoszyce|15|51.07|20.26
+Radowo Małe|13|53.67|15.45
+Radwanice (Powiat polkowicki)|3|51.57|15.95
+Radwanice (Powiat wrocławski)|3|51.05|17.11
+Radymno|11|49.95|22.82
+Radzanów (Powiat białobrzeski)|6|51.56|20.86
+Radzanów (Powiat mławski)|6|52.94|20.09
+Radzanowo|6|52.57|19.89
+Radziechowy|10|49.65|19.13
+Radziejów|1|52.62|18.53
+Radziejowice|6|52.01|20.55
+Radzionków|10|50.40|18.90
+Radziszów|2|49.94|19.82
+Radziłów|8|53.41|22.41
+Radzymin|6|52.42|21.18
+Radzyń Chełmiński|1|53.39|18.94
+Radzyń Podlaski|4|51.78|22.62
+Radłów|2|50.08|20.85
+Rajcza|10|49.51|19.11
+Rajgród|8|53.73|22.71
+Rajsko|2|50.01|19.19
+Rakoniewice||52.14|16.27
+Raków|15|50.67|21.05
+Rakszawa|11|50.16|22.24
+Raniżów|11|50.26|21.97
+Raszczyce|10|50.12|18.30
+Raszków||51.72|17.73
+Raszowa|7|50.40|18.18
+Raszyn|6|52.16|20.92
+Ratowice|3|51.03|17.27
+Rawa Mazowiecka|14|51.76|20.25
+Rawicz||51.61|16.86
+Recz|13|53.26|15.55
+Ręczno|14|51.19|19.85
+Reda|9|54.61|18.35
+Rędziny|10|50.86|19.22
+Regimin|6|52.94|20.55
+Regnów|14|51.75|20.39
+Regulice|2|50.08|19.53
+Rejon alei Kromera|3|51.13|17.07
+Rejon placu Grunwaldzkiego|3|51.12|17.06
+Rejon placu Świętego Macieja|3|51.12|17.04
+Rejon ulicy Borowskiej-Południe|3|51.08|17.03
+Rejon ulicy Klęczkowskiej|3|51.13|17.03
+Rejon ulicy Mieleckiej|3|51.09|17.00
+Rejon ulicy Saperów|3|51.09|17.00
+Rejon ulicy Traugutta|3|51.10|17.05
+Rejowiec|4|51.09|23.28
+Rejowiec Fabryczny|4|51.11|23.25
+Rekowo Dolne|9|54.63|18.36
+Rembertów|6|52.26|21.16
+Reńska Wieś|7|50.32|18.13
+Repki|6|52.39|22.39
+Resko|13|53.77|15.41
+Reszel|12|54.05|21.15
+Rewal|13|54.08|15.01
+Roczyny|2|49.85|19.32
+Rogalinek||52.25|16.90
+Rogów|10|49.99|18.35
+Rogów|14|51.82|19.89
+Rogów|15|51.20|20.43
+Rogowo (Powiat rypiński)|1|52.98|19.38
+Rogowo (Powiat żniński)|1|52.72|17.65
+Rogoźnik|10|50.39|19.04
+Rogoźno||52.75|16.99
+Rogóźno|1|53.54|18.93
+Rogóźno|4|50.46|23.39
+Rogóźno|11|50.07|22.37
+Rokiciny|2|49.57|19.92
+Rokiciny|14|51.65|19.80
+Rokiciny-Kolonia|14|51.66|19.78
+Rokietnica||52.51|16.75
+Rokietnica|11|49.90|22.64
+Rokitno|4|52.12|23.30
+Rokitno Szlacheckie|10|50.43|19.43
+Ropa|2|49.59|21.04
+Ropczyce|11|50.05|21.61
+Rościszewo|6|52.90|19.77
+Rossosz|4|51.86|23.14
+Rotmanka|9|54.27|18.60
+Różan|6|52.89|21.39
+Różanka-Polanka|3|51.14|17.02
+Rozbórz|11|50.06|22.55
+Rozdrażew||51.78|17.50
+Rozogi|12|53.49|21.36
+Rozprza|14|51.30|19.65
+Rozwadza|7|50.43|18.10
+Ruciane-Nida|12|53.64|21.54
+Ruda-Huta|4|51.24|23.59
+Ruda Maleniecka|15|51.15|20.22
+Ruda Śląska|10|50.26|18.86
+Rudawa|2|50.12|19.71
+Rudka|8|52.72|22.73
+Rudna|3|51.51|16.26
+Rudna Mała|11|50.10|21.96
+Rudna Wielka|11|50.09|21.95
+Rudnik|2|49.85|19.85
+Rudnik|4|50.88|22.97
+Rudnik|10|50.13|18.19
+Rudniki (Powiat częstochowski)|10|50.88|19.25
+Rudniki (Powiat zawierciański)|10|50.52|19.43
+Rudnik nad Sanem|11|50.44|22.25
+Rudy|10|50.19|18.45
+Rudziczka|10|50.04|18.76
+Rudziniec|10|50.35|18.41
+Rumia|9|54.57|18.39
+Rusiec|14|51.32|18.99
+Rusinów|6|51.44|20.59
+Rusocice|2|50.00|19.61
+Rutki|8|53.09|22.44
+Rutki-Kossaki|8|53.09|22.44
+Rybarzowice|10|49.73|19.10
+Rybczewice|4|51.03|22.85
+Rybie|6|52.15|20.94
+Rybnik|10|50.10|18.54
+Rybno|6|52.24|20.10
+Rybno|12|53.38|19.93
+Rycerka Dolna|10|49.48|19.06
+Rycerka Górna|10|49.44|19.02|2
+Rychtal||51.15|17.85
+Rychwał||52.07|18.17
+Ryczów|2|49.98|19.55
+Ryczywół||52.81|16.83
+Ryczywół|6|51.69|21.42
+Rydułtowy|10|50.06|18.42
+Rydzyna||51.79|16.67
+Ryglice|2|49.88|21.14
+Ryjewo|9|53.84|18.96
+Ryki|4|51.63|21.93
+Rymań|13|53.94|15.53
+Rymanów|11|49.58|21.87
+Ryn|12|53.94|21.55
+Rypin|1|53.07|19.41
+Rytro|2|49.49|20.67
+Rytwiany|15|50.53|21.21
+Rząska|2|50.10|19.85
+Rząśnik|6|52.71|21.37
+Rzeczenica|9|53.76|17.11
+Rzeczniów|6|51.13|21.44
+Rzeczyca|4|51.96|22.75
+Rzeczyca|14|51.60|20.29
+Rzekuń|6|53.05|21.62
+Rzepedź|11|49.37|22.11
+Rzepiennik Strzyżewski|2|49.81|21.04
+Rzepin|5|52.35|14.83
+Rzeszotary|2|49.95|19.97
+Rzeszów|11|50.04|22.00
+Rzewnie|6|52.84|21.34
+Rzezawa|2|49.99|20.52
+Rzgów|14|51.66|19.49
+Rzgów Pierwszy||52.15|18.05
+Rzozów|2|49.95|19.80
+Rzyki|2|49.81|19.40
+Sabnie|6|52.50|22.31
+Sączów|10|50.44|19.03
+Sadki|1|53.16|17.45
+Sadkowice|14|51.73|20.51
+Sadlinki|1|53.38|19.17
+Sadlinki|9|53.67|18.87
+Sadowie|15|50.85|21.37
+Sadowne|6|52.64|21.85
+Samborzec|15|50.65|21.65
+Sandomierz|15|50.68|21.75
+Sanka|2|50.07|19.65
+Sanniki|6|52.33|19.87
+Sanok|11|49.56|22.21
+Santok|5|52.74|15.41
+Sarnaki|6|52.32|22.89
+Sarnów|10|50.37|19.15
+Sąspów|2|50.23|19.77
+Sawin|4|51.27|23.43
+Ścinawa|3|51.42|16.43
+Secemin|15|50.77|19.84
+Sędziejowice|14|51.51|19.03
+Sędziszów|15|50.57|20.06
+Sędziszów Małopolski|11|50.07|21.70
+Sejny|8|54.11|23.35
+Sękowa|2|49.62|21.20
+Sępolno|3|51.11|17.10
+Sępólno Krajeńskie|1|53.45|17.53
+Sępopol|12|54.27|21.01
+Serby|3|51.69|16.11
+Serniki|4|51.44|22.66
+Serock|6|52.51|21.07
+Serokomla|4|51.70|22.33
+Sianów|13|54.23|16.29
+Sicienko|1|53.20|17.80
+Sidzina (Kraków)|2|49.99|19.87
+Sidzina (Powiat suski)|2|49.59|19.71
+Sidzina|7|50.57|17.45
+Siechnice|3|51.03|17.15
+Siedlce|6|52.17|22.29
+Siedlce|9|54.35|18.62
+Siedlec||52.14|16.00
+Siedleczka|11|49.96|22.38
+Siedliska|2|49.87|21.00
+Siedliska|11|49.95|21.95
+Siedlisko|5|51.77|15.81
+Siekierczyn|3|51.12|15.19
+Siemianowice Śląskie|10|50.33|19.03
+Siemiątkowo|6|52.88|20.03
+Siemiatycze|8|52.43|22.86
+Siemiechów|2|49.85|20.91
+Siemień|4|51.63|22.77
+Siemkowice|14|51.20|18.90
+Sieniawa|2|49.54|19.93
+Sieniawa|5|52.36|15.38
+Sieniawa (Powiat krośnieński)|11|49.57|21.93
+Sieniawa (Powiat przeworski)|11|50.18|22.61
+Sieniawa Żarska|5|51.64|15.06
+Siennica|6|52.09|21.62
+Siennica Różana|4|51.00|23.32
+Sienno|6|51.09|21.48
+Siepraw|2|49.91|19.96
+Sieradz|14|51.60|18.73
+Sieradza|2|50.13|20.93
+Sieraków||52.65|16.08
+Sierakowice|9|54.35|17.89
+Sieraków Śląski|10|50.80|18.58
+Sieroszewice||51.63|17.97
+Sierpc|6|52.86|19.67
+Sietesz|11|49.99|22.35
+Siewierz|10|50.47|19.23
+Sitno|4|50.75|23.36
+Skalbmierz|15|50.32|20.40
+Skalmierzyce||51.70|17.96
+Skąpe|5|52.15|15.46
+Skarbimierz Osiedle|7|50.85|17.42
+Skarszewy|9|54.07|18.44
+Skaryszew|6|51.31|21.25
+Skarżysko-Kamienna|15|51.11|20.87
+Skarżysko Kościelne|15|51.14|20.91
+Skawica|2|49.68|19.62
+Skawina|2|49.98|19.83
+Skawinki|2|49.82|19.71
+Skała|2|50.23|19.85
+Skępe|1|52.87|19.36
+Skierbieszów|4|50.85|23.36
+Skierniewice|14|51.95|20.16
+Skoczów|10|49.80|18.79
+Skoki||52.67|17.16
+Skomielna Czarna|2|49.73|19.84
+Skomlin|14|51.17|18.39
+Skórcz|9|53.79|18.53
+Skorogoszcz|7|50.76|17.68
+Skoroszyce|7|50.60|17.38
+Skórzec|6|52.11|22.13
+Skołyszyn|11|49.75|21.34
+Skrwilno|1|53.02|19.62
+Skrzydlna|2|49.75|20.19
+Skrzyszów|2|49.99|21.06
+Skrzyszów|10|49.95|18.49
+Skulsk||52.48|18.33
+Skwierzyna|5|52.60|15.51
+Ślemień|10|49.72|19.37
+Ślesin||52.37|18.31
+Ślesin|1|53.17|17.70
+Śliwice|1|53.71|18.17
+Smęgorzów|2|50.23|21.00
+Smętowo Graniczne|9|53.75|18.69
+Śmigiel||52.01|16.53
+Śmiłowo||53.14|16.92
+Smolec|3|51.07|16.88
+Smołdzino|9|54.66|17.21
+Smyków|15|51.04|20.40
+Śniadowo|8|53.04|21.99
+Sobienie Jeziory|6|51.93|21.30
+Sobków|15|50.70|20.45
+Sobolew|6|51.74|21.66
+Sobótka|3|50.90|16.74
+Sochaczew|6|52.23|20.24
+Sochocin|6|52.69|20.47
+Sokolniki|11|50.64|21.81
+Sokolniki|14|51.31|18.33
+Sokółka|8|53.41|23.50
+Sokołów Małopolski|11|50.23|22.12
+Sokołów Podlaski|6|52.41|22.25
+Sokoły|8|52.99|22.70
+Sól|10|49.49|19.04
+Solec Kujawski|1|53.08|18.23
+Solec Nad Wisłą|6|51.14|21.77
+Solec-Zdrój|15|50.37|20.89
+Somonino|9|54.28|18.20
+Sompolno||52.39|18.50
+Sonina|11|50.06|22.27
+Sońsk|6|52.78|20.70
+Sopot|9|54.44|18.56
+Sopotnia Wielka|10|49.57|19.28|2
+Sośnica|11|49.90|22.87
+Sośnicowice|10|50.27|18.53
+Sośnie||51.47|17.63
+Sośno|1|53.39|17.69
+Sosnowica|4|51.52|23.09
+Sosnowice|2|49.94|19.72
+Sosnowiec|10|50.29|19.10
+Sosnówka|3|50.82|15.72
+Sosnówka|4|51.75|23.34
+Sołtysowice|3|51.15|17.07
+Spiczyn|4|51.34|22.75
+Spytkowice (Powiat nowotarski)|2|49.58|19.83
+Spytkowice (Powiat wadowicki)|2|50.00|19.51
+Śrem||52.09|17.02
+Środa Śląska|3|51.16|16.60
+Środa Wielkopolska||52.23|17.28
+Śródmieście|3|51.11|17.08
+Śródmieście|6|52.23|21.02
+Środmieście|9|54.35|18.66
+Śródmieście Bielsko|10|49.82|19.04
+Srokowo|12|54.21|21.52
+Stabłowice|3|51.15|16.90
+Stalowa Wola|11|50.58|22.05
+Stanisław Dolny|2|49.90|19.65
+Stanisław Górny|2|49.91|19.63
+Stanisławice|2|49.99|20.35
+Stanisławów|6|52.29|21.55
+Stanisławów Pierwszy|6|52.37|21.05
+Stanowice|3|50.93|16.37
+Stanowice|10|50.13|18.67
+Stąporków|15|51.14|20.57
+Stara Błotnica|6|51.55|20.97
+Starachowice|15|51.04|21.07
+Stara Dąbrowa|13|53.42|15.14
+Stara Kamienica|3|50.92|15.57
+Stara Kiszewa|9|53.99|18.17
+Stara Kornica|6|52.18|22.94
+Stara Wieś|11|49.72|22.00
+Starcza|10|50.66|19.04
+Stare Babice|6|52.26|20.83
+Stare Bielsko|10|49.83|19.01
+Stare Bogaczowice|3|50.85|16.19
+Stare Czarnowo|13|53.28|14.78
+Stare Juchy|12|53.92|22.17
+Stare Kurowo|5|52.86|15.68
+Stare Miasto||52.18|18.21
+Stare Miasto|3|51.11|17.04
+Stare Miasto|11|50.29|22.43
+Stare Pole|9|54.06|19.21
+Stargard|13|53.34|15.05
+Starogard Gdański|9|53.96|18.53
+Starokrzepice|10|50.95|18.65
+Starowa Góra|14|51.69|19.48
+Staroźreby|6|52.63|19.99
+Stary Sącz|2|49.56|20.63
+Stary Targ|9|53.92|19.17
+Stary Wiśnicz|2|49.93|20.49
+Stary Zamość|4|50.82|23.17
+Staszów|15|50.56|21.17
+Stawiguda|12|53.66|20.40
+Stawiski|8|53.38|22.15
+Stawiszyn||51.92|18.11
+Stegna|9|54.33|19.11
+Stepnica|13|53.65|14.63
+Sterdyń|6|52.58|22.29
+Stęszew||52.28|16.70
+Stężyca|4|51.58|21.77
+Stężyca|9|54.21|17.96
+Stoczek|6|52.54|21.90
+Stoczek Łukowski|4|51.96|21.97
+Stopnica|15|50.44|20.94
+Stoszowice|3|50.60|16.74
+Strachocina|11|49.61|22.09
+Strachocin-Wojnów|3|51.10|17.15
+Strachówka|6|52.43|21.64
+Straconka|10|49.80|19.09
+Straszydle|11|49.90|21.98
+Straszyn|9|54.27|18.58
+Strawczyn|15|50.94|20.42
+Stromiec|6|51.65|21.09
+Stronie|2|49.83|19.67
+Stronie Śląskie|3|50.30|16.87
+Stróża|2|49.80|19.92
+Strumień|10|49.92|18.77
+Stryków|14|51.90|19.61
+Stryszawa|2|49.71|19.52
+Stryszów|2|49.83|19.62
+Strzałkowo||52.31|17.82
+Strzebiń|10|50.62|18.90
+Strzegom|3|50.96|16.35
+Strzegowo|6|52.89|20.29
+Strzelce|14|52.31|19.41
+Strzelce Krajeńskie|5|52.88|15.53
+Strzelce Opolskie|7|50.51|18.30
+Strzelce Wielkie|14|51.14|19.15
+Strzeleczki|7|50.46|17.86
+Strzelin|3|50.78|17.06
+Strzelno|1|52.63|18.17
+Strzelno|9|54.79|18.33
+Strzyża|9|54.39|18.59
+Strzyżów|11|49.87|21.79
+Strzyżowice|4|51.05|22.44
+Strzyżowice|10|50.39|19.08
+Stubno|11|49.90|22.96
+Studzienice|9|54.09|17.58
+Studzionka|10|49.96|18.77
+Stupsk|6|53.02|20.44
+Subkowy|9|54.00|18.77
+Sucha|6|51.62|20.95
+Sucha Beskidzka|2|49.74|19.59
+Suchań|13|53.28|15.33
+Suchanino|9|54.35|18.60
+Suchedniów|15|51.05|20.83
+Suchowola|8|53.58|23.11
+Suchożebry|6|52.26|22.25
+Suchy Dąb|9|54.21|18.77
+Suchy Las||52.47|16.88
+Sulbiny Górne|6|51.87|21.63
+Sulechów|5|52.08|15.63
+Sulęcin|2|52.44|15.12
+Sulęczyno|9|54.23|17.77
+Sulejów|14|51.35|19.89
+Sulejówek|6|52.25|21.27
+Sulików|3|51.08|15.07|1
+Sulmierzyce||51.61|17.53
+Sulmierzyce|14|51.18|19.20
+Supraśl|8|53.21|23.34
+Suraż|8|52.95|22.96
+Susiec|4|50.42|23.20
+Susz|12|53.72|19.34
+Suszec|10|50.03|18.79
+Suwałki|8|54.11|22.93
+Sułkowice (Powiat myślenicki)|2|49.84|19.80
+Sułkowice (Powiat wadowicki)|2|49.82|19.36
+Sułkowice|6|51.92|21.09
+Sułoszowa|2|50.27|19.73
+Sułów|3|51.50|17.17
+Sułów (Powiat kraśnicki)|4|50.91|22.36
+Sułów (Powiat zamojski)|4|50.77|22.96
+Swarzędz||52.41|17.09
+Świątniki Górne|2|49.93|19.95
+Świdnica|3|50.84|16.49
+Świdnica|5|51.89|15.39
+Świdnik|4|51.22|22.70
+Świdwin|13|53.77|15.78
+Świebodzice|3|50.86|16.32
+Świebodzin|5|52.25|15.53
+Świecie|1|53.41|18.45
+Święciechowa||51.86|16.50
+Świecie nad Osą|1|53.44|19.10
+Świedziebnia|1|53.15|19.55
+Świekatowo|1|53.42|18.10
+Świeradów-Zdrój|3|50.91|15.34
+Świercze|6|52.67|20.76
+Świerczewo|13|53.43|14.51
+Świerczów|7|50.96|17.76
+Świerklaniec|10|50.44|18.94
+Świerklany Dolne|10|50.02|18.58
+Świerklany Górne|10|50.03|18.59
+Świerzawa|3|51.01|15.90
+Świerzno|13|53.96|14.97
+Swiętajno|12|54.00|22.32
+Świętajno|12|53.57|21.22
+Święta Katarzyna|3|51.03|17.11
+Świętochłowice|10|50.30|18.92
+Świlcza|11|50.07|21.90
+Świnice Warckie|14|52.04|18.92
+Świnna|10|49.66|19.25
+Świnoujście|13|53.91|14.25
+Swojczyce|3|51.12|17.13
+Syców|3|51.31|17.72
+Sypniewo||53.47|16.61
+Sypniewo|1|53.37|17.33
+Sypniewo|6|53.01|21.31
+Syrynia|10|50.02|18.35
+Szadek|14|51.69|18.98
+Szaflary|2|49.43|20.03
+Szamocin||53.03|17.13
+Szamotuły||52.61|16.58
+Szarów|2|50.00|20.27
+Szastarka|4|50.86|22.32
+Szczaniec|5|52.27|15.68
+Szczawnica|2|49.42|20.48
+Szczawno-Zdrój|3|50.80|16.26
+Szczebrzeszyn|4|50.69|22.98
+Szczecin|13|53.43|14.55
+Szczecinek|13|53.71|16.70
+Szczekociny|10|50.63|19.82
+Szczepanów|3|51.20|16.61
+Szczepin|3|51.12|17.01
+Szczerbice|10|50.09|18.45
+Szczerców|14|51.33|19.11
+Szczucin|2|50.31|21.07
+Szczuczyn|8|53.56|22.29
+Szczurowa|2|50.12|20.64
+Szczutowo|6|52.94|19.57
+Szczyrk|10|49.72|19.03
+Szczytna|3|50.41|16.45
+Szczytno|12|53.56|20.99
+Szelków|6|52.83|21.22
+Szemud|9|54.49|18.22
+Szepietowo|8|52.87|22.54
+Szerszenie|8|52.40|22.96
+Szerzyny|2|49.81|21.25
+Szklarska Poręba|3|50.83|15.52
+Szlachta|9|53.77|18.11
+Szlichtyngowa|5|51.71|16.24
+Szpetal Górny|1|52.68|19.10
+Szprotawa|5|51.57|15.54
+Szreńsk|6|53.01|20.12
+Sztum|9|53.92|19.03
+Sztutowo|9|54.33|19.18
+Szubin|1|53.01|17.74
+Szumowo|8|52.92|22.08
+Szydłów|15|50.59|21.01
+Szydłowiec|6|51.23|20.86
+Szydłowo||53.16|16.61
+Szydłowo|6|53.08|20.45
+Szynwałd|2|49.97|21.12
+Sława|5|51.88|16.07
+Sławatycze|4|51.76|23.55|4
+Sławięcice|7|50.37|18.32
+Sławków|10|50.30|19.39
+Sławno|13|54.36|16.68
+Sławno|14|51.39|20.14
+Sławoborze|13|53.89|15.71
+Słomniki|2|50.24|20.08
+Słoneczne|10|49.82|19.03
+Słońsk|5|52.56|14.81
+Słopnice|2|49.68|20.34
+Słotowa|11|49.95|21.29
+Słubice|5|52.35|14.56
+Słubice|6|52.37|19.94
+Słupca||52.29|17.87
+Słupia|14|51.86|19.97
+Słupia (Powiat jędrzejowski)|15|50.60|19.97
+Słupia (Powiat konecki)|15|51.01|20.14
+Słupia pod Kępnem||51.24|18.04
+Słupiec|2|50.33|21.19
+Słupno (Powiat płocki)|6|52.51|19.84
+Słupno (Powiat wołomiński)|6|52.38|21.16
+Słupsk|9|54.46|17.03
+Tarczyn|6|51.98|20.83
+Targanice|2|49.81|19.32
+Targówek|6|52.29|21.05
+Targowisko|2|49.98|20.29
+Tarnawa Dolna|2|49.78|19.57
+Tarnawatka|4|50.53|23.40
+Tarnobrzeg|11|50.57|21.68
+Tarnogaj|3|51.08|17.06
+Tarnogród|4|50.36|22.74
+Tarnów|2|50.01|20.99
+Tarnowiec|2|49.98|20.99
+Tarnowiec|11|49.73|21.58
+Tarnówka||53.34|16.85
+Tarnowo Podgórne||52.47|16.66
+Tarnów Opolski|7|50.58|18.08
+Tarnowskie Góry|10|50.45|18.86
+Tarłów|15|51.00|21.71
+Tczew|9|54.09|18.78
+Tczów|6|51.33|21.45
+Telatyn|4|50.53|23.84
+Tenczynek|2|50.12|19.61
+Teresin|6|52.20|20.42
+Terespol|4|52.08|23.62
+Tereszpol|4|50.58|22.88
+Tokarnia|2|49.73|19.87
+Tolkmicko|12|54.32|19.53
+Tomaszkowice|2|49.98|20.10
+Tomaszów Lubelski|4|50.45|23.42
+Tomaszów Mazowiecki|14|51.53|20.01
+Tomice|2|49.90|19.48
+Topólka|1|52.50|18.71
+Toporzysko|2|49.62|19.80
+Toruń|1|53.01|18.60
+Torzym|5|52.31|15.08
+Toszek|10|50.45|18.52
+Trąbki|2|49.96|20.14
+Trąbki|6|51.95|21.60
+Trąbki Wielkie|9|54.17|18.54
+Trablice|6|51.35|21.13
+Trawniki|4|51.14|23.00
+Trojanów|6|51.69|21.81
+Troszyn|6|53.03|21.73
+Truskaw|6|52.30|20.78
+Truskolasy|10|50.87|18.83
+Tryńcza|11|50.16|22.55
+Trzciana|2|49.84|20.37
+Trzciana (Powiat mielecki)|11|50.31|21.34
+Trzciana (Powiat rzeszowski)|11|50.07|21.84
+Trzcianka||53.04|16.46
+Trzciel|5|52.37|15.87
+Trzcinica||51.17|18.00
+Trzcinica|11|49.74|21.42
+Trzcińsko Zdrój|13|52.96|14.61
+Trzebiatów|13|54.06|15.26
+Trzebiechów|5|52.02|15.74
+Trzebiel|5|51.63|14.82
+Trzebielino|9|54.20|17.09
+Trzebieszów|4|51.99|22.56
+Trzebież|13|53.66|14.52
+Trzebinia|2|50.16|19.47
+Trzebinia|10|49.65|19.22
+Trzebnica|3|51.31|17.06
+Trzebownisko|11|50.08|22.04
+Trzebunia|2|49.79|19.85
+Trzemeśnia|2|49.83|20.02
+Trzemeszno||52.56|17.82
+Trzydnik Duży|4|50.85|22.13
+Tuchola|1|53.59|17.86
+Tuchomie|9|54.12|17.34
+Tuchów|2|49.89|21.05
+Tuczępy|15|50.52|20.99
+Tuczna|4|51.88|23.43
+Tuczno|13|53.19|16.15
+Tuliszków||52.08|18.30
+Tuplice|5|51.68|14.83
+Turek||52.02|18.50
+Turobin|4|50.82|22.74
+Turośń Kościelna|8|53.01|23.06
+Turza Śląska|10|49.97|18.44
+Turze Pole|11|49.66|22.00
+Tuszyn|14|51.61|19.53
+Tułowice|7|50.60|17.65
+Twardawa|7|50.34|17.99
+Twardogóra|3|51.36|17.47
+Tworków|10|50.01|18.24
+Tworóg|10|50.53|18.72
+Tychowo|13|53.93|16.26
+Tychy|10|50.14|18.97
+Tyczyn|11|49.96|22.03
+Tykocin|8|53.21|22.77
+Tylicz|2|49.40|21.02|2
+Tymbark|2|49.73|20.33
+Tyniec Mały|3|51.02|16.92
+Tyrawa Wołoska|11|49.58|22.37
+Tyszowce|4|50.62|23.70
+Tłuchowo|1|52.75|19.47
+Tłuszcz|6|52.43|21.44
+Uciechów|3|50.75|16.68
+Udanin|3|51.04|16.45
+Uherce Mineralne|11|49.46|22.40
+Ujazd|7|50.39|18.35
+Ujazd|14|51.60|19.92
+Ujeścisko-Łostowice|9|54.32|18.60
+Ujście||53.05|16.73
+Ujsoły|10|49.48|19.14
+Ulanów|11|50.49|22.26
+Ulhówek|4|50.45|23.80
+Uniejów|14|51.97|18.79
+Unisław|1|53.21|18.39
+Ursus|6|52.20|20.88
+Ursynów|6|52.15|21.05
+Urszulin|4|51.39|23.19
+Urzędów|4|50.99|22.14
+Urzejowice|11|50.01|22.46
+Uście Gorlickie|2|49.52|21.14
+Uścimów Stary|4|51.47|22.96
+Ustka|9|54.58|16.86
+Ustroń|10|49.72|18.80
+Ustronie Morskie|13|54.22|15.76
+Ustrzyki Dolne|11|49.43|22.59|3
+Ułęż|4|51.59|22.11
+VII Dwór|9|54.39|18.57
+Wąbrzeźno|1|53.28|18.95
+Wąchock|15|51.07|21.01
+Wadowice|2|49.88|19.49
+Wadowice Górne|11|50.26|21.30
+Waganiec|1|52.80|18.88
+Wągrowiec||52.81|17.20
+Waksmund|2|49.48|20.08
+Walce|7|50.37|18.00
+Walichnowy|14|51.30|18.38
+Walim|3|50.70|16.44
+Wąpielsk|1|53.14|19.28
+Wapienica|10|49.82|18.98
+Wapno||52.91|17.48
+Warka|6|51.78|21.19
+Warlubie|1|53.59|18.63
+Warnice|13|53.25|14.99
+Warsaw|6|52.23|21.01
+Warta|14|51.71|18.62
+Wartkowice|14|51.98|19.00
+Wasilków|8|53.20|23.21
+Waśniów|15|50.90|21.22
+Wąsosz|3|51.56|16.69
+Wąsosz|8|53.52|22.32
+Wawer|6|52.20|21.18
+Wąwolnica|4|51.29|22.15
+Wawrów|5|52.75|15.30
+Wawrzeńczyce|2|50.11|20.32
+Wałbrzych|3|50.77|16.28
+Wałcz|13|53.28|16.47
+Węgierska Górka|10|49.61|19.12
+Węgliniec|3|51.29|15.23
+Węglówka|2|49.73|20.09
+Węgorzewo|12|54.22|21.74
+Węgorzyno|13|53.54|15.56
+Węgrów|6|52.40|22.02
+Węgry|7|50.74|18.02
+Węgrzce Wielkie|2|50.01|20.11
+Wejherowo|9|54.61|18.24
+Werbkowice|4|50.75|23.76
+Wesoła|6|52.25|21.22
+Wesoła|11|49.80|22.10
+Wiązów|3|50.81|17.20
+Wiązownica|11|50.08|22.71
+Widawa|3|51.17|17.02
+Widawa|14|51.44|18.94
+Widawa-Lipa Piotrowska-Polanowice|3|51.17|17.02
+Widuchowa|13|53.13|14.39
+Więcbork|1|53.35|17.49
+Wieczfnia Kościelna|6|53.20|20.48
+Większyce|7|50.34|18.10
+Wielbark|12|53.40|20.95
+Wieleń||52.89|16.17
+Wielgie|1|52.74|19.26
+Wielichowo||52.12|16.35
+Wieliczka|2|49.99|20.06
+Wieliszew|6|52.45|20.97
+Wielka Nieszawka|1|53.00|18.51
+Wielka Wieś (Powiat krakowski)|2|50.16|19.84
+Wielka Wieś (Powiat tarnowski)|2|49.94|20.82
+Wielka Wieś|15|51.07|20.97
+Wielkie Oczy|11|50.02|23.16|3
+Wielki Kack|9|54.47|18.49
+Wielopole Skrzyńskie|11|49.95|21.61
+Wielowieś|10|50.51|18.62
+Wieluń|14|51.22|18.57
+Wieniawa|6|51.36|20.79
+Wieprz|2|49.89|19.36
+Wieprz|10|49.65|19.18
+Wieruszów|14|51.29|18.16
+Wierzawice|11|50.24|22.45
+Wierzbica|6|51.25|21.08
+Wierzbinek||52.44|18.51
+Wierzbna|11|50.03|22.60
+Wierzbno|3|50.94|17.18
+Wierzbno|6|52.31|21.86
+Wierzchlas|14|51.20|18.67
+Wierzchosławice|1|52.87|18.36
+Wierzchosławice|2|50.02|20.86
+Wierzchowo|13|53.46|16.10
+Wierzchucino|9|54.79|18.00
+Wieszowa|10|50.38|18.76
+Wietrzychowice|2|50.19|20.77
+Wijewo||51.92|16.19
+Wilamowice|10|49.92|19.15
+Wilanów|6|52.16|21.09
+Wilcza|10|50.19|18.60
+Wilczogóra||52.47|18.17
+Wilczyce|3|51.13|17.15
+Wilczyce|15|50.75|21.66
+Wilczyn||52.49|18.16
+Wilga|6|51.85|21.38
+Wilków|3|51.09|15.93
+Wilków|4|51.26|21.88
+Wilków|7|51.10|17.66
+Wilkowice||51.89|16.53
+Wilkowice|10|49.76|19.09
+Wilkołaz|4|51.01|22.35
+Winnica|6|52.64|20.94
+Winów|7|50.64|17.91
+Wińsko|3|51.47|16.61
+Wiskitki|6|52.09|20.39
+Wiślica|15|50.35|20.67
+Wiśniew|6|52.07|22.29
+Wiśniewo|6|53.06|20.35
+Wiśniowa|2|49.79|20.12
+Wiśniowa|11|49.87|21.66
+Wisznice|4|51.79|23.21
+Wisła|10|49.66|18.86
+Witanowice|2|49.92|19.53
+Witaszyce||51.94|17.56
+Witkowice|2|49.91|19.28
+Witkowo||52.44|17.77
+Witnica|5|52.67|14.90
+Witonia|14|52.15|19.30
+Witów|2|49.32|19.83
+Wizna|8|53.20|22.38
+Wleń|3|51.02|15.67
+Wodynie|6|52.04|21.96
+Wodzierady|14|51.72|19.15
+Wodzisław|15|50.52|20.19
+Wodzisław Śląski|10|50.00|18.47
+Wohyń|4|51.76|22.79
+Wojaszówka|11|49.78|21.67
+Wojciechów|4|51.24|22.25
+Wojciechowice|15|50.84|21.59
+Wojcieszków|4|51.77|22.32
+Wojcieszów|3|50.95|15.92
+Wojkowice|10|50.37|19.04
+Wojnicz|2|49.96|20.84
+Wojska Polskiego|10|49.81|19.01
+Wojszyce|3|51.06|17.05
+Wojsławice|4|50.92|23.55
+Wola|6|52.23|20.96
+Wola|10|50.02|19.12
+Wola Batorska|2|50.05|20.27
+Wola Dębińska|2|49.98|20.69
+Wola Filipowska|2|50.13|19.58
+Wola Jachowa|15|50.85|20.86
+Wola Krzysztoporska|14|51.34|19.58
+Wolanów|6|51.38|20.98
+Wola Radziszowska|2|49.91|19.79
+Wola Rębkowska|6|51.90|21.56
+Wola Sernicka|4|51.45|22.68
+Wola Uhruska|4|51.32|23.63
+Wola Zabierzowska|2|50.07|20.33
+Wola Żarczycka|11|50.29|22.25
+Wolbórz|14|51.50|19.83
+Wolbrom|2|50.38|19.76
+Wolin|13|53.84|14.61
+Wólka Niedźwiedzka|11|50.24|22.19
+Wólka Pełkińska|11|50.10|22.62
+Wólka Podleśna|11|50.12|22.11
+Wólka Tanewska|11|50.50|22.26
+Wolsztyn||52.12|16.12
+Woźniki|2|49.94|19.49
+Wożniki|10|50.59|19.06
+Wołczyn|7|51.02|18.05
+Wołomin|6|52.34|21.24
+Wołów|3|51.34|16.64
+Wołowice|2|49.99|19.73
+Wręczyca Wielka|10|50.85|18.92
+Wróblew|14|51.61|18.61
+Wrocław|3|51.10|17.03
+Wronki||52.71|16.38
+Wrząsowice|2|49.96|19.95
+Września||52.33|17.57
+Wrzeszcz|9|54.38|18.61
+Wrzeszcz Dolny|9|54.38|18.61
+Wrzeszcz Górny|9|54.38|18.60
+Wschowa|5|51.81|16.32
+Wydminy|12|53.98|22.03
+Wymiarki|5|51.51|15.08
+Wyry|10|50.13|18.90
+Wyrzysk||53.15|17.27
+Wyśmierzyce|6|51.62|20.81
+Wysoka||53.18|17.08
+Wysoka|2|49.91|19.60
+Wysoka|10|50.43|19.35
+Wysoka|11|50.04|22.26
+Wysoka Głogowska|11|50.16|22.02
+Wysoka Strzyżowska|11|49.83|21.74
+Wysokie|4|50.91|22.67
+Wysokie Mazowieckie|8|52.92|22.52
+Wyspa Sobieszewska|9|54.33|18.89
+Wyszki|8|52.84|22.98
+Wyszków|6|52.59|21.46
+Wyszogród|6|52.39|20.19
+Wzgórze Mickiewicza|9|54.34|18.61
+Władysławów||52.10|18.48
+Władysławowo|9|54.79|18.40
+Włochy|6|52.18|20.95
+Włocławek|1|52.65|19.07
+Włodawa|4|51.55|23.55
+Włodowice|10|50.56|19.45
+Włosienica|2|50.02|19.32
+Włoszakowice||51.93|16.36
+Włoszczowa|15|50.85|19.97
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia|9|54.42|18.57
+Żabia Wola|6|52.03|20.69
+Żabieniec|6|52.06|21.05
+Zabierzów|2|50.11|19.80
+Zabierzów Bocheński|2|50.07|20.32
+Ząbki|6|52.29|21.11
+Ząbkowice Śląskie|3|50.59|16.81
+Żabnica|10|49.58|19.16
+Żabno|2|50.13|20.89
+Zabór|5|51.95|15.72
+Zaborze|2|50.02|19.24
+Zaborze|10|49.87|18.80
+Zabrze|10|50.32|18.79
+Zabrzeg|10|49.92|18.94
+Zabłocie|10|49.90|18.78
+Zabłudów|8|53.01|23.34
+Zacisze|3|51.12|17.07
+Zacisze-Zalesie-Szczytniki|3|51.11|17.07
+Zadzim|14|51.78|18.85
+Żagań|5|51.62|15.31
+Zagnańsk|15|50.98|20.66
+Zagórnik|2|49.84|19.38
+Zagórów||52.17|17.90
+Zagórz|11|49.51|22.27
+Zagórze|2|50.09|19.40
+Zagórzyce|11|50.02|21.68
+Zagrodno|3|51.19|15.87
+Zahutyń|11|49.53|22.23
+Zakliczyn|2|49.86|20.81
+Zaklików|11|50.76|22.10
+Zakopane|2|49.30|19.95
+Zakroczym|6|52.43|20.61
+Zakrzew|4|50.89|22.59
+Zakrzew|6|51.44|21.00
+Zakrzewo||53.41|17.15
+Zakrzów|2|49.83|19.65
+Zakrzów|3|51.17|17.14
+Zakrzówek|4|50.95|22.38
+Zalas|2|50.08|19.62
+Zalesie|4|52.04|23.36
+Zalesie|11|50.01|22.53
+Zalesie Górne|6|52.03|21.04
+Zalesie i Stadion|3|51.12|17.09
+Zaleszany|11|50.65|21.89
+Zalewo|12|53.85|19.61
+Zamarski|10|49.78|18.67
+Zambrów|8|52.99|22.24
+Zamch|4|50.32|23.03
+Zamość|4|50.72|23.25
+Zaniemyśl||52.16|17.16
+Zapolice|14|51.54|18.88
+Żarki|2|50.08|19.35
+Żarki|10|50.63|19.36
+Żarki-Letnisko|10|50.62|19.28
+Żarnów|14|51.25|20.17
+Żarów|3|50.94|16.49
+Zarszyn|11|49.58|22.01
+Żary|5|51.64|15.14
+Zarzecze|2|50.37|19.70
+Zarzecze|10|49.72|19.18
+Zarzecze (Powiat niżański)|11|50.53|22.20
+Zarzecze (Powiat przeworski)|11|49.99|22.54
+Zaspa-Młyniec|9|54.39|18.60
+Zaspa-Rozstaje|9|54.40|18.61
+Zator|2|50.00|19.44
+Zatory|6|52.60|21.18
+Zawadzkie|7|50.61|18.48
+Zawichost|15|50.81|21.85
+Zawidów|10|51.03|15.06|1
+Zawidz|6|52.83|19.87
+Zawiercie|10|50.49|19.42
+Zawoja|2|49.64|19.54
+Załuski|6|52.51|20.53
+Zbąszyń||52.25|15.93
+Zbąszynek|5|52.24|15.82
+Zblewo|9|53.93|18.32
+Zbójna|8|53.24|21.79
+Zbójno|1|53.01|19.16
+Zbrosławice|10|50.42|18.75
+Zbuczyn|6|52.09|22.44
+Zbytków|10|49.92|18.73
+Zduńska Wola|14|51.60|18.94
+Zduny||51.65|17.38
+Zdziechowice Drugie|11|50.78|22.11
+Zdzieszowice|7|50.42|18.12
+Zębowice|7|50.76|18.34
+Zebrzydowice|2|49.89|19.67
+Zebrzydowice (Powiat cieszyński)|10|49.88|18.61
+Zebrzydowice (Rybnik)|10|50.10|18.50
+Żegocina|2|49.81|20.42
+Żelazków||51.85|18.17
+Żelechlinek|14|51.71|20.03
+Żelechów|6|51.81|21.90
+Żelistrzewo|9|54.68|18.42
+Zelów|14|51.46|19.22
+Zembrzyce|2|49.78|19.60
+Żerków||52.07|17.56
+Żernica|10|50.25|18.62
+Żerniki|3|51.12|16.92
+Żerniki Wrocławskie|3|51.03|17.06
+Zgierz|14|51.86|19.41
+Zgorzelec|3|51.15|15.01
+Zgorzelisko|3|51.14|17.13
+Zgłobień|11|50.01|21.85
+Ziębice|3|50.60|17.04
+Zielona Góra|5|51.94|15.51
+Zielonka|6|52.30|21.16
+Zielonki|2|50.12|19.92
+Zlote Lany|10|49.81|19.07
+Zmiennica|11|49.68|21.97
+Żmigród|3|51.47|16.91
+Żnin|1|52.85|17.72
+Żoliborz|6|52.27|20.99
+Żórawina|3|50.98|17.04
+Żory|10|50.05|18.70
+Żołędowo|1|53.22|18.06
+Żółkiewka|4|50.91|22.83
+Żołynia|11|50.16|22.31
+Zubrzyca Dolna|2|49.53|19.67
+Zubrzyca Górna|2|49.56|19.65
+Żukowo|9|54.34|18.36
+Żurawica|11|49.82|22.79
+Żurawiczki|11|50.01|22.50
+Żuromin|6|53.07|19.91
+Żurowa|2|49.83|21.17
+Zwierzyń|5|52.83|15.57
+Zwierzyniec|4|50.61|22.98
+Zwoleń|6|51.36|21.59
+Żychlin|14|52.24|19.63
+Żyraków|11|50.09|21.40
+Żyrardów|6|52.05|20.45
+Żyrzyn|4|51.50|22.09
+Żywiec|10|49.69|19.19
+Zławieś Wielka|1|53.10|18.33
+Złocieniec|13|53.53|16.01
+Złoczew|14|51.42|18.60
+Złota|2|49.88|20.69
+Złota|15|50.38|20.59
+Złotniki||52.49|16.84
+Złotniki|3|51.14|16.89
+Złotniki Kujawskie|1|52.90|18.15
+Złotoryja|3|51.13|15.92
+Złotów||53.36|17.04
+Złoty Stok|3|50.44|16.88
+Łabiszyn|1|52.95|17.92
+Łabowa|2|49.53|20.85
+Łabunie|4|50.66|23.37
+Łąck|6|52.47|19.61
+Łącko|2|49.56|20.44
+Łączany|2|49.98|19.58
+Łączna|15|51.00|20.80
+Łąg|9|53.83|18.07
+Łagiewniki|3|50.79|16.84
+Łagów|3|51.16|15.04
+Łagów|5|52.33|15.30
+Łagów|15|50.78|21.08
+Łajski|6|52.43|20.95
+Łąka Prudnicka|7|50.31|17.53
+Łambinowice|7|50.54|17.56
+Łańcut|11|50.07|22.23
+Łanięta|14|52.36|19.28
+Łapanów|2|49.87|20.29
+Łapczyca|2|49.96|20.38
+Łapsze Niżne|2|49.40|20.24
+Łapy|8|52.99|22.88
+Łasin|1|53.52|19.09
+Łask|14|51.59|19.13
+Łaskarzew|6|51.79|21.59
+Łaszczów|4|50.53|23.73
+Łaziska|4|51.14|21.88
+Łaziska|10|49.94|18.45
+Łaziska Górne|10|50.15|18.84
+Łazy|6|52.08|20.87
+Łazy|10|50.43|19.39
+Łeba|9|54.76|17.56
+Łęczna|4|51.30|22.88
+Łęczyca|14|52.06|19.20
+Łęczyce|9|54.59|17.86
+Łęgowo|9|54.23|18.64
+Łęka Opatowska||51.21|18.11
+Łękawica|10|49.72|19.26
+Łęki|11|49.81|21.66
+Łęki Dolne|11|49.97|21.25
+Łęki Dukielskie|11|49.60|21.68
+Łęki Górne|11|49.97|21.17
+Łęki Szlacheckie|14|51.19|19.80
+Łęknica|5|51.54|14.74|5
+Łętownia|2|49.70|19.87
+Łętownia|11|50.32|22.23
+Łobez|13|53.64|15.62
+Łobodno|10|50.93|18.99
+Łobżenica||53.26|17.26
+Łochów|6|52.53|21.68
+Łodygowice|10|49.73|19.14
+Łódź|14|51.77|19.47
+Łomazy|4|51.90|23.18
+Łomianki|6|52.33|20.89
+Łomża|8|53.18|22.06
+Łoniów|15|50.56|21.53
+Łopiennik Górny|4|51.04|23.02
+Łopuszka Wielka|11|49.93|22.39
+Łopuszna|2|49.47|20.13
+Łopuszno|15|50.95|20.25
+Łosice|6|52.21|22.72
+Łosiów|7|50.79|17.57
+Łososina Dolna|2|49.75|20.63
+Łowicz|14|52.11|19.95
+Łubianka|1|53.14|18.48
+Łubniany|7|50.79|18.00
+Łubnice|14|51.16|18.29
+Łubnice|15|50.41|21.15
+Łubowo||52.51|17.45
+Łubowo|13|53.59|16.39
+Łucka|4|51.44|22.64
+Łuków|4|51.93|22.38
+Łukowa|2|50.09|20.98
+Łukowa|4|50.37|22.94
+Łukowica|2|49.61|20.48
+Łużna|2|49.71|21.05
+Łyse|6|53.36|21.56
+Łysomice|1|53.09|18.62
+Łyszkowice|14|51.99|19.91

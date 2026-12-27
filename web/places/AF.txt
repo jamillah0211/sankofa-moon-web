@@ -1,0 +1,321 @@
+Asia/Kabul|Asia/Dushanbe|Asia/Karachi|Asia/Tehran|Asia/Ashgabat
+Badakhshan|Badghis|Baghlan|Balkh|Bamyan|Daykundi|Farah|Faryab|Ghazni|Ghowr|Helmand|Herat|Jowzjan|Kabul|Kandahar|Kapisa|Khowst|Kunar|Kunduz|Laghman|Logar|Maidan Wardak Province|Nangarhar|Nimroz|Nuristan|Oruzgan|Paktia|Paktika|Panjshir|Parwan|Samangan|Sar-e Pol Province|Takhar|Zabul
+Āb-e Kamarī|1|35.09|63.07
+Adraskan|11|33.65|62.27
+Āfāqī|32|36.66|69.35
+Aībak|30|36.26|68.02
+Alah Sāy|15|34.90|69.72
+‘Alāqahdārī Aṯghar|33|31.74|67.36
+‘Alāqahdārī Dīshū|10|30.43|63.30
+‘Alāqahdārī Gēlān|8|32.73|67.64
+‘Alāqahdārī Saṟōbī|27|32.79|69.09
+‘Alāqahdārī Shāh Jōy|33|32.52|67.41
+‘Alāqahdārī-ye Almār|7|35.85|64.53
+‘Alāqahdārī Yōsuf Khēl|27|33.05|68.65
+‘Alīābād|18|36.52|68.90
+‘Alī Khēl|26|33.94|69.72
+‘Alī Shēr ‘Alāqahdārī|16|33.44|70.07
+Amānzī|14|30.21|66.05
+Anār Darah|6|32.76|61.65
+Andkhoy|7|36.95|65.12
+Aqcha|12|36.91|66.18
+Āq Kupruk|3|36.08|66.84
+Ārt Khwājah|32|37.09|69.48
+Asadābād|17|34.87|71.15
+Ashkāsham||36.68|71.53|1
+Āsmār|17|35.03|71.36|2
+Bābā Şāḩib|14|31.66|65.66
+Bāgh-e Maīdān|29|35.22|69.21
+Baghlān|2|36.13|68.71
+Bagrām|29|34.97|69.27
+Bagrāmī|13|34.49|69.27
+Bahārak||37.00|70.91
+Bala Murghab|1|35.58|63.33
+Bal Chirāgh|7|35.84|65.23
+Balkh|3|36.76|66.90
+Bāmyān|4|34.82|67.83
+Banū|2|35.63|69.26
+Barakī|20|33.94|68.92
+Baraki Barak|20|33.97|68.95
+Barg-e Matāl|24|35.67|71.34
+Bati|22|34.24|70.73
+Bāzārak|28|35.31|69.52
+Bāzār-e Tālah|2|35.39|68.22
+Bāzār-e Tashkān||36.88|70.28
+Bāzār-e Yakāwlang|4|34.74|66.97
+Bulōlah|4|34.88|68.09
+Būrkah|2|36.22|69.15
+Chāh Āb|32|37.40|69.81
+Chahār Bāgh|7|37.00|65.22
+Chahār Burj|11|34.24|62.19
+Chahār Qal‘ah|8|33.55|68.30
+Chākarān||36.91|71.07
+Chakaray|13|34.34|69.44
+Chandal Bā’ī|13|34.58|68.96
+Charikar|29|35.01|69.17
+Charkh|20|33.80|68.94
+Chīchkah|18|37.07|69.30
+Chimtāl|3|36.68|66.80
+Chinār|14|32.02|65.11
+Chīras|31|35.42|65.98
+Chisht-e Sharīf|11|34.35|63.74
+Chowṉêy|5|33.38|66.27
+Dahan-e Jarf|29|34.93|68.46
+Ḏanḏar|29|34.79|69.48
+Dāngām|17|34.99|71.42|2
+Darāyim||36.87|70.38
+Darqad|32|37.38|69.45
+Darzāb|12|35.98|65.38
+Dasht-e Archī|18|37.13|69.17
+Dasht-e Qal‘ah|6|33.03|63.84
+Dasht-e Qal‘ah|32|37.15|69.44
+Dehdādī|3|36.66|66.99
+Deh-e Now|13|34.75|69.05
+Deh-e Şalāḩ|2|35.69|69.32
+Dehī|30|35.96|67.28
+Deh Khwāhān||37.89|70.22|1
+Dê Nārkhēl Kêlay|14|32.43|65.63
+Dōshī|2|35.61|68.68
+Dowlatābād|3|36.99|66.82
+Dowlatābād|7|36.43|64.92
+Dowlat Shāh|19|34.95|70.07
+Dowlatyār|9|34.55|65.79
+Dowr-e Rabāţ|18|36.69|68.79
+Dūāb|30|35.56|67.82
+Dū Laīnah|9|34.16|64.79
+Dū Qal‘ah|6|32.14|61.45
+Dwah Manḏay|16|33.28|69.59
+Eslam Qaleh|11|34.67|61.07
+Faīẕābād|12|36.82|66.46
+Farah|6|32.37|62.12
+Farkhār|32|36.57|69.86
+Fayrōz Kōh|9|34.52|65.25
+Fayzabad||37.12|70.58
+Fayẕābād|7|36.29|64.86
+Gardez|26|33.60|69.23
+Gereshk|10|31.82|64.57
+Ghazni|8|33.55|68.42
+Ghōriyān|11|34.34|61.49
+Ghormach|1|35.73|63.78
+Ghulām ‘Alī|29|34.95|69.23
+Ghurayd Gharamē||36.52|70.79
+Gōmal Kêlay|27|32.51|68.86
+Gōshtah|22|34.36|70.76
+Guz̄arah|11|34.21|62.21
+Ḩāfiz̧ān|22|34.29|70.37
+Ḩāfiz̧ Moghul||37.06|70.40
+Ḩājī Khēl|15|35.11|69.43
+Herāt|11|34.35|62.20
+Ḩukūmat-e Nād ‘Alī|10|31.64|64.24
+Ḩukūmat-e Shīnkaī|33|31.98|67.34
+Ḩukūmatī Azrah|20|34.17|69.65
+Ḩukūmatī Dahanah-ye Ghōrī|2|35.91|68.49
+Ibrāhīm Khān|29|35.05|69.26
+Imām Şāḩib|18|37.19|68.94
+Injīl|11|34.30|62.25
+Islām Chumgar|3|37.30|66.46
+Istālif|13|34.83|69.08
+Jabal os Saraj|29|35.12|69.24
+Jalālābād|22|34.43|70.45
+Jalrēz|21|34.47|68.65
+Jānī Khēl|27|32.76|68.40
+Jawand|1|35.06|64.15
+Jurm||36.86|70.83
+Kabul|13|34.53|69.17
+Kā’ī|22|34.13|70.72
+Kajrān|5|33.20|65.47
+Kalafgān|32|36.77|69.94
+Kalakān|13|34.78|69.15
+Kalān Deh|21|33.84|68.40
+Kandahār|14|31.61|65.71
+Kanḏay|17|34.95|70.78
+Karbōṟī|17|34.97|71.27|2
+Karukh|11|34.48|62.59
+Kaz̲h̲ah|22|34.24|70.18
+Khadīr|5|33.92|65.93
+Khākirān|33|32.84|67.07
+Khamyāb|12|37.53|65.76|4
+Khanabad|18|36.68|69.11
+Khānaqāh|12|36.86|66.17
+Khānaqāh|32|36.63|69.54
+Khandūd||36.95|72.32|1
+Khān Neshīn|10|30.55|63.79
+Khāsh|23|31.53|62.79
+Khayr Kōṯ|27|32.85|68.45
+Khinj|28|35.43|69.73
+Khinjān|2|35.59|68.90
+Khōshāmand|27|32.69|68.24
+Khōshī|20|34.00|69.22
+Khōst|16|33.34|69.92
+Khudāydād Khēl|4|35.18|67.69
+Khūgyāṉī|14|31.56|66.58
+Khulbisāt|16|33.49|70.01
+Khulm|3|36.70|67.70
+Khwājah Dū Kōh|12|36.83|65.62
+Khwājah Ghār|32|37.07|69.42
+Kirāmān|28|35.30|69.68
+Kishk-e Nakhūd|14|31.63|65.06
+Kōṯowāl|22|34.10|70.46
+Kuhsān|11|34.65|61.20
+Kunduz|18|36.73|68.86
+Kuran wa Munjan||36.03|70.77
+Kushk|11|33.30|61.95
+Kushkak|6|32.29|61.52
+Kushk-e Kuhnah|11|34.87|62.55
+Lab-Sar|3|36.03|66.84
+La‘l|9|34.50|66.28
+Langar|30|35.99|68.05
+Larkird|31|35.49|66.66
+Lāsh|7|35.38|64.77
+Lāsh-e Juwayn|6|31.71|61.62
+Lashkar Gāh|10|31.59|64.37
+Maīdān Khūlah|26|33.65|69.78
+Māmā Khēl|22|34.24|70.00
+Mandōl|24|35.28|70.17
+Māṉōgay|17|34.99|70.91
+March||37.53|70.45
+Mardīān|12|36.99|66.30
+Markaz-e Ḩukūmat-e Darwēshān|10|31.13|64.19
+Markaz-e Ḩukūmat-e Sulţān-e Bakwāh|6|32.24|62.95
+Markaz-e Sayyidābād|21|34.00|68.71
+Markaz-e Woluswalī-ye Āchīn|22|34.13|70.71
+Mashhad||36.82|70.10
+Maydanshakhr|21|34.40|68.87
+Maymana|7|35.92|64.78
+Māymay||38.41|71.04
+Mazad|23|31.55|62.73
+Mazār-e Sharīf|3|36.71|67.11
+Mehtar Lām|19|34.67|70.21
+Mingajik|12|37.03|66.13
+Mīrābād|23|30.44|61.84|3
+Mīrān|21|34.22|68.31
+Mīray|8|33.32|68.44
+Mīr Bachah Kōṯ|13|34.75|69.12
+Mīzān ‘Alāqahdārī|33|32.18|66.51
+Muḩammad Āghah Wuluswālī|20|34.21|69.10
+Muhmand Dara|22|34.25|70.87
+Muqêr|8|32.82|67.77
+Mūsá Qal‘ah|10|32.45|64.74
+Mutā Khān|27|33.24|68.87
+Nahrīn|2|36.06|69.13
+Narang|17|34.76|71.05
+Nāṟay|17|35.22|71.52
+Nayak|4|34.73|66.95
+Nāyak|33|32.57|66.77
+Nīkêh|27|33.19|69.27
+Nīlī|5|33.72|66.13
+Now Dahānak|28|35.62|70.01
+Now Zād|10|32.40|64.47
+Nūrgal|17|34.61|70.76
+Nūsay||38.44|70.80|1
+Ōbêh|11|34.37|63.18
+Ōkak|8|33.90|67.96
+Ōmnah|27|32.90|68.80
+Pachīr wa Āgām|22|34.20|70.28
+Paghmān|13|34.59|68.95
+Panjāb|4|34.39|67.02
+Pārūn|24|35.42|70.92
+Pasāband|9|33.69|64.85
+Pāshmūl|14|31.56|65.43
+Pasnay|31|35.77|65.76
+Pas Pul||37.47|70.62
+Pul-e ‘Alam|20|34.00|69.02
+Pul-e Ḩişār|2|35.62|69.47
+Pul-e Khumrī|2|35.94|68.72
+Pul-e Sangī|13|34.60|69.26
+Qādis|1|34.81|63.43
+Qaīşār|7|35.69|64.29
+Qal‘ah-ye Fārsī|11|33.79|63.25
+Qal‘ah-ye Kūf||38.04|70.47
+Qal‘ah-ye Kuhnah|6|32.62|63.67
+Qal‘ah-ye Na‘īm|13|34.40|69.17
+Qal‘ah-ye Shāhī|22|34.65|70.59
+Qal‘ah-ye Shahr|31|35.55|65.57
+Qala i Naw|1|34.99|63.13
+Qalāt|33|32.11|66.91
+Qarah Bāgh|8|33.20|68.11
+Qarah Bāgh|11|34.94|61.78
+Qarah Bāgh Bāzār|13|34.85|69.17
+Qaram Qōl|7|36.83|65.04
+Qaranghū Tōghaī|3|37.22|67.64
+Qarāwul|18|37.22|68.78|1
+Qarchī Gak|3|37.04|66.79
+Qarghah’ī|19|34.55|70.24
+Qarqīn|12|37.42|66.04
+Qāshqāl|29|35.04|69.01
+Quchanghī|5|34.06|66.28
+Qurghān|7|36.92|65.06
+Rabāţ-e Sangī-ye Pā’īn|11|34.80|62.14
+Rāmak|8|33.52|68.63
+Rāẕay Balochi|23|31.46|62.70
+Rūdbār|23|30.15|62.60
+Rustāq|32|37.13|69.83
+Rū-ye Sang|4|35.32|67.63
+Salām Khēl|26|33.67|69.33
+Sangar Sarāy|22|34.41|70.64
+Sang Atesh|1|35.25|63.00
+Sang-e Chārak|31|35.85|66.44
+Sang-e Māshah|8|33.14|67.44
+Sangīn|10|32.07|64.84
+Sar Chakān|7|35.70|65.23
+Sar-e Pul|31|36.22|65.93
+Sar-e Tayghān|5|33.51|65.68
+Sarfirāz Kalā|8|32.98|67.97
+Sar Kāṉī|17|34.79|71.11
+Sarōbī|13|34.59|69.76
+Şayād|31|36.14|65.83
+Sāyagaz|33|32.57|67.03
+Shahrak|9|34.11|64.31
+Shahrān||36.98|70.74
+Shahr-e Şafā|33|31.80|66.32
+Sharan|27|33.18|68.73
+Shaykh Amīr Kêlay|16|33.29|69.91
+Shērwānī-ye Bālā|15|35.01|69.60
+S̲h̲ēwah|22|34.57|70.59
+Shibirghān|12|36.67|65.75
+Shīnḏanḏ|11|33.30|62.15
+Shwāk|26|33.42|69.38
+Sidqābād|15|35.02|69.35
+Siyāhgird|29|35.01|68.86
+Sōzmah Qal‘ah|31|36.10|66.21
+Spērah|16|33.20|69.52
+Spīn Bōldak|14|31.01|66.40
+Stêr Giyān|27|32.98|69.37
+Sulţānpūr-e ‘Ulyā|22|34.41|70.30
+Surkh Bilandī|13|34.68|69.03
+Tagāb|15|34.86|69.65
+Tagāw-Bāy|31|35.70|66.06
+Taloqan|32|36.74|69.53
+Ţāqchah Khānah|32|36.62|69.63
+Tarinkot|25|32.63|65.88
+Taywarah|9|33.52|64.42
+Tīr Pul|11|34.59|61.27
+Tītān|9|33.69|63.86
+Tōrmay|8|33.69|68.40
+Tsamkanī|26|33.80|69.82
+Tsapêraī|26|33.83|69.92
+Tsowkêy|17|34.69|70.93
+Tukzār|31|35.95|66.42
+Tūlak|9|33.98|63.73
+’Unābah|28|35.23|69.38
+Urgun|27|32.95|69.18
+Uruzgān|25|32.93|66.63
+Wāshēr|10|32.25|63.86
+Wulêswālī Bihsūd|21|34.34|67.91
+Wulêswālī Sayyid Karam|26|33.69|69.37
+Wuluswālī ‘Alīngār|19|34.84|70.36
+Wuṯahpūr|17|34.92|71.10
+Yaḩyá Khēl|27|32.94|68.65
+Yangī Qal‘ah|32|37.47|69.61
+Zamtō Kêlay|14|32.37|66.18
+Zaṟah Sharan|27|33.15|68.79
+Zaranj|23|30.96|61.86|3
+Zargarān|13|34.79|69.06
+Zarghūn Shahr|27|32.85|68.45
+Zaybāk||36.53|71.34
+Zīārat-e Shāh Maqşūd|14|31.98|65.47
+Zindah Jān|11|34.34|61.75
+Zīrakī||37.59|70.56
+Zīṟūk ‘Alāqahdārī|27|33.16|69.31
+Zōr Kōṯ|16|33.54|69.73
+Zurmat|26|33.44|69.03

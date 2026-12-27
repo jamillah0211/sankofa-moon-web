@@ -1,0 +1,16 @@
+America/Barbados
+Christ Church|Saint Andrew|Saint James|Saint John|Saint Joseph|Saint Lucy|Saint Michael|Saint Peter|Saint Philip|Saint Thomas
+Bathsheba|4|13.21|-59.53
+Bridgetown|6|13.11|-59.62
+Checker Hall|5|13.28|-59.64
+Crane|8|13.10|-59.45
+Four Cross Roads|3|13.17|-59.52
+Greenland|1|13.26|-59.58
+Hastings||13.08|-59.60
+Holetown|2|13.19|-59.64
+Mile and a Quarter|7|13.27|-59.62
+Oistins||13.07|-59.55
+Six Cross Roads||13.12|-59.48
+Speightstown|7|13.25|-59.64
+Welchman Hall|9|13.19|-59.58
+White Hill|1|13.21|-59.58

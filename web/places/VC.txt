@@ -1,0 +1,22 @@
+America/St_Vincent
+Charlotte Parish|Grenadines Parish|Saint Andrew Parish|Saint David Parish|Saint George Parish|Saint Patrick Parish
+Barrouallie|5|13.24|-61.27
+Biabou||13.19|-61.14
+Bottle and Glass|5|13.24|-61.27
+Byera Village||13.26|-61.12
+Calliaqua|4|13.13|-61.19
+Chateaubelair|3|13.29|-61.24
+Diamond|4|13.14|-61.17
+Friendly Village||13.23|-61.13
+Georgetown||13.28|-61.12
+Greiggs||13.21|-61.16
+Kingstown|4|13.16|-61.23
+Layou|2|13.20|-61.27
+New Montrose|2|13.16|-61.23
+Old Montrose|4|13.17|-61.23
+Peruvian Vale||13.18|-61.14
+Petit Bordel|3|13.29|-61.24
+Port Elizabeth|1|13.01|-61.24
+Questelles|2|13.18|-61.25
+Redemption|2|13.16|-61.23
+Sion Hill|4|13.15|-61.22

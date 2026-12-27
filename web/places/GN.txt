@@ -1,0 +1,85 @@
+Africa/Conakry|Africa/Bamako|Africa/Bissau
+Boké Region|Conakry|Faranah|Kankan Region|Kindia|Labé Region|Mamou Region|Nzérékoré Region
+Albadéria|2|9.55|-10.10
+Arfa Moussaïa|2|10.77|-11.37
+Banko|2|10.72|-10.72
+Banora|2|11.60|-10.30|1
+Bate Nafadji|3|10.67|-9.27
+Beyla|7|8.69|-8.65
+Bissikrima|2|10.85|-10.93
+Boffa||10.17|-14.03
+Boké||10.93|-14.29
+Camayenne|1|9.54|-13.69
+Conakry|1|9.54|-13.68
+Coyah|4|9.71|-13.38
+Dabola|2|10.74|-11.11
+Dalaba|6|10.69|-12.25
+Dialakoro|3|11.44|-8.89
+Dinguiraye|2|11.29|-10.71|1
+Diomabana|3|11.26|-9.13
+Dixinn|1|9.55|-13.67
+Dogomet|2|10.59|-11.18
+Doko|3|11.78|-8.97
+Donghol-Sigon|5|11.80|-12.22
+Douako|3|9.73|-10.18
+Dubréka|4|9.79|-13.52
+Faranah|2|10.04|-10.74
+Fidako|3|12.10|-9.18
+Forécariah|4|9.43|-13.09
+Foula Mori||12.17|-13.85|2
+Fria||10.37|-13.58
+Gaoual||11.75|-13.20|2
+Gueckedou|7|8.57|-10.13
+Kalinko|2|11.12|-11.18
+Kamabi||12.40|-13.42|2
+Kamsar||10.65|-14.62
+Kankan|3|10.39|-9.31
+Karfamoria|3|10.42|-9.27
+Kérouané|3|9.27|-9.02
+Kimbo||10.40|-13.55
+Kindia|4|10.06|-12.87
+Kintinian|3|11.60|-9.38|1
+Kissidougou|2|9.18|-10.10
+Kolaboui||10.80|-14.40
+Kolenté|4|10.29|-12.44
+Koubia|5|11.59|-11.89
+Koumandjanbougou|3|11.45|-8.98
+Koumbia||11.80|-13.50|2
+Koundara||12.48|-13.30|2
+Kouroussa|3|10.65|-9.88
+Labé|5|11.32|-12.28
+Lansanaya|2|11.38|-10.88|1
+Lélouma|5|11.42|-12.68
+Lola|7|7.80|-8.53
+Macenta|7|8.54|-9.47
+Mali|5|12.08|-12.30
+Mamou|6|10.38|-12.09
+Mandiana|3|10.63|-8.69
+Manéah|4|9.73|-13.42
+Mignada|3|11.63|-9.63|1
+Moussadou|7|8.77|-8.62
+Nabou|3|11.98|-9.53|1
+Niandan Koro|3|11.08|-9.25
+Nongoa|3|9.98|-10.15
+Norassouba|3|10.92|-9.48
+Nyagassola|3|12.32|-9.12|1
+Nzérékoré|7|7.76|-8.82
+Pita|6|11.06|-12.39
+Samoé|7|7.81|-8.87
+Sangarédi||11.10|-13.77
+Sanguéya||10.70|-14.37
+Sansando|3|11.08|-9.20
+Selouma|2|11.12|-10.98
+Siguiri|3|11.42|-9.17
+Siguirini|3|11.83|-10.05|1
+Télimélé|4|10.90|-13.03
+Timbo|6|10.63|-11.83
+Tokonou|3|9.65|-9.78
+Tomba kanssa|3|11.72|-10.19|1
+Tondon|4|10.37|-13.35
+Touba||11.60|-13.03
+Tougué|5|11.45|-11.66
+Wendou Borou||11.43|-13.88|2
+Yende Millimou|2|8.89|-10.17
+Yomou|7|7.57|-9.26
+Youkounkoun||12.53|-13.12

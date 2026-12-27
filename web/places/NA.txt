@@ -1,0 +1,82 @@
+Africa/Windhoek|Africa/Luanda|Africa/Johannesburg|Africa/Gaborone
+Erongo Region|Hardap Region|Karas Region|Kavango East|Kavango West|Khomas Region|Kunene Region|Ohangwena Region|Omaheke Region|Omusati Region|Oshana Region|Oshikoto Region|Otjozondjupa Region|Zambezi Region
+Arandis||-22.42|14.97
+Aranos|1|-24.14|19.12
+Aroab|2|-26.80|19.65
+Aus|2|-26.67|16.26
+Aussenkehr|2|-28.36|17.41|2
+Bagani|13|-18.11|21.62|1
+Bethanie|2|-26.50|17.16
+Eenhana|7|-17.49|16.33|1
+Ekongo|7|-17.57|17.22
+Gibeon|1|-25.12|17.77
+Gobabis|8|-22.45|18.97
+Gochas|1|-24.86|18.80
+Groot Aub|5|-22.94|17.20
+Grootfontein|12|-19.57|18.10
+Helao Nafidi|7|-17.39|15.89
+Henties Bay||-22.12|14.28
+Hoachanas|1|-23.92|18.05
+Kalkfeld|12|-20.89|16.19
+Kalkrand|1|-24.07|17.59
+Kamanjab|6|-19.63|14.85
+Karasburg|2|-28.02|18.75
+Karibib||-21.94|15.86
+Katima Mulilo|13|-17.50|24.28|3
+Katutura|5|-22.52|17.06
+Keetmanshoop|2|-26.58|18.13
+Khorixas|6|-20.38|14.96
+Koës|2|-25.93|19.13
+Leonardville|8|-23.50|18.79
+Linyanti|13|-18.07|24.02|3
+Lüderitz|2|-26.65|15.15
+Maltahöhe|1|-24.84|16.99
+Mariental|1|-24.63|17.96
+Ndiyona|3|-18.04|20.70|1
+Nkurenkuru|4|-17.64|18.62
+Noordoewer|2|-28.72|17.62|2
+Okahandja|12|-21.98|16.90
+Okahao|9|-17.89|15.07
+Okakarara|12|-20.59|17.46
+Okalongo|9|-17.44|15.33
+Okombahe||-21.36|15.38
+Okondjatu|12|-20.98|18.22
+Omaruru||-21.42|15.95
+Omuthiya|11|-18.36|16.58
+Ondangwa|10|-17.91|15.98
+Ondangwa East|11|-17.93|16.02
+Ongandjera|9|-17.88|15.07
+Ongwediva|10|-17.77|15.77
+Oniipa|11|-17.92|16.03
+Opuwo|6|-18.06|13.84
+Oranjemund|2|-28.55|16.43
+Oshakati|10|-17.79|15.70
+Oshikango|7|-17.40|15.89
+Oshikuku|9|-17.64|15.48
+Oshivelo|11|-18.62|17.17
+Osire|12|-21.07|17.37
+Otavi|12|-19.64|17.34
+Otjimbingwe||-22.36|16.13
+Otjinene|8|-21.14|18.78
+Otjiwarongo|12|-20.46|16.65
+Outapi|9|-17.50|14.98
+Outjo|6|-20.11|16.15
+Rehoboth|1|-23.32|17.09
+Rosh Pinah|2|-27.97|16.76
+Ruacana|6|-17.43|14.42
+Rundu|3|-17.92|19.77|1
+Schlip|1|-24.05|17.13
+Sesfontein|6|-19.12|13.62
+Stampriet|1|-24.34|18.40
+Swakopmund||-22.68|14.53
+Tsandi|9|-17.74|14.89
+Tses|2|-25.88|18.12
+Tsintsabis|11|-18.77|17.96
+Tsumeb|11|-19.25|17.71
+Tsumkwe|12|-19.59|20.50
+Uis||-21.22|14.87
+Usakos||-22.00|15.59
+Walvis Bay||-22.96|14.51
+Warmbad|2|-28.45|18.74|2
+Windhoek|5|-22.56|17.08
+Witvlei|8|-22.41|18.49

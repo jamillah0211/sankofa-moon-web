@@ -1,0 +1,4464 @@
+Asia/Manila|Asia/Kuching|Asia/Makassar
+|Autonomous Region in Muslim Mindanao|Bicol Region|Cagayan Valley|Calabarzon|Caraga|Central Luzon|Central Visayas|Cordillera|Davao Region|Eastern Visayas|Ilocos|Mimaropa|National Capital Region|Northern Mindanao|Soccsksargen|Western Visayas|Zamboanga Peninsula
+Aanislag|2|13.07|123.70
+Abaca|7|9.92|124.51
+Abaca|16|11.13|122.72
+Abaga|14|7.94|123.77
+Abangay|16|10.97|122.65
+Abiera|16|11.57|122.09
+Abilay|16|10.73|122.50
+Abis|7|9.72|122.94
+Aborlan|12|9.43|118.55
+Abra de Ilog|12|13.44|120.73
+Abucay|2|12.98|123.65
+Abucay|6|14.73|120.53
+Abucayan|7|9.93|123.91
+Abulug|3|18.45|121.45
+Abut|3|17.35|121.60
+Abuyog|2|12.95|124.05
+Abuyog|10|10.75|125.01
+Abuyon|4|13.62|122.52
+Acao|11|16.53|120.38
+Accusilian|3|17.75|121.46
+Acli|6|15.12|120.64
+Actangao|8|17.57|120.63
+Adams|11|18.47|120.90
+Adela|12|12.44|120.97
+Adlaon|7|10.30|123.90
+Adlay|5|9.41|125.90
+Adtugan|14|7.81|124.85
+Afusing Centro|3|17.85|121.63
+Aga|4|14.10|120.80
+Ag-ambulong|16|11.37|122.51
+Aganan|16|10.78|122.53
+Agay|5|9.05|125.59
+Agbannawag|6|15.68|121.08
+Agbannawag|8|17.38|121.55
+Agcogon|12|12.06|121.96
+Agdangan|4|13.88|121.91
+Aggugaddah|3|17.70|121.80
+Aglalana|16|11.18|122.66
+Aglayan|14|8.05|125.13
+Aglipay|3|16.49|121.64
+Agno|11|16.12|119.80
+Agoncillo|4|13.94|120.93
+Agoo (Province of La Union)|11|16.32|120.37
+Agoo (Province of Pangasinan)|11|16.08|120.10
+Agos|2|13.34|123.40
+Agpangi|16|10.58|123.42
+Agsungot|7|10.43|123.91
+Aguada|2|12.82|123.83
+Aguilar|11|15.89|120.24
+Aguining|7|10.09|124.59
+Aguisan|16|10.16|122.86
+Agupit|2|13.42|123.32
+Agusan|14|8.49|124.74
+Agutaya|12|11.15|120.94
+Ajuy|16|11.17|123.02
+Akle|6|15.05|121.07
+Alabat|4|14.10|122.01
+Alabel|15|6.10|125.29
+Alabug|3|17.73|121.47
+Alac|11|15.99|120.81
+Alacaygan|16|10.84|123.06
+Alad|12|12.62|122.25
+Alae|14|8.42|124.81
+Alamada|15|7.38|124.56
+Alaminos|4|14.06|121.25
+Alaminos|11|16.16|119.98
+Alangalang|10|11.21|124.85
+Alangilan|7|9.28|122.88
+Alangilanan|7|9.64|123.11
+Alanib|14|8.03|124.99
+Alannay|3|18.06|121.59
+Alaska|11|16.38|120.34
+Alayao|2|14.28|122.55
+Al-Barka|1|6.49|122.18
+Albuera|10|10.92|124.69
+Alburquerque|7|9.61|123.96
+Alcala|3|17.90|121.66
+Alcala|11|15.85|120.52
+Alcantara|7|9.98|123.41
+Alcantara|12|12.26|122.05
+Alcoy|7|9.71|123.51
+Alegria (Province of Agusan del Sur)|5|8.51|126.01
+Alegria (Province of Surigao del Norte)|5|9.47|125.58
+Alegria|7|9.73|123.34
+Alegria|10|12.40|124.33
+Alegria|16|10.64|123.08
+Alejal|9|7.38|125.66
+Alemanguan|12|10.61|119.33
+Alfonso|4|14.14|120.85
+Alfonso Castañeda|3|15.80|121.31
+Algeciras|12|11.42|120.82
+Aliaga|6|15.50|120.84
+Aliang|4|14.28|120.88
+Alibago|3|17.12|121.87
+Alibug|12|12.23|121.23
+Alibunan|16|11.15|122.46
+Alicante|16|10.90|123.02
+Alicia|3|16.78|121.70
+Alicia|7|9.89|124.44
+Alicia|17|7.51|122.93
+Alijis|16|10.46|122.83
+Alilem|11|16.89|120.53
+Alim|16|9.56|122.49
+Alimodian|16|10.82|122.43
+Alimono|16|11.19|122.71
+Alitagtag|4|13.86|121.00
+Allacapan|3|18.23|121.56
+Allangigan Primero|11|17.17|120.49
+Allen|10|12.50|124.28
+Almagro|10|11.91|124.29
+Almaguer North|3|16.35|121.09
+Almendras|6|15.28|120.70
+Almeria|10|11.62|124.38
+Aloguinsan|7|10.22|123.55
+Aloleng|11|16.13|119.78
+Alpaco|7|10.24|123.68
+Altavas|16|11.54|122.49
+Alua|6|15.31|120.89
+Alubijid|5|8.96|125.43
+Alubijid|14|8.57|124.47
+Alugan|10|12.22|125.48
+Alupay|4|13.85|121.31
+Amacalan|6|15.58|120.61
+Amadeo|4|14.17|120.92
+Amaga|5|8.53|126.07
+Amagbagan|11|16.09|120.52
+Amas|15|7.06|124.98
+Ambuclao|8|16.48|120.75
+Ambulong|4|14.09|121.06
+Ambulong|16|11.58|122.50
+Amdos|7|9.88|123.10
+Amio|7|9.36|122.94
+Amlimay|8|16.69|120.84
+Ampatuan|1|6.87|124.47
+Ampusungan|8|16.78|120.72
+Amucao|6|15.46|120.69
+Amulung|3|17.84|121.72
+Amuñgan|6|15.37|119.96
+Anahawan (Province of Leyte)|10|10.34|124.88
+Anahawan (Province of Southern Leyte)|10|10.28|125.26
+Anakan|14|8.85|125.15
+Anambongan|11|15.87|120.39
+Anao (Province of Pampanga)|6|15.14|120.69
+Anao (Province of Tarlac)|6|15.73|120.63
+Anda|7|9.75|124.58
+Anda|11|16.29|119.95
+Andalan|1|5.96|121.39
+Andili|9|7.46|125.97
+Andop|9|7.86|125.75
+Andres Bonifacio|16|10.92|123.25
+Angad|8|17.58|120.63
+Angadanan|3|16.76|121.75
+Angat|6|14.93|121.03
+Angatel|11|15.81|120.34
+Angeles City|6|15.15|120.58
+Angono|4|14.53|121.15
+Anibongan|9|7.39|125.72
+Ani-e|14|8.61|124.87
+Anilao|12|12.71|121.51
+Anilao|16|10.98|122.75
+Anini-y|16|10.43|121.93
+Anito|10|12.45|125.29
+Anonang|7|11.00|124.03
+Anopog|7|10.25|123.25
+Anoring|16|11.25|123.03
+Antagan Segunda|3|17.28|121.87
+Antequera|7|9.78|123.90
+Anticala|5|9.00|125.65
+Antipolo (Province of Camarines Sur)|2|13.53|123.16
+Antipolo|4|14.63|121.12
+Antipolo|6|15.62|121.19
+Antipolo|7|11.17|123.95
+Antipolo|16|10.36|122.96
+Anulid|11|15.83|120.49
+Anuling|1|6.04|121.01
+Anuling|2|13.21|123.68
+Anuling|4|14.12|120.89
+Apad|2|13.81|122.77
+Apalit|6|14.95|120.77
+Aparri|3|18.36|121.64
+Apas|7|10.34|123.90
+Apitong|12|13.24|121.21
+Aplaya|4|14.32|121.11
+Aplaya|14|8.61|124.77
+Apoya|7|9.22|122.91
+Apud|2|13.14|123.29
+Apurawan|12|9.60|118.35
+Aquino|16|11.82|122.11
+Araal|16|10.42|123.04
+Araceli|12|10.55|119.99
+Aramawayan|12|9.34|118.16
+Aramayuan|12|9.17|118.19
+Aranas Sur|16|11.56|122.39
+Aranda|16|10.24|122.95
+Aras-asan|5|8.89|126.31
+Arayat|6|15.15|120.77
+Arcangel|16|11.54|122.35
+Arenas|6|15.17|120.69
+Argao|7|9.88|123.60
+Aringay|11|16.39|120.35
+Aritao|3|16.30|121.03
+Armenia|2|12.25|123.74
+Arminia|6|15.44|120.56
+Aroroy|2|12.51|123.40
+Arteche|10|12.26|125.40
+Asia|16|9.55|122.52
+Asingan|11|16.01|120.67
+Astorga|9|6.91|125.46
+Asturga|16|11.25|122.80
+Asturias|7|10.57|123.72
+Atabayan|16|10.68|122.42
+Atimonan|4|14.00|121.92
+Atipuluhan|16|10.51|122.96
+Atok|8|16.58|120.70
+Atop-atop|7|11.23|123.76
+Atulayan|3|17.66|121.69
+Aumbay|14|7.10|125.78
+Aurelliana|16|10.88|121.98
+Aurora|3|16.99|121.64
+Aurora|4|13.35|122.52
+Aurora|5|8.59|125.84
+Aurora|12|13.23|121.12
+Aurora|17|7.95|123.58
+Avila|16|10.69|122.71
+Awallan|3|17.92|121.91
+Awang|1|7.15|124.22
+Aya|4|13.89|121.11
+Ayala Alabang|13|14.41|121.02
+Ayugan|2|13.55|123.32
+Ayungon|7|9.86|123.14
+Ayusan Uno|4|13.96|121.31
+Azagra|7|9.48|123.14
+Baao|2|13.45|123.37
+Baay|11|18.12|120.58
+Babag|9|7.73|126.07
+Babak|9|7.14|125.69
+Babatngon|10|11.42|124.84
+Babo-Pangulo|6|15.08|120.52
+Babug|12|12.37|121.04
+Bacabac|6|15.72|120.43
+Bacacay|2|13.29|123.79
+Bacag|11|15.93|120.58
+Bacalan|16|11.55|122.08
+Bacarra|11|18.25|120.61
+Bacayawan|1|7.77|124.23
+Bachauan|7|11.21|123.96
+Baclaran|4|14.53|120.99
+Baclayon|7|9.63|123.89
+Bacnar|11|15.89|120.34
+Bacnor East|3|17.03|121.70
+Bacnotan|11|16.72|120.35
+Baco|12|13.36|121.10
+Bacolod|2|12.23|123.51
+Bacolod|5|8.93|126.29
+Bacolod|14|8.12|123.92
+Bacolod City|16|10.67|122.95
+Bacolor|6|15.00|120.65
+Bacon|2|13.04|124.04
+Bacong (Bohol)|7|9.74|124.57
+Bacong (Province of Negros Oriental)|7|9.25|123.30
+Bacoor|4|14.46|120.94
+Bacsay|6|15.62|120.34
+Bactad Proper|11|15.98|120.61
+Bacuag|5|9.61|125.64
+Baculin|9|7.45|126.58
+Baculongan|8|16.80|120.83
+Bacundao Weste|11|15.92|120.48
+Bacungan|12|9.91|118.70
+Bacuyangan|16|9.64|122.47
+Badak|1|6.85|124.72
+Badian|2|13.03|123.31
+Badian|7|9.86|123.40
+Badiangan|16|11.01|122.50
+Badlan|16|11.14|122.52
+Badoc|11|17.93|120.48
+Bagabag|3|16.61|121.25
+Bagac|6|14.60|120.39
+Bagacay (Province of Camarines Sur)|2|13.78|123.30
+Bagacay (Province of Sorsogon)|2|12.98|124.14
+Bagacay (Bohol)|7|10.15|124.26
+Bagahanlad|2|12.58|123.67
+Bagakay|14|8.15|123.82
+Bagalangit|4|13.71|120.88
+Bagamanoc|2|13.94|124.29
+Bagan|1|6.93|124.42
+Baganga|9|7.57|126.56
+Bagay|7|11.20|124.03
+Baggabag B|3|16.51|121.19
+Bago City|16|10.53|122.83
+Bagombong|4|14.34|121.38
+Bagong Barrio|6|14.89|120.94
+Bagong Barrio|13|14.67|120.99
+Bagong Bayan II-A|4|14.07|121.32
+Bagong Pagasa|13|14.66|121.03
+Bagong-Sikat|6|15.48|121.31
+Bagong Sikat|12|12.37|121.06
+Bagong Silang|13|14.78|121.04
+Bagong Silangan|13|14.71|121.11
+Bagong Tanza|3|16.98|121.61
+Bagontapay|15|6.86|124.91
+Bagroy|16|10.20|122.94
+Bagtic|7|9.69|123.01
+Bagu|3|18.42|121.36
+Baguer|15|7.26|124.50
+Baguinge|8|16.78|121.11
+Baguio|8|16.42|120.59
+Bagulin|11|16.61|120.44
+Bagumbayan (Province of Albay)|2|13.45|123.67
+Bagumbayan (Province of Camarines Sur)|2|13.47|123.39
+Bagumbayan (Province of Cagayan)|3|18.19|121.66
+Bagumbayan|16|10.45|122.83
+Bagupaye|4|13.56|122.39
+Bahay|2|13.54|123.04
+Bahay Pare|6|15.03|120.88
+Bah-Bah|5|8.61|125.91
+Baheli|12|10.01|118.77
+Baikingon|14|8.47|124.55
+Bail|11|16.29|120.40
+Bailan|16|11.46|122.83
+Bairan|7|10.20|123.73
+Bais|7|9.59|123.12
+Baka|1|7.28|124.26
+Bakulong|6|15.54|120.64
+Bakun|8|16.79|120.66
+Bakung|1|4.89|119.79|1
+Balabac|12|7.98|117.05
+Balabag (Province of Aklan)|16|11.97|121.92
+Balabag (Province of Iloilo)|16|10.76|122.49
+Balabagan|1|7.53|124.11
+Balading|2|13.39|123.71
+Balagon|17|8.01|123.24
+Balagtas|6|14.82|120.87
+Balagtas|10|11.13|124.52
+Balagtasin|4|13.90|121.09
+Balagui|10|11.48|124.53
+Balagunan|9|7.49|125.52
+Balamban|7|10.50|123.72
+Balanacan|12|13.53|121.87
+Balanga|6|14.68|120.54
+Balangbalang|5|9.06|125.62
+Balangiga|10|11.11|125.39
+Balangkayan|10|11.47|125.51
+Balangonan|9|5.57|125.35|2
+Balaoan|11|16.82|120.40
+Balaoang|6|15.66|120.51
+Balaogan|2|13.43|123.28
+Balas|1|6.69|122.14
+Balas|6|15.05|120.59
+Balasan|16|11.47|123.09
+Balasing|6|14.85|121.01
+Balatan|2|13.32|123.23
+Balatero|12|13.50|120.92
+Balayan|4|13.94|120.73
+Balayang|6|15.55|120.69
+Balayong|7|9.47|123.06
+Balbalan|8|17.44|121.20
+Balele|4|14.07|121.09
+Baleno|2|12.47|123.50
+Baler|6|15.76|121.56
+Balete|2|13.02|124.03
+Balete|4|14.02|121.10
+Balete|16|11.56|122.38
+Balibagan Oeste|16|10.80|122.52
+Balibago (Province of Batangas)|4|13.93|120.63
+Balibago|6|15.16|120.60
+Baligang|2|13.15|123.64
+Balila|14|8.00|125.01
+Balili|14|7.89|123.73
+Balilihan|7|9.76|123.97
+Balimbing|1|5.08|119.97|1
+Balinad|2|13.29|123.55
+Balindong|1|7.92|124.20
+Balingasag|14|8.74|124.78
+Balingasay|11|16.36|119.86
+Balingcanaway|6|15.48|120.69
+Balingoan|14|9.00|124.85
+Balingueo|11|15.96|120.41
+Balinsacayao|10|10.68|124.96
+Balite (Province of Bulacan)|6|14.90|120.79
+Balite (Province of Tarlac)|6|15.64|120.64
+Balite Segundo|4|14.18|120.97
+Balitoc|4|13.86|120.64
+Baliton|15|5.74|125.24
+Baliuag|6|14.95|120.90
+Baliuag Nuevo|2|13.52|123.20
+Baliwagan|14|8.72|124.79
+Baliwagan|16|10.40|122.89
+Ballesteros|3|18.41|121.52
+Baloc|6|15.64|120.89
+Balocawehay|10|10.72|124.97
+Balogo (Province of Albay)|2|13.29|123.55
+Balogo (Province of Camarines Sur)|2|13.50|123.06
+Balogo|7|10.11|123.17
+Balogo|10|10.89|124.71
+Balogo|11|15.99|120.28
+Balogo|15|7.28|124.46
+Bal-os|7|9.44|122.63
+Baloy|6|15.81|120.77
+Balsic|6|14.86|120.48
+Balucawi|2|12.20|123.84
+Balucuc|6|14.95|120.81
+Balud|2|12.04|123.19
+Balud|7|10.15|123.70
+Balud|10|11.62|125.43
+Balugo|12|12.58|121.44
+Balulang|14|8.45|124.63
+Balungao|11|15.90|120.69
+Balut|6|14.68|120.55
+Balutakay|9|6.72|125.35
+Balutu|6|15.30|120.69
+Baluyot|11|15.80|120.46
+Bamban (Province of Tarlac)|6|15.67|120.33
+Bambang|3|16.39|121.11
+Banaba (Province of Batangas)|4|13.90|121.21
+Banaba (Province of Cavite)|4|14.22|120.85
+Bañacao|8|17.63|120.60
+Banag|2|13.38|123.70
+Banalo|4|13.65|121.18
+Banate|16|11.00|122.82
+Banaue|8|16.91|121.06
+Banawa|15|7.15|124.87
+Banawang|6|14.61|120.39
+Banaybanay|4|13.93|121.12
+Banaybanay|9|6.96|126.02
+Banayoyo|11|17.23|120.48
+Bancal|16|11.56|123.16
+Bancasi|5|8.97|125.47
+Banco Filipino Homes|13|14.43|121.02
+Bañga|15|6.42|124.78
+Banga|15|6.42|124.78
+Bañga|16|11.64|122.33
+Banga|16|10.50|122.83
+Bangad|2|12.16|123.40
+Bangad|3|17.50|121.78
+Bangad|6|15.50|121.03
+Bangahan|14|7.80|124.73
+Banganan|3|16.31|121.05
+Bangan-Oda|11|16.11|119.83
+Bangao|8|16.82|120.84
+Bangar|11|16.89|120.42
+Bangbangar|8|17.61|120.61
+Bangbangcag|8|17.57|120.74
+Bangkal|1|6.07|121.07
+Bangkirohan|2|13.06|123.75
+Bangonay|5|9.31|125.55
+Bangued|8|17.61|120.64
+Bangui|11|18.54|120.77
+Banhigan|7|9.86|123.39
+Bani|6|15.58|119.93
+Bani|11|16.18|119.86
+Banilad|4|14.07|120.73
+Banilad|7|9.28|123.29
+Banisilan|15|7.49|124.72
+Bankaw|1|5.02|120.01
+Banocboc|2|14.30|122.58
+Banog Sur|11|16.17|119.90
+Banos|12|12.65|120.91
+Banquero|3|17.02|121.78
+Bansalan|9|6.79|125.21
+Bansud|12|12.87|121.46
+Bantacan|9|7.60|126.13
+Bantay|8|17.44|120.76
+Bantay|11|17.58|120.39
+Bantayan|7|11.17|123.72
+Bantayan|10|12.52|124.83
+Bantilan|4|14.76|121.67
+Bantiqui|10|10.92|124.42
+Bantog|11|16.01|120.69
+Bantogon|15|6.53|124.03
+Bantuanon|14|8.02|125.07
+Banugao|4|14.75|121.62
+Bao|2|13.64|122.83
+Baon|9|6.80|126.09
+Baquero Norte|6|15.72|120.55
+Baracatan|9|6.97|125.42
+Barahan|12|13.01|120.76
+Barangobong|11|15.88|120.55
+Baras|2|13.66|124.37
+Baras|4|14.52|121.27
+Baras|10|11.18|125.02
+Barayong|2|13.10|123.72
+Barbaza|16|11.20|122.04
+Barcelona (Province of Camarines Sur)|2|13.77|123.05
+Barcelona (Province of Sorsogon)|2|12.87|124.14
+Barcelona|5|8.16|126.43
+Barcelona|17|8.53|123.46
+Barili|7|10.12|123.51
+Barira|1|7.49|124.30
+Bariw|2|13.13|123.73
+Barlig|8|17.04|121.10
+Baro|11|16.00|120.67
+Barobo|5|8.54|126.12
+Barong|11|18.06|120.73
+Barong Barong|12|8.85|117.89
+Barongis|15|7.26|124.56
+Barotac Nuevo|16|10.89|122.70
+Barotac Viejo|16|11.04|122.85
+Baroy|14|8.03|123.78
+Barra|2|12.07|123.64
+Barra|14|8.51|124.60
+Barucboc Norte|3|17.26|121.61
+Barugo|10|11.32|124.74
+Barurao|1|6.90|124.60
+Basa|5|8.07|126.06
+Basag|5|8.93|125.62
+Basak|7|10.23|123.31
+Basak|14|8.04|124.86
+Basak|15|6.73|124.15
+Basay|7|9.41|122.64
+Bascaron|2|13.10|123.70
+Basco|3|20.45|121.97
+Basdiot|7|9.95|123.38
+Basey|10|11.28|125.07
+Basiad|2|14.16|122.34
+Basiao|16|11.55|122.64
+Basiawan|9|6.53|125.49
+Basicao Coastal|2|13.05|123.40
+Basilisa|5|10.00|125.50
+Basing|11|15.99|120.27
+Basista|11|15.85|120.40
+Basud (Province of Camarines Norte)|2|14.06|122.96
+Basud (Province of Sorsogon)|2|12.99|123.95
+Basud|10|11.37|124.36
+Batac City|11|18.06|120.56
+Batad|16|11.42|123.11
+Batal|3|16.69|121.60
+Batan|16|11.59|122.50
+Batana|2|13.25|123.56
+Batangas|4|13.76|121.06
+Bataquil|11|16.16|120.53
+Batarasa|12|8.67|117.63
+Batas|4|14.20|120.82
+Batasan|12|12.77|120.78
+Batasan|15|7.03|125.05
+Batasan Bata|6|15.14|120.94
+Bateria|7|11.14|124.03
+Batiano|9|7.55|126.49
+Batitang|6|15.40|120.80
+Bato (Province of Camarines Sur)|2|13.35|123.37
+Bato (Province of Catanduanes)|2|13.61|124.30
+Bato|9|7.04|125.47
+Bato|10|10.33|124.79
+Bato|12|10.82|119.47
+Bato|14|8.60|123.64
+Bato|16|10.81|123.37
+Batobalane|2|14.23|122.75
+Bato Bato|1|6.03|120.95
+Batobato|9|6.83|126.08
+Battung|3|17.72|121.46
+Batu|17|7.75|122.83
+Batuan|2|12.40|123.76
+Batuan|7|9.78|124.15
+Batutitik|15|6.22|125.25
+Bau|15|7.41|124.65
+Bauan|3|17.72|121.68
+Bauan|4|13.79|121.01
+Bauang|11|16.53|120.33
+Baud|7|11.21|123.70
+Baugo|7|10.32|123.92
+Bauko|8|16.99|120.87
+Baunu-Timbangan|1|6.01|120.99
+Bautista|4|13.99|121.28
+Bautista|11|15.78|120.50
+Bawison|1|5.94|120.87
+Bay|4|14.18|121.29
+Bayabas|5|8.97|126.29
+Bayabas|8|16.45|120.52
+Bayambang|11|15.81|120.46
+Bayanan|6|13.36|121.17
+Bayanan|13|14.41|121.05
+Bayan-bayanan|13|14.68|120.95
+Bayang|1|7.79|124.19
+Bay-ang|16|11.03|122.94
+Bayanga|1|7.52|124.25
+Bayaoas|11|15.83|120.26
+Bayas|16|11.43|123.18
+Bayasong|15|6.65|124.87
+Bayawan|7|9.36|122.80
+Baybay|2|13.41|123.71
+Baybay|10|10.68|124.80
+Baybayin|4|13.82|121.27
+Baylo|9|7.86|126.06
+Bayog|17|7.87|123.07
+Bayombong|3|16.48|121.15
+Bayugan|5|8.76|125.77
+Bayuin|12|13.04|121.39
+Beberon|2|13.54|123.14
+Becerril|7|9.65|123.43
+Beddeng|6|14.98|120.08
+Begang|1|6.69|122.02
+Bel Air|13|14.56|121.03
+Belance|3|16.18|121.25
+Belison|16|10.84|121.96
+Benito Soliven|3|16.98|121.96
+Besao|8|17.09|120.86
+Betwagan|8|17.08|120.97
+Biabas|7|9.80|124.47
+Bialong|15|6.98|124.89
+Biao|9|7.16|125.52
+Biao|16|10.11|122.98
+Biasong|7|10.52|123.74
+Biay|6|15.74|119.91
+Bibiclat|6|15.52|120.86
+Bical Norte|11|15.81|120.44
+Bicos|6|15.66|121.04
+Bien Unido|7|10.14|124.38
+Biga (Province of Batangas)|4|13.90|120.65
+Biga (Province of Cavite)|4|14.26|120.97
+Biga|6|13.31|121.16
+Biga|14|8.36|124.26
+Bigaa|2|13.20|123.76
+Bigaan|5|8.32|126.28
+Bignay Uno|4|13.86|121.49
+Biking|7|9.59|123.84
+Bilad|6|15.74|120.43
+Bilao|16|11.49|122.56
+Bilar|7|9.71|124.11
+Bilaran|4|14.04|120.71
+Biliran|10|11.47|124.47
+Bil-Loca|11|18.09|120.57
+Bilog-Bilog|4|14.11|121.09
+Bilwang|10|10.88|124.47
+Binabaan|16|11.02|122.52
+Binabalian|11|16.42|119.93
+Binahaan|4|13.99|121.75
+Binalan|3|18.33|121.55
+Binalbagan|16|10.19|122.86
+Binalonan|11|16.05|120.59
+Biñan|4|14.34|121.08
+Binangonan|4|14.46|121.19
+Binantocan|16|11.41|122.86
+Binanwanaan|2|13.70|123.30
+Binay|4|13.50|122.60
+Bincoñgan|9|7.37|125.75
+Binday|11|16.13|120.45
+Bingawan|16|11.23|122.57
+Binguang|3|17.46|121.80
+Binidayan|1|7.81|124.17
+Binitayan|2|13.29|123.76
+Binitinan|14|8.71|124.78
+Binlod|7|9.92|123.61
+Binmaley|11|16.03|120.27
+Binodegahan|2|13.06|123.46
+Binon-an|16|11.39|123.14
+Binondo|13|14.60|120.97
+Binonga|16|10.77|122.98
+Bintacay|12|13.50|121.88
+Bintawan|3|16.58|121.19
+Binuang|1|5.96|121.06
+Binuangan|14|8.92|124.79
+Binuatan|17|7.61|123.34
+Binubusan|4|13.97|120.64
+Binucayan|5|8.25|125.72
+Binulasan|4|14.73|121.70
+Biri|10|12.68|124.36
+Bislig|5|8.22|126.32
+Bislig|10|11.07|125.03
+Bitadtun|16|11.50|122.09
+Bitag Grande|3|17.90|121.85
+Bitangan|4|14.25|120.88
+Bitanjuan|10|10.60|124.77
+Bitaogan|9|6.77|126.08
+Bitin|4|14.12|121.22
+Biton|7|11.23|124.00
+Bitoon|7|10.08|123.46
+Bituñgol|6|14.88|121.03
+Biwang|15|6.61|124.54
+Blingkong|15|6.59|124.89
+Blinsung|1|7.02|124.18
+Boac|12|13.45|121.84
+Bobon|9|6.87|126.33
+Bobon|10|12.52|124.56
+Bobonan|11|16.13|120.53
+Bobon Second|6|15.66|120.38
+Bocana|16|10.01|122.72
+Bocaue|6|14.80|120.93
+Bocos|8|16.93|121.06
+Bodega|6|14.92|120.48
+Bogo (Province of Cebu)|7|11.05|124.01
+Bogtong|11|15.76|120.33
+Bokod|8|16.49|120.83
+Bolanon|16|10.92|123.47
+Bolaoit|11|15.93|120.43
+Bolboc|4|14.02|120.76
+Bolila|9|6.37|125.57
+Bolilao|16|10.88|122.73
+Bolinao|11|16.39|119.89
+Boliney|8|17.41|120.78
+Bolingit|11|15.96|120.35
+Bolisong|7|9.69|123.15
+Bolitoc|6|15.74|119.88
+Boljoon|7|9.63|123.48
+Bolo|2|13.75|122.97
+Bolo|4|13.79|120.98
+Bolo|11|15.99|120.16
+Bolo|16|11.54|122.76
+Bolo Bolo|14|8.56|124.53
+Bolong|16|10.82|122.52
+Bolong|17|7.10|122.24
+Bombon|2|13.69|123.21
+Bonawon|7|9.13|122.92
+Bonbon|7|10.22|123.56
+Bonbon|14|9.11|124.73
+Bone South|3|16.24|121.00
+Bonga (Province of Albay)|2|13.28|123.76
+Bongabon|6|15.63|121.14
+Boñgalon|11|16.00|120.16
+Bongao|1|5.03|119.77|1
+Bongued|1|7.12|124.40
+Bonifacio|14|8.05|123.61
+Bontoc|8|17.09|120.98
+Bontoc|10|10.36|124.97
+Bood|7|9.75|123.83
+Boot|4|14.05|121.08
+Borbon|5|8.48|125.89
+Borbon|7|10.84|124.03
+Borongan|10|11.61|125.43
+Boroon|14|8.18|124.18
+Bosdak|4|13.40|122.50
+Boston|9|7.87|126.36
+Botao|11|15.92|120.42
+Botigues|7|11.10|123.67
+Botolan|6|15.29|120.02
+Boton|2|12.93|124.05
+Brgy. Bachaw Norte, Kalibo|16|11.72|122.38
+Brgy. Bulwang, Numancia|16|11.72|122.36
+Brgy. Mabilo, New Washington|16|11.68|122.41
+Brgy. Nalook, kalibo|16|11.69|122.37
+Brgy. New Buswang, Kalibo|16|11.71|122.38
+Brgy. Tinigao, Kalibo|16|11.70|122.37
+Brookes Point|12|8.77|117.84
+Buadiposo-Buntong|1|7.97|124.38
+Buadtasan|15|6.00|124.61
+Buagsong|7|10.25|123.94
+Bual (Cotabato)|15|7.18|124.51
+Bualan (Maguindanao del Norte)|1|7.45|124.27
+Bualan (Province of Lanao del Sur)|1|7.75|124.27
+Buan (Province of Sulu)|1|5.55|120.88
+Buan (Province of Tawi-Tawi)|1|5.16|120.04
+Buang|2|13.31|123.64
+Buanoy|7|10.47|123.70
+Buansa|1|6.03|120.96
+Buawan|15|8.32|124.30
+Buayan (Cotabato)|15|7.26|124.53
+Buayan (Province of South Cotabato)|15|6.12|125.23
+Bucay|8|17.54|120.72
+Buclad|9|7.53|125.75
+Buco|4|14.08|120.99
+Budta|1|7.20|124.44
+Bued (Province of Pangasinan)|11|16.16|120.00
+Buenavista (Province of Camarines Sur)|2|13.87|123.30
+Buenavista (Province of Masbate)|2|12.18|123.79
+Buenavista (Province of Agusan del Norte)|5|8.98|125.41
+Buenavista (Province of Surigao del Sur)|5|9.12|126.16
+Buenavista (Bohol)|7|10.08|124.12
+Buenavista (Province of Cebu)|7|10.18|123.60
+Buenavista (Province of Negros Oriental)|7|10.14|123.24
+Buenavista|12|13.26|121.94
+Buenavista (Province of Guimaras)|16|10.70|122.63
+Buenavista (Province of Negros Occidental)|16|10.80|123.55
+Buenavista|17|7.24|122.26
+Buenlag|6|15.63|120.58
+Buenlag|11|15.83|120.51
+Buensuseso|6|15.19|120.67
+Buga|2|13.30|123.36
+Buga|16|10.72|122.27
+Bugaan|4|14.04|120.94
+Bugallon|11|15.95|120.22
+Bugang|16|10.74|123.39
+Bugas|7|9.90|123.40
+Bugasan|1|7.44|124.26
+Bugasong|16|11.04|122.06
+Bugcaon|14|8.05|125.11
+Bugho|10|10.79|124.94
+Bugko|10|12.54|124.79
+Bugo|14|8.51|124.76
+Bugsoc|7|9.78|124.27
+Buguey|3|18.29|121.83
+Buguias|8|16.72|120.83
+Buhangin|9|6.49|125.55
+Buhatan|2|12.98|124.05
+Buhi|2|13.43|123.52
+Bukal (Province of Batangas)|4|13.84|121.09
+Bukal (Province of Quezon)|4|13.91|121.53
+Bukal Sur|4|13.94|121.39
+Bukay Pait|15|6.56|124.77
+Bukid|9|5.57|125.41|2
+Bula|2|13.47|123.28
+Bula|16|11.45|122.57
+Bulacan|6|14.79|120.88
+Bulacan|9|6.57|125.42
+Bulacnin|4|13.99|121.14
+Bulad|16|10.25|123.00
+Bulalacao|8|16.84|120.81
+Bulalacao (Oriental Mindoro)|12|12.33|121.34
+Bulalacao (Province of Palawan)|12|11.74|120.17
+Bulan|2|12.67|123.88
+Bulaon|6|15.08|120.66
+Bularit|6|15.57|120.62
+Bulasa|7|9.93|123.62
+Bulata|16|9.86|122.40
+Bulatukan|15|6.90|125.16
+Bulawin|6|15.42|119.96
+Buldon|1|7.51|124.37
+Bulihan (Province of Batangas)|4|14.16|120.64
+Bulihan (Province of Cavite)|4|14.28|121.00
+Bulihan|6|14.88|120.90
+Buliok|15|7.02|124.70
+Buliran|6|15.55|120.96
+Buliran Segundo|6|15.27|120.87
+Bulit|15|7.12|124.79
+Buliwao|3|16.48|121.23
+Bulo|2|12.41|123.57
+Bulod|7|9.68|123.15
+Bulog|11|15.96|120.40
+Bulu|3|17.33|121.77
+Bulualto|6|15.22|120.95
+Buluan|1|6.72|124.80
+Buluang|2|13.31|123.34
+Buluang|12|12.23|119.88
+Buluangan|16|10.39|123.34
+Bulusan|2|12.75|124.12
+Bumbaran|1|7.80|124.65
+Bunawan|5|8.17|125.99
+Bundoc|6|15.49|120.72
+Bunga (Biliran)|10|11.48|124.59
+Bunga (Province of Leyte)|10|10.77|124.78
+Bungabon|9|7.22|125.87
+Bungad|13|14.65|121.02
+Bungahan|4|13.94|120.66
+Bungoy|4|14.00|121.37
+Bungsuan|16|11.24|122.70
+Bunguiao|17|7.10|122.20
+Bunog|12|9.14|117.78
+Bunol|6|15.67|120.83
+Burabod|2|13.27|123.42
+Buracan|2|13.60|123.50
+Burauen|10|10.98|124.89
+Buray|16|10.71|122.46
+Burdeos|4|14.84|121.97
+Burgos (Province of Isabela)|3|17.09|121.70
+Burgos|5|9.27|126.19
+Burgos (Province of Nueva Ecija)|6|16.07|121.05
+Burgos (Province of Tarlac)|6|15.73|120.57
+Burgos (Province of Ilocos Norte)|11|18.52|120.64
+Burgos (Province of Ilocos Sur)|11|17.33|120.50
+Burgos (Province of La Union)|11|16.52|120.46
+Burgos (Province of Pangasinan)|11|16.06|119.86
+Burias|15|5.72|125.25
+Burias|16|11.45|122.55
+Burirao|12|9.20|118.10
+Buruanga|16|11.84|121.89
+Busay|16|10.54|122.89
+Busdi|14|8.28|125.25
+Busilak|3|16.48|121.12
+Busing|2|13.15|122.97
+Busok|15|6.51|124.60
+Bustos|6|14.96|120.92
+Busuanga|12|12.16|119.92
+Butag|2|12.63|123.93
+Butazon|10|11.31|124.46
+Butig|1|7.72|124.30
+Butigui|8|17.12|121.43
+Butuan|5|8.95|125.54
+Butubut Norte|11|16.80|120.43
+Butulan|9|5.61|125.43|2
+Buug|17|7.73|123.06
+Buyabod|12|13.47|122.05
+Buyo (Province of Albay)|2|13.11|123.87
+Buyo (Province of Camarines Sur)|2|13.68|123.47
+Buyuan|16|10.67|122.36
+Caabiangan|11|16.09|119.92
+Caba|11|16.43|120.34
+Cabacao|12|13.34|120.66
+Cabacuñgan|10|10.93|124.98
+Cabacungan|16|10.32|123.13
+Cabadbaran|5|9.12|125.54
+Cabadiangan (Province of Negros Occidental)|16|10.15|122.94
+Cabagan|3|17.43|121.77
+Cabalaoangan|11|15.98|120.78
+Cabalawan|7|10.74|123.95
+Cabalitian|11|16.09|120.79
+Cabaluay|17|7.00|122.18
+Cabanatuan City|6|15.49|120.97
+Cabanbanan|4|14.24|121.43
+Cabanbanan|16|10.09|122.96
+Cabangahan|7|9.08|122.95
+Cabangahan|14|8.02|125.14
+Cabangan|6|15.16|120.06
+Cabanglasan|14|8.12|125.33
+Cabannungan Second|3|17.12|121.85
+Cabano|16|10.59|122.70
+Cabaritan East|3|18.42|121.49
+Cabarroguis|3|16.51|121.52
+Cabasakan|7|10.09|124.21
+Cabatang|4|13.97|121.37
+Cabatuan|3|16.96|121.67
+Cabatuan|10|12.52|125.22
+Cabatuan|16|10.88|122.49
+Cabay|4|13.87|121.38
+Cabay|10|11.45|125.49
+Cabayangan|9|7.41|125.73
+Cabayaoasan|6|15.66|120.55
+Cabcab|2|13.63|124.05
+Cabcaben|6|14.45|120.59
+Cabiao|6|15.25|120.85
+Cabiguan|2|12.91|123.73
+Cabilao|16|11.54|123.14
+Cabilauan|16|10.89|122.66
+Cabinuangan|9|7.68|126.03
+Cabiraoan|3|18.32|122.09
+Cabitan|2|12.29|123.34
+Cabittaogan|11|17.58|120.36
+Cabodiongan|10|12.66|125.05
+Cabog|6|15.32|121.37
+Cabognon|2|13.18|123.68
+Cabra|12|13.89|120.05
+Cabucgayan|10|11.47|124.58
+Cabugao|2|13.60|124.28
+Cabugao|11|17.79|120.46
+Cabugao|16|10.81|122.54
+Cabul-an|7|10.16|124.04
+Cabulay|3|16.75|121.50
+Cabuloan|8|17.59|120.61
+Cabungan|11|16.34|119.99
+Caburan|9|5.92|125.64
+Cabusao|2|13.72|123.12
+Cabuyao|4|14.27|121.13
+Cadagmayan Norte|16|10.82|122.50
+Caditaan|2|12.81|123.85
+Cadiz|16|10.95|123.29
+Cadlan|2|13.60|123.26
+Cafe|6|15.34|120.71
+Cagamotan|10|12.36|125.28
+Cagayancillo|12|9.58|121.21
+Cagayan de Oro|14|8.48|124.65
+Cagbang|16|10.70|122.50
+Cagdianao|5|9.92|125.67
+Cagmanaba|2|13.06|123.30
+Cagsiay|4|14.22|121.75
+Cagwait|5|8.92|126.30
+Caibiran|10|11.57|124.58
+Caigangan|12|13.26|121.93
+Cainta|4|14.58|121.12
+Cajidiocan|12|12.37|122.68
+Cajimos|12|12.59|122.28
+Calaba|6|15.30|120.87
+Calaba|8|17.62|120.62
+Calabaca|2|14.30|122.43
+Calabanga|2|13.71|123.21
+Calabasa|17|7.25|122.23
+Calabugao|14|8.46|125.16
+Calaca|4|13.93|120.81
+Calachuchi|2|12.22|123.53
+Calamagui East|3|17.49|121.77
+Calamba|4|14.21|121.17
+Calamba|5|9.10|125.59
+Calamba|7|10.18|123.28
+Calamba|14|8.56|123.64
+Calampisauan|16|10.61|123.48
+Calamundingan|12|12.93|121.47
+Calanasan|8|18.25|121.03
+Calancuasan Norte|6|15.80|120.64
+Calangain|6|14.90|120.56
+Calanogas|1|7.75|124.10
+Calantac|3|17.91|121.72
+Calantas|4|13.97|120.77
+Calantas|6|15.02|120.52
+Calaoagan|3|18.04|121.72
+Calapan|12|13.41|121.18
+Calape (Bohol)|7|9.89|123.87
+Calape (Province of Cebu)|7|11.18|124.03
+Calape|10|11.94|125.02
+Calape|16|10.27|122.97
+Calasgasan|2|14.08|122.93
+Calasiao|11|16.01|120.36
+Calatagan|2|13.59|124.21
+Calatagan|4|13.83|120.63
+Calatrava|12|12.62|122.07
+Calatrava|16|10.59|123.48
+Calatugas|12|9.17|118.22
+Calauag|4|13.96|122.29
+Calauag|12|10.67|119.57
+Calauan|4|14.15|121.32
+Calaya|16|10.49|122.63
+Calayaan|6|15.57|120.51
+Calbayog City|10|12.07|124.60
+Calbiga|10|11.62|125.02
+Calepaan|11|16.02|120.62
+Calero|7|10.37|124.00
+Calibungan|6|15.60|120.72
+Calibutbut|6|15.11|120.60
+Calidñgan|7|10.10|123.63
+Calilayan|4|13.85|121.93
+Calinaoan Malasin|3|17.35|121.74
+Calingcuan|6|15.33|120.58
+Calinog|16|11.12|122.57
+Calintaan|12|12.57|120.93
+Calituban|7|10.24|124.29
+Calizo|16|11.58|122.39
+Callaguip|11|18.07|120.49
+Caloc-an|5|9.05|125.53
+Calog Norte|3|18.36|121.39
+Calolbon|2|13.60|124.10
+Calomboyan|11|15.95|120.30
+Calongbuyan|11|17.16|120.43
+Caloocan|13|14.65|120.97
+Calsib|11|15.85|120.26
+Calubcub Dos|4|13.74|121.42
+Calubian|10|11.45|124.43
+Calumboyan|7|10.79|124.03
+Calumpang (Province of Batangas)|4|13.84|120.98
+Calumpang (Province of Laguna)|4|14.20|121.40
+Calumpang (Province of Quezon)|4|13.99|121.55
+Calumpang|6|15.17|121.02
+Calumpang|13|14.62|121.09
+Calumpit|6|14.92|120.77
+Caluya|16|11.93|121.55
+Camachile|6|14.64|120.58
+Cama Juan|6|15.39|120.77
+Camalaniugan|3|18.27|121.67
+Camaley|11|16.00|120.30
+Camalig|2|13.18|123.65
+Camaligan|2|13.62|123.17
+Camalobalo|16|10.27|122.95
+Camambugan|7|10.06|124.44
+Camandag|16|10.33|123.07
+Camangcamang|16|10.18|122.99
+Cambanay|7|10.54|123.99
+Cambanugoy|9|7.54|125.76
+Cambarus|16|10.21|122.52
+Cambuga|4|13.62|122.45
+Camias|6|15.17|120.97
+Camiling|6|15.69|120.41
+Caminauit|12|12.33|121.08
+Camindangan|16|9.92|122.63
+Camingawan|16|9.90|122.86
+Camohaguin|4|13.91|122.17
+Camp Flora|4|13.35|122.66
+Campoyo|7|9.66|123.15
+Campusong|7|10.82|124.03
+Camudmud|9|7.18|125.69
+Canaman|2|13.65|123.17
+Canan Norte|11|15.91|120.48
+Canaoalan|11|16.03|120.30
+Can-asujan|7|10.13|123.66
+Canauay|7|9.07|123.05
+Can-Avid|10|12.00|125.45
+Canayan|14|8.20|125.14
+Candaba|6|15.10|120.83
+Candabong|7|9.73|124.54
+Candating|6|15.15|120.82
+Candelaria|4|13.93|121.42
+Candelaria|16|11.29|122.52
+Candiis|14|8.97|125.18
+Candijay|7|9.82|124.50
+Candon|11|17.19|120.45
+Candoni|16|9.82|122.60
+Canhandugan|10|11.13|124.78
+Canhaway|7|9.75|124.47
+Caningay|16|9.83|122.64
+Canjulao|7|9.66|124.35
+Canlaon|7|10.39|123.22
+Canmaya Diot|7|9.94|124.09
+Canomoy|2|12.16|123.27
+Canroma|16|10.36|122.88
+Cansilayan|16|10.56|123.02
+Cansolungon|16|10.15|123.00
+Cansuje|7|9.92|123.50
+Cantao-an|7|10.24|123.75
+Cantapoy|5|9.49|125.44
+Cantel|12|12.62|121.51
+Cantilan|5|9.33|125.98
+Cantoria|11|16.84|120.40
+Canturay|16|9.79|122.45
+Canubing No 2|12|13.35|121.13
+Caoayan|11|17.56|120.40
+Capaga|16|11.44|122.75
+Capalayan|5|9.74|125.54
+Capalonga|2|14.33|122.49
+Capandanan|11|15.96|120.70
+Capas|6|15.33|120.59
+Capissayan Sur|3|18.05|121.82
+Capitan Ramon|16|10.76|123.11
+Capoocan|10|11.29|124.64
+Capucnasan|2|13.60|123.22
+Capul|10|12.42|124.18
+Capulaan|11|15.90|120.54
+Capuluan|4|13.82|122.52
+Capuy|2|12.98|123.93
+Carabalan|16|10.10|122.95
+Caracal|17|8.13|122.84
+Caraga|9|7.33|126.57
+Caramay|12|10.18|119.24
+Caramoan|2|13.77|123.86
+Caramoran|2|13.98|124.13
+Caramutan|11|15.92|120.61
+Caranan|2|13.52|123.02
+Carasi|11|18.20|120.87
+Caraycaray|10|11.56|124.42
+Caraycayon|2|13.62|123.48
+Carcar|7|10.11|123.64
+Cardona|4|14.49|121.23
+Cardona|6|15.57|120.59
+Caridad|10|10.83|124.75
+Caridad|16|10.50|122.90
+Carig|3|17.66|121.74
+Carigara|10|11.30|124.68
+Carles|16|11.57|123.13
+Carmelo|7|10.71|123.79
+Carmelo|16|11.02|122.82
+Carmen (Province of Agusan del Norte)|5|8.99|125.29
+Carmen (Province of Surigao del Sur)|5|9.23|126.02
+Carmen|6|15.45|120.83
+Carmen|7|9.82|124.20
+Carmen|9|7.36|125.71
+Carmen|11|15.89|120.60
+Carmen|12|12.62|122.12
+Carmen|15|7.20|124.79
+Carmen Grande|16|10.38|122.92
+Carmona|4|14.31|121.06
+Caronoan West|11|16.26|120.45
+Carot|11|16.34|119.98
+Carpenter Hill|15|6.44|124.88
+Carranglan|6|15.96|121.06
+Carrascal|5|9.37|125.95
+Carriedo|2|12.93|124.11
+Carriedo|11|16.03|120.75
+Cartagena|16|9.82|122.40
+Caruray|12|10.31|119.01
+Carusucan|11|15.97|120.64
+Casala-an|7|9.12|123.05
+Casambalangan|3|18.38|122.13
+Casay|4|13.26|122.52
+Casay|7|9.82|123.55
+Casian|12|11.04|119.71
+Casiguran|2|12.87|124.01
+Casisang|14|8.14|125.12
+Cassanayan|16|11.52|123.05
+Castañas|4|13.87|121.55
+Castilla|2|12.95|123.88
+Castillejos|6|14.93|120.20
+Castillo|2|13.73|123.12
+Casuguran|4|14.72|122.37
+Catabangan|2|13.88|122.66
+Catablan|11|15.98|120.50
+Cataingan|2|12.00|123.99
+Catanauan|4|13.59|122.32
+Catarman|7|9.60|123.86
+Catarman|10|12.50|124.64
+Catarman|14|9.13|124.68
+Catayauan|3|18.16|121.65
+Catbalogan|10|11.78|124.89
+Cateel|9|7.79|126.45
+Caterman|11|17.22|120.42
+Caticlan|16|11.93|121.96
+Caticugan|7|9.10|123.00
+Catigbian|7|9.85|124.00
+Catmon|7|10.72|124.00
+Catmon|10|11.54|124.43
+Catmondaan|7|10.69|124.01
+Cato|11|15.84|119.92
+Catubig|10|12.41|125.05
+Catuday|11|16.29|119.81
+Catungan|16|10.77|122.01
+Catungawan Sur|7|9.78|124.47
+Cauayan|3|16.93|121.77
+Cauayan|6|15.15|120.67
+Cauayan|16|9.97|122.62
+Causip|2|13.52|123.28
+Causwagan|5|8.45|125.84
+Cavinti|4|14.24|121.51
+Cavite|6|15.68|120.77
+Cavite City|4|14.48|120.90
+Cawayan|4|13.37|122.51
+Cawayan|7|9.80|123.53
+Cawayan|12|12.66|121.55
+Cawayan|16|11.62|122.46
+Cawayan Bugtong|6|15.63|120.78
+Cayang|7|11.07|123.98
+Cayanga|11|16.12|120.40
+Cayanguan|16|11.69|122.29
+Cayhagan|16|9.68|122.43
+Cayungnan|11|16.13|119.84
+Cebuano|15|6.39|124.97
+Cebu City|7|10.32|123.89
+Centro1, Santa. Rosa 1, Baco, Oriental Mindoro|12|13.37|121.06
+Cervantes|10|12.37|124.66
+Cervantes|11|16.99|120.74
+Cervantes|16|10.87|123.52
+Chambrey|16|10.98|123.17
+Cigaras|4|14.23|121.43
+City of Isabela|1|6.70|121.97
+City of Ligao|2|13.22|123.51
+Clarin|7|9.96|124.03
+Clarin|14|8.20|123.86
+Claver|5|9.57|125.73
+Claveria|2|12.90|123.25
+Claveria|3|18.61|121.08
+Claveria|14|8.61|124.89
+Codcod|16|10.46|123.25
+Cogan|7|10.59|124.02
+Cogon (Province of Cebu)|7|10.04|123.45
+Cogon|9|7.15|125.72
+Cogon|16|11.46|122.80
+Cogon Cruz|7|10.51|123.97
+Cogtong|7|9.84|124.53
+Colipapa|16|9.47|122.56
+Colongulo|15|6.34|124.72
+Colonia|1|6.64|122.16
+Colonia|7|10.66|123.79
+Columbio|15|6.70|124.94
+Comagascas|5|9.14|125.56
+Comillas|6|15.40|120.70
+Comillas Norte|11|16.96|120.75
+Commonwealth|13|14.70|121.08
+Communal|6|13.25|121.14
+Compostela|7|10.46|124.01
+Compostela|9|7.67|126.09
+Concepcion (Province of Nueva Ecija)|6|15.44|120.80
+Concepcion (Province of Tarlac)|6|15.33|120.66
+Concepcion|9|7.75|125.71
+Concepcion|10|10.41|124.78
+Concepcion|12|12.40|122.09
+Concepcion (Province of Iloilo)|16|11.22|123.11
+Concepcion (Province of Negros Occidental)|16|10.69|123.06
+Concepcion Ibaba|4|13.92|121.46
+Concordia|16|10.51|122.55
+Conduaga|12|8.86|117.49
+Conel|15|6.20|125.19
+Conner|8|17.80|121.33
+Consolacion|7|10.38|123.96
+Consolacion|16|11.33|122.63
+Constancia|16|10.60|122.64
+Consuegra|10|11.30|124.51
+Consuelo|7|10.63|124.30
+Consuelo|14|8.90|125.19
+Consuelo|16|10.00|122.76
+Conversion|6|15.90|121.13
+Corcuera|12|12.78|122.05
+Cordon|3|16.67|121.47
+Cordova|7|10.24|123.94
+Cordova|16|10.73|122.40
+Corella|7|9.69|123.92
+Corocotan|9|7.40|125.77
+Coron|12|12.00|120.20
+Coronon|9|6.88|125.45
+Corrooy|11|16.80|120.45
+Cortes|5|9.28|126.19
+Cortes|7|9.72|123.88
+Cortez|16|11.53|122.40
+Cosili West|8|17.58|120.64
+Cosina|14|8.11|124.62
+Cotabato|1|7.22|124.25
+Cotmon|2|13.12|123.66
+Cuambog|9|7.31|125.85
+Cuartero|16|11.34|122.67
+Cuenca|4|13.90|121.05
+Cuevas|5|8.02|126.09
+Culaba|10|11.66|124.54
+Culacling|2|13.78|122.88
+Culaman|9|5.96|125.66
+Culasi (Province of Antique)|16|11.43|122.06
+Culasi (Province of Iloilo)|16|11.08|122.98
+Culasian|10|11.31|124.61
+Culianan|17|6.98|122.15
+Culianin|6|14.92|120.90
+Culion|12|11.89|120.02
+Culit|5|8.95|125.36
+Cullalabo del Sur|3|17.10|121.70
+Culubasa|6|15.14|120.65
+Cumadcad|2|12.98|123.79
+Cupang|13|14.43|121.04
+Currimao|11|18.02|120.49
+Curry|2|13.60|123.30
+Curuan|17|7.21|122.23
+Cut-cut Primero|6|15.48|120.59
+Cuyapo|6|15.78|120.66
+Cuyo|12|10.85|121.01
+Daanbantayan|7|11.25|124.01
+Da-an Sur|16|11.26|122.42
+Dacudao|9|7.22|125.47
+Dado|1|7.05|124.46
+Dadus|1|7.06|124.32
+Daet|2|14.11|122.96
+Dagami|10|11.06|124.90
+Dagatan (Province of Batangas)|4|13.74|121.20
+Dagatan (Province of Quezon)|4|14.00|121.38
+Dagohoy|7|9.90|124.28
+Daguioman|8|17.45|120.92
+Daguit|2|14.19|122.73
+Daguma|15|6.60|124.57
+Dagumba-an|14|8.15|124.59
+Dagup|11|16.64|120.45
+Dagupan|3|17.70|121.50
+Dagupan|11|16.04|120.33
+Dahay|15|6.39|124.71
+Dalaguete|7|9.76|123.53
+Dalangin|17|7.85|122.58
+Dalaoig|3|17.95|121.71
+Daliao|15|5.86|124.95
+Dalican|1|6.97|124.40
+Daliciasao|16|9.99|122.76
+Dalipey|8|16.80|120.72
+Dalipuga|14|8.32|124.25
+Dalirig|14|8.38|124.90
+Dalorong|14|7.59|125.13
+Dalumangcob|1|7.22|124.30
+Dalupaon|2|13.55|122.95
+Dalupirip|8|16.33|120.72
+Dalwangan|14|8.20|125.04
+Damabalas|1|7.02|124.51
+Damatulan|1|7.04|124.48
+Damawato|15|6.70|124.78
+Damayan|16|11.49|122.55
+Damilag|14|8.35|124.81
+Damolog|7|10.77|124.01
+Damortis|11|16.24|120.41
+Dampol|6|14.90|120.82
+Damulog|14|7.48|124.94
+Danao (Bohol)|7|9.95|124.22
+Danao (Province of Cebu)|7|10.52|124.03
+Dancagan|14|7.61|125.00
+Dancalan|16|9.98|122.74
+Dangcalan|2|12.92|123.58
+Dangdangla|8|17.60|120.63
+Danglas|8|17.70|120.66
+Danlugan|17|7.89|123.37
+Dansuli|15|6.64|124.58
+Dao|10|12.10|125.44
+Dao|16|11.39|122.69
+Dapa|5|9.76|126.05
+Dapawan|12|12.41|122.03
+Dapdap|2|12.22|123.77
+Dapdap|10|12.06|125.49
+Dapdapan|16|11.49|122.63
+Dapitan|7|10.26|123.95
+Dapitan|17|8.66|123.42
+Daraga|2|13.15|123.71
+Daragutan|3|17.00|122.03
+Daraitan|4|14.60|121.43
+Daram|10|11.63|124.79
+Darapidap|11|17.20|120.42
+Dasmariñas|4|14.33|120.94
+Dasol|11|15.99|119.88
+Dassun|3|17.75|121.71
+Datagon|7|9.45|123.09
+Datu Paglas|1|6.77|124.85
+Datu Piang|1|7.03|124.50
+Dauin|7|9.19|123.27
+Dauis|7|9.63|123.87
+Davan|9|6.91|126.15
+Davao|9|7.07|125.61
+Davila|11|18.47|120.58
+Dawa-Dawa|17|7.47|122.84
+Dayap|4|14.18|121.33
+Dayapan|4|13.94|120.92
+Daykitin|12|13.27|121.91
+De la Paz|7|9.70|123.86
+De la Paz|16|11.06|122.78
+Del Carmen|6|15.01|120.53
+Del Carmen, Surigao del Norte|5|9.87|125.97
+Del Gallego|2|13.92|122.60
+Del Monte|4|14.64|121.02
+Del Monte|17|7.73|123.01
+Del Pilar|5|9.15|125.58
+Del Pilar (Province of Nueva Ecija)|6|15.70|121.09
+Del Pilar (Province of Pampanga)|6|15.04|120.70
+Del Pilar|9|7.56|125.83
+Del Remedio|4|14.09|121.31
+Del Rosario|2|13.31|123.31
+Diadi|3|16.73|121.36
+Diamantina|3|16.92|121.63
+Dian-ay|16|10.83|123.55
+Diaz|11|15.85|120.83
+Dibuluan|3|16.52|121.76
+Dicabisagan|3|17.08|122.42
+Dicamay|3|16.76|122.00
+Dicayong|17|8.22|123.03
+Diffun|3|16.59|121.51
+Digal|1|6.75|124.80
+Digdig|6|15.95|120.98
+Digkilaan|15|8.25|124.32
+Digos|9|6.75|125.36
+Dilan|11|16.09|120.52
+Diliman Primero|6|15.02|120.95
+Dimaluna|14|8.12|123.80
+Dimasalang|2|12.19|123.86
+Dimataling|17|7.53|123.37
+Dimayon|14|8.07|124.15
+Dimiao|7|9.61|124.16
+Dinagat|5|9.96|125.59
+Dinahican|4|14.72|121.72
+Dinaig|1|7.17|124.21
+Dinalongan|6|16.14|121.96
+Dinalupihan|6|14.88|120.45
+Dingalan|6|15.39|121.39
+Dinganen|1|7.33|124.38
+Dingle|16|11.00|122.67
+Dingras|11|18.10|120.70
+Diplahan|17|7.72|123.02
+Dipolo|17|7.78|123.12
+Dipolog|17|8.57|123.33
+Disod|17|8.26|123.02
+Ditsaan|1|7.98|124.35
+Divisoria|3|17.52|121.77
+Dobdoban|12|12.57|122.11
+Dodan|3|17.64|121.79
+Doljo|7|9.59|123.73
+Dolo|9|6.81|125.19
+Dologon|14|7.84|125.04
+Dolores|4|14.02|121.41
+Dolores|6|15.09|120.53
+Dolores|8|17.65|120.71
+Dolores (Province of Eastern Samar)|10|12.04|125.48
+Dolores (Province of Leyte)|10|11.06|124.61
+Domalanoan|11|16.00|120.21
+Domampot|11|16.00|120.65
+Doña Remedios Trinidad|6|15.00|121.08
+Don Carlos|14|7.68|125.00
+Don Pedro|11|15.89|120.43
+Donsol|2|12.91|123.59
+Doong|7|11.08|123.64
+Doos|10|10.47|124.73
+Dorongan Punta|11|15.81|120.32
+Dorsalanam|14|8.31|124.59
+Dos Hermanas|16|10.74|123.04
+Doyong|11|15.97|120.35
+Dualing|15|7.15|124.57
+Dueñas|16|11.07|122.62
+Duero|7|9.71|124.41
+Dugcal|2|13.62|123.16
+Dugongan|2|14.10|122.91
+Dukay|15|6.67|124.56
+Dulag|10|10.95|125.03
+Dulangan (Oriental Mindoro)|12|13.47|120.98
+Dulangan|16|11.46|122.96
+Dulao|16|10.54|122.94
+Dulian|17|7.12|122.18
+Dulig|11|16.00|120.17
+Dumabato|3|16.32|121.70
+Dumaguete|7|9.31|123.31
+Dumaguil|15|6.62|124.65
+Dumalag|16|11.31|122.62
+Dumalaguing|14|8.35|125.06
+Dumalinao|17|7.82|123.37
+Dumalneg|11|18.53|120.81
+Dumangas|16|10.82|122.71
+Dumanjog|7|10.06|123.44
+Dumarais|6|15.43|120.69
+Dumaran|12|10.53|119.77
+Dumarao|16|11.27|122.69
+Dumingag|17|8.17|123.35
+Dumlan|9|7.43|125.88
+Dumpay|11|15.88|120.39
+Dungon|16|11.72|122.32
+Dunguan|15|6.95|124.86
+Dupax Del Norte|3|16.31|121.11
+Dupax del Sur|3|16.28|121.09
+Duran|16|11.26|122.59
+East Migpulao|17|7.63|123.36
+East Valencia|16|10.67|122.71
+Ebcor Town|1|7.44|124.40
+Echague|3|16.71|121.68
+Eden|3|17.04|121.60
+Egaña|16|10.75|122.01
+Eguia|11|15.91|119.89
+El Nido|12|11.19|119.40
+El Pardo|7|9.66|123.49
+El Salvador|14|8.56|124.52
+Enrile|3|17.56|121.70
+Enrique B. Magalona|16|10.88|122.98
+Enrique Villanueva|7|9.28|123.65
+Entablado|6|15.29|120.86
+Eraan|12|9.06|117.70
+Erenas|10|12.42|124.32
+Ermita|16|10.90|122.72
+Escalante|16|10.84|123.50
+Esmeralda|11|15.87|120.72
+España|12|12.38|122.50
+Esperanza|2|11.74|124.04
+Esperanza|5|8.68|125.65
+Esperanza (Province of Cebu)|7|10.70|124.41
+Esperanza|9|7.49|125.73
+Esperanza|14|8.18|124.01
+Esperanza (Province of South Cotabato)|15|6.50|124.67
+Esperanza (Province of Sultan Kudarat)|15|6.72|124.52
+Esperanza East|3|17.02|121.68
+Espiritu|11|17.98|120.66
+Estaca|7|9.69|124.27
+Estacion|6|15.70|120.61
+Estancia|2|13.36|123.68
+Estancia|16|11.46|123.15
+Estefania|3|17.80|121.72
+Estipona|6|15.59|120.64
+Estrella|6|15.75|121.03
+Estrella|12|13.33|121.31
+Eustaquio Lopez|16|10.82|123.04
+Evangelista|12|13.33|121.10
+Fabrica|2|13.49|123.29
+Famy|4|14.44|121.45
+Feliciano|16|11.58|122.36
+Ferrol|12|12.34|121.94
+Flora|8|18.22|121.42
+Floridablanca|6|14.98|120.53
+Fuerte|11|17.53|120.37
+Furao|3|17.03|121.80
+Gabaldon|6|15.45|121.34
+Gabao (Province of Sorsogon)|2|12.99|124.02
+Gabas|10|10.73|124.80
+Gabawan|12|12.43|122.01
+Gabi|7|10.26|123.96
+Gabi|9|7.62|126.09
+Gabi|16|11.60|123.34
+Gabon|11|16.01|120.37
+Gabuyan|9|7.61|125.67
+Gadu|3|17.63|121.61
+Gadung|1|6.80|124.02
+Gainza|2|13.62|123.14
+Galimuyod|11|17.18|120.47
+Gamay|10|12.39|125.30
+Gambalidio|2|13.62|122.89
+Gambang|8|16.75|120.78
+Gammad|3|17.71|121.74
+Gamu|3|17.05|121.84
+Gamut (Province of Surigao del Sur)|5|9.00|126.17
+Ganapi|3|17.20|121.87
+Ganassi|1|7.83|124.10
+Gandara|10|12.01|124.81
+Gang|1|7.25|124.27
+Gansing|15|6.72|124.65
+Ganyangan|17|7.68|122.91
+Gapan|6|15.31|120.95
+Gappal|3|16.84|121.82
+Garchitorena|2|13.88|123.69
+Garcia Hernandez|7|9.61|124.29
+Gasan|12|13.32|121.85
+Gatbo|2|13.58|123.38
+Gattaran|3|18.06|121.64
+Gayaman|11|16.01|120.31
+General Emilio Aguinaldo|4|14.18|120.80
+General Luna|4|13.69|122.17
+General Luna|5|9.78|126.16
+General Luna|6|15.73|121.18
+General MacArthur|10|11.25|125.54
+General Mamerto Natividad|6|15.60|121.05
+General Nakar|4|14.76|121.64
+General Salipada K. Pendatun|1|6.83|124.72
+General Santos|15|6.11|125.17
+General Tinio|6|15.35|121.05
+General Trias|4|14.39|120.88
+Gerona|6|15.61|120.60
+Getulio|16|10.75|122.67
+Giawang|7|9.79|124.51
+Gibato|16|11.23|122.81
+Gibgos|2|13.86|123.77
+Gibong|16|11.86|122.04
+Gigaquit|5|9.59|125.70
+Gigmoto|2|13.78|124.39
+Gimampang|14|8.47|124.30
+Ginabuyan|10|11.24|124.40
+Ginatilan|7|9.57|123.31
+Gines-Patay|16|10.94|122.49
+Gingoog|14|8.83|125.10
+Giporlos|10|11.12|125.45
+Gitagum|14|8.60|124.41
+Glad|15|7.15|124.52
+Glamang|15|6.16|125.08
+Glan|15|5.82|125.20
+Glan Peidu|15|5.86|125.22
+Gloria|12|12.98|121.47
+Goa|2|13.70|123.49
+Gocoton|15|7.16|124.69
+Goma|9|6.79|125.32
+Gonzaga|3|18.26|121.99
+Granada|16|11.63|123.35
+Gregorio del Pilar|11|17.13|120.61
+Guadalupe|5|8.58|125.71
+Guadalupe (Province of Cebu)|7|11.00|124.01
+Guadalupe|16|10.45|123.37
+Guagua|6|14.97|120.63
+Guba|7|10.31|123.27
+Gubaan|17|7.97|123.56
+Gubat|2|12.92|124.12
+Gueset|6|15.95|120.63
+Guibodangan|7|10.12|123.49
+Guiddam|3|18.33|121.47
+Guiguinto|6|14.83|120.88
+Guihing Proper|9|6.68|125.35
+Guihulñgan|7|10.12|123.27
+Guijalo|2|13.74|123.87
+Guiling|11|15.84|120.62
+Guiljungan|16|9.98|122.67
+Guimba|6|15.66|120.77
+Guimbal|16|10.66|122.32
+Guinabsan|5|8.90|125.42
+Guinacotan|2|14.16|122.87
+Guinayangan, Fourth District of Quezon|4|13.90|122.45
+Guindapunan|10|11.30|124.71
+Guindarohan|7|10.26|123.77
+Guindulman|7|9.76|124.49
+Guiniculalay|17|7.66|123.39
+Guinisiliban|14|9.10|124.78
+Guinlo|12|10.80|119.44
+Guinoaliuan|16|11.66|122.39
+Guinobatan|2|13.19|123.60
+Guinsadan|8|16.96|120.87
+Guinsang-an|15|6.46|124.68
+Guinticgan|16|11.56|123.12
+Guintubhan|16|10.21|122.96
+Guiong|1|6.42|122.03
+Guipos|17|7.72|123.32
+Guirang|10|11.35|125.12
+Guiset East|11|16.07|120.68
+Guisguis|4|13.87|121.52
+Guisguis|6|15.79|119.98
+Guisijan|16|11.09|122.05
+Guiuan|10|11.03|125.72
+Guiwanon|7|11.20|123.71
+Gulod (Province of Batangas)|4|13.88|120.63
+Gulod (Province of Rizal)|4|14.34|121.22
+Gumaca|4|13.92|122.10
+Gumalang|9|7.21|125.40
+Gumaus|2|14.31|122.72
+Gumian|4|14.71|121.62
+Gupitan|9|7.78|125.64
+Guruyan|2|12.74|123.94
+Gutad|6|14.93|120.49
+Gutalac|17|7.98|122.40
+Guyam Malaki|4|14.15|120.86
+Guyong|6|14.84|120.98
+Hacienda|11|15.94|120.18
+Hacienda Refugio|16|10.52|123.44
+Hacienda Santa Rosa|16|10.57|123.10
+Hagdan|7|11.33|123.90
+Hagnaya|7|11.09|123.94
+Hagonoy|6|14.83|120.73
+Hagonoy|9|6.68|125.33
+Haguimit|16|10.40|123.02
+Halapitan|14|7.92|125.33
+Halayhay|4|14.37|120.81
+Halayhayin|4|14.19|121.41
+Haligue|4|13.67|121.12
+Halog West|11|16.37|120.41
+Hamoraon|2|12.23|123.55
+Hamtic|16|10.70|121.98
+Hanggan|4|14.19|121.30
+Hapao|8|16.88|121.02
+Harrison|12|13.45|120.43
+Hermosa|6|14.83|120.51
+Hernani|10|11.33|125.62
+Herrera|2|13.27|123.58
+Hibaiyo|7|10.27|123.32
+Hiju, Maco|9|7.39|125.83
+Hilantagaan|7|11.19|123.81
+Hilongos|10|10.37|124.75
+Hilotongan|7|11.14|123.64
+Himaao|2|13.54|123.30
+Himamaylan|16|10.10|122.87
+Himaya|16|10.45|122.83
+Himensulan|7|10.60|124.28
+Hinapalanan|14|8.64|124.87
+Hinatuan|5|8.37|126.33
+Hindang|10|10.43|124.73
+Hingatungan|10|10.58|125.19
+Hinigaran|16|10.27|122.85
+Hinlayagan Ilaud|7|10.03|124.33
+Hinunangan|10|10.39|125.20
+Hinundayan|10|10.35|125.25
+Hipadpad|10|12.29|125.24
+Hipasngo|10|10.66|124.81
+Hipona|16|11.42|122.88
+Hobo|2|13.51|123.18
+Hondagua|4|13.95|122.24
+Hukay|4|13.85|120.70
+Hungduan|8|16.84|121.01
+Iba (Province of Tarlac)|6|15.45|120.41
+Iba (Province of Zambales)|6|15.33|119.98
+Ibaan|4|13.82|121.13
+Ibabang Tayuman|4|13.40|122.52
+Ibajay|16|11.82|122.16
+Ibarra|10|10.12|124.88
+Ibung|3|16.61|121.19
+Ichon|10|10.09|124.90
+Idio|16|11.62|122.10
+Idtig|1|6.80|124.77
+Igang|16|10.92|122.64
+Igbaras|16|10.72|122.27
+Igbon|16|11.21|123.17
+Igcocolo|16|10.69|122.32
+Igmaya-an|16|10.55|123.22
+Ignit|9|6.70|125.29
+Igpit|14|8.51|124.59
+Iguig|3|17.75|121.74
+Ilagan|3|17.15|121.89
+Ilangay|9|6.91|126.05
+Ilaya|15|5.82|125.23
+Ilaya|17|8.55|123.43
+Iligan|14|8.23|124.24
+Iligan City|15|8.25|124.40
+Ilihan|4|13.63|121.07
+Ilihan|7|10.91|123.97
+Ilioilio|11|15.96|119.77
+Ilog|16|10.03|122.77
+Iloilo|16|10.70|122.56
+Imbang|16|10.80|123.02
+Imbatug|14|8.05|125.28
+Imelda|2|14.03|122.88
+Imelda|14|7.65|122.95
+Impalutao|14|8.26|125.03
+Impasugong|14|8.31|125.00
+Imus|4|14.43|120.94
+Inabaan Sur|11|16.26|120.48
+Inabanga|7|10.03|124.07
+Inagauan|12|9.55|118.65
+Inangatan|10|11.25|124.40
+Inapatan|2|13.40|123.32
+Inawayan|9|6.96|125.47
+Inayagan|7|10.23|123.77
+Inayauan|16|9.90|122.43
+Indang|4|14.20|120.88
+Indulang|14|8.09|124.58
+Ineangan|3|16.32|121.09
+Infanta|4|14.74|121.65
+Infanta|11|15.83|119.91
+Inicbulan|4|13.82|120.98
+Initao|14|8.50|124.30
+Inobulan|14|8.89|124.79
+Inopacan|10|10.50|124.74
+Intampilan|16|11.48|122.74
+Ipil|5|9.79|125.44
+Ipil|10|10.97|124.64
+Ipil|12|13.51|121.98
+Ipil|17|7.78|122.59
+Ipilan|12|8.84|117.90
+Iraga|3|17.70|121.65
+Irahuan|12|9.81|118.69
+Iraray|12|8.99|118.05
+Irasan|17|8.53|123.21
+Iraya|2|13.25|123.52
+Iriga City|2|13.43|123.41
+Irirum|12|12.62|120.93
+Irosin|2|12.70|124.03
+Isabang|4|13.96|121.57
+Isabel|10|10.93|124.43
+Isabela|16|10.20|122.99
+Isla|11|15.90|120.30
+Isugod|12|9.34|118.12
+Isulan|15|6.63|124.61
+Itbayat|3|20.79|121.84
+Itogon|8|16.36|120.68
+Ivana|3|20.37|121.91
+Ivisan|16|11.52|122.69
+Jabonga|5|9.34|125.52
+Jaclupan|7|10.30|123.82
+Jaen|6|15.33|120.92
+Jaena|16|11.42|122.40
+Jagna|7|9.65|124.37
+Jaguimitan|16|11.14|122.72
+Jagupit|5|9.24|125.56
+Jalajala|4|14.35|121.32
+Jalaud (Province of Iloilo)|16|10.89|122.75
+Jamabalod|16|10.88|122.62
+Jamindan|16|11.40|122.50
+Jampang|7|9.91|123.60
+Janagdong|4|13.90|121.51
+Janiuay|16|10.95|122.51
+Janopol|4|14.09|121.09
+Jantianon|7|9.44|123.17
+Japitan|7|10.13|123.50
+Japitan|16|10.77|123.54
+Jarigue|16|11.87|121.44
+Jaro|10|11.18|124.78
+Jasaan|14|8.65|124.76
+Javalera|4|14.26|120.92
+Javier|5|8.49|126.08
+Jayubó|16|11.05|122.38
+Jetafe|7|10.15|124.15
+Jiabong|10|11.76|124.95
+Jibao-an|16|10.78|122.50
+Jimalalud|7|9.98|123.20
+Jimenez|14|8.34|123.84
+Jolo|1|6.05|121.00
+Jones|3|16.56|121.70
+Jordan|16|10.66|122.60
+Joroan|2|13.49|123.62
+Josefina|17|8.20|123.53
+Jose Pañganiban|2|14.29|122.69
+Jose Rizal|12|8.88|117.50
+Jovellar|2|13.07|123.60
+Jovellar|9|7.06|126.46
+Juban|2|12.85|123.99
+Jubasan|10|12.48|124.29
+Jugno|7|9.47|123.20
+Julita|10|10.97|124.96
+Kabac|7|11.24|123.70
+Kabacan|15|7.11|124.83
+Kabalantian|14|8.37|124.33
+Kabalen|15|6.32|125.01
+Kabankalan|16|9.98|122.81
+Kabasalan (Province of Zamboanga Sibugay)|17|7.80|122.77
+Kabayan|8|16.62|120.84
+Kabilauan|16|10.86|122.57
+Kablalan|15|5.78|125.20
+Kabugao|8|18.02|121.18
+Kabulohan|14|8.04|125.28
+Kabulusan|4|14.36|121.40
+Kabungahan|7|10.52|123.98
+Kabuynan|10|11.08|125.02
+Kadingilan|14|7.60|124.91
+Kagay|1|6.01|120.91
+Kajatian|1|6.03|120.99
+Kalaisan|15|7.01|125.05
+Kalamangog|15|6.73|124.07
+Kalamansig|15|6.55|124.05
+Kalandagan|15|6.68|124.72
+Kalang|1|5.92|121.36
+Kalanganan|14|8.08|124.25
+Kalawit|17|8.07|122.52
+Kalayaan|4|14.35|121.57
+Kalbay|9|5.72|125.50
+Kalbugan|15|6.96|124.66
+Kalian|9|6.12|125.70
+Kalian|17|7.59|123.23
+Kalibo|16|11.71|122.36
+Kaligutan|9|7.70|125.81
+Kalilangan|14|7.75|124.75
+Kaliling|16|9.98|122.48
+Kaliliog|2|13.90|123.29
+Kalugmanan|14|8.28|124.86
+Kamanga|15|5.86|125.06
+Kambing|1|5.95|121.31
+Kampokpok|10|11.30|124.41
+Kananya|10|11.19|124.56
+Kandabong|7|9.69|123.07
+Kanlagay|1|5.88|121.29
+Kanluran|4|14.42|120.85
+Kansipati|1|6.00|121.23
+Kaongkod|7|11.25|123.76
+Kapalong|9|7.77|125.56
+Kapangan|8|16.57|120.60
+Kapatagan|14|7.90|123.77
+Kapatalan|4|14.47|121.49
+Kapatan|15|5.90|125.24
+Kapaya|15|6.54|124.56
+Kapingkong|15|6.68|124.63
+Kaputian|9|6.97|125.73
+Karligan|4|14.98|122.04
+Karungdong|1|5.88|121.26
+Kasibu|3|16.32|121.30
+Katangawan|15|6.17|125.22
+Katico|15|6.76|124.73
+Katidtuan|1|7.19|124.32
+Katipunan|9|7.32|125.62
+Katipunan (Province of Zamboanga Sibugay)|17|7.58|122.83
+Katipunan (Province of Zamboanga del Norte)|17|8.51|123.28
+Katubao|15|5.89|124.83
+Katuli|1|7.43|124.22
+Kauit|7|11.19|123.95
+Kauran|1|6.79|124.47
+Kauswagan|5|8.52|125.75
+Kauswagan (Province of Lanao del Norte)|14|8.19|124.08
+Kauswagan (Province of Misamis Oriental)|14|8.79|124.78
+Kauswagan|17|7.87|123.40
+Kawayan|10|11.68|124.36
+Kawayan|17|7.54|122.87
+Kawit|4|14.44|120.90
+Kawit|14|8.19|124.07
+Kayapa|3|16.36|120.89
+Kaytitinga|4|14.11|120.83
+Kiamba|15|5.99|124.62
+Kiangan|8|16.78|121.09
+Kibangay|14|8.05|124.89
+Kibawe|14|7.57|124.99
+Kiblawan|9|6.61|125.24
+Kibonsod|14|9.01|125.21
+Kibungan|8|16.70|120.66
+Kibureau|14|7.70|125.23
+Kidapawan|15|7.01|125.09
+Kilim|10|10.71|124.80
+Kiloloran|4|14.64|121.61
+Kimanuit|14|7.76|124.72
+Kimaya|14|8.56|124.84
+Kinabhangan|5|8.97|125.36
+Kinablangan|9|7.69|126.55
+Kinalaglagan|4|14.00|121.10
+Kinalansan|2|13.70|123.55
+Kinamayan|9|7.50|125.67
+Kinangan|9|6.30|125.58
+Kinatakutan|4|13.96|122.47
+Kinogitan|14|8.99|124.79
+Kipalbig|15|6.41|124.93
+Kipit|17|8.05|122.53
+Kisante|15|6.92|125.16
+Kisolon|14|8.33|124.98
+Kitango|1|6.95|124.44
+Kitaotao|14|7.64|125.01
+Kitapak|1|6.95|124.43
+Kitcharao|5|9.46|125.57
+Kitobo|14|7.57|125.11
+Kiupo|15|5.84|125.32
+Klinan|15|6.19|125.14
+Kolambugan|14|8.11|123.90
+Kolape|1|5.07|119.90|1
+Kolumbug|15|6.52|124.61
+Koronadal (Province of South Cotabato)|15|6.50|124.85
+Kotkot|7|10.43|124.00
+Kuanos|7|10.28|123.78
+Kudanding|15|6.59|124.63
+Kulaman|15|6.46|124.09
+Kulase|1|5.91|120.96
+Kulay-Kulay|1|5.95|121.23
+Kulempang|1|7.52|124.39
+Kumalarang|17|7.75|123.14
+Kumalisquis|16|10.51|123.20
+Kungtad|1|5.56|120.85
+Labangan|17|7.87|123.51
+Labasan|12|12.78|121.47
+Labason|17|8.07|122.52
+Labayug|11|16.15|120.57
+Labney|11|16.10|120.47
+Labnig|2|13.38|123.68
+Labo|2|14.15|122.83
+Labog|12|9.06|118.05
+Labrador|11|16.03|120.14
+Labuan|17|7.10|121.90
+Labuñgan|1|7.10|124.23
+Labu-o|15|7.11|125.05
+Lacag|2|13.16|123.68
+La Carlota|16|10.42|122.92
+Lacaron|9|6.45|125.58
+Lacaron|16|11.42|122.74
+La Castellana|16|10.32|123.02
+Lacdayan|4|13.60|122.53
+Lacson|9|7.21|125.44
+La Curva|12|12.40|121.05
+La Dicha|17|7.68|123.00
+La Fortuna|14|8.28|125.00
+Lagangilang|8|17.61|120.74
+Lagasit|11|15.99|120.79
+Lagawe|8|16.80|121.12
+Lagayan|8|17.72|120.71
+Lagindingan|14|8.57|124.44
+Lagonglong|14|8.81|124.79
+Lagonoy|2|13.73|123.52
+La Granja|16|10.41|122.99
+Laguilayan|15|6.67|124.52
+Laguitas|14|8.09|125.13
+Laguit Centro|11|15.95|120.19
+La Hacienda|7|9.88|124.39
+Lais|9|6.33|125.65
+Laiya|4|13.68|121.40
+Lajong|2|12.83|123.97
+Lake Sebu|15|6.22|124.71
+Lala|15|7.97|123.75
+Lalab|16|11.57|122.43
+Lalagsan|16|10.28|123.01
+Lalawigan|10|11.59|125.47
+La Libertad|7|10.03|123.23
+La Libertad|9|7.48|125.65
+Lalig|4|13.98|121.33
+Lallayug|3|17.71|121.44
+Lamak|10|10.40|124.74
+Lamba|15|6.35|124.82
+Lambakin (Province of Bulacan)|6|14.75|120.87
+Lambakin (Province of Nueva Ecija)|6|15.37|120.86
+Lambayong|15|6.52|125.04
+Lambontong|15|6.31|124.81
+Lambunao|16|11.06|122.48
+Lamian|15|6.31|124.85
+Laminusa|1|5.55|120.91
+Lamisahan|17|7.07|122.16
+Lamitan|9|6.09|125.70
+Lamitan City|1|6.65|122.13
+Lampari|15|6.31|124.88
+Lampitak|15|6.43|125.05
+Lamut|8|16.65|121.22
+Lanao|7|11.26|124.02
+Lanas|7|10.27|123.73
+Lanas|12|12.05|121.92
+Lanat|6|15.79|120.60
+Landang Laum|17|6.97|122.25
+Langatian|17|8.52|123.23
+Langcangan|14|8.48|123.76
+Langiden|8|17.58|120.56
+Langob|7|10.58|123.73
+Langpas|1|5.97|120.95
+Langtad (Province of Cebu)|7|10.19|123.73
+Lañgub|16|10.80|123.53
+Languyan|1|5.26|120.08
+Lanigay|2|13.32|123.50
+Lanipao|14|7.96|123.78
+Lanna|3|17.70|121.70
+Lanot|16|11.52|122.76
+Lantangan|2|12.20|123.27
+Lantangan (Province of Capiz)|16|11.39|122.89
+Lantangan (Province of Iloilo)|16|11.59|123.33
+Lantapan|14|8.00|125.03
+Lanuza|5|9.23|126.06
+Lao|10|11.02|124.56
+Laoag|11|18.20|120.60
+Laoang|10|12.57|125.01
+Laparay|17|7.40|122.82
+Lapase|14|8.19|123.86
+La Paz|3|16.91|121.67
+La Paz (Province of Agusan del Sur)|5|8.27|125.80
+La Paz (Province of Surigao del Sur)|5|8.98|126.26
+La Paz|6|15.44|120.73
+Lapaz|7|10.99|123.98
+La Paz|8|17.67|120.69
+La Paz|9|7.32|125.73
+La Paz|10|10.89|124.96
+La Paz|16|10.41|122.52
+Lapi|3|17.72|121.90
+Lapinig|10|12.32|125.30
+Lapinigan|5|8.42|125.98
+Lapining|14|7.92|123.69
+Lapolapo|4|13.83|121.14
+Lapuan|9|6.14|125.70
+Lapu-Lapu City|7|10.31|123.95
+Lapuyan|17|7.64|123.19
+Lapuz|15|6.49|124.63
+Larap|1|4.76|119.41|1
+Larap|2|14.30|122.65
+Larena|7|9.25|123.59
+Larion Alto|3|17.63|121.76
+La Roxas|14|7.86|124.89
+Lasam|3|18.07|121.60
+Lasang|9|7.27|125.67
+Las Navas|10|12.34|125.03
+Las Piñas|13|14.45|120.98
+La Trinidad|8|16.45|120.59
+Latung|1|5.50|120.88
+Laug|6|15.05|120.75
+La Union|5|9.09|125.54
+La Union|9|6.70|126.09
+Laur|6|15.59|121.18
+Laurel|4|14.06|120.92
+Lavezares|10|12.53|124.33
+Lawa-an|10|11.14|125.30
+Lawa-an|16|11.15|122.03
+Lawang Kupang|6|15.35|120.86
+Lawigan|16|10.49|122.04
+Laya|8|17.47|121.47
+Laylay|12|13.44|121.82
+Layog|1|7.08|124.73
+Layugan|8|17.50|120.71
+Lazi|7|9.13|123.64
+Lebak|15|6.64|124.07
+Leganes|16|10.79|122.59
+Legaspi|2|13.14|123.74
+Legrada|17|7.63|123.30
+Lemery|4|13.88|120.91
+Lemery|16|11.23|122.93
+Lennec|6|15.68|120.73
+Leon|16|10.78|122.39
+Leones East|11|16.36|120.39
+Leon Postigo|17|8.16|122.93
+Lepa|11|15.88|120.45
+Lepanto|7|9.68|123.40
+Leuteboro|12|13.06|121.37
+Leyte|10|11.37|124.48
+Lian|4|14.03|120.65
+Lianga|5|8.63|126.09
+Libacao (Province of Aklan)|16|11.48|122.30
+Libacao (Province of Negros Occidental)|16|10.18|122.91
+Libagon|10|10.30|125.06
+Libas|5|9.88|125.98
+Libas|10|10.94|124.55
+Libas|11|15.88|120.32
+Libas|12|13.24|121.96
+Libas|15|6.52|124.78
+Libato|4|13.82|121.33
+Libertad||8.25|124.23
+Libertad (Province of Agusan del Norte)|5|8.94|125.50
+Libertad (Province of Agusan del Sur)|5|8.11|126.03
+Libertad|7|11.03|124.02
+Libertad (Province of Leyte)|10|11.04|124.57
+Libertad|12|12.45|122.01
+Libertad (Province of Misamis Occidental)|14|8.28|123.84
+Libertad (Province of Misamis Oriental)|14|8.56|124.35
+Libertad (Province of Antique)|16|11.77|121.92
+Libertad (Province of Iloilo)|16|11.04|122.77
+Libertad (Province of Negros Occidental)|16|10.83|123.57
+Liberty|10|10.87|125.00
+Liberty (Province of South Cotabato)|15|6.52|124.63
+Libjo|5|10.20|125.54
+Libmanan|2|13.69|123.06
+Libog|2|13.23|123.78
+Libon|2|13.30|123.44
+Libona|14|8.34|124.74
+Liboran|14|8.35|124.65
+Liboro|2|13.82|122.73
+Libuganon|9|7.35|125.78
+Libungan|15|7.24|124.52
+Licab|6|15.54|120.76
+Liciada|6|14.91|120.93
+Licuan|8|17.61|120.91
+Lidlidda|11|17.27|120.52
+Ligao|2|13.22|123.52
+Ligaya|6|15.51|121.29
+Ligaya|12|12.66|120.89
+Ligayan|1|4.65|119.47|1
+Lila|7|9.59|124.10
+Lilio|4|14.13|121.44
+Liliongan|15|7.36|124.79
+Liloan|7|10.40|124.00
+Liloan (Province of Leyte)|10|11.04|124.55
+Liloan (Province of Southern Leyte)|10|10.16|125.12
+Liloy|17|8.11|122.66
+Limanancong|12|10.99|119.36
+Limao|9|7.08|125.67
+Limaong|17|7.36|122.37
+Limay|6|14.56|120.60
+Limbaan|14|7.64|125.82
+Limbalod|15|7.13|124.80
+Limbo|1|7.25|124.24
+Limbuhan|2|11.88|124.05
+Limon|10|11.29|124.57
+Limon|12|12.30|122.02
+Lim-oo|10|11.15|124.63
+Limot|9|7.04|126.27
+Limpapa|17|7.12|121.91
+Limulan|15|6.59|124.06
+Linabo|14|8.05|125.16
+Linabuan|16|11.65|122.36
+Linabuan Sur|16|11.65|122.34
+Linamon|14|8.19|124.16
+Linan|15|6.43|124.98
+Linao|9|7.02|125.99
+Linao|15|7.17|124.97
+Linaon|16|9.95|122.45
+Linay|17|8.52|123.13
+Lingasan|17|8.50|123.40
+Lingating|14|8.33|124.63
+Lingayen|11|16.02|120.23
+Lingig|5|8.04|126.41
+Lingion|14|8.19|124.61
+Lingtan|8|17.61|120.63
+Linmansangan|11|15.83|120.30
+Linoan|9|7.63|125.97
+Lintangan|17|7.22|121.95
+Liozon|6|15.40|119.93
+Lipa City|4|13.94|121.16
+Lipahan|4|13.84|121.40
+Lipay|6|15.46|119.92
+Lipayran|7|11.06|123.63
+Lipcan|8|17.58|120.62
+Litayan|1|7.34|124.03
+Little Baguio|14|7.89|125.28
+Liwan|8|17.52|121.63
+Llanera|6|15.66|121.02
+Lloren|11|16.33|120.43
+Llorente|10|11.41|125.55
+Loacan|8|16.55|120.67
+Loay|7|9.60|124.01
+Lobo|4|13.65|121.21
+Loboc|7|9.64|124.03
+Lobong|11|16.08|120.47
+Locmayan|16|10.47|122.52
+Logon|7|11.33|124.11
+Loma de Gato|6|14.79|121.00
+Lombocan|5|9.01|125.51
+Lombog|7|9.78|124.42
+Lomboy|6|15.49|120.72
+Longos|11|16.11|120.40
+Lono|16|11.51|122.73
+Lonoy|16|11.51|122.55
+Looc|4|14.16|120.63
+Looc|10|11.48|124.55
+Looc (Occidental Mindoro)|12|13.72|120.25
+Looc (Province of Romblon)|12|12.26|121.99
+Looc|14|8.84|124.79
+Lookan|1|5.04|120.10
+Loon|7|9.80|123.79
+Lope de Vega|10|12.30|124.62
+Lopez|4|13.88|122.26
+Lopez Jaena|14|8.55|123.76
+Lopez Jaena|15|6.48|124.70
+Lopez Jaena|16|10.85|123.41
+Loqueb Este|11|15.94|120.45
+Loreto (Dinagat Islands)|5|10.36|125.57
+Loreto (Province of Agusan del Sur)|5|8.19|125.85
+Los Angeles|5|9.01|125.61
+Los Arcos|5|8.63|125.99
+Los Baños|4|14.17|121.24
+Lourdes|2|13.39|123.37
+Lourdes (Province of Pampanga)|6|15.02|120.85
+Lourdes|14|8.53|124.43
+Loyola|5|8.33|126.33
+Luba|8|17.32|120.69
+Lubang|12|13.86|120.12
+Lubao|6|14.94|120.60
+Lubigan|2|13.74|122.94
+Lubuagan|8|17.35|121.17
+Lucap|11|16.19|120.00
+Lucapon|6|15.70|119.93
+Lucban|3|18.34|121.43
+Lucban|4|14.11|121.56
+Lucena|4|13.93|121.62
+Lucena|16|10.88|122.60
+Lucero|11|16.41|119.91
+Lucero|16|11.45|122.46
+Lucsuhin|4|13.88|120.64
+Lugait|14|8.34|124.26
+Lugo|7|10.82|123.99
+Lugui|2|14.11|122.79
+Lugus|1|5.70|120.82
+Luisiana|4|14.19|121.51
+Lukatan|9|7.01|126.42
+Luklukan|2|14.33|122.71
+Luksuhin|4|14.10|120.88
+Lumangbayan (Oriental Mindoro)|12|13.42|121.03
+Lumatil|15|5.87|124.89
+Lumazal|15|5.89|124.85
+Lumbac|1|7.73|124.25
+Lumbang|4|14.30|121.46
+Lumbangan|4|14.05|120.67
+Lumbatan|1|7.79|124.26
+Lumbayan|17|6.95|122.14
+Lumbayanague|1|7.78|124.28
+Lumbayao|14|8.02|125.17
+Lumbia|14|8.40|124.59
+Lumbog|17|7.56|123.20
+Lumil|4|14.18|121.01
+Lumuyon|15|5.92|124.79
+Luna|2|12.55|123.73
+Luna|3|16.97|121.73
+Luna|5|9.74|125.50
+Luna|8|18.33|121.35
+Luna|9|7.58|125.67
+Luna|11|16.85|120.38
+Luna|16|10.97|123.24
+Lunao|14|8.85|125.06
+Lunas|7|10.64|123.75
+Lunec|11|15.95|120.49
+Lunen|15|6.36|124.90
+Lungaog|9|7.53|125.69
+Lungog|11|17.46|120.48
+Lun Pequeño|15|6.04|125.28
+Luntal|4|14.03|120.72
+Lupao|6|15.88|120.90
+Lupi|2|13.53|123.15
+Lupi Viejo|2|13.79|122.91
+Lupo|16|11.51|122.48
+Lupon|9|6.90|126.01
+Lurugan|14|8.02|124.97
+Lusacan|4|13.96|121.34
+Lusong|11|16.87|120.44
+Lutayan|15|6.62|124.88
+Lut-od|7|10.26|123.63
+Lu-uk|1|5.97|121.31
+Luuk Datan|1|4.81|119.85|1
+Luzon|9|6.52|126.09
+Maagnas|2|13.72|123.67
+Maan|15|5.93|124.74
+Maanas|14|8.89|125.03
+Maao|16|10.49|122.99
+Maasim|6|15.00|121.03
+Maasim|15|5.86|125.01
+Maasin|10|10.13|124.84
+Maasin|16|10.89|122.43
+Maayon|16|11.39|122.79
+Maayong Tubig|7|9.17|123.25
+Mababanaba|6|15.50|120.46
+Mabahin|5|9.19|126.17
+Mabalacat City|6|15.22|120.57
+Mabasa|3|16.32|121.13
+Mabay|15|6.06|124.47
+Mabayo|6|14.73|120.28
+Mabilang|6|15.68|120.49
+Mabilao|11|16.15|120.42
+Mabilbila Sur|11|17.51|120.44
+Mabilog|6|15.39|120.67
+Mabinay|7|9.73|122.90
+Mabini|3|17.10|121.73
+Mabini|4|13.75|120.94
+Mabini|6|15.60|120.98
+Mabini|7|9.86|124.52
+Mabini|9|7.31|125.85
+Mabini|10|11.42|125.17
+Mabini|11|16.07|119.94
+Mabini|15|6.51|124.91
+Mabini|16|10.80|123.48
+Mabitac|4|14.43|121.43
+Mabiton|2|12.83|123.26
+Mabua|5|9.80|125.44
+Mabuhay|9|7.33|125.55
+Mabuhay|17|7.42|122.84
+Mabunga|4|13.86|122.07
+Mabusag|11|17.93|120.50
+Mabuttal East|3|18.38|121.51
+Macaas|7|10.70|124.01
+Macabebe|6|14.91|120.72
+Macabuboni|11|16.19|119.78
+Macabugos|2|13.24|123.31
+Macalamcam A|4|13.86|121.33
+Macalaya|2|12.89|123.77
+Macalelon|4|13.75|122.14
+Macalong|11|16.01|120.66
+Macalva Norte|11|16.35|120.39
+Macapsing|6|15.68|121.13
+Macarse|6|15.42|120.77
+MacArthur|10|10.83|125.00
+Macatbong|6|15.50|121.08
+Macayug|11|16.09|120.43
+Maco|9|7.36|125.86
+Macrohon|10|10.08|124.94
+Madalag (Province of Aklan)|16|11.53|122.31
+Madalag (Province of Negros Occidental)|16|10.90|122.98
+Madalum|1|7.85|124.12
+Madamba|1|7.84|124.11
+Maddarulug Norte|3|17.61|121.68
+Maddela|3|16.34|121.68
+Madrid|5|9.26|125.96
+Madridejos (Province of Cebu)|7|11.30|123.73
+Maduao|9|7.29|125.63
+Madulao|4|13.57|122.34
+Magalalag|3|17.58|121.73
+Magalang|6|15.22|120.66
+Magallanes|2|12.83|123.84
+Magallanes|4|14.19|120.76
+Magallanes|5|9.02|125.52
+Magallanes|11|16.02|120.74
+Magallon Cadre|16|10.29|123.09
+Maganoy|1|6.86|124.44
+Magapit|3|18.14|121.67
+Magapit, Aguiguican|3|18.11|121.68
+Magarao|2|13.66|123.19
+Magatos|9|7.56|125.73
+Magay|7|10.47|124.01
+Magbay|12|12.41|121.09
+Magdalena|3|16.95|121.67
+Magdalena|4|14.20|121.43
+Magdalena|16|10.42|121.98
+Magdiwang|12|12.48|122.51
+Magdug|9|6.55|126.10
+Maglamin|14|8.05|125.26
+Magliman|6|15.04|120.66
+Magnaga|9|7.17|125.89
+Magpet|15|7.10|125.12
+Magsalangi|2|12.18|123.57
+Magsaysay|3|17.31|121.78
+Magsaysay|4|14.34|121.03
+Magsaysay (Province of Davao del Norte)|9|7.40|125.64
+Magsaysay (Province of Davao del Sur)|9|6.77|125.18
+Magsaysay (Occidental Mindoro)|12|12.33|121.15
+Magsaysay (Province of Palawan)|12|9.39|118.51
+Magsaysay|14|9.02|125.18
+Magsingal|11|17.68|120.42
+Magtaking|11|15.99|120.18
+Magtangol|6|15.76|120.92
+Magugpo Poblacion|9|7.45|125.80
+Maguilling|3|17.77|121.50
+Maguinao|6|15.02|120.93
+Maguling|15|6.09|124.40
+Maguyam|4|14.26|121.00
+Mahaba|2|13.27|123.55
+Mahabang Parang|4|13.98|121.08
+Mahala|1|5.92|121.13
+Mahanob|9|7.57|126.51
+Mahaplag|10|10.60|124.96
+Mahatao|3|20.42|121.95
+Mahayag|7|9.93|124.32
+Mahayag|9|7.22|125.62
+Mahayag|17|8.12|123.45
+Mahinog|14|9.16|124.79
+Maibu|15|6.57|124.79
+Maigo|14|8.16|123.96
+Mailag|14|7.97|125.14
+Maimbung|1|5.93|121.02
+Maindang|15|6.59|124.85
+Mainit|5|9.54|125.52
+Mainit|7|9.43|123.36
+Mainit|12|8.84|117.82
+Mainit Norte|4|14.17|121.98
+Maitum|15|6.04|124.50
+Majayjay|4|14.15|121.47
+Makati City|13|14.55|121.03
+Makato|16|11.71|122.29
+Makilala|15|6.95|125.10
+Makir|1|7.03|124.30
+Makiwalo|10|12.51|124.71
+Malabag|4|14.16|120.97
+Malabago|11|15.98|120.36
+Malabanan|4|14.00|121.13
+Malabanban Norte|4|13.95|121.43
+Malabang|1|7.59|124.07
+Malabog|2|13.17|123.69
+Malabon|6|15.64|119.94
+Malabon|13|14.67|120.94
+Malabor|16|11.27|122.05
+Malabugas|7|9.37|122.77
+Malabuyoc|7|9.65|123.33
+Malacampa|6|15.64|120.41
+Malaga|10|12.24|124.38
+Malagos|9|7.18|125.42
+Malaiba|7|10.33|123.32
+Malainen Luma|4|14.27|120.79
+Malajog|10|12.11|124.48
+Malalag|9|6.60|125.40
+Malamig|12|12.95|121.37
+Malamote|15|7.07|124.94
+Malanay|11|16.01|120.41
+Malandag|15|6.31|125.25
+Malanday|4|14.71|121.13
+Malanday|6|14.72|120.96
+Malangabang|16|11.24|123.21
+Malangas|17|7.63|123.03
+Malapag|15|7.13|124.82
+Malapatan|15|5.97|125.29
+Malaruhatan|4|14.03|120.68
+Malasila|15|6.94|125.13
+Malasin (Province of Isabela)|3|16.80|121.78
+Malasin (Province of Nueva Vizcaya)|3|16.30|121.11
+Malasiqui|11|15.92|120.41
+Malasugui|2|14.14|122.85
+Malatap|2|14.19|122.51
+Malawa|11|15.96|120.28
+Malawag|2|13.38|123.28
+Malay|16|11.90|121.91
+Malaya|4|14.40|121.34
+Malayal|17|7.21|121.94
+Malaybalay|14|8.16|125.13
+Malayo-an|16|11.10|123.01
+Malbang|15|5.86|125.05
+Malbug|2|12.06|123.65
+Malbug|7|9.73|123.34
+Malhiao|7|9.88|123.41
+Malibago|12|13.28|122.02
+Malibong East|11|15.85|120.33
+Malicboy|4|13.98|121.79
+Malidong|2|13.01|123.46
+Maligaya|6|15.67|120.89
+Maliig|12|13.85|120.15
+Malilinao|10|11.11|124.50
+Malilipot|2|13.32|123.74
+Malim|17|7.45|123.43
+Malimono|5|9.62|125.40
+Malinao|2|13.40|123.71
+Malinao|9|6.66|125.29
+Malinao|15|7.56|124.71
+Malinao|16|11.64|122.31
+Malinao Ilaya|4|14.00|121.84
+Malinaw|14|8.82|125.19
+Malingao|15|7.16|124.47
+Malingin|7|11.05|123.98
+Malino|6|15.13|120.67
+Malinta|2|12.31|123.56
+Malisbeng|15|6.12|124.35
+Malita|9|6.42|125.61
+Malitbog|10|10.16|125.00
+Malitbog|12|12.75|121.47
+Malitbog|14|8.53|124.88
+Malitubog|15|7.32|124.64
+Mallig|3|17.21|121.61
+Malocloc|16|11.51|122.68
+Maloco|16|11.78|122.15
+Maloh|7|9.06|122.99
+Malolos|6|14.84|120.81
+Maloma|6|15.11|120.06
+Maltana|15|6.42|124.94
+Maluanluan|12|13.10|121.42
+Maluid|6|15.55|120.65
+Maluko|14|8.38|124.95
+Maluñgun|15|6.28|125.28
+Maluno Sur|3|17.00|121.96
+Malusac|6|14.86|120.62
+Malusay|7|10.14|123.27
+Maluso|1|6.54|121.88
+Malvar|4|14.04|121.16
+Malway|7|9.13|123.22
+Mamala|4|14.02|121.52
+Mamali|15|6.77|124.65
+Mamatid|4|14.23|121.16
+Mambagaton|16|10.11|122.89
+Mambago|9|7.11|125.69
+Mambajao|14|9.25|124.72
+Mambatangan|14|8.43|124.83
+Mambayaan|14|8.78|124.78
+Mambog|6|15.31|120.03
+Mambulo|2|13.72|123.05
+Mamburao|12|13.22|120.60
+Mambusao|16|11.43|122.60
+Mamonit|6|15.59|120.40
+Mampurog|2|14.05|122.88
+Mamungan|14|8.12|124.22
+Manabo|8|17.43|120.71
+Manacsac|6|15.60|120.79
+Managa|9|6.75|125.27
+Managok|14|8.03|125.19
+Manalad|16|10.01|122.78
+Manaloal|9|7.37|125.66
+Manalongon|7|9.22|122.89
+Manamrag|2|13.74|124.11
+Mananum|14|8.83|124.95
+Manaoag|11|16.04|120.49
+Manapa|5|8.98|125.44
+Manapla|16|10.96|123.12
+Manaring|3|17.17|121.90
+Manat (Davao de Oro)|9|7.56|126.02
+Manatal|6|14.88|120.92
+Manaul|12|12.45|121.41
+Manaulanan|15|7.05|124.62
+Manay (Province of Davao Oriental)|9|7.21|126.54
+Manay (Province of Davao del Norte)|9|7.34|125.58
+Mancilang|7|11.28|123.75
+Mandaluyong|13|14.58|121.04
+Mandaluyong City|13|14.58|121.04
+Mandangoa|14|8.77|124.79
+Mandaon|2|12.23|123.28
+Mandaue City|7|10.32|123.92
+Mandih|17|8.21|123.01
+Mandili|6|15.18|120.88
+Manga|2|13.27|123.46
+Manga|3|17.70|121.86
+Manga|15|6.29|125.31
+Mangaldan|11|16.07|120.40
+Mangarine|12|12.35|121.10
+Mangas|4|14.12|120.87
+Mangatarem|11|15.79|120.29
+Mangero|4|13.27|122.68
+Mangga|6|15.25|120.91
+Manggahan|4|14.29|120.90
+Mangili|9|6.00|125.68
+Mangoso|16|11.42|122.64
+Mangusu|17|7.33|122.28
+Manibaug Pasig|6|15.10|120.56
+Manicahan|17|7.02|122.20
+Manika|16|11.39|122.28
+Manikling|9|6.88|126.06
+Manila|13|14.60|120.98
+Maninihon|7|9.37|122.84
+Manito|2|13.12|123.87
+Manjoy|16|11.35|122.67
+Mankayan|8|16.86|120.78
+Manlucahoc|16|9.74|122.50
+Maño|7|11.04|123.94
+Manoc-Manoc|16|11.94|121.94
+Manogpi|6|13.31|121.20
+Manolo Fortich|14|8.37|124.86
+Manquiring|2|13.73|123.27
+Mansalay|12|12.52|121.44
+Mansilingan|16|10.63|122.98
+Mantalongon (Province of Cebu)|7|10.13|123.58
+Mantampay|14|8.17|124.22
+Mantang|10|11.87|125.43
+Manticao|14|8.40|124.29
+Mantiquil|7|9.17|123.05
+Manuangan|15|7.28|124.40
+Manubul|1|5.47|120.80
+Manuel Roxas|15|6.44|124.67
+Manukan|17|8.53|123.10
+Manuk Mangkaw|1|4.80|119.85|1
+Manup|16|11.53|122.50
+Maonon|2|13.04|123.37
+Maoyon|12|10.01|118.90
+Mapalacsiao|6|15.43|120.65
+Mapalad|6|15.45|121.08
+Mapanas|10|12.48|125.26
+Mapandan|11|16.02|120.45
+Mapaniqui|6|15.11|120.92
+Mapili|16|11.11|122.74
+Mapolopolo|11|15.88|120.37
+Mapulo|4|13.73|121.18
+Mapulot|4|14.03|122.54
+Mapun|12|6.97|118.51
+Maputi|14|8.45|124.29
+Maquiapo|6|14.99|120.56
+Maquiling|16|10.78|123.39
+Maragondon|4|14.27|120.74
+Maramag|14|7.76|125.01
+Maranding|14|7.92|123.77
+Marantao|1|7.95|124.23
+Marao|4|13.91|121.82
+Maravilla|7|10.90|123.89
+Marawa|6|15.42|120.84
+Marawi City|1|8.00|124.28
+Marawis|16|10.25|122.89
+Marbel|15|7.12|124.91
+Marcos|11|18.05|120.69
+Margen|10|11.02|124.53
+Margos|17|7.93|123.66
+Margosatubig|17|7.58|123.17
+Maria|7|9.20|123.65
+Maria Aurora|6|15.80|121.47
+Maria Cristina|14|8.17|124.20
+Mariana|4|14.62|121.04
+Mariano|14|8.83|125.12
+Mariano Marcos|15|6.73|124.67
+Maribojoc|7|9.74|123.84
+Maribong|16|11.10|122.53
+Maricaban|7|11.15|123.77
+Maricalom|16|9.70|122.42
+Marihatag|5|8.81|126.30
+Marikina City|13|14.65|121.11
+Marilao|6|14.76|120.95
+Marinaut|1|7.99|124.30
+Marintoc|2|12.29|123.72
+Maripipi|10|11.78|124.35
+Mariveles|6|14.43|120.49
+Marogong|1|7.67|124.15
+Marsada|1|5.93|121.11
+Marupit|2|13.63|123.17
+Masaba|7|10.53|123.97
+Masaguisi|12|12.75|121.45
+Masaling|16|9.98|122.54
+Masalipit|6|15.15|121.04
+Masalukot Uno|4|13.96|121.42
+Masantol|6|14.90|120.71
+Masapang|4|14.20|121.34
+Masaraway|2|13.23|123.61
+Masarayao|10|11.09|124.62
+Masaya|4|14.15|121.28
+Masaya Sur|3|16.50|121.75
+Masbate|2|12.37|123.62
+Masiga|12|13.36|121.83
+Masinloc|6|15.54|119.95
+Masipi West|3|17.38|121.84
+Masiu|1|7.81|124.32
+Maslog|2|13.10|123.77
+Maslog|10|12.15|125.23
+Masoli|2|13.36|123.39
+Masonogan|16|11.37|122.68
+Mataas Na Kahoy|4|13.96|121.11
+Mataas Na Lupa|4|14.23|120.88
+Matabao|5|8.96|125.40
+Matacon|2|13.33|123.44
+Matagbak|4|14.13|120.83
+Matala|4|13.83|121.15
+Matalam|15|7.09|124.90
+Matalom|10|10.28|124.79
+Matanao|9|6.68|125.25
+Matangad|14|8.58|124.37
+Matanog|1|7.52|124.26
+Mataya|1|7.47|124.37
+Matayumtayum|6|15.52|120.71
+Mataywanac|4|14.03|120.73
+Mati|5|9.74|125.47
+Mati|9|6.96|126.22
+Mat-i|14|8.40|124.35
+Matiao|9|7.08|125.94
+Maticmatic|11|15.99|120.45
+Matingain|4|13.91|120.88
+Matiompong|15|6.70|124.57
+Matlang|10|10.89|124.46
+Matnog (Province of Camarines Norte)|2|14.07|122.93
+Matnog (Province of Sorsogon)|2|12.59|124.09
+Matti|9|6.77|125.31
+Matungao|14|8.14|124.16
+Maturanoc|6|15.66|120.79
+Mauban|4|14.19|121.73
+Mauboh|1|5.99|121.09
+Maugat West|4|13.86|121.28
+Mauhao|12|12.29|121.30
+Maulawin|4|14.27|121.43
+Mauraro|2|13.15|123.60
+Mawab|9|7.57|125.98
+Maxingal|3|18.21|121.67
+Maya|7|11.27|124.06
+Mayabon|7|9.10|123.17
+Mayana|7|9.76|124.35
+Mayantoc|6|15.62|120.38
+Mayapusi|7|9.62|123.02
+Maydolong|10|11.50|125.50
+Maygatasan|5|8.71|125.72
+Mayngaran|2|12.35|123.60
+Mayo|9|7.00|126.33
+Mayorga|10|10.90|125.00
+Maypangdan|10|11.65|125.45
+McKinley|7|10.08|123.26
+Medellin|7|11.13|123.96
+Medina|14|8.91|125.02
+Mendez-Nuñez|4|14.13|120.91
+Mercedes|2|14.11|123.01
+Mercedes|7|10.67|124.40
+Mercedes|17|6.96|122.15
+Merida|10|10.91|124.54
+Mexico|6|15.06|120.72
+Meycauayan|6|14.74|120.96
+Miaga|2|12.24|123.82
+Miagao|16|10.64|122.24
+Mianay|16|11.47|122.70
+Miaray|14|7.57|125.04
+Midsalip|17|8.00|123.27
+Midsayap|15|7.19|124.53
+Milagros|2|12.22|123.51
+Milaor|2|13.60|123.18
+Mileb|1|6.90|124.58
+Miliroc|2|13.34|123.70
+Mina|16|10.93|122.57
+Minalabac|2|13.57|123.18
+Minalin|6|14.97|120.68
+Minallo|3|16.99|121.85
+Minanga Norte (Province of Cagayan)|3|17.76|121.73
+Minanga Norte (Province of Isabela)|3|17.45|121.79
+Minante Segundo|3|16.90|121.76
+Minapan|15|6.82|124.86
+Minapasoc|16|10.70|123.35
+Mindupok|15|6.09|124.42
+Minglanilla|7|10.24|123.80
+Minien East|11|15.98|120.48
+Minlagas|14|8.88|125.04
+Minolos|7|10.10|123.47
+Minuri|3|16.53|121.86
+Minuyan|16|10.51|123.10
+Miranda|16|10.30|122.88
+Moalboal|7|9.94|123.40
+Mobo|2|12.34|123.66
+Mogpog|12|13.47|121.86
+Moises Padilla|16|10.27|123.08
+Molave|17|8.08|123.49
+Molugan|14|8.54|124.56
+Molundo|1|7.94|124.37
+Monamon|8|16.88|120.88
+Monbon|2|12.73|124.02
+Moncada|6|15.74|120.57
+Monching|17|7.72|122.87
+Mondragon|10|12.52|124.75
+Monkayo|9|7.82|126.05
+Monpon|16|10.91|122.64
+Monreal|2|12.64|123.66
+Montaneza|7|9.68|123.33
+Montecillo|4|13.89|121.48
+Montevista|9|7.69|125.99
+Montilla|16|10.20|122.93
+Moog|14|8.60|124.47
+Morales|16|11.55|122.38
+Moriones|6|15.46|120.47
+Morobuan|16|10.63|122.55
+Morong|4|14.52|121.24
+Morong|6|14.68|120.27
+Motiong|10|11.78|125.00
+Motrico|6|15.41|120.68
+Mozon|4|13.85|120.99
+Mozzozzin Sur|3|17.46|121.75
+Muladbucad|2|13.24|123.61
+Mulanay|4|13.52|122.40
+Mulauin|4|13.87|121.02
+Munai|14|7.98|124.06
+Mungo|3|17.72|121.47
+Muñoz|6|15.72|120.90
+Muñoz East|3|17.16|121.61
+Muntinlupa|4|14.39|121.05
+Murcia|6|15.40|120.61
+Murcia|16|10.61|123.04
+Muricay|17|7.83|123.48
+Muti|17|7.28|122.28
+Naagas|2|13.44|123.68
+Naawan|14|8.43|124.29
+Nabali-an|16|10.17|122.88
+Nabangig|2|12.10|123.95
+Nabannagan West|3|18.07|121.54
+Nabas|16|11.83|122.09
+Nabua|2|13.41|123.37
+Nabulao|16|9.66|122.46
+Nabunturan|9|7.61|125.97
+Naga|2|13.62|123.18
+Naga|7|10.21|123.76
+Naga|17|7.77|122.75
+Nagbacalan|11|18.12|120.52
+Nagbalaye|7|9.25|122.88
+Nagbukel|11|17.45|120.52
+Nagcarlan|4|14.14|121.42
+Naghalin|10|11.15|124.57
+Nagiba|12|13.33|121.27
+Nagpandayan|6|15.60|120.77
+Nagrumbuan|3|16.90|121.71
+Nagsaing|11|15.98|120.34
+Nagtipunan|3|16.22|121.60
+Naguelguel|11|16.01|120.26
+Naguilayan|11|16.00|120.29
+Naguilian|3|17.02|121.84
+Naguilian|11|16.53|120.40
+Nahawan|7|9.97|124.05
+Naic|4|14.32|120.77
+Naili|16|11.77|122.18
+Nailong|7|11.05|124.04
+Naisud|16|11.81|122.19
+Nalsian Norte|11|15.84|120.45
+Nalundan|7|9.75|123.07
+Nalus|15|6.01|124.59
+Nama|11|16.14|120.54
+Namayan|13|14.58|121.02
+Nambalan|6|15.60|120.46
+Namboongan|11|16.30|120.38
+Nampicuan|6|15.73|120.62
+Namuac|3|18.61|121.17
+Nancalobasaan|11|15.93|120.84
+Nancamarinan|6|15.68|120.54
+Nangalisan|8|16.43|120.48
+Nangan|9|6.47|126.12
+Nangka (Province of Cebu)|7|10.55|123.97
+Nangka (Province of Negros Oriental)|7|9.40|122.82
+Nañgka|14|8.17|124.18
+Nangka|16|10.86|123.04
+Nanyo|9|7.34|125.64
+Napalitan|14|8.78|124.80
+Napnapan|16|10.71|122.39
+Napoles|16|10.50|122.90
+Napuro|10|12.03|124.71
+Naro|2|11.90|123.67
+Narra|12|9.27|118.40
+Narvacan|11|17.42|120.48
+Nasipit|5|8.97|125.29
+Nasugbu|4|14.07|120.63
+Natalungan|14|7.53|125.02
+Natividad|11|16.04|120.80
+Nato|2|13.61|123.54
+Nato|16|10.15|122.86
+Natonin|8|17.11|121.28
+Nattapian|3|17.68|121.70
+Natubleng|8|16.70|120.78
+Naujan|12|13.32|121.30
+Naval|10|11.56|124.40
+Navatat|11|15.85|120.39
+Navotas|4|14.42|121.23
+Navotas|13|14.67|120.95
+Nena|10|11.77|125.42
+Nenita|10|12.49|124.80
+New Agutaya|12|10.56|119.31
+New Baclayon|9|6.58|125.37
+New Batu Batu|1|5.07|119.88|1
+New Bohol|9|7.52|125.84
+New Cebu|15|7.10|125.03
+New Corella|9|7.59|125.82
+New Iloilo|15|6.55|124.79
+New Lagao|15|6.70|124.64
+New Leyte|9|7.50|125.75
+New Panamao|1|5.95|121.20
+New Panay|15|6.74|124.56
+New Pandanon|16|10.56|123.15
+New Sibonga|9|7.56|125.93
+New Visayas|9|7.52|125.62
+New Washington|16|11.65|122.43
+NIA Valencia|14|7.91|125.09
+Nibaliw Central|11|16.13|120.40
+Nieves|6|15.33|120.95
+Nilombot|11|16.03|120.44
+Ninoy|11|15.86|120.25
+Niugan|6|14.95|120.97
+Niugan|13|14.66|120.96
+Noling|15|6.66|124.10
+Norala|15|6.52|124.66
+Norzagaray|6|14.91|121.05
+Novaliches Proper|13|14.72|121.05
+Novallas|7|9.51|123.12
+Noveleta|4|14.43|120.88
+Nueva Era|11|17.92|120.66
+Nueva Fuerza|7|9.85|124.17
+Nueva Valencia|16|10.51|122.53
+Nueva Vida Sur|7|9.78|124.17
+Nugas|7|9.70|123.44
+Nuing|9|5.63|125.44
+Numancia|16|11.71|122.33
+Nunguan|15|7.13|124.69
+Nunungan|14|7.82|123.97
+Nuyo|1|7.42|124.41
+Oaqui|11|16.86|120.41
+Oas|2|13.26|123.50
+Obando|6|14.71|120.94
+Obong|7|9.74|123.51
+Ocampo|2|13.56|123.38
+Ocaña|7|10.07|123.62
+Ochanado|16|11.61|122.48
+Ocoy|7|11.17|123.79
+Odala|12|13.48|120.82
+Odicon|2|13.53|123.06
+Odiong|12|12.59|121.50
+Odiong (Province of Aklan)|16|11.54|122.47
+Odiong (Province of Negros Occidental)|16|10.29|123.05
+Odiongan|12|12.40|121.99
+Odiongan|14|8.85|125.17
+Ogod|2|12.90|123.62
+Ogtongon|16|10.77|123.52
+Okiot|7|9.57|123.17
+Olea|11|15.86|120.49
+Olingan|17|8.54|123.32
+Olongapo|6|14.83|120.28
+Olutanga|17|7.31|122.85
+Ondoy|16|11.82|122.13
+Opol|14|8.52|124.57
+Oracon|16|10.48|122.58
+Orani|6|14.80|120.54
+Oras|10|12.14|125.44
+Orion|6|14.62|120.58
+Ormoc|10|11.01|124.61
+Orong|16|9.94|122.83
+Oroquieta|14|8.49|123.80
+Osiao|2|13.09|123.98
+Osias|15|7.60|124.82
+Oslob|7|9.52|123.43
+Osmeña|2|12.73|123.33
+Osmeña|12|10.52|119.93
+Oton|16|10.69|122.47
+Owak|7|10.55|123.70
+Ozamiz City|14|8.15|123.84
+Paagahan|4|14.44|121.40
+Paatan|15|7.12|124.92
+Paclolo|12|12.38|121.17
+Paco|13|14.59|120.99
+Pacol|16|10.45|122.82
+Paco Roman|6|15.66|121.09
+Padada|9|6.64|125.34
+Padang|2|13.22|123.77
+Padapada|6|15.55|120.52
+Paddaya (Province of Cagayan)|3|18.32|121.74
+Padong|11|18.05|120.75
+Padre Burgos|4|13.92|121.81
+Padre Burgos|10|10.04|125.02
+Padre Garcia|4|13.88|121.21
+Padre Zamora|7|10.07|123.25
+Paete|4|14.36|121.48
+Pagadian|17|7.83|123.44
+Pagala|8|17.57|120.71
+Pagaluñgan|1|7.14|124.38
+Pagalungan|1|7.06|124.70
+Pagalungan|15|6.27|125.01
+Pagangan|15|7.11|124.60
+Pag-asa|9|7.58|125.68
+Pagatin|1|6.97|124.48
+Pagbilao|4|13.97|121.70
+Pagsabangan|9|7.48|125.75
+Pagsanahan Norte|11|17.92|120.45
+Pagsañgahan|4|13.22|122.54
+Pagsanghan|10|11.97|124.72
+Pagsanjan|4|14.27|121.46
+Pagudpud|11|18.56|120.79
+Paiisa|4|13.93|121.35
+Paitan|1|6.66|124.87
+Paitan Este|11|16.09|120.03
+Paitan Norte|6|15.83|120.74
+Pajo|7|11.24|124.01
+Pakiad|16|10.71|122.52
+Pakil|4|14.38|121.48
+Palacpalac|11|16.13|120.53
+Palagao Norte|3|18.04|121.72
+Palahanan Uno|4|13.83|121.36
+Palali|2|14.31|122.49
+Palampas|16|10.53|123.42
+Palanas|2|12.15|123.92
+Palangue|4|14.28|120.81
+Palanit|10|12.32|124.34
+Palapag|10|12.55|125.11
+Palaroo|10|11.41|124.48
+Palauig|6|15.44|119.90
+Palayan City|6|15.54|121.08
+Paldit|11|16.17|120.53
+Palestina|2|13.61|123.25
+Palguyod|11|16.12|120.52
+Palhi|10|10.65|124.81
+Palian|15|6.37|124.91
+Palimbang|15|6.21|124.19
+Palkan|15|6.30|125.03
+Palma Gil|9|7.64|125.63
+Palo|10|11.16|124.99
+Palomoc|17|7.92|122.58
+Palompon|10|11.05|124.38
+Palsong|2|13.42|123.30
+Paluan|12|13.42|120.46
+Palusapis|6|15.68|120.86
+Pamantingan|15|6.71|124.38
+Pamatawan|6|14.93|120.21
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision|4|14.35|120.98
+Pambisan|12|13.01|121.41
+Pambuhan|2|13.97|123.08
+Pambujan|10|12.56|124.93
+Pamplona|2|13.59|123.08
+Pamplona|3|18.47|121.34
+Pamplona|7|9.47|123.12
+Panabingan|6|15.38|120.76
+Panabo|9|7.31|125.68
+Panabuan|1|5.96|120.96
+Panacan|12|9.25|118.41
+Panadtaban|1|6.90|124.64
+Panalanoy|10|11.25|125.01
+Panalingaan|12|8.78|117.42
+Panalipan|7|10.65|124.02
+Panalo-on|14|7.92|123.75
+Panan|6|15.21|120.03
+Pan-an|14|8.22|123.84
+Pananaw|1|5.98|121.21
+Panay|15|6.50|124.64
+Panay|16|11.56|122.79
+Panayacan|16|11.76|122.22
+Panaytayon|7|9.95|123.98
+Pance|6|15.69|120.62
+Pancol|12|10.87|119.42
+Pandacaqui|6|15.17|120.65
+Pandakan|1|5.99|121.17
+Pandan (Province of Camarines Sur)|2|13.74|123.08
+Pandan (Province of Catanduanes)|2|14.05|124.17
+Pandan|14|9.24|124.72
+Pandan (Province of Antique)|16|11.72|122.09
+Pandan Niog|1|6.23|120.56
+Pandasan|9|7.28|125.85
+Pandi|6|14.87|120.96
+Pando|6|15.39|120.68
+Pang|1|5.95|121.29
+Pangabuan|14|8.06|123.70
+Pangal Sur|3|16.60|121.67
+Panganiban|2|13.90|124.30
+Panganiban|11|16.01|120.78
+Pangantocan|14|7.85|124.81
+Pangao|4|13.92|121.13
+Pangapisan|11|16.22|119.96
+Pangascasan|11|16.12|120.09
+Pangdan|7|10.23|123.74
+Pangdan|10|11.74|124.92
+Pangian|9|6.46|125.55
+Pangil (Province of Cavite)|4|14.20|120.91
+Pangil (Province of Laguna)|4|14.40|121.47
+Panglao|7|9.58|123.75
+Pañgobilian|12|8.80|117.86
+Pangpang|10|12.57|125.07
+Pangpang|11|15.94|120.31
+Panguiranan|2|12.07|123.32
+Pangulayan|12|13.04|121.45
+Pangyan|15|5.70|125.28
+Panikian|5|9.33|125.93
+Panikian|9|7.01|126.02
+Panikihan|4|13.91|122.13
+Panique|12|12.48|122.01
+Paniqui|2|12.45|123.38
+Paniqui|6|15.67|120.58
+Panitan|16|11.47|122.77
+Panitian|12|9.10|118.09
+Panlaitan|12|12.12|119.85
+Panlinlang|6|15.18|120.70
+Panognawan|7|11.16|124.00
+Pansol|4|13.89|121.24
+Pansoy|4|13.18|122.60
+Pantabangan|6|15.81|121.14
+Pantao|2|13.19|123.33
+Pantao-Ragat|14|8.08|124.13
+Pantar|14|8.07|124.26
+Pantay Na Matanda|4|14.12|121.12
+Pantijan No 2|4|14.23|120.80
+Pantubig|6|14.97|120.95
+Pantukan|9|7.16|125.90
+Panubigan|17|7.43|123.35
+Panukulan|4|14.93|121.82
+Paoay|11|18.06|120.52
+Paombong|6|14.83|120.79
+Papaya|6|15.32|120.84
+Parabcan|2|13.71|123.75
+Paracale|2|14.28|122.79
+Paracelis|8|17.27|121.47
+Paradahan|4|14.32|120.86
+Paraiso|15|6.48|124.81
+Paraiso|16|10.88|123.36
+Paranaque City|13|14.48|121.02
+Paranas|10|11.85|125.12
+Parang (Maguindanao del Norte)|1|7.37|124.27
+Parang (Province of Sulu)|1|5.91|120.91
+Parang|5|9.28|125.94
+Parang|6|14.63|120.45
+Parangan|1|5.08|119.94|1
+Parian Dakula|1|5.56|120.77
+Paringao|11|16.57|120.32
+Parioc Segundo|11|17.18|120.47
+Parion|16|11.47|122.70
+Parista|6|15.85|120.93
+Pasacao|2|13.51|123.04
+Pasay|13|14.54|121.00
+Pasian|9|7.93|126.07
+Pasibi West|11|15.86|120.38
+Pasig City|13|14.59|121.06
+Pasil|8|17.38|121.13
+Pasil|16|10.84|122.61
+Pasong Kawayan Primero|4|14.34|120.88
+Passi|16|11.11|122.64
+Pastrana|10|11.14|124.89
+Pasuquin|11|18.33|120.62
+Pata|3|17.72|121.50
+Patabog|4|13.44|122.46
+Patao|7|11.22|123.69
+Patawag|17|8.11|122.62
+Patayac|11|15.96|120.42
+Pateros|13|14.54|121.07
+Patikul|1|6.09|121.11
+Patin-ay|5|8.55|125.94
+Patindeguen|15|7.22|124.50
+Patique|16|10.24|122.90
+Patnanungan|4|14.78|122.18
+Patnongon|16|10.91|121.99
+Patonan|16|10.57|123.47
+Patong|10|12.34|125.29
+Pato-o|12|12.43|122.07
+Patpata Segundo|11|17.18|120.43
+Patria|16|11.74|122.02
+Patrocinio|14|8.61|124.85
+Pattao|3|18.25|121.81
+Patucannay|8|17.61|120.63
+Patuto|4|14.12|120.97
+Pau|6|15.03|120.72
+Paulba (Province of Albay)|2|13.18|123.46
+Paulba (Province of Camarines Sur)|2|13.71|123.25
+Pavia|16|10.78|122.55
+Pawa (Province of Albay)|2|13.18|123.73
+Pawa|16|11.56|122.82
+Pawak|1|8.02|124.26
+Pawican|2|12.07|123.97
+Pawili|2|13.52|123.28
+Pawing|10|11.18|125.00
+Payabon|7|9.76|123.14
+Payao|16|10.18|122.92
+Payao|17|7.59|122.80
+Payapa|4|14.00|120.89
+Payocpoc Sur|11|16.49|120.33
+Paypay|7|11.22|123.98
+Payuhan|1|5.94|120.90
+Pedtad|15|7.16|124.81
+Peña|2|12.09|123.94
+Peñablanca|3|17.63|121.78
+Peñaranda|6|15.35|121.00
+Peñarrubia|8|17.56|120.65
+Perez|4|14.19|121.93
+Perrelos|7|10.12|123.67
+Piape I|16|10.73|121.97
+Pias (Province of Nueva Ecija)|6|15.35|121.07
+Pias (Province of Pampanga)|6|15.02|120.56
+Piat|3|17.79|121.48
+Piddig|11|18.17|120.72
+Pidigan|8|17.57|120.59
+Pidsandawan|1|6.93|124.59
+Pigcawayan|15|7.28|124.43
+Pikit|15|7.05|124.67
+Pila|4|14.23|121.36
+Pilar|2|12.92|123.67
+Pilar|5|9.87|126.10
+Pilar|6|14.66|120.57
+Pilar (Bohol)|7|9.83|124.33
+Pilar (Province of Cebu)|7|10.81|124.57
+Pilar|8|17.42|120.60
+Pilar|16|11.49|123.00
+Pili (Province of Camarines Sur)|2|13.55|123.28
+Pili (Province of Sorsogon)|2|12.98|123.86
+Pili|12|13.07|121.52
+Pili|16|11.12|123.01
+Pilig|3|17.34|121.77
+Pililla|4|14.49|121.31
+Pimbalayan|15|6.87|124.67
+Piña|10|12.19|124.40
+Piña|16|10.64|122.64
+Pinagsabangan|12|13.27|121.27
+Pinagsibaan|4|13.83|121.32
+Piñahan|6|15.63|121.06
+Pinamalayan|12|13.05|121.46
+Pinambaran|6|15.20|120.98
+Pinamopoan|10|11.31|124.57
+Pinamungahan|7|10.27|123.58
+Pinaring|1|7.23|124.31
+Pinayagan Norte|7|9.93|123.95
+Pindangan Centro|11|15.86|120.55
+Pines|14|8.45|123.81
+Pinili|11|17.95|120.53
+Pinit|2|13.57|123.41
+Pinokawan|7|10.34|123.29
+Pinoma|3|16.87|121.71
+Pintuyan|10|9.94|125.25
+Pinugay|4|14.60|121.26
+Pinukpuk|8|17.62|121.40
+Pio|6|15.05|120.52
+Pio Duran|2|13.03|123.44
+Pitogo|1|5.89|121.31
+Pitogo|4|13.78|122.09
+Pitogo|7|10.12|124.55
+Pitogo|12|12.51|121.09
+Pitogo|17|7.45|123.31
+Placer|2|11.87|123.92
+Placer|5|9.66|125.60
+Plaridel|4|13.96|122.02
+Plaridel (Province of Bulacan)|6|14.89|120.86
+Plaridel (Province of Nueva Ecija)|6|15.66|121.02
+Plaridel|10|10.57|124.76
+Plaridel|12|9.38|118.50
+Plaridel|14|8.62|123.71
+Plaridel|16|10.90|123.49
+Platagata|16|11.30|123.16
+Poblacion|13|14.38|121.03
+Poblacion, San Felipe|6|15.06|120.07
+Poctol|4|13.82|121.44
+Pogonsili|11|15.82|120.26
+Pola|12|13.14|121.44
+Polahongon|10|10.53|124.97
+Polanco|17|8.53|123.36
+Polañge|10|12.40|124.63
+Polangui|2|13.29|123.49
+Polillo|4|14.72|121.95
+Polloc|1|7.35|124.22
+Polo|7|9.48|123.18
+Polo|11|16.20|119.95
+Polo|15|6.26|125.11
+Polo|16|11.58|122.31
+Polomolok|15|6.22|125.06
+Polong|11|15.98|120.20
+Polong Norte|11|15.90|120.42
+Polonoling|15|6.28|124.97
+Polopina|16|11.21|123.17
+Pondaguitan|9|6.36|126.18
+Pongol|14|8.28|124.75
+Ponong|16|11.08|122.63
+Ponot|17|8.45|123.02
+Ponso|2|13.29|123.52
+Pontevedra (Province of Capiz)|16|11.48|122.83
+Pontevedra (Province of Negros Occidental)|16|10.37|122.87
+Pontian|14|8.28|124.90
+Poona-Piagapo|14|8.08|124.12
+Porac|6|15.07|120.54
+Porais|6|15.76|121.04
+Poro|7|10.63|124.41
+Port Area|13|14.59|120.97
+Port Barton|12|10.48|119.25
+Potia|8|16.85|121.48
+Potot|2|12.20|123.43
+Pototan|16|10.94|122.64
+Pozorrubio|11|16.11|120.54
+Prado Siongco|6|14.88|120.51
+President Quirino|15|6.70|124.74
+President Roxas|15|7.15|125.06
+President Roxas|16|11.43|122.93
+Prieto Diaz|2|13.04|124.19
+Prinza (Province of Batangas)|4|14.00|120.65
+Prinza (Province of Laguna)|4|14.20|121.14
+Progreso|4|13.91|122.09
+Project 6|13|14.66|121.04
+Prosperidad|5|8.58|125.90
+Prosperidad|16|10.52|123.31
+Pualas|1|7.82|124.07
+Pualas|14|8.02|123.85
+Pudoc|11|16.92|120.42
+Pudoc North|11|17.61|120.37
+Puelay|11|15.89|120.57
+Puerto Bello|10|10.97|124.54
+Puerto Galera|12|13.50|120.95
+Puerto Princesa|12|9.74|118.74
+Pugo|11|16.32|120.47
+Pulangbato|4|13.75|121.39
+Pulilan|6|14.90|120.85
+Pulo|4|14.71|121.63
+Pulo (Province of Bulacan)|6|14.96|121.01
+Pulo (Province of Nueva Ecija)|6|15.25|120.93
+Pulong Gubat|6|14.86|120.91
+Pulong Sampalok|6|14.96|121.06
+Pulong Santa Cruz|4|14.27|121.08
+Puloypuloy|15|6.64|124.10
+Pulungmasle|6|15.00|120.56
+Pulung Santol|6|15.05|120.56
+Pulupandan|16|10.52|122.80
+Punang|12|9.02|118.05
+Punao|16|10.57|123.41
+Punay|1|5.96|121.20
+Puncan|6|15.91|120.99
+Pung-Pang|9|6.50|125.46
+Punolu|15|7.05|124.58
+Punta|4|14.29|121.31
+Punta|5|8.99|125.34
+Punta|12|12.24|122.01
+Punta Silum|14|8.38|124.27
+Pura|6|15.62|120.65
+Purac|6|15.25|120.02
+Puricay|15|6.69|124.07
+Puro|2|12.48|123.38
+Puro Pinget|11|17.68|120.36
+Putat|7|10.79|123.85
+Putatan|13|14.40|121.05
+Putiao|2|13.02|123.71
+Putingkahoy|4|13.83|121.33
+Puting Kahoy|4|14.22|121.03
+Putlod|6|15.37|120.87
+Putol|4|13.99|120.73
+Quezon|2|12.60|123.95
+Quezon (Province of Isabela)|3|17.31|121.61
+Quezon (Province of Nueva Vizcaya)|3|16.50|121.27
+Quezon|4|14.01|122.18
+Quezon|6|15.55|120.81
+Quezon|12|9.24|118.03
+Quezon|14|7.73|125.10
+Quezon|16|10.44|123.26
+Quezon City|13|14.65|121.05
+Quiapo|13|14.60|120.98
+Quibal|3|17.72|121.81
+Quiling|11|18.07|120.54
+Quilo-quilo|4|13.86|121.22
+Quinabigan|12|12.99|121.48
+Quinagaringan|16|11.12|122.59
+Quinapundan|10|11.16|125.52
+Quinarayan|11|17.44|120.47
+Quinipot|17|7.18|122.22
+Quintong|11|15.96|120.32
+Quipot (Province of Batangas)|4|13.78|121.40
+Quipot (Province of Quezon)|4|13.96|121.32
+Quipot|16|11.28|123.00
+Quirino|3|17.13|121.70
+Quirino|11|17.16|120.67
+Quisao|4|14.43|121.33
+Quitang|2|13.55|123.05
+Ragandang|15|6.66|124.12
+Ragan Norte|3|17.32|121.77
+Ragay|2|13.82|122.79
+Rajal Norte|6|15.44|120.86
+Ramain|1|7.97|124.35
+Ramon|3|16.78|121.54
+Ramon Magsaysay|17|8.00|123.51
+Ramos|6|15.67|120.64
+Ramos West|3|16.70|121.61
+Ranao|11|16.21|119.82
+Rancheria Payau|17|7.85|123.16
+Ransang|12|8.96|117.58
+Rapu-Rapu|2|13.19|124.13
+Real|4|14.66|121.60
+Real|11|15.81|120.35
+Rebe|14|7.91|123.82
+Recodo|2|11.95|123.74
+Recodo|17|6.95|121.96
+Reina Mercedes|3|16.99|121.83
+Rimpeso|1|7.02|124.10
+Rimus|11|16.88|120.40
+Rio Tuba|12|8.51|117.43
+Rissing|11|16.88|120.43
+Rizal (Province of Sorsogon)|2|12.98|123.91
+Rizal (Province of Cagayan)|3|17.85|121.35
+Rizal (Province of Isabela)|3|16.72|121.56
+Rizal (Province of Batangas)|4|13.88|121.16
+Rizal (Province of Laguna)|4|14.11|121.39
+Rizal (Province of Quezon)|4|13.95|122.28
+Rizal (Province of Agusan del Norte)|5|8.93|125.40
+Rizal (Province of Surigao del Norte)|5|9.78|125.46
+Rizal|6|15.71|121.11
+Rizal|10|11.18|124.58
+Rizal|12|12.47|120.97
+Rizal (Province of Capiz)|16|11.45|122.86
+Rizal (Province of Guimaras)|16|10.68|122.63
+Rizal (Province of Negros Occidental)|16|10.88|123.42
+Robonkon|17|7.75|123.42
+Rodriguez|4|14.76|121.20
+Rogongon|15|8.23|124.33
+Romblon|12|12.58|122.27
+Rominimbang|1|7.50|124.30
+Ronda|7|10.00|123.41
+Rosales|11|15.89|120.63
+Rosario (Province of Batangas)|4|13.85|121.20
+Rosario (Province of Cavite)|4|14.42|120.86
+Rosario (Province of Quezon)|4|13.86|122.27
+Rosario|5|8.39|126.00
+Rosario|10|12.52|124.42
+Rosario|11|16.23|120.49
+Rosario|16|11.58|122.30
+Rotonda|15|6.49|124.89
+Roxas|3|17.12|121.62
+Roxas (Oriental Mindoro)|12|12.58|121.52
+Roxas (Province of Palawan)|12|10.32|119.35
+Roxas City|16|11.59|122.75
+Saaban|12|13.13|121.37
+Saavedra|7|9.99|123.37
+Sabang (Province of Camarines Sur)|2|13.72|123.58
+Sabang (Province of Sorsogon)|2|12.73|123.93
+Sabang (Province of Batangas)|4|14.06|120.71
+Sabang (Province of Cavite)|4|14.31|120.80
+Sabang|6|14.70|120.25
+Sabang|10|12.07|124.54
+Sabang|12|13.51|120.97
+Sabangan|8|17.00|120.92
+Sabang Indan|2|14.22|122.92
+Sablan|8|16.49|120.50
+Sablayan|12|12.83|120.77
+Sablig|11|16.27|119.99
+Sabtang|3|20.34|121.87
+Sadanga|8|17.17|121.02
+Sadsadan|8|16.93|120.87
+Sadsalan|15|6.83|124.61
+Sagacad|17|7.69|123.34
+Sagada|8|17.08|120.90
+Sagana|6|15.57|121.15
+Sagana|12|12.72|121.49
+Sagang|16|10.36|123.07
+Sagasa|1|6.77|124.57
+Sagasa|16|10.47|122.89
+Sagay|14|9.11|124.72
+Sagay|16|10.94|123.42
+Sagbayan|7|9.91|124.09
+Sagnay|2|13.60|123.52
+Sagpon|2|13.15|123.73
+Sagrada|2|13.53|123.45
+Sagrada Familia|2|13.27|123.40
+Saguday|3|16.54|121.56
+Sagud-Bahley|11|16.12|120.39
+Saguiaran|1|8.03|124.27
+Saguing|15|6.98|125.08
+Sagunto|11|16.20|120.51
+Sagurong|2|13.78|122.96
+Saint Bernard|10|10.28|125.18
+Salamanca|16|10.75|123.53
+Salapungan|6|15.13|120.93
+Salawagan|14|7.71|125.11
+Salay|14|8.86|124.79
+Salaza|6|15.45|119.96
+Salcedo|6|15.86|120.60
+Salcedo|10|11.15|125.67
+Salcedo|11|17.15|120.54
+Salcedo|12|12.81|121.47
+Salimbalan|14|8.27|124.72
+Salimbao|15|7.22|124.25
+Salinas|3|16.37|121.02
+Salingogan|2|13.43|123.19
+Salinungan Proper|3|16.87|121.61
+Salogon|2|13.66|123.52
+Salug|17|8.11|122.78
+Salunayan|15|7.15|124.50
+Salvacion (Province of Albay)|2|13.07|123.62
+Salvacion (Province of Camarines Sur)|2|13.60|123.47
+Salvacion (Province of Agusan del Sur)|5|8.68|125.70
+Salvacion (Province of Surigao del Sur)|5|8.71|126.21
+Salvacion|10|12.62|125.04
+Salvacion|12|12.13|119.93
+Salvacion (Province of Guimaras)|16|10.68|122.62
+Salvacion I|6|15.84|120.92
+Salvador|15|7.90|123.84
+Samal|6|14.77|120.54
+Samal|9|7.07|125.71
+Sambayanihan People's Village|13|14.46|121.00
+Samboan|7|9.53|123.31
+Sambuluan|1|6.88|124.70
+Samon|11|15.93|120.65
+Sampagar|14|7.51|124.96
+Sampaloc (Province of Batangas)|4|14.09|120.97
+Sampaloc (Province of Quezon)|4|14.16|121.64
+Sampaloc (Province of Rizal)|4|14.54|121.36
+Sampaloc|6|15.82|120.87
+Sampao|9|7.59|125.66
+Sampao|15|6.88|124.60
+Sampiro|4|13.78|121.38
+San Agustin (Province of Albay)|2|13.33|123.42
+San Agustin (Province of Camarines Sur)|2|13.57|123.26
+San Agustin (Province of Pampanga)|6|14.99|120.61
+San Agustin (Province of Zambales)|6|14.93|120.15
+San Agustin|7|9.63|123.78
+San Agustin (Occidental Mindoro)|12|12.42|120.99
+San Agustin (Oriental Mindoro)|12|13.28|121.30
+San Agustin (Province of Romblon)|12|12.57|122.13
+San Alejandro|6|15.56|120.85
+San Alfonso|9|7.78|126.42
+San Andres (Province of Albay)|2|13.26|123.78
+San Andres (Province of Catanduanes)|2|13.60|124.10
+San Andres (Province of Batangas)|4|14.00|121.15
+San Andres (Province of Laguna)|4|14.05|121.22
+San Andres (Province of Quezon)|4|13.32|122.68
+San Andres|6|15.72|120.78
+San Anton|6|15.35|120.92
+San Antonio|2|13.37|123.42
+San Antonio (Province of Isabela)|3|17.27|121.79
+San Antonio (Province of Nueva Vizcaya)|3|16.35|121.11
+San Antonio (Province of Laguna)|4|14.20|121.50
+San Antonio (Province of Quezon)|4|13.90|121.29
+San Antonio (Province of Nueva Ecija)|6|15.31|120.86
+San Antonio (Province of Pampanga)|6|15.15|120.69
+San Antonio (Province of Tarlac)|6|15.29|120.67
+San Antonio (Province of Zambales)|6|14.95|120.09
+San Antonio|8|17.63|120.60
+San Antonio|9|7.12|125.74
+San Antonio (Province of Northern Samar)|10|12.41|124.28
+San Antonio (Province of Samar)|10|11.28|125.01
+San Antonio|16|10.80|122.45
+San Aquilino|12|12.60|121.49
+San Basilio|6|15.03|120.58
+San Benito|5|9.96|126.01
+San Benito|6|14.85|120.43
+San Bernardo|3|17.40|121.75
+San Carlos|4|13.84|121.24
+San Carlos (Province of Nueva Ecija)|6|15.54|120.89
+San Carlos (Province of Pampanga)|6|15.04|120.76
+San Carlos|14|7.96|125.08
+San Casimiro|6|15.55|120.78
+San Celestio|4|13.93|121.23
+Sanchez-Mira|3|18.56|121.23
+San Clemente|6|15.71|120.36
+San Cristobal|6|15.55|120.77
+Sandayong Sur|7|10.50|124.00
+Sandiat Centro|3|17.07|121.64
+San Diego (Province of Batangas)|4|14.04|120.63
+San Diego (Province of Laguna)|4|14.19|121.49
+San Dionisio|16|11.27|123.10
+Sandolot|7|9.10|123.02
+San Eduardo|10|12.17|125.45
+San Emilio|11|17.23|120.61
+San Enrique (Province of Guimaras)|16|10.65|122.72
+San Enrique (Province of Iloilo)|16|11.07|122.66
+San Enrique (Province of Negros Occidental)|16|10.42|122.85
+San Esteban|11|17.33|120.45
+San Eugenio|11|16.36|120.36
+San Fabian|6|15.60|120.91
+San Fabian|11|16.12|120.41
+San Felipe|2|14.02|122.93
+San Felipe|6|15.83|120.60
+San Felipe Old|6|15.50|120.91
+San Fernando (Province of Camarines Sur)|2|13.57|123.15
+San Fernando (Province of Masbate)|2|12.48|123.76
+San Fernando|3|16.39|121.13
+San Fernando|6|15.03|120.68
+San Fernando|7|10.16|123.71
+San Fernando|11|16.62|120.32
+San Fernando|12|12.30|122.60
+San Fernando (Province of Iloilo)|16|11.46|123.25
+San Fernando (Province of Negros Occidental)|16|10.71|123.07
+San Francisco (Province of Albay)|2|13.32|123.75
+San Francisco (Province of Sorsogon)|2|12.72|123.91
+San Francisco (Province of Batangas)|4|13.90|121.25
+San Francisco (Province of Quezon)|4|13.79|122.29
+San Francisco (Province of Agusan del Sur)|5|8.54|125.95
+San Francisco (Province of Surigao del Norte)|5|9.78|125.42
+San Francisco (Province of Nueva Ecija)|6|15.36|120.84
+San Francisco (Province of Pampanga)|6|14.96|120.55
+San Francisco (Province of Tarlac)|6|15.63|120.44
+San Francisco (Bohol)|7|10.16|124.31
+San Francisco (Province of Cebu)|7|10.65|124.38
+San Francisco|10|10.06|125.16
+San Francisco|16|11.32|122.05
+San Gabriel|2|13.57|123.10
+San Gabriel|11|16.68|120.40
+San Gabriel First|11|15.77|120.46
+Sangali|17|7.07|122.20
+Sanga-Sanga|1|5.07|119.79|1
+Sangat|7|10.14|123.69
+Sangay|15|6.45|124.04
+Sanghan|5|9.09|125.57
+San Gregorio|4|14.03|121.26
+San Guillermo|3|16.73|121.81
+San Ignacio|9|7.12|126.49
+San Ildefonso|6|15.08|120.94
+San Ildefonso|11|17.62|120.40
+San Isidro|2|12.97|123.86
+San Isidro|3|16.73|121.62
+San Isidro (Province of Batangas)|4|14.03|121.11
+San Isidro (Province of Laguna)|4|14.21|121.40
+San Isidro (Province of Quezon)|4|13.63|122.24
+San Isidro|5|9.94|126.09
+San Isidro (Province of Pampanga)|6|15.24|120.64
+San Isidro (Province of Tarlac)|6|15.44|120.73
+San Isidro (Bohol)|7|9.92|123.88
+San Isidro (Province of Cebu)|7|10.55|123.73
+San Isidro|8|17.46|120.60
+San Isidro (Province of Leyte)|10|11.41|124.35
+San Isidro (Province of Northern Samar)|10|12.39|124.33
+San Isidro|14|8.26|124.59
+San Jacinto|2|12.57|123.73
+San Jacinto|6|15.54|120.67
+San Jacinto|11|16.07|120.44
+San Joaquin|4|14.05|121.22
+San Joaquin|10|12.17|124.43
+San Joaquin|16|10.59|122.14
+San Jorge|10|11.98|124.82
+San Jose (Province of Albay)|2|13.35|123.55
+San Jose (Province of Camarines Sur)|2|13.70|123.52
+San Jose (Province of Cagayan)|3|17.89|121.87
+San Jose (Province of Isabela)|3|17.15|121.60
+San Jose (Province of Batangas)|4|13.88|121.10
+San Jose|5|10.18|125.57
+San Jose|6|15.03|120.78
+San Jose|7|9.41|123.24
+San Jose (Province of Leyte)|10|10.99|125.04
+San Jose (Province of Northern Samar)|10|12.53|124.49
+San Jose (Occidental Mindoro)|12|12.35|121.07
+San Jose (Province of Palawan)|12|9.80|118.76
+San Jose|14|7.74|125.07
+San Jose (Province of Antique)|16|10.74|121.94
+San Jose (Province of Iloilo)|16|10.77|122.53
+San Jose de Buan|10|12.05|125.03
+San Jose del Monte|6|14.81|121.05
+San Juan|3|17.41|121.75
+San Juan (Province of Batangas)|4|13.83|121.40
+San Juan (Province of Laguna)|4|14.06|121.23
+San Juan (Province of Quezon)|4|13.52|122.58
+San Juan (Province of Pampanga)|6|15.02|120.68
+San Juan (Province of Zambales)|6|15.29|120.06
+San Juan|7|9.16|123.49
+San Juan|8|17.68|120.73
+San Juan (Province of Leyte)|10|11.00|124.54
+San Juan (Province of Southern Leyte)|10|10.27|125.18
+San Juan (Province of Ilocos Sur)|11|17.74|120.46
+San Juan (Province of La Union)|11|16.67|120.34
+San Juan|13|14.60|121.03
+San Juan|16|10.39|122.87
+San Julian|10|11.75|125.46
+Sankanan|14|8.32|124.86
+San Leonardo|6|15.36|120.96
+Sanlibo|11|15.92|120.55
+San Lorenzo|6|15.49|119.96
+San Lorenzo|11|18.13|120.63
+San Lucas|2|13.71|123.20
+San Luis|3|16.96|121.83
+San Luis|4|13.85|120.92
+San Luis|5|8.48|125.74
+San Luis (Province of Aurora)|6|15.72|121.52
+San Luis (Province of Pampanga)|6|15.04|120.79
+San Luis|9|7.44|126.55
+San Luis|14|8.48|125.00
+San Manuel|3|17.02|121.64
+San Manuel (Province of Tarlac)|6|15.80|120.61
+San Manuel|11|16.06|120.67
+San Marcelino|6|14.97|120.16
+San Mariano|3|16.98|122.01
+San Mariano|6|15.32|120.88
+San Mariano|9|7.50|126.00
+San Mariano|12|12.64|121.44
+San Martin|14|8.56|124.77
+San Mateo (Province of Isabela)|3|17.14|121.75
+San Mateo|4|14.70|121.12
+San Mateo|6|15.20|120.79
+San Miguel (Province of Camarines Sur)|2|13.42|123.41
+San Miguel (Province of Catanduanes)|2|13.64|124.30
+San Miguel (Province of Batangas)|4|13.87|121.20
+San Miguel (Province of Laguna)|4|14.20|121.37
+San Miguel|5|8.97|125.94
+San Miguel (Province of Bulacan)|6|15.14|120.98
+San Miguel (Province of Tarlac)|6|15.44|120.60
+San Miguel (Bohol)|7|9.99|124.34
+San Miguel (Province of Negros Oriental)|7|9.22|123.29
+San Miguel|9|7.49|125.68
+San Miguel|10|11.27|124.83
+San Miguel|12|11.49|119.87
+San Miguel|14|8.03|124.75
+San Miguel|15|6.49|124.70
+San Miguel (Province of Capiz)|16|11.21|122.54
+San Miguel (Province of Guimaras)|16|10.60|122.59
+San Miguel (Province of Iloilo)|16|10.78|122.47
+San Miguel (Province of Negros Occidental)|16|10.54|123.08
+San Miguel|17|7.65|123.27
+San Narciso|4|13.57|122.57
+San Narciso|6|15.01|120.08
+San Nicolas|4|13.93|120.95
+San Nicolas (Province of Pampanga)|6|15.04|120.79
+San Nicolas (Province of Tarlac)|6|15.58|120.68
+San Nicolas (Province of Zambales)|6|14.95|120.08
+San Nicolas (Province of Ilocos Norte)|11|18.17|120.60
+San Nicolas (Province of Pangasinan)|11|16.07|120.76
+San Nicolas (Province of Capiz)|16|11.32|122.52
+San Nicolas (Province of Iloilo)|16|10.68|122.50
+San Pablo|4|14.07|121.33
+San Pablo|16|10.91|123.14
+San Pablo|17|7.66|123.46
+San Pascual|2|13.13|122.98
+San Pascual|4|13.81|121.02
+San Pascual|6|15.50|120.67
+San Pascual|7|9.95|124.43
+San Patricio|6|15.10|120.73
+San Pedro|2|12.02|124.00
+San Pedro|3|17.20|121.88
+San Pedro|4|14.36|121.05
+San Pedro|9|7.34|126.52
+San Pedro|10|10.96|124.82
+San Pedro|12|12.46|121.01
+San Pedro|16|10.80|121.95
+San Pedro Apartado|11|15.84|120.57
+San Pedro One|4|14.05|121.15
+San Policarpio|10|12.07|124.57
+San Policarpo|10|12.18|125.51
+San Quintin|8|17.54|120.52
+San Quintin|11|15.99|120.81
+San Rafael (Province of Albay)|2|13.22|123.60
+San Rafael (Province of Masbate)|2|13.09|122.96
+San Rafael (Province of Sorsogon)|2|12.89|123.68
+San Rafael|4|14.13|121.41
+San Rafael (Province of Bulacan)|6|14.95|120.96
+San Rafael (Province of Pampanga)|6|14.90|120.69
+San Rafael|9|7.76|126.46
+San Rafael|16|11.18|122.83
+San Ramon (Province of Camarines Sur)|2|13.72|123.54
+San Ramon|8|17.41|120.71
+San Remigio|7|11.08|123.94
+San Remigio|9|6.92|125.78
+San Remigio|16|10.83|122.09
+San Ricardo|6|15.60|120.97
+San Ricardo|10|9.91|125.28
+San Roque (Province of Albay)|2|13.15|123.75
+San Roque (Province of Sorsogon)|2|12.74|124.08
+San Roque (Province of Bulacan)|6|15.01|120.94
+San Roque (Province of Pampanga)|6|15.26|120.65
+San Roque (Bohol)|7|10.09|124.32
+San Roque (Province of Cebu)|7|10.60|123.74
+San Roque (Province of Leyte)|10|11.05|125.02
+San Roque (Province of Northern Samar)|10|12.53|124.87
+San Roque Dau First|6|14.98|120.58
+San Salvador|16|11.00|122.84
+San Sebastian|2|13.73|123.59
+San Sebastian|10|11.71|125.02
+San Sebastian|11|17.62|120.36
+San Simon|6|15.00|120.78
+Santa|11|17.49|120.43
+Santa Ana|3|18.47|122.15
+Santa Ana|5|9.19|125.56
+Santa Ana|6|15.10|120.77
+Santa Ana|14|8.52|124.78
+Santa Angel|16|11.31|122.64
+Santa Barbara|6|15.38|120.80
+Santa Barbara|11|16.00|120.40
+Santa Barbara|16|10.82|122.53
+Santa Brigida|12|12.57|121.49
+Santa Catalina|4|14.12|121.34
+Santa Catalina|7|9.33|122.86
+Santa Catalina|11|17.60|120.36
+Santa Catalina Norte|4|13.87|121.36
+Santa Catalina Sur|4|13.87|121.43
+Santa Cecilia|4|14.11|122.20
+Santa Clara|1|6.68|122.06
+Santa Clara|4|13.75|121.06
+Santa Cruz|2|12.88|124.06
+Santa Cruz|3|18.52|121.31
+Santa Cruz (Province of Batangas)|4|13.87|121.19
+Santa Cruz (Province of Laguna)|4|14.28|121.42
+Santa Cruz (Province of Nueva Ecija)|6|15.31|120.85
+Santa Cruz (Province of Pampanga)|6|14.91|120.57
+Santa Cruz (Province of Zambales)|6|15.77|119.91
+Santa Cruz (Province of Cebu)|7|10.65|124.34
+Santa Cruz (Province of Negros Oriental)|7|9.54|123.11
+Santa Cruz|9|6.84|125.41
+Santa Cruz|11|17.09|120.45
+Santa Cruz (Occidental Mindoro)|12|13.07|120.72
+Santa Cruz (Province of Marinduque)|12|13.48|122.03
+Santa Cruz|13|14.60|120.98
+Santa Cruz|16|10.63|123.08
+Santa Elena|2|14.17|122.38
+Santa Fe|3|16.16|120.94
+Santa Fe|6|15.01|120.21
+Santa Fe|7|11.15|123.81
+Santa Fe (Province of Leyte)|10|11.19|124.92
+Santa Fe|12|12.16|121.99
+Santa Fe|14|8.34|124.78
+Santa Filomena|7|9.75|123.34
+Santa Ignacia|6|15.62|120.44
+Santa Ines West|6|15.56|120.46
+Santa Josefa|5|7.99|126.03
+Santa Juliana|6|15.33|120.43
+Santa Justina|2|13.40|123.47
+Santa Lucia|4|14.03|121.43
+Santa Lucia (Province of Bulacan)|6|15.21|121.01
+Santa Lucia (Province of Nueva Ecija)|6|15.48|120.77
+Santa Lucia (Province of Tarlac)|6|15.37|120.49
+Santa Lucia|11|17.12|120.45
+Santa Magdalena|2|12.65|124.11
+Santa Marcela|8|18.28|121.43
+Santa Margarita|10|12.04|124.66
+Santa Maria (Province of Cagayan)|3|18.14|121.66
+Santa Maria (Province of Isabela)|3|17.47|121.75
+Santa Maria|4|14.47|121.43
+Santa Maria (Province of Agusan del Sur)|5|8.03|126.16
+Santa Maria (Province of Surigao del Sur)|5|7.99|126.44
+Santa Maria (Province of Bulacan)|6|14.82|120.96
+Santa Maria (Province of Nueva Ecija)|6|15.52|120.79
+Santa Maria (Province of Pampanga)|6|15.09|120.77
+Santa Maria (Province of Tarlac)|6|15.64|120.43
+Santa Maria|9|6.55|125.47
+Santa Maria (Province of Ilocos Sur)|11|17.37|120.48
+Santa Maria (Province of Pangasinan)|11|15.98|120.70
+Santa Maria|12|12.58|121.46
+Santa Monica|5|10.02|126.04
+Santa Monica|6|15.36|120.72
+Santa Monica|16|10.74|122.45
+Santander Poblacion|7|9.43|123.34
+Santa Nino|7|10.69|123.79
+Santa Paz|10|10.27|124.78
+Santa Praxedes|3|18.57|121.00
+Santa Rita (Province of Nueva Ecija)|6|15.62|120.87
+Santa Rita (Province of Pampanga)|6|15.00|120.61
+Santa Rita|10|11.45|124.94
+Santa Rita Aplaya|4|13.77|121.03
+Santa Rosa (Province of Cavite)|4|14.43|120.88
+Santa Rosa (Province of Laguna)|4|14.31|121.11
+Santa Rosa (Province of Quezon)|4|13.56|122.38
+Santa Rosa (Province of Nueva Ecija)|6|15.42|120.94
+Santa Rosa (Province of Tarlac)|6|15.37|120.62
+Santa Rosa|8|17.59|120.61
+Santa Rosa Sur|2|14.26|122.72
+Santa Teresa|12|12.25|121.11
+Santa Teresa|16|10.59|122.56
+Santa Teresa First|6|14.93|120.56
+Santa Teresita|2|13.48|123.42
+Santa Teresita|3|18.25|121.91
+Santa Teresita|4|13.87|120.98
+San Teodoro|12|13.44|121.02
+Santiago|3|16.69|121.55
+Santiago|4|14.02|121.28
+Santiago|6|14.90|120.51
+Santiago|7|10.59|124.31
+Santiago|9|7.29|126.57
+Santiago|11|17.29|120.44
+Santiago|16|11.06|122.91
+Santisimo Rosario|4|14.00|121.31
+Santo Cristo (Province of Nueva Ecija)|6|15.30|120.89
+Santo Cristo (Province of Tarlac)|6|15.34|120.59
+Santo Domingo (Province of Albay)|2|13.24|123.78
+Santo Domingo (Province of Camarines Norte)|2|14.13|122.89
+Santo Domingo (Province of Camarines Sur)|2|13.70|123.17
+Santo Domingo|3|17.16|121.75
+Santo Domingo (Province of Nueva Ecija)|6|15.59|120.88
+Santo Domingo (Province of Pampanga)|6|15.07|120.76
+Santo Domingo|11|17.64|120.41
+Santol|6|15.16|120.57
+Santol|11|16.77|120.46
+Santol|16|10.17|122.99
+Santo Niño|2|13.10|123.97
+Santo Niño|3|17.89|121.57
+Santo Niño (Province of Batangas)|4|13.85|121.13
+Santo Niño (Province of Pampanga)|6|15.24|120.71
+Santo Niño (Province of Tarlac)|6|15.33|120.63
+Santo Niño (Province of Davao del Norte)|9|7.62|125.63
+Santo Niño (Province of Leyte)|10|11.06|124.56
+Santo Niño (Province of Samar)|10|11.93|124.45
+Santo Niño|15|6.43|124.70
+Santor|4|14.10|121.11
+Santo Rosario (Province of Nueva Ecija)|6|15.64|120.86
+Santo Tomas|3|17.40|121.76
+Santo Tomas (Province of Batangas)|4|14.11|121.14
+Santo Tomas (Province of Laguna)|4|14.18|121.50
+Santo Tomas|5|8.19|125.80
+Santo Tomas (Province of Nueva Ecija)|6|15.75|120.96
+Santo Tomas (Province of Pampanga)|6|15.03|120.80
+Santo Tomas|9|7.53|125.62
+Santo Tomas|11|16.28|120.38
+San Vicente (Province of Albay)|2|13.26|123.43
+San Vicente (Province of Camarines Norte)|2|14.11|122.87
+San Vicente (Province of Camarines Sur)|2|13.70|123.20
+San Vicente (Province of Sorsogon)|2|12.98|123.82
+San Vicente|3|18.51|122.15
+San Vicente|4|13.90|122.20
+San Vicente (Province of Nueva Ecija)|6|15.21|120.82
+San Vicente (Province of Pampanga)|6|14.95|120.75
+San Vicente (Province of Tarlac)|6|15.29|120.65
+San Vicente|9|7.83|125.82
+San Vicente (Province of Leyte)|10|11.12|124.57
+San Vicente (Province of Northern Samar)|10|12.27|124.10
+San Vicente|11|17.60|120.37
+San Vicente|12|10.53|119.25
+San Vicente|14|7.65|125.03
+San Vicente|15|6.45|124.78
+San Vincente|6|13.41|121.17
+Sao-Atan|8|17.57|120.62
+Sapa|1|5.15|120.32
+Sapad|15|7.85|123.83
+Sapadun|1|7.48|124.25
+Sapang|6|15.70|120.52
+Sapang Buho|6|15.59|121.12
+Sapang Dalaga|14|8.54|123.56
+Sapian|16|11.49|122.60
+Sapol|6|13.37|121.19
+Sappaac|8|17.51|120.65
+Sapu Padidu|15|5.92|125.27
+Sara|16|11.26|123.01
+Sara-et|16|10.13|122.86
+Sarangani|9|5.40|125.46|2
+Saraza|12|8.74|117.78
+Sariaya|4|13.96|121.53
+Sarrat|11|18.16|120.65
+Sasmuan|6|14.94|120.62
+Satan|1|6.86|124.41
+Saysain|6|14.56|120.39
+Sebaste (Province of Antique)|16|11.59|122.09
+Sebaste (Province of Guimaras)|16|10.50|122.66
+Semirara|16|12.07|121.40
+Semut|1|6.66|122.22
+Seres|17|8.48|123.26
+Sergio Osmeña Sr|17|8.17|123.50
+Sevilla|7|9.70|124.05
+Siari|17|8.32|122.99
+Siasi|1|5.55|120.81
+Siaton|7|9.06|123.03
+Siay|17|7.70|122.86
+Siayan|17|8.27|123.10
+Sibagat|5|8.82|125.70
+Sibaguan|16|11.56|122.71
+Sibalom|16|10.79|122.02
+Siblong|8|17.55|120.72
+Sibonga|7|10.02|123.62
+Sibucao|16|10.42|122.89
+Sibuco|17|7.29|122.07
+Sibul (Province of Bulacan)|6|15.17|121.06
+Sibul (Province of Nueva Ecija)|6|15.80|121.00
+Sibulan|4|14.75|121.93
+Sibulan|7|9.36|123.28
+Sibulan|9|6.93|125.46
+Sibulao|17|7.32|122.24
+Sibutao|17|8.59|123.49
+Siclong|6|15.58|121.22
+Sico Uno|4|13.83|121.37
+Siempre Viva|3|17.23|121.63
+Sierra Bullones|7|9.81|124.29
+Sigaboy|9|6.65|126.07
+Sigay|11|17.08|120.60
+Sigma|16|11.42|122.67
+Siguinon|10|10.94|124.68
+Sikatuna|7|9.69|123.98
+Silab|7|9.44|123.18
+Silae|14|8.16|125.28
+Silago|10|10.53|125.16
+Silang|4|14.22|120.97
+Silanga|10|11.82|124.84
+Sillawit|3|16.87|121.76
+Sillon|7|11.20|123.77
+Silongin|4|13.30|122.52
+Silvino Lobos|10|12.30|124.83
+Silway 7|15|6.18|125.12
+Simala|7|9.97|123.62
+Simanu Sur|3|17.49|121.83
+Simbahan|1|6.30|120.58
+Simimbaan|3|17.12|121.58
+Simod|9|7.48|125.34
+Simuay|1|7.28|124.31
+Simunul|1|4.90|119.85|1
+Sinacaban|14|8.29|123.84
+Sinait|6|15.54|120.59
+Sinait|11|17.87|120.46
+Sinala|4|13.81|120.97
+Sinamar|3|16.90|121.57
+Sinawilan|9|6.75|125.25
+Sinayawan|9|6.71|125.31
+Sindangan|17|8.24|123.00
+Sindon|3|17.06|122.02
+Sinilian First|6|15.69|120.46
+Siniloan|4|14.42|121.45
+Sinisian|4|13.92|120.84
+Sinolon|15|6.24|124.81
+Sinonoc|14|8.31|123.85
+Sinubong|5|8.07|125.93
+Sinubong|17|7.03|121.93
+Sinuknipan|2|13.89|122.64
+Siocon|17|7.71|122.14
+Sionogan|1|6.01|120.95
+Sipalay|16|9.75|122.40
+Sipocot|2|13.77|122.98
+Siquijor|7|9.21|123.52
+Siraway|17|7.59|122.14
+Sirib|9|7.13|125.41
+Siruma|2|14.00|123.25
+Sison|5|9.66|125.53
+Sison|11|16.17|120.52
+Sitangkai|1|4.66|119.40|1
+Socorro|5|9.62|125.97
+Socorro|12|13.07|121.40
+Sogod|2|13.83|123.32
+Sogod|7|10.75|123.99
+Sogod|10|10.38|124.98
+Sogod|12|12.38|122.66
+Solana|3|17.65|121.69
+Solana|14|8.62|124.77
+Solano|3|16.52|121.18
+Soledad|6|15.43|120.98
+Solo|4|13.75|120.90
+Solsona|11|18.09|120.77
+Songculan|7|9.63|123.83
+Sonquil|11|15.99|120.39
+Sorsogon|2|12.97|123.99
+South Upi|1|6.83|124.15
+Soyung|3|16.70|121.67
+Sual|11|16.07|120.09
+Su-ay|16|10.05|122.84
+Suba|12|10.83|121.01
+Subic|4|13.95|120.94
+Subic|6|14.88|120.23
+Subic Bay Freeport Zone|6|14.79|120.28
+Subusub|11|16.23|120.50
+Sudipen|11|16.91|120.46
+Sugal|9|5.66|125.46
+Sugbongkogon|14|8.96|124.79
+Sugcad|2|13.37|123.70
+Sugod|2|12.99|124.08
+Sugpon|11|16.84|120.52
+Suklayin|6|15.76|121.55
+Sula|6|15.46|120.40
+Sulangan|7|11.14|123.72
+Sulangan|10|10.94|125.83
+Sulangan|16|10.83|122.69
+Sulat|10|11.81|125.45
+Sulit|15|6.24|125.02
+Sulop|9|6.60|125.34
+Sultan Kudarat|1|7.23|124.26
+Sultan Naga Dimaporo|14|7.80|123.71
+Sultan sa Barongis|1|6.80|124.64
+Sulucan|6|14.79|120.93
+Sumabnit|11|16.03|120.58
+Sumag|16|10.60|122.92
+Sumagui|12|12.80|121.47
+Sumalig|17|8.00|123.66
+Sumilao|14|8.29|124.95
+Sumisip|1|6.42|121.97
+Sumpong|14|8.16|125.12
+Sungai|14|8.45|124.40
+Surallah|15|6.38|124.75
+Surigao|5|9.79|125.50
+Surup|9|6.39|126.15
+Suso|11|17.36|120.46
+Suyan|15|6.06|125.39
+Suyo|11|16.98|120.53
+Suz-on|9|7.66|125.64
+Taal|4|13.88|120.92
+Tabaan|8|16.30|120.52
+Tabacao|6|15.65|120.94
+Tabaco|2|13.36|123.73
+Tabalong|7|9.62|123.81
+Tabango|10|11.31|124.37
+Tabiauan|1|6.03|121.89
+Tabid|14|8.11|123.78
+Tabina|17|7.47|123.41
+Tabinay|12|13.49|120.96
+Tabing|10|11.40|124.35
+Tabio|8|16.85|120.80
+Tabiog|8|17.56|120.75
+Tablac|8|17.54|120.61
+Tablac|11|17.22|120.45
+Tablas|1|6.63|122.17
+Taboc|14|8.88|124.80
+Tabogon|7|10.94|124.03
+Tabon|6|15.27|120.91
+Tabon (Province of Cebu)|7|9.80|123.46
+Tabon (Province of Negros Oriental)|7|10.30|123.33
+Tabon|12|9.24|117.99
+Tabonoc|10|10.35|124.80
+Tabonok|7|10.85|123.88
+Tabontabon|10|11.04|124.96
+Tabu|16|9.89|122.71
+Tabuan|7|9.52|122.85
+Tabuating|6|15.39|120.94
+Tabuc Pontevedra|16|11.48|122.82
+Tabuelan|7|10.82|123.87
+Tabug|11|18.03|120.55
+Tabuk|8|17.41|121.44
+Tabunok|7|10.78|124.02
+Tacadang|8|16.73|120.64
+Tacligan|12|13.40|121.06
+Tacloban|10|11.24|125.00
+Taclobo|12|12.31|122.59
+Tacub|14|8.19|124.11
+Tacurong|15|6.69|124.68
+Tadian|8|17.00|120.82
+Taft|10|11.90|125.42
+Tagakpan|9|7.11|125.43
+Tagana-an|5|9.70|125.59
+Taganak|1|6.07|118.31
+Tagapul-an|10|12.05|124.15
+Tagas|2|13.17|123.72
+Tagasilay|17|7.30|122.26
+Tagaytay|4|14.10|120.93
+Tagbacan Ibaba|4|13.60|122.37
+Tagbak|12|13.84|120.09
+Tagbilaran City|7|9.66|123.85
+Tagbina|5|8.45|126.17
+Tagbita|12|8.71|117.35
+Tagbubungang Diot|10|11.13|124.40
+Tagburos|12|9.83|118.73
+Tagcatong|5|9.00|125.26
+Tagdanua|9|7.20|125.88
+Tagkawayan Sabang|4|13.99|122.53
+Tagnanan|9|7.28|125.84
+Tago|5|9.02|126.23
+Tagoloan|14|8.54|124.75
+Tagoytoy|2|13.42|123.68
+Tagudin (Province of Ilocos Sur)|11|16.94|120.44
+Tagudin (Province of Pangasinan)|11|16.08|119.95
+Taguig|13|14.52|121.08
+Taguing|3|17.95|121.76
+Taguisa|15|6.70|124.04
+Taguitic|17|7.94|123.63
+Tagum Norte|7|10.07|124.39
+Tagusao|12|9.19|117.81
+Tairan Camp|1|6.64|121.84
+Tajao|7|10.31|123.58
+Takub|9|6.86|125.42
+Tala|4|13.27|122.59
+Talabaan|17|6.94|122.17
+Talaban|16|10.13|122.87
+Talacogon|5|8.46|125.78
+Talaga|4|13.74|120.94
+Talaga|6|15.38|120.59
+Talagutong|9|6.26|125.67
+Talahiban I|4|13.81|121.38
+Talahib Payap|4|13.66|121.14
+Talaibon|4|13.84|121.14
+Talakag|14|8.23|124.60
+Talalora|10|11.53|124.84
+Talang|6|15.02|120.84
+Talangnan|7|9.63|123.33
+Talavera|6|15.59|120.92
+Talayan|1|6.98|124.38
+Talibon|7|10.15|124.33
+Taligaman|5|8.90|125.66
+Tal I Mun Doc|6|15.21|120.68
+Talipan|4|13.93|121.68
+Talipao|1|5.98|121.12
+Talipapa|13|14.69|121.03
+Talipaw|1|5.91|121.09
+Talisay|2|14.13|122.92
+Talisay (Province of Batangas)|4|14.09|121.02
+Talisay (Province of Quezon)|4|13.18|122.62
+Talisay|5|9.82|125.62
+Talisay (Province of Cebu)|7|11.25|124.05
+Talisay|9|6.72|126.10
+Talisay|16|10.74|122.97
+Talisayan|10|10.95|124.70
+Talisayan|14|9.00|124.88
+Talisayan|17|6.99|121.93
+Talitay|1|7.03|124.70
+Taloc|16|10.57|122.90
+Talokgañgan|16|11.01|122.84
+Talomo|9|7.53|125.72
+Talon|16|11.56|122.68
+Talospatang|11|15.92|120.44
+Taloy|8|16.33|120.50
+Taloy|11|15.92|120.40
+Taltal|6|15.59|119.95
+Talubatib|2|14.18|122.79
+Talugtug|6|15.78|120.81
+Taluksangay|17|6.95|122.18
+Talusan|17|7.43|122.81
+Taluya|15|5.81|125.17
+Tamayo|11|15.88|120.28
+Tamayong|9|7.13|125.38
+Tambac|16|11.67|122.41
+Tambak|15|6.73|124.62
+Tambalan|7|9.91|123.09
+Tambalisa|16|11.27|123.17
+Tambilil|15|5.96|124.67
+Tambo (Province of Albay)|2|13.26|123.29
+Tambo (Province of Camarines Sur)|2|13.55|123.04
+Tambo|7|9.89|123.06
+Tambo|9|7.16|125.70
+Tambong|12|12.96|121.48
+Tambongon|7|10.97|123.92
+Tambulig|17|8.07|123.53
+Tamisan|9|6.84|126.30
+Tamiso|7|9.63|123.09
+Tamlang|16|10.83|123.45
+Tamnag|15|6.57|124.88
+Tamontaka|15|7.18|124.23
+Tamorong|11|17.33|120.43
+Tampakan|1|4.92|119.79|1
+Tampakan|15|6.49|125.08
+Tamparan|1|7.88|124.33
+Tampayan|12|12.49|122.53
+Tampilisan|17|8.02|122.68
+Tampocon|7|9.85|123.13
+Tamugan|9|7.23|125.38
+Tanauan|4|14.09|121.15
+Tanauan|10|11.11|125.02
+Tanay|4|14.50|121.28
+Tandag|5|9.08|126.20
+Tandayag|7|9.45|123.23
+Tandoc|11|15.96|120.33
+Tangal|12|13.85|120.10
+Tangalan|16|11.78|122.26
+Tangke|7|10.25|123.87
+Tangnan|7|9.61|123.77
+Tañgo|15|5.88|125.22
+Tangob|4|13.89|121.25
+Tangub|14|8.06|123.75
+Tanjay|7|9.52|123.16
+Tanlad|9|6.60|125.44
+Tanolong|11|15.80|120.41
+Tantangan|15|6.62|124.75
+Tanudan|8|17.30|121.24
+Tanza|4|14.40|120.86
+Tanza|13|14.68|120.94
+Tanza (Province of Capiz)|16|11.58|122.78
+Tanza (Province of Negros Occidental)|16|10.83|123.01
+Tapas|16|11.26|122.54
+Tapayan|1|7.29|124.27
+Tapel|3|18.29|122.03
+Tapia|9|7.75|126.01
+Tapikan|1|6.85|124.32
+Tapilon|7|11.28|124.03
+Tapon (Province of Cebu)|7|10.06|123.45
+Tara|2|13.82|122.98
+Tarangnan|10|11.90|124.75
+Tariji|6|15.52|120.61
+Tariric|2|13.57|123.22
+Tarlac City|6|15.48|120.60
+Tarong|16|11.53|123.13
+Tarragona|9|7.05|126.45
+Tartaro|6|15.17|121.02
+Tarusan|12|8.65|117.51
+Taungoh|1|4.71|119.49|1
+Taviran|1|7.12|124.32
+Tawagan|17|7.84|123.47
+Tawala|7|9.55|123.77
+Tawan tawan|9|7.17|125.37
+Tayabas|4|14.03|121.59
+Tayabas Ibaba|4|13.62|122.28
+Tayabo|6|15.83|121.03
+Tayaman|12|13.23|120.57
+Tayasan|7|9.92|123.17
+Taypano|14|8.37|124.56
+Taysan (Province of Batangas)|4|13.87|121.10
+Taytay (Province of Laguna)|4|14.13|121.40
+Taytay (Province of Rizal)|4|14.56|121.13
+Taytay|7|10.14|124.16
+Taytay|12|10.82|119.50
+Taytay|14|8.54|124.54
+Taytayan|7|10.88|123.98
+Taytayan|9|7.73|126.50
+Tayud|7|10.38|124.01
+Tayug|11|16.03|120.74
+Tayum|8|17.62|120.65
+Taywanak Ilaya|4|14.16|120.85
+T'boli|15|6.20|124.83
+Tebag East|11|15.98|120.47
+Telabastagan|6|15.12|120.61
+Telafas|15|6.63|124.97
+Telbang|11|16.17|120.06
+Teresa|4|14.56|121.22
+Teresita|15|6.41|124.71
+Ternate|4|14.29|120.72
+Tiaong|4|13.96|121.32
+Tibagon|9|7.23|125.86
+Tibanbang|9|6.63|126.11
+Tibiao|16|11.29|122.04
+Tibigan|7|9.95|123.96
+Tiblawan|9|6.48|126.11
+Ticala-an|14|8.04|124.62
+Tidman|5|8.30|126.34
+Tiep|11|16.24|119.86
+Tigao|5|9.21|126.18
+Tigaon|2|13.63|123.50
+Tigbao|2|12.55|123.34
+Tigbao|17|7.43|122.33
+Tigbauan|16|10.67|122.38
+Tigbaw|2|12.15|123.59
+Tigbinan|2|14.19|122.47
+Tiglauigan|16|10.95|123.36
+Tignapalan|14|8.26|124.57
+Tignoan|4|14.57|121.62
+Tigpalay|17|7.49|122.34
+Tigtabon|17|6.90|122.17
+Tiguha|17|7.70|123.21
+Tigui|12|13.27|122.04
+Tiguib|7|9.80|123.14
+Tiguion|12|13.33|121.86
+Tiguisan|12|12.84|121.46
+Tigum|16|10.78|122.57
+Tikiw|6|15.31|120.86
+Tilik|12|13.81|120.20
+Tiling|16|9.97|122.65
+Timonan|17|8.21|123.07
+Timpas|16|11.48|122.73
+Tinaan|7|11.27|123.75
+Tinagacan|15|6.20|125.23
+Tinago|2|13.18|123.65
+Tinalmud|2|13.59|122.88
+Tinambac|2|13.82|123.33
+Tinambacan|10|12.09|124.50
+Tinampo|2|13.23|123.51
+Tinang|6|15.38|120.65
+Tinaogan|7|9.78|123.15
+Tinawagan|2|13.65|123.48
+Tindog|7|11.12|124.01
+Tinglayan|8|17.28|121.16
+Tingloy|4|13.66|120.87
+Tiniguiban|12|11.36|119.50
+Tinogboc|16|12.01|121.41
+Tinongan|16|10.21|123.04
+Tinoto|15|5.89|125.07
+Tinubuan|7|11.19|124.01
+Tinutulan|15|7.10|124.65
+Tiparak|17|8.03|123.53
+Tipaz|4|13.83|121.43
+Tipolo|7|10.02|124.51
+Tipo-Tipo|1|6.58|122.18
+Tiring|16|10.85|122.51
+Titay|17|7.81|122.53
+Tiwi|2|13.46|123.68
+Tiwi|16|10.93|122.73
+Tobias Fornier|16|10.52|121.95
+Toboso|16|10.71|123.52
+Toboy|11|16.03|120.64
+Tobuan|11|16.06|120.11
+Tococ East|11|15.82|120.43
+Tocok|11|15.75|120.30
+Toledo|7|10.38|123.64
+Tolosa|10|11.10|125.02
+Tolosa|17|7.03|122.16
+Tomado|15|7.19|124.61
+Tomas Oppus|10|10.25|124.98
+Tombod|11|15.93|120.57
+Tombongon|9|7.08|125.95
+Tomingad|12|12.44|122.02
+Tominhao|7|11.24|124.04
+Tondod|6|15.72|120.97
+Tondol|11|16.31|120.01
+Tongouson|1|5.02|120.13
+Toong|4|14.07|120.76
+To-oy|16|10.07|122.86
+Topdac|8|16.56|120.71
+Toritori|11|16.24|120.00
+Torrijos|12|13.32|122.08
+Tortosa|16|10.93|123.09
+Totolan|7|9.63|123.85
+Tran|15|6.72|124.06
+Tranca|4|14.12|121.06
+Trapiche|16|10.68|122.43
+Trento|5|8.05|126.06
+Trinidad|7|10.08|124.34
+Tuao (Province of Cagayan)|3|17.74|121.46
+Tuao (Province of Nueva Vizcaya)|3|16.59|121.26
+Tuba|8|16.32|120.55
+Tubajon|5|10.33|125.56
+Tubalan|9|6.50|125.57
+Tuban|9|6.82|125.39
+Tuban|12|12.81|120.83
+Tubao|11|16.35|120.41
+Tubao|14|8.33|123.85
+Tubaran|1|7.77|124.17
+Tubay|5|9.17|125.52
+Tubigagmanoc|7|10.63|123.75
+Tubigan|14|8.53|124.31
+Tublay|8|16.54|120.61
+Tubli|2|13.93|124.15
+Tubo|8|17.27|120.74
+Tubod|5|9.56|125.57
+Tubod|7|10.00|123.57
+Tubod|9|7.37|125.64
+Tubod|14|8.06|123.79
+Tubod-dugoan|7|10.04|123.50
+Tubungan|16|10.76|122.32
+Tuburan|1|6.64|122.27
+Tuburan|2|13.24|123.55
+Tuburan|7|10.73|123.83
+Tucdao|10|11.70|124.47
+Tucuran|17|7.85|123.57
+Tudela|7|10.64|124.47
+Tudela|14|8.25|123.84
+Tuding|8|16.41|120.64
+Tuganay|9|7.37|125.72
+Tugas|16|11.61|122.38
+Tugaya|1|7.88|124.17
+Tugbong|10|11.02|124.60
+Tugdan|12|12.31|122.09
+Tugos|2|14.27|122.75
+Tuguegarao|3|17.62|121.72
+Tuhian|4|13.62|122.22
+Tuka|15|6.52|124.59
+Tulay|4|14.27|120.77
+Tulay na Lupa|2|14.09|122.79
+Tuli|9|7.23|125.42
+Tulunan|15|6.83|124.88
+Tumalaytay|2|12.28|123.23
+Tumalim|4|14.08|120.72
+Tumarbong|12|10.38|119.46
+Tumauini|3|17.28|121.81
+Tumbagaan|1|5.37|120.31
+Tumcon Ilawod|16|10.92|122.67
+Tunasan|4|14.38|121.05
+Tunga|10|11.25|124.75
+Tungao|5|8.78|125.57
+Tungawan|17|7.51|122.37
+Tunggol|1|5.84|121.15
+Tungol|1|7.08|124.75
+Tuod|14|8.34|124.35
+Tupang|3|17.90|121.64
+Tupi|15|6.33|124.95
+Tupsan|14|9.20|124.78
+Tutay|7|10.25|123.58
+Tutubigan|10|11.84|125.06
+Tuy|4|14.02|120.73
+Tuyan|15|6.00|125.28
+Tuyum|16|9.98|122.56
+Uacon|6|15.68|119.94
+Ualog|16|10.57|123.39
+Ubay|7|10.06|124.47
+Uddiawan|3|16.56|121.15
+Ugac Sur|3|17.61|121.72
+Ugad|3|17.31|121.80
+Ula|9|7.13|125.49
+Uling|7|10.28|123.71
+Umabay|2|12.31|123.68
+Umaganhan|10|11.33|124.38
+Umanday Centro|11|15.94|120.22
+Umingan|11|15.90|120.80
+Umiray|6|15.22|121.41
+Ungca|16|10.75|122.55
+Ungus-Ungus|1|5.05|119.84|1
+Unidad|5|8.54|126.23
+Unidos|14|8.59|123.67
+Unidos|16|11.91|122.00
+Union|5|9.76|126.11
+Union (Bohol)|7|10.05|124.52
+Union (Province of Cebu)|7|10.67|124.33
+Union|16|11.76|121.90
+Unisan|4|13.84|121.98
+Unzad|11|15.92|120.54
+Upi|1|7.03|124.17
+Upi|3|17.08|121.83
+Upig|6|15.03|120.99
+Upper Bicutan|13|14.50|121.05
+Upper Klinan|15|6.23|125.12
+Upper San Mateo|15|7.17|124.58
+Urbiztondo|11|15.82|120.33
+Urdaneta|11|15.98|120.57
+Usab|2|12.33|123.58
+Uson|2|12.23|123.78
+Utabi|2|12.64|123.91
+Uyaan|1|7.86|124.04
+Uyong|11|16.05|120.12
+Uyugan|3|20.35|121.94
+Valderrama|16|11.41|122.08
+Valencia (Bohol)|7|9.61|124.21
+Valencia (Province of Cebu)|7|10.14|123.61
+Valencia (Province of Negros Oriental)|7|9.28|123.25
+Valencia|10|11.11|124.57
+Valenzuela|13|14.70|120.97
+Valladolid|16|10.46|122.82
+Valle Hermoso|7|9.79|124.24
+Vallehermoso|7|10.33|123.33
+Vargas|6|15.59|120.49
+Veruela|5|8.07|125.96
+Victoria|4|14.23|121.33
+Victoria|6|15.58|120.68
+Victoria|10|12.45|124.31
+Victoria|12|13.18|121.28
+Victorias|16|10.90|123.07
+Viejo Daan Banua|16|10.90|123.06
+Viga|2|13.87|124.31
+Viga|10|12.52|125.05
+Vigan|11|17.57|120.39
+Vigo|12|13.83|120.18
+Villa Aglipay|6|15.47|120.45
+Villaba|10|11.21|124.39
+Villahermosa|2|13.05|123.71
+Villa Isla|6|15.77|120.87
+Villamor|15|6.70|124.52
+Villanueva|11|15.80|120.55
+Villanueva|14|8.59|124.78
+Villareal|10|11.57|124.93
+Villarosa|8|15.55|120.75
+Villasis|11|15.90|120.59
+Villa Verde|3|16.60|121.19
+Villaviciosa|8|17.44|120.63
+Vintar|11|18.23|120.65
+Vinzons|2|14.17|122.91
+Virac|2|13.58|124.24
+Viriato|10|12.29|124.35
+Vista Alegre|16|10.00|122.77
+Vitali|17|7.37|122.29
+Vito|16|10.90|123.52
+Vizal San Pablo|6|15.06|120.90
+Vizal Santo Niño|6|15.03|120.91
+Wañgan|9|7.16|125.45
+Wao|1|7.68|124.67
+Wawa (Province of Batangas)|4|13.74|121.05
+Wawa (Province of Laguna)|4|14.30|121.46
+Wawa|12|13.46|120.74
+Wawaylan Calocan|1|7.99|124.30
+Wines|9|7.19|125.39
+Wright|10|11.77|125.02
+Yapak|16|11.95|121.93
+Yeban Norte|3|17.02|121.94
+Yook|12|13.23|121.96
+Yubo|16|10.39|123.07
+Yumbing|14|9.24|124.66
+Yuni|4|13.41|122.48
+Zamboanga|17|6.91|122.07
+Zamboanguita|7|9.10|123.20
+Zaragoza|6|15.45|120.80
+Zaragoza|11|16.39|119.94
+Zarraga|16|10.82|122.61
+Zumarraga|10|11.64|124.84

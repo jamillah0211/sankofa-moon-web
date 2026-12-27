@@ -1,0 +1,27 @@
+America/Guadeloupe|America/Dominica
+Guadeloupe
+Anse-Bertrand||16.47|-61.51
+Baie-Mahault||16.27|-61.59
+Baillif||16.02|-61.75
+Basse-Terre||16.00|-61.73
+Beauséjour||16.30|-61.07
+Capesterre-Belle-Eau||16.04|-61.56
+Deshaies||16.31|-61.79
+Gourbeyre||15.99|-61.69
+Grand-Bourg||15.88|-61.31|1
+Lamentin||16.27|-61.63
+Le Gosier||16.21|-61.49
+Le Moule||16.33|-61.35
+Les Abymes||16.27|-61.51
+Petit-Bourg||16.19|-61.59
+Petit-Canal||16.38|-61.49
+Petites Anses||15.85|-61.64|1
+Pointe-à-Pitre||16.24|-61.53
+Pointe-Noire||16.23|-61.79
+Port-Louis||16.42|-61.53
+Saint-Claude||16.03|-61.70
+Sainte-Anne||16.23|-61.38
+Sainte-Rose||16.33|-61.70
+Saint-François||16.25|-61.27
+Trois-Rivières||15.98|-61.64
+Vieux-Habitants||16.06|-61.77

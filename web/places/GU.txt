@@ -1,0 +1,28 @@
+Pacific/Guam
+Agana Heights|Agat|Asan|Barrigada|Chalan Pago-Ordot|Dededo|Hagatna|Inarajan|Mangilao|Merizo|Mongmong-Toto-Maite|Piti|Santa Rita|Sinajana|Talofofo|Tamuning|Umatac|Yigo|Yona
+Adacao|8|13.49|144.84
+Agana Heights Village||13.47|144.75
+Agat Village|1|13.38|144.66
+Anao|17|13.53|144.92
+Apotgan|15|13.49|144.78
+Apra Harbor|12|13.43|144.65
+Asan-Maina Village|2|13.47|144.72
+Barrigada Village|3|13.47|144.80
+Chaguian|17|13.57|144.88
+Chalan Pago-Ordot Village|4|13.45|144.76
+Dededo Village|5|13.52|144.84
+Hagåtña|6|13.48|144.75
+Hagåtña Village|6|13.47|144.76
+Inarajan Village|7|13.27|144.75
+Mangilao Village|8|13.45|144.80
+Merizo Village|9|13.27|144.67
+Mongmong-Toto-Maite Village|10|13.47|144.78
+Piti Village|11|13.46|144.69
+Santa Rita Village|12|13.39|144.67
+Sinajana Village|13|13.46|144.75
+Talofofo Village|14|13.36|144.76
+Tamuning|15|13.49|144.78
+Tamuning-Tumon-Harmon Village|15|13.49|144.78
+Umatac Village|16|13.30|144.66
+Yigo Village|17|13.54|144.89
+Yona Village|18|13.41|144.78

@@ -1,0 +1,10 @@
+America/Kralendijk|America/Caracas
+Bonaire|Saba|Sint Eustatius
+Dorp Antriol||12.17|-68.27|1
+Dorp Nikiboko||12.14|-68.26|1
+Dorp Rincon||12.24|-68.33
+Dorp Tera Kora||12.14|-68.26|1
+Kralendijk||12.15|-68.27|1
+Oranjestad|2|17.48|-62.99
+The Bottom|1|17.63|-63.25
+Upper Hell's Gate|1|17.64|-63.23

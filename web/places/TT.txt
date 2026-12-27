@@ -1,0 +1,29 @@
+America/Port_of_Spain
+Borough of Arima|Chaguanas|Couva-Tabaquite-Talparo|Diego Martin Regional Corporation|Mayaro|Penal/Debe|Point Fortin|Port of Spain|Princes Town|San Fernando|San Juan/Laventille|Sangre Grande Regional Corporation|Siparia Regional Corporation|Tobago|Tunapuna/Piarco
+Arima||10.64|-61.28
+Arouca|14|10.63|-61.33
+California|2|10.41|-61.47
+Chaguanas|1|10.52|-61.42
+Claxton Bay|2|10.37|-61.46
+Couva|2|10.42|-61.47
+Debe|5|10.21|-61.45
+Diego Martin|3|10.72|-61.57
+Gasparillo|2|10.32|-61.43
+Laventille|10|10.65|-61.50
+Marabella|9|10.31|-61.45
+Mon Repos|9|10.28|-61.45
+Mucurapo|7|10.66|-61.54
+Paradise|14|10.65|-61.36
+Peñal|5|10.17|-61.47
+Petit Valley|3|10.70|-61.55
+Point Fortin|6|10.17|-61.68
+Port of Spain|7|10.67|-61.52
+Princes Town|8|10.27|-61.37
+Rio Claro|4|10.31|-61.18
+San Fernando|9|10.28|-61.47
+Sangre Grande|11|10.59|-61.13
+Scarborough|13|11.18|-60.74
+Siparia|12|10.15|-61.51
+Tabaquite|2|10.39|-61.30
+Talparo|2|10.50|-61.27
+Tunapuna|14|10.65|-61.39

@@ -1,0 +1,30 @@
+Asia/Kuwait|Asia/Baghdad
+Al Asimah|Al Aḩmadī|Al Farwaniyah|Al Jahra Governorate|Hawalli|Mubārak al Kabīr
+Abu Al Hasaniya|5|29.19|48.11
+Abu Fatira|5|29.20|48.10
+Ad Dasmah||29.36|48.00
+Al Aḩmadī|1|29.08|48.08
+Al Faḩāḩīl|1|29.08|48.13
+Al Farwānīyah|2|29.28|47.96
+Al Finţās|1|29.17|48.12
+Al Funayţīs|5|29.23|48.10
+Al Jahrā’|3|29.34|47.66
+Al Mahbūlah|1|29.14|48.13
+Al Manqaf|1|29.10|48.13
+Al-Masayel|5|29.24|48.09
+Al Murqāb||29.37|47.98
+Al Wafrah|1|28.64|47.93
+Ar Rābiyah||29.30|47.93
+Ar Riqqah|1|29.15|48.09
+Ar Rumaythīyah|4|29.31|48.07
+Ash Shāmīyah||29.35|47.96
+As Sālimīyah|4|29.33|48.08
+Az Zawr||29.44|48.27
+Bayān|4|29.30|48.05
+Ḩawallī|4|29.33|48.03
+Janūb as Surrah|2|29.27|47.98
+Kuwait City||29.37|47.97
+Mazāri‘ al ‘Abdalī|3|30.04|47.72|1
+Mubārak al Kabīr|5|29.19|48.09
+Şabāḩ as Sālim|5|29.26|48.06
+Salwá|4|29.30|48.08

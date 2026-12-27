@@ -1,0 +1,28 @@
+Africa/Sao_Tome
+Príncipe|São Tomé Island
+Água Izé|1|0.22|6.73
+Agua Porca|1|0.33|6.71
+Almas|1|0.30|6.74
+Almeirim|1|0.32|6.72
+Bombom||0.31|6.73
+Changra|1|0.35|6.69
+Cova Barro|1|0.31|6.74
+Dona Eugénia|1|0.14|6.61
+Folha Fede|1|0.28|6.68
+Guadalupe|1|0.38|6.64
+Lemos|1|0.30|6.70
+Micolo|1|0.40|6.69
+Micondo|1|0.17|6.68
+Neves|1|0.36|6.55
+Pantufo|1|0.32|6.74
+Piedade|1|0.30|6.66
+Ribeira Afonso|1|0.20|6.70
+Riboque|1|0.34|6.72
+Riboque Santana|1|0.25|6.74
+Rosema|1|0.35|6.57
+Santo Amaro|1|0.37|6.69
+Santo António||1.64|7.42
+São João dos Angolares|1|0.13|6.65
+São Marçal|1|0.32|6.73
+São Tomé|1|0.34|6.73
+Trindade|1|0.30|6.68

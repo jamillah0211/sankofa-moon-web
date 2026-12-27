@@ -1,0 +1,24 @@
+Pacific/Guadalcanal
+Central Province|Choiseul Province|Guadalcanal Province|Honiara|Isabel Province|Makira-Ulawa Province|Malaita Province|Temotu Province|Western Province
+Auki|6|-8.77|160.70
+Buala|4|-8.14|159.59
+Gizo|8|-8.10|156.84
+Honiara|3|-9.43|159.95
+Kirakira|5|-10.45|161.92
+Kola'a|3|-9.44|159.97
+Kukum|3|-9.43|159.98
+Lata|7|-10.72|165.80
+Malango (Malango)|2|-9.70|159.72
+Mataniko|3|-9.44|159.96
+Mbumburu|3|-9.43|159.93
+Munda|8|-8.33|157.27
+Nggosi|2|-9.43|159.92
+Noro|8|-8.22|157.20
+Panatina|3|-9.43|160.01
+Rove - Lengakiki|3|-9.43|159.94
+Tandai|2|-9.45|159.95
+Taro|1|-6.71|156.40
+Tulagi||-9.10|160.15
+Vavaea|3|-9.44|159.96
+Vuhokesa|3|-9.44|159.96
+Vura|3|-9.44|159.99

@@ -1,0 +1,67 @@
+Europe/Belgrade
+|Ferizaj|Gjakova|Gjilan|Mitrovica|Pec|Pristina|Prizren
+Bradash|6|42.94|21.14
+Budakovo|7|42.35|20.93
+Čabra|4|42.91|20.77
+Cerrcë|5|42.78|20.45
+Deçan|2|42.54|20.29
+Dragash|7|42.03|20.65
+Dranoc|2|42.52|20.29
+Dubova (Driloni)|5|42.71|20.37
+Ferizaj|1|42.37|21.16
+Gjakovë|2|42.38|20.43
+Gjilan|3|42.46|21.47
+Gjinoc|7|42.32|20.82
+Glanica|6|42.55|21.06
+Gllogjan|2|42.51|20.36
+Glogovac|6|42.63|20.89
+Gropa e Erenikut||42.52|20.17
+Hani i Elezit|1|42.15|21.30
+Irzniq|2|42.52|20.35
+Isniq|2|42.56|20.30
+Istok|5|42.78|20.49
+Junik|2|42.48|20.28
+Kačanik|1|42.23|21.26
+Kamenica|3|42.58|21.58
+Klina|5|42.62|20.58
+Klokot|3|42.37|21.37
+Kosovo Polje|6|42.66|21.10
+Kosuriq|5|42.57|20.46
+Laplje Selo|6|42.60|21.14
+Lëbushë|2|42.56|20.29
+Leposaviq|4|43.10|20.80
+Leshan|7|42.33|20.78
+Lipljan|6|42.52|21.13
+Llazicë|7|42.56|20.76
+Lloqan|2|42.52|20.28
+Lluka e Eperme|2|42.55|20.31
+Lumbardhi|2|42.55|20.35
+Mališevo|7|42.48|20.75
+Mamuša|7|42.33|20.73
+Mitrovicë|4|42.88|20.87
+Nishor|7|42.42|20.80
+Novo Brdo|6|42.62|21.43
+Obiliq|6|42.69|21.07
+Orahovac|2|42.40|20.65
+Pagaruša|7|42.42|20.74
+Papraqan|2|42.55|20.33
+Partesh|3|42.40|21.43
+Pejë|5|42.66|20.29
+Peqan|7|42.38|20.82
+Podujeva|6|42.91|21.19
+Prilep|2|42.51|20.32
+Pristina|6|42.67|21.17
+Prizren|7|42.21|20.74
+Ranilug|3|42.49|21.60
+Shipol|4|42.86|20.85
+Shtime|1|42.43|21.04
+Srbica|4|42.75|20.79
+Strellc i Epërm|2|42.58|20.29
+Strellc i Ulët|2|42.58|20.32
+Štrpce|1|42.24|21.03
+Suva Reka|7|42.36|20.82
+Vitina|3|42.32|21.36
+Vushtrri|4|42.82|20.97
+Zhabari i Ultë|4|42.87|20.84
+Zubin Potok|4|42.91|20.69
+Zvečan|4|42.91|20.84

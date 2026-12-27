@@ -1,0 +1,14 @@
+Asia/Bahrain
+Manama|Muharraq|Northern|Southern Governorate
+Al Ḩadd|1|26.25|50.65
+Al Muharraq|1|26.26|50.61
+Ar Rifā‘|3|26.13|50.55
+Az Zallāq|3|26.05|50.49
+Dār Kulayb|3|26.07|50.50
+Jidd Ḩafş||26.22|50.55
+Madīnat Ḩamad|2|26.12|50.51
+Madīnat ‘Īsá|3|26.17|50.55
+Manama||26.23|50.59
+Sanābis||26.23|50.55
+Sār|2|26.19|50.48
+Sitrah||26.15|50.62

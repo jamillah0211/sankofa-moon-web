@@ -1,0 +1,262 @@
+Africa/Cairo|Africa/Khartoum
+|Alexandria|Aswan|Asyut|Beheira|Beni Suweif|Cairo|Dakahlia|Damietta|Faiyum|Gharbia|Giza|Ismailia|Kafr el-Sheikh|Luxor|Matruh|Minya|Monufia|New Valley|North Sinai|Port Said|Qalyubia|Qena|Red Sea|Sharqia|Sohag|South Sinai|Suez
+6th of October City|11|29.82|31.05
+Abnūb|3|27.27|31.15
+Abū al Maţāmīr|4|30.91|30.17
+Abū an Numrus|11|29.95|31.20
+Abū Ḩammād|24|30.54|31.68
+Abū Ḩummuş|4|31.09|30.31
+Abū Kabīr|24|30.73|31.67
+Abū Qīr|1|31.31|30.06
+Abū Qurqāş|16|27.93|30.84
+Abu Simbel|2|22.35|31.62
+Abu Suweir-el-Mahatta|24|30.57|32.11
+Abū Tīj|3|27.05|31.32
+Abū Ţisht|22|26.12|32.10
+Aḍ-Ḍawāḥy|20|31.24|32.28
+Ad Dilinjāt|4|30.83|30.54
+Aga|7|30.94|31.29
+Ain Sukhna|27|29.60|32.32
+Akhmīm|25|26.56|31.75
+Al ‘Alamayn|15|30.83|28.96
+Al ‘Āshir min Ramaḑān|24|30.30|31.75
+Al ‘Ayn as Sukhnah|27|29.59|32.34
+Al ‘Ayyāţ|11|29.62|31.26
+Al Badārī|3|26.99|31.42
+Al Badrashayn|11|29.85|31.27
+Al Bājūr|17|30.43|31.04
+Al Balyanā|25|26.24|32.00
+Al Başalīyah Baḩrī|2|25.15|32.72
+Al Bawīţī|11|28.35|28.87
+Al Bayāḑīyah|14|25.66|32.64
+Al Burj|13|31.58|30.98
+Alexandria|1|31.20|29.92
+Al Fashn|5|28.82|30.90
+Al Fayyum|9|29.31|30.84
+Al Ghanāyim|3|26.88|31.33
+Al Ḩammām|15|30.85|29.39
+Al Ḩāmūl|13|31.31|31.15
+Al Ḩawāmidīyah|11|29.90|31.25
+Al Ḩusaynīyah|24|30.86|31.92
+Al Ibrāhīmīyah|24|30.72|31.56
+Al ‘Idwah|16|28.70|30.77
+Al Jammālīyah|7|31.18|31.86
+Al Khānkah|21|30.21|31.37
+Al-Khārijah|18|25.25|30.55
+Al Khārjah|18|25.45|30.55
+Al Khuşūş|21|30.15|31.32
+Al Maḩallah al Kubrá|10|30.97|31.17
+Al Maḩmūdīyah|4|31.18|30.52
+Al-Manākh|20|31.27|32.28
+Al Mansurah|7|31.04|31.38
+Al Manzalah|7|31.16|31.94
+Al Marāghah|25|26.70|31.60
+Al Maţarīyah|7|31.18|32.03
+Al Minshāh|25|26.48|31.80
+Al-Minyā al-Jadīdah|16|28.09|30.81
+Al Qāhirah al Jadīdah||30.04|31.44
+Al Qanāţir al Khayrīyah|21|30.19|31.14
+Al Qanāyāt|24|30.62|31.46
+Al Qanţarah|12|30.86|32.31
+Al Qaşşāşīn|24|30.56|31.93
+Al Qurayn|24|30.62|31.74
+Al Quşayr|23|26.11|34.28
+Al Qūşīyah|3|27.44|30.82
+Al-'Ubūr|21|30.23|31.48
+Al Waqf|22|26.09|32.42
+Al Wāsiţah|9|29.34|31.21
+Al Yāsīnīyah|4|30.95|30.07
+An-Najaylah|15|31.41|26.58
+An Nāşirīyah|3|27.21|31.20
+An Nūbārīyah|4|30.67|30.07
+Arīsh|19|31.13|33.80
+Armant|22|25.62|32.54
+Ar Radīsīyah Qiblī|23|24.91|32.89
+Ar Raḩmānīyah|4|31.10|30.64
+Ar-Rawḍah|8|31.32|31.76
+Ar Riyāḑ|13|31.24|30.95
+Ashmūn|17|30.30|30.98
+Ash-Shaykh Zāyid|11|30.02|31.00
+Ash Shaykh Zuwayd|19|31.22|34.11
+Ash Shuhadā’|17|30.60|30.90
+Aş Şaff|11|29.56|31.28
+As Sāḩil|3|27.06|31.34
+Aş Şalāḩāt|7|31.00|31.63
+Aş Şāliḩīyah al Jadīdah|24|30.63|31.94
+As Sallūm|15|31.55|25.16
+As Sanţah|10|30.75|31.13
+As Sarw|8|31.24|31.65
+As Sibā‘īyah|2|25.19|32.68
+As Sinbillāwayn|7|30.88|31.46
+Assiut|3|27.18|31.18
+Aswān|2|24.09|32.90
+Aţfīḩ|11|29.41|31.25
+At Tall al Kabīr|24|30.54|31.79
+Aţ Ţārif|18|25.74|32.64
+Awlād Şaqr|24|30.93|31.70
+Awsīm|11|30.12|31.14
+Az Zarqā|8|31.21|31.64
+Az Zaynīyah Qiblī|14|25.75|32.68
+Az-Zuhūr|20|31.27|32.26
+Badr|4|30.57|30.71
+Badr|6|30.14|31.71
+Balţīm|13|31.56|31.09
+Banhā|21|30.46|31.18
+Banī Mazār|16|28.49|30.81
+Banī Suwayf|5|29.07|31.10
+Banī Suwayf al Jadīdah|23|29.03|31.11
+Banī ‘Ubayd|16|27.95|30.78
+Basyūn|10|30.94|30.81
+Bibā|5|28.92|30.99
+Bilbeis|24|30.42|31.56
+Bilqās|7|31.21|31.36
+Bi’r al ‘Abd|19|31.02|33.01
+Birkat as Sab‘|17|30.63|31.08
+Biyalā|13|31.17|31.22
+Būlāq Abū al ‘Ilā|6|30.06|31.23
+Būr Fu’ād|20|31.24|32.32
+Burj al ‘Arab|1|30.90|29.55
+Burj al ‘Arab al Jadīdah|1|30.89|29.58
+Būsh|5|29.15|31.13
+Cairo|6|30.06|31.25
+Dahab|26|28.48|34.50
+Damanhur|4|31.03|30.47
+Damietta|8|31.42|31.81
+Dār as Salām|25|26.28|32.06
+Darāw|2|24.41|32.92
+Dayr Mawās|16|27.64|30.85
+Dayrūţ|3|27.56|30.81
+Dikirnis|7|31.09|31.59
+Dishnā|22|26.12|32.47
+Disūq|13|31.13|30.65
+Diyarb Najm|24|30.75|31.44
+Dumyāţ al Jadīdah|8|31.43|31.68
+Edfu|2|24.98|32.88
+El Dabaa|15|31.03|28.44
+El Gouna|23|27.39|33.68
+El Shorouk|6|30.14|31.62
+El-Tor|26|28.24|33.62
+Esna|22|25.29|32.55
+Fāqūs|24|30.73|31.80
+Fāraskūr|8|31.33|31.72
+Farshūţ|22|26.06|32.16
+Fāyīd|12|30.31|32.31
+Fuwwah|13|31.20|30.55
+Girga|25|26.34|31.89
+Giza|11|30.01|31.21
+Ḩadā’iq al Qubbah|6|30.09|31.28
+Hala'ib|23|22.22|36.65|1
+Ḩalwān|6|29.84|31.30
+Ḩawsh ‘Īsá|4|30.91|30.29
+Hihyā|24|30.67|31.59
+Hurghada|23|27.26|33.81
+Ibshawāy|9|29.36|30.68
+Idkū|4|31.31|30.30
+Ihnāsīyah|5|29.09|31.02
+Ihnāsyā al Madīnah|5|29.09|30.94
+Ismailia|12|30.60|32.27
+Ītāy al Bārūd|4|30.89|30.67
+Iţsā|9|29.24|30.79
+‘Izbat al Burj|7|31.51|31.84
+‘Izbat ‘Alī as Sayyid|4|31.16|30.15
+Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah||30.06|31.42
+Jarājūs|22|25.87|32.76
+Juhaynah|25|26.67|31.50
+Kafr ad Dawwār|4|31.13|30.13
+Kafr al Baţţīkh|8|31.40|31.74
+Kafr al Kurdī|7|31.17|31.77
+Kafr ash Shaykh|13|31.11|30.94
+Kafr az Zayyāt|10|30.82|30.82
+Kafr Sa‘d|8|31.36|31.68
+Kafr Şaqr|24|30.79|31.63
+Kafr Shukr|17|30.55|31.24
+Kawm Ḩamādah|4|30.76|30.70
+Kirdāsah|11|30.03|31.11
+Kom Ombo|2|24.48|32.95
+Luxor|14|25.70|32.64
+Madīnat an Naşr|6|30.07|31.30
+Madīnat as Sādāt|4|30.37|30.51
+Madīnat Wādī an Naţrūn|4|30.38|30.35
+Maghāghah|16|28.65|30.84
+Maḩallat Damanah|7|31.07|31.50
+Makadi Bay|23|26.99|33.90
+Mallawī|16|27.73|30.84
+Manfalūţ|3|27.31|30.97
+Manshīyat al Qanāţir|11|30.18|31.11
+Marsa Alam|23|25.06|34.89
+Marsá Maţrūḩ|15|31.35|27.24
+Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī|6|30.03|31.30
+Mashtūl as Sūq|24|30.36|31.38
+Maţāy|16|28.42|30.78
+Minya|16|28.09|30.76
+Minyā al Qamḩ|24|30.52|31.35
+Minyat an Naşr|7|31.13|31.64
+Mīt Abū Ghālib|8|31.29|31.68
+Mīt Ghamr|7|30.72|31.26
+Mīt Salsīl|7|31.17|31.80
+Munsha‘at Abū ‘Umar|24|30.91|32.02
+Munshāt ‘Alī Āghā|13|31.16|30.70
+Munūf|17|30.47|30.93
+Mūţ|18|25.49|28.98
+Muţūbas|13|31.29|30.52
+Nabarūh|7|31.10|31.30
+Nag Hammâdi|22|26.05|32.24
+Naqādah|22|25.90|32.72
+New Bani Sewif City|5|29.04|31.12
+New Cairo|6|30.03|31.47
+Nuwaybi‘a|26|29.05|34.66
+Port Said|20|31.27|32.30
+Qahā|21|30.28|31.21
+Qalyub|21|30.18|31.21
+Qaşr al Farāfirah|18|27.06|27.97
+Qifţ|22|26.00|32.82
+Qillīn|13|31.05|30.85
+Qina|22|26.16|32.73
+Qūş|22|25.92|32.76
+Quţūr|10|30.97|30.96
+Quwaysinā|17|30.56|31.16
+Rafaḩ|19|31.28|34.24
+Râs el-Barr|7|31.51|31.83
+Ras Gharib|23|28.36|33.08
+Rosetta|4|31.40|30.42
+Safaga|23|26.75|33.94
+Saint Catherine|26|28.56|33.95
+Samālūţ|16|28.31|30.71
+Samannūd|10|30.96|31.24
+Şān al Ḩajar al Qiblīyah|24|30.97|31.87
+Sānt Kātrīnā|26|28.56|33.95
+Sāqultah|25|26.66|31.67
+Shalateen|23|23.13|35.59
+Shalātīn|23|23.14|35.60
+Sharm el-Sheikh|26|27.92|34.33
+Shibīn al Kawm|17|30.55|31.01
+Shibīn al Qanāţir|21|30.31|31.32
+Shirbīn|7|31.20|31.52
+Shubrā al Khaymah|21|30.13|31.25
+Shubrākhīt|4|31.03|30.71
+Şidfā|3|26.97|31.38
+Sīdī Barānī|15|31.61|25.93
+Sīdī Ghāzī|13|31.21|31.05
+Sīdī Sālim|13|31.27|30.79
+Sinnūris|9|29.41|30.87
+Sirs al Layyānah|17|30.44|30.97
+Sīwah|15|29.20|25.52
+Sohag|25|26.56|31.69
+Suez|27|29.97|32.53
+Sumusţā al Waqf|5|28.92|30.85
+Sumusţā as Sulţānī|5|28.92|30.85
+Ţahţā|25|26.77|31.50
+Talā|17|30.68|30.94
+Ţalkhā|7|31.05|31.38
+Ţāmiyah|9|29.48|30.96
+Tanta|10|30.79|31.00
+Ţimā|25|26.91|31.43
+Timayy al Imdīd|7|30.94|31.53
+Ţūd|14|25.58|32.53
+Ţūkh|21|30.35|31.20
+Tūnis|25|26.61|31.69
+Yūsuf aṣ-Ṣiddīq|9|29.39|30.56
+Zaafarana|23|29.11|32.66
+Zagazig|24|30.59|31.50
+Zāwyat Umm ar Rakham|15|31.40|27.05
+Zefta|10|30.71|31.24

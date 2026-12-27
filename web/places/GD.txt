@@ -1,0 +1,11 @@
+America/St_Vincent
+Carriacou and Petite Martinique|Saint Andrew Parish|Saint David Parish|Saint George Parish|Saint John Parish|Saint Mark Parish|Saint Patrick Parish
+Gouyave|4|12.16|-61.73
+Grand Roy|4|12.13|-61.75
+Grenville|1|12.12|-61.62
+Hillsborough||12.48|-61.46
+Saint David’s|2|12.05|-61.67
+Saint George's|3|12.05|-61.75
+Sauteurs|6|12.22|-61.64
+Upper La Taste|6|12.19|-61.62
+Victoria|5|12.19|-61.71

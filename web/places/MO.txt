@@ -1,0 +1,9 @@
+Asia/Macau|Asia/Shanghai
+|Our Lady of Carmo|Saint Francis Xavier
+Cotai||22.14|113.56
+Lai Chi Van|2|22.12|113.55
+Luhuan|2|22.12|113.55|1
+Macau||22.20|113.55
+Sé||22.19|113.55
+Taipa|1|22.16|113.56
+Zhuojiacun|1|22.16|113.56

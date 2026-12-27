@@ -1,0 +1,49 @@
+Asia/Brunei|Asia/Kuching
+|Belait|Brunei-Muara District|Temburong|Tutong
+Bandar Seri Begawan|2|4.89|114.94
+Bangar|3|4.71|115.07|1
+Junjongan|2|4.81|114.85
+Kampong Ayer|2|4.88|114.94
+Kampong Kiajong|2|4.89|114.92
+Kampong Lambak A|2|4.97|114.94
+Kampong Meragang||4.93|114.92
+Kampong Mulaut||4.87|114.83
+Kampung Beribi|2|4.88|114.89
+Kampung Jerudong|2|4.93|114.83
+Kampung Lugu|2|4.87|114.80
+Kampung Mata-Mata|2|4.90|114.90
+Kampung Panaga|1|4.61|114.30
+Kampung Pangkalan Gadong|2|4.91|114.91
+Kampung Peninjau|2|4.94|114.84
+Kampung Rimba|2|4.94|114.91
+Kampung Selayun|2|4.90|114.85
+Kampung Sungai Teraban|1|4.58|114.18
+Kampung Tanah Jambu|2|4.99|115.00
+Kampung Tanjong Nangka|2|4.88|114.83
+Kapok|2|5.02|115.05
+Katok|2|4.92|114.89
+Keriam|4|4.82|114.69
+Kiudang|4|4.75|114.73
+Kota Batu||4.88|114.95
+Kuala Belait|1|4.58|114.23
+Kulapis|2|4.85|114.82
+Kupang|4|4.84|114.79
+Lamunin|4|4.68|114.72|1
+Liang|1|4.68|114.50|1
+Lumapas||4.85|114.92
+Mentiri|2|4.97|115.02
+Muara|2|5.03|115.07
+Penanjong|4|4.84|114.68
+Pengkalan Batu||4.78|114.83
+Perumahan Negara Panchor||4.97|115.02
+Salambigar|2|4.98|114.99
+Sengkarai|4|4.80|114.65
+Sengkurong|2|4.88|114.83
+Serasa|2|5.02|115.06
+Seria|1|4.61|114.32
+Sinarubai|2|4.84|114.87
+Subok|2|4.89|114.97
+Sungai Hanching|2|4.97|114.98
+Telamba|4|4.73|114.57
+Telisai|4|4.74|114.56
+Tutong|4|4.80|114.65

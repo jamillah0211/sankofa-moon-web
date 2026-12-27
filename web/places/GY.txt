@@ -1,0 +1,23 @@
+America/Guyana|America/Paramaribo
+Barima-Waini|Cuyuni-Mazaruni|Demerara-Mahaica|East Berbice-Corentyne|Essequibo Islands-West Demerara|Mahaica-Berbice|Pomeroon-Supenaam|Potaro-Siparuni|Upper Demerara-Berbice|Upper Takutu-Upper Essequibo
+Anna Regina|6|7.27|-58.48
+Bartica|1|6.41|-58.62
+Corriverton|3|5.93|-57.15|1
+Fort Wellington|5|6.39|-57.60
+Georgetown|2|6.80|-58.16
+Helena Number One|2|6.67|-57.92
+Lethem|9|3.37|-59.80
+Linden|8|6.01|-58.31
+Mabaruma||8.20|-59.78
+Mahaica Village|2|6.68|-57.92
+Mahaicony Village|5|6.57|-57.81
+Mahdia|7|5.28|-59.15
+New Amsterdam|3|6.25|-57.52
+Paradise|2|6.76|-58.00
+Parika|4|6.84|-58.43
+Rose Hall|3|6.26|-57.36
+Rosignol|5|6.27|-57.54
+Skeldon|3|5.87|-57.15|1
+Tuschen|4|6.88|-58.34
+Vreed-en-Hoop|4|6.81|-58.19
+Windsor Forest|4|6.85|-58.24

@@ -1,0 +1,70 @@
+Africa/Harare|Africa/Maputo|Africa/Lusaka
+Bulawayo|Harare|Manicaland|Mashonaland Central|Mashonaland East Province|Mashonaland West|Masvingo Province|Matabeleland North|Matabeleland South Province|Midlands Province
+Banket|5|-17.38|30.40
+Beatrice|4|-18.25|30.85
+Beitbridge|8|-22.22|30.00
+Bindura|3|-17.30|31.33
+Binga|7|-17.62|27.34
+Bulawayo||-20.15|28.58
+Centenary|3|-16.72|31.11
+Chakari|5|-18.06|29.89
+Chegutu|5|-18.13|30.14
+Chimanimani|2|-19.80|32.87|1
+Chinhoyi|5|-17.37|30.20
+Chipinge|2|-20.19|32.62
+Chiredzi|6|-21.05|31.67
+Chirundu|5|-16.03|28.85|2
+Chitungwiza|1|-18.01|31.08
+Chivhu|4|-19.02|30.89
+Concession|3|-17.38|30.95
+Dete|7|-18.62|26.87
+Dorowa Mining Lease|2|-19.07|31.75
+Epworth|1|-17.89|31.15
+Esigodini|8|-20.29|28.92
+Filabusi|8|-20.53|29.29
+Glendale|3|-17.36|31.07
+Gokwe|9|-18.20|28.93
+Gwanda|8|-20.94|29.01
+Gweru|9|-19.45|29.82
+Harare|1|-17.83|31.05
+Harare Western Suburbs|5|-17.84|30.88
+Headlands|2|-18.28|32.05
+Hwange|7|-18.36|26.50
+Insiza|8|-19.78|29.20
+Inyati|7|-19.68|28.85
+Kadoma|5|-18.33|29.92
+Kamativi Mine|7|-18.32|27.06
+Kariba|5|-16.52|28.80|2
+Karoi|5|-16.81|29.69
+Kwekwe|9|-18.93|29.81
+Lalapanzi|9|-19.33|30.18
+Lupane|7|-18.93|27.81
+Macheke|4|-18.14|31.85
+Marondera|4|-18.19|31.55
+Mashava|6|-20.04|30.48
+Masvingo|6|-20.06|30.83
+Mazowe|3|-17.50|30.97
+Mhangura|5|-16.89|30.17
+Mhangura Mine|5|-16.89|30.16
+Mount Darwin|3|-16.77|31.58
+Mount Hampden|4|-17.74|30.94
+Murewa|4|-17.64|31.78
+Mutare|2|-18.97|32.67
+Mutoko|4|-17.40|32.23
+Mvuma|9|-19.28|30.53
+Mvurwi|3|-17.03|30.85
+Norton|5|-17.88|30.70
+Nyanga|2|-18.22|32.75
+Nyazura|2|-18.71|32.17
+Odzi|2|-18.96|32.41
+Penhalonga|2|-18.89|32.70|1
+Plumtree|8|-20.48|27.82
+Raffingora|5|-17.03|30.43
+Redcliff|9|-19.03|29.78
+Rusape|2|-18.53|32.13
+Ruwa|4|-17.89|31.24
+Shamva|3|-17.31|31.58
+Shangani|9|-19.78|29.37
+Shurugwi|9|-19.67|30.01
+Victoria Falls|7|-17.93|25.83
+Zvishavane|6|-20.33|30.07

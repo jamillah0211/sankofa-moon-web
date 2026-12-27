@@ -1,0 +1,175 @@
+Asia/Baghdad
+Al-Qadisiyah|Anbar|Babil|Baghdad|Basra|Dhi Qar|Diyala|Duhok|Erbil|Halabja|Karbala|Kirkuk|Maysan|Muthanna|Najaf|Nineveh|Salah ad Din|Sulaymaniyah|Wasit
+Abī al Khaşīb|4|30.45|47.98
+Abū al-Kahṣīb|4|30.44|47.88
+Abu Gharaq|2|32.53|44.34
+Abū Ghurayb|3|33.31|44.18
+Ad Dawr|16|34.46|43.79
+Ad Dujayl|16|33.85|44.23
+‘Afak||32.06|45.25
+'Ākra|15|36.73|43.88
+Al ‘Abbāsī|11|35.28|43.60
+Al-'Alam|16|34.71|43.70
+Al ‘Amādīyah|7|37.09|43.49
+Al ‘Amārah|12|31.84|47.14
+Al ‘Awjah|16|34.53|43.73
+Al ‘Azīzīyah|18|32.91|45.06
+Al Ba‘āj|15|36.04|41.72
+Al Diwaniyah||31.99|44.93
+Al Fallūjah|1|33.35|43.79
+Al Fāw|4|29.97|48.47
+Al Ḩaḑar|15|35.57|42.73
+Al-Hamdaniya|15|36.27|43.38
+Al Ḩamzah||31.72|44.98
+Al Ḩaqlānīyah|1|34.09|42.36
+Al Hārithah|4|30.58|47.76
+Al Hāshimīyah|2|32.36|44.66
+Al Ḩawījah|11|35.33|43.77
+Al Ḩayy|18|32.17|46.04
+Al Hillah|2|32.46|44.42
+Al Hindīyah|10|32.54|44.22
+‘Alī al Gharbī|12|32.46|46.69
+Al Jabāyish|5|30.97|47.00
+Al Kaḩlā’|12|31.67|47.29
+Al Khāliş|6|33.85|44.52
+Al-Kut|18|32.51|45.82
+Al Madīnah|4|30.96|47.27
+Al Maḩāwīl|2|32.66|44.41
+Al Maḩmūdīyah|3|33.06|44.37
+Al Manādhirah|14|31.91|44.49
+Al Mawşil al Jadīdah|15|36.33|43.11
+Al Maymūnah|12|31.68|46.97
+Al Miqdādīyah|6|33.98|44.94
+Al Mishkhāb|14|31.80|44.49
+Al-Musayab|2|32.78|44.29
+Al-Mūwaffaqiyah|15|36.36|43.33
+Al Qā’im|1|34.39|40.99
+Al-Qāsim|2|32.30|44.68
+Al Qayyārah|15|35.80|43.29
+Al Qurnah|4|31.02|47.43
+AlZwya|16|35.26|43.41
+‘Anah|1|34.37|41.98
+‘Anat al Qadīmah|1|34.47|41.94
+An Nu‘mānīyah|18|32.56|45.41
+‘Aqrah|15|36.76|43.89
+Ar Rifā‘ī|5|31.72|46.11
+Ar Riyāḑ|11|35.27|43.91
+Ar Rumaythah|13|31.53|45.20
+Ar Ruţbah|1|33.04|40.29
+Ash Shāmīyah||31.96|44.60
+Ash Sharqāt|16|35.52|43.23
+Ash Shaţrah|5|31.41|46.17
+Ash Shaykhān|15|36.70|43.35
+As Salmān|13|30.50|44.54
+As Samawah|13|31.33|45.29
+Aş Şuwayrah|18|32.93|44.78
+Aţ Ţārmīyah|3|33.67|44.40
+‘Aynkāwah|8|36.23|43.99
+‘Ayn Tamr|10|32.57|43.49
+Az Zubayr|4|30.39|47.70
+Badrah|18|33.12|45.93
+Baghdad|3|33.34|44.40
+Baḥarkah|8|36.32|44.04
+Balad|16|34.01|44.15
+Baladrūz|6|33.70|45.08
+Bāmarnī|7|37.12|43.27
+Baqubah|6|33.75|44.61
+Barţalah|15|36.35|43.38
+Basrah|4|30.51|47.78
+Batifa|7|37.17|43.01
+Bayjī|16|34.93|43.49
+Baynjiwayn|17|35.62|45.95
+Begova|7|37.24|43.16
+Choman|8|36.64|44.89
+Chwarta|17|35.72|45.57
+Dāqūq|11|35.14|44.45
+Dare Tû|8|36.13|44.05
+Derbendîxan|17|35.11|45.69
+Dêrelûk Devera Nihêliya|7|37.06|43.65
+Derkar|7|37.20|42.82
+Dibis|11|35.67|44.07
+Dihok|7|36.87|42.99
+Dukan|17|35.93|44.96
+Erbil|8|36.19|44.01
+Habhab|6|33.78|44.51
+Ḩadīthah|1|34.14|42.38
+Hajiawa|17|36.24|44.79
+Halabja|9|35.18|45.99
+Halshaw|17|36.21|45.27
+Ḩarir|8|36.55|44.35
+Hawe Ben Alean|16|35.27|43.38
+Hayraw|17|36.13|45.28
+Hetit|7|37.04|43.73
+Hīrān|8|36.28|44.49
+Hīt|1|33.64|42.83
+Ibrāhīm al Khalīl|7|37.14|42.57
+Jamjamāl|17|35.53|44.83
+Kānī Māsī|7|37.23|43.44
+Karbala|10|32.62|44.02
+Kays Qal‘ah|15|36.63|43.30
+Kelar|17|34.63|45.32
+Khalīfān|8|36.61|44.40
+Khāliş|6|33.81|44.53
+Khānaqīn|6|34.35|45.39
+Khasnahzān|8|36.20|44.14
+Khaznah Tabah|15|36.36|43.36
+Kifrī|6|34.69|44.96
+Kirkuk|11|35.47|44.39
+Koysinceq|8|36.08|44.63
+Kuchka|8|37.04|43.85
+Kufa|14|32.05|44.44
+Mandalī|6|33.75|45.56
+Mangêsh|7|37.04|43.10
+Mawet|17|35.90|45.41
+Mêrgasur|8|36.84|44.30
+Mexmur|8|35.78|43.58
+Mosul|15|36.34|43.12
+Nāḩiyat al Fuhūd|5|30.97|46.72
+Nāḩiyat Alī ash Sharqī|12|32.12|46.75
+Nāḩiyat al Iskandarīyah|2|32.89|44.35
+Nāḩiyat ash Shināfīyah||31.58|44.65
+Nāḩiyat ‘Atbah|4|30.48|48.01
+Nāḩiyat Baḩār|4|30.18|48.40
+Nahiyat Ghammas||31.74|44.62
+Nāḩiyat Hīrān|8|36.28|44.49
+Najaf|14|32.03|44.35
+Nasiriyah|5|31.06|46.26
+Pīrmām|8|36.39|44.20
+Qal‘at Şāliḩ|12|31.53|47.29
+Qal‘at Sukkar|5|31.86|46.07
+Qaryat al Lakk|15|36.30|43.26
+Qaryat Manārat Shabak|15|36.32|43.33
+Qeredagh|17|35.31|45.39
+Qeładizê|17|36.18|45.13
+Qushtepe|8|36.01|44.03
+Ramadi|1|33.42|43.31
+Rānyah|17|36.26|44.88
+Rāwah|1|34.48|41.92
+Ṟuwandiz|8|36.61|44.52
+Saddat al Hindīyah|2|32.72|44.28
+Sadr City|3|33.39|44.46
+Şafwān|4|30.12|47.72
+Sāmarrā’|16|34.20|43.89
+Sarājīq|6|34.02|44.74
+Seyid Sadiq|17|35.35|45.87
+Shaqlāwah|8|36.40|44.33
+Shelādiz|7|37.03|43.78
+Shūrash|17|35.52|44.84
+Simele|7|36.86|42.85
+Sīnah|7|36.81|43.04
+Sinjār|15|36.32|41.88
+Soran|8|36.66|44.54
+Sulaymaniyah|17|35.56|45.43
+Sumayl|7|36.86|42.85
+Sūq ash Shuyūkh|5|30.89|46.45
+Tall ‘Afar|15|36.38|42.45
+Tallkayf|15|36.49|43.12
+Taxa Cheya|7|37.04|43.76
+Taxe Cheya Azadiye|7|37.05|43.36
+Tāzah Khūrmātū|11|35.30|44.33
+Tikrīt|16|34.62|43.68
+Ţūz Khūrmātū|16|34.89|44.63
+Umm Qaşr|4|30.04|47.92
+Xebat|8|36.28|43.67
+Zāwītah|7|36.91|43.14
+Zaxo|7|37.15|42.69

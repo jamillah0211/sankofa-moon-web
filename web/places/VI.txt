@@ -1,0 +1,8 @@
+America/St_Thomas
+Saint Croix Island|Saint John Island|Saint Thomas Island
+Altona|2|18.34|-64.95
+Charlotte Amalie|2|18.34|-64.93
+Christiansted||17.75|-64.71
+Cruz Bay|1|18.33|-64.79
+Saint Croix||17.73|-64.75
+Tutu|2|18.34|-64.89

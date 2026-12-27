@@ -1,0 +1,33 @@
+Asia/Makassar|Asia/Dili
+Aileu|Ainaro|Baucau|Bobonaro|Cova Lima|Dili Municipality|Ermera|Lautém|Liquiçá|Manatuto|Manufahi|Oecusse|Viqueque
+Abo|2|-8.63|126.57|1
+Aileu||-8.73|125.57
+Ainaro|1|-8.99|125.51
+Aissirimou||-8.73|125.57
+Atauro|5|-8.27|125.60
+Atsabe|6|-8.93|125.40
+Barique|9|-8.83|126.07|1
+Baukau|2|-8.48|126.46|1
+Bobonaro|3|-9.03|125.33
+Dare|5|-8.59|125.57
+Dili|5|-8.56|125.57
+Fohorem|4|-9.28|125.09
+Gleno|6|-8.72|125.44
+Hatoudo|1|-9.12|125.59
+Irabin de Baixo|12|-8.75|126.70|1
+Lautem|7|-8.36|126.90|1
+Lifau (Pante Makasar)|11|-9.20|124.31
+Likisá|8|-8.59|125.34
+Lospalos|7|-8.52|127.00|1
+Luro|7|-8.54|126.83|1
+Maliana|3|-8.99|125.22
+Manatutu|9|-8.51|126.01|1
+Maubara|8|-8.61|125.21
+Metinaro|5|-8.53|125.74|1
+Pante Makasar|11|-9.20|124.38
+Same|10|-9.00|125.65|1
+Suai|4|-9.31|125.26
+Tilomar|4|-9.34|125.11
+Tutuala|7|-8.39|127.26|1
+Venilale|2|-8.64|126.38|1
+Viqueque|12|-8.86|126.36|1

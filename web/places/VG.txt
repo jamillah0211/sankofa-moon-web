@@ -1,0 +1,4 @@
+America/Tortola
+
+Road Town||18.43|-64.62
+Spanish Town||18.45|-64.43

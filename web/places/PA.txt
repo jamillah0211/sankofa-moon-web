@@ -1,0 +1,645 @@
+America/Panama|America/Costa_Rica
+Bocas del Toro Province|Chiriquí Province|Coclé|Colón|Darién|Embera|Guna Yala|Herrera Province|Los Santos Province|Ngöbe-Buglé Comarca|Panamá|Panamá Oeste Province|Veraguas Province
+Achiote|3|9.22|-80.02
+Achutupo|6|9.20|-77.99
+Agua Buena|8|7.84|-80.40
+Agua de Salud|9|8.50|-81.46
+Aguadulce|2|8.24|-80.54
+Agua Fría Número Uno|4|8.86|-78.20
+Aguas Blancas|2|8.51|-80.31
+Ailigandí|6|9.23|-78.03
+Alanje|1|8.40|-82.56|1
+Alcalde Díaz|10|9.12|-79.56
+Almirante||9.30|-82.40
+Alto Boquete|1|8.74|-82.43
+Alto Caballero|9|8.29|-81.68
+Alto de Jesús|12|8.26|-81.48
+Alto de La Estancia|2|8.59|-80.18
+Alto del Espino|11|8.85|-79.84
+Altos de Güera|8|7.53|-80.62
+Altos de San Francisco|11|8.86|-79.79
+Ancón|10|8.96|-79.55
+Antón|2|8.40|-80.26
+Arco Iris|3|9.34|-79.89
+Arenas|12|7.37|-80.86
+Arosemena|11|8.97|-79.97
+Arraiján|11|8.94|-79.64
+Aserrío de Gariché|1|8.49|-82.79|1
+Atalaya|12|8.04|-80.92
+Ave María|8|7.32|-80.45
+Bágala|1|8.47|-82.53|1
+Bahía Azul|9|9.14|-81.89
+Bahía Honda|8|7.71|-80.45
+Bajo Boquete|1|8.77|-82.43
+Bajo Corral|8|7.61|-80.26
+Bajos de Güera|8|7.54|-80.63
+Bajo Solís|1|8.33|-81.53
+Barnizal|12|8.40|-80.78
+Barranco||9.52|-82.70|1
+Barranco Adentro||9.53|-82.73|1
+Barranco Colorado|2|8.39|-80.64
+Barriales|4|8.59|-78.38
+Barrio Guadalupe|1|8.87|-82.56|1
+Bastimentos||9.35|-82.21
+Bayamón|5|7.97|-78.22
+Bayano|8|7.64|-80.38
+Bejuco|11|8.61|-79.89
+Bella Vista|1|8.21|-81.62
+Bella Vista|8|7.74|-80.23
+Bella Vista|10|8.98|-79.53
+Betania|10|9.01|-79.53
+Bijagual|1|8.51|-82.33
+Bisira|9|8.90|-81.86
+Bisvalles|12|8.18|-81.22
+Boca Chica|1|8.22|-82.22
+Boca de Balsa|9|8.53|-82.03
+Boca de Cupe|4|8.03|-77.59
+Boca del Monte|1|8.36|-82.12
+Boca de Parita|7|8.01|-80.45
+Boca de Río Chiriquí|9|8.84|-81.56
+Boca de Río Indio|3|9.19|-80.19
+Bocas del Toro||9.34|-82.24
+Boquerón|1|8.51|-82.57|1
+Boquerón|12|8.24|-80.86
+Boquete|1|8.78|-82.44
+Boró|12|8.17|-81.30
+Breñón|1|8.63|-82.81|1
+Brujas|10|8.59|-78.53
+Buena Vista|3|9.27|-79.70
+Buenos Aires|9|8.41|-81.48
+Buenos Aires|11|8.63|-79.95
+Bugaba|1|8.49|-82.62|1
+Bugabita Arriba|1|8.53|-82.64|1
+Burica|1|8.03|-82.87|1
+Burunga|11|8.96|-79.67
+Caballero|2|8.55|-80.20
+Cabecera de Cerro Puerco|9|8.31|-81.76
+Cabra Número Uno|10|9.11|-79.33
+Cabuya|2|8.55|-80.17
+Cabuya|7|8.03|-80.63
+Cabuya|11|8.58|-79.92
+Cacao|11|8.76|-80.01
+Cacique|3|9.61|-79.62
+Caimitillo|10|9.16|-79.54
+Caimito|1|8.55|-82.42
+Caimito|2|8.62|-80.24
+Caimito|11|8.82|-79.95
+Calabacito|12|8.25|-81.08
+Caldera|1|8.65|-82.38
+Calidonia|10|8.97|-79.54
+Calidonia|12|7.96|-81.39
+Calobre|12|8.32|-80.84
+Calovébora|12|8.79|-81.21
+Calzada Larga|10|9.17|-79.56
+Camarón Arriba|9|8.39|-82.00
+Cambutal|8|7.27|-80.49
+Camogantí|4|8.04|-77.89
+Cañas|8|7.45|-80.26
+Cañas Gordas|1|8.75|-82.92|1
+Cañaveral|2|8.52|-80.43
+Cañazas|12|8.32|-81.21
+Cañita|10|9.22|-78.90
+Canoa|9|8.44|-81.78
+Canto del Llano|12|8.12|-80.96
+Capellanía|2|8.30|-80.55
+Capira|11|8.76|-79.88
+Cartí Sugtupu|6|9.47|-78.96
+Cascabel|9|8.53|-81.88
+Cativá|3|9.36|-79.83
+Cauchero||9.15|-82.26
+Cedro Arriba|8|7.78|-80.53
+Celmira|1|8.55|-82.80|1
+Cermeño|11|8.74|-79.84
+Cerro Azul|10|9.16|-79.42
+Cerro Banco|9|8.46|-82.03
+Cerro Cama|11|9.03|-79.91
+Cerro Caña|9|8.35|-81.62
+Cerro Iglesia|1|8.29|-81.57
+Cerro Iglesia|9|8.29|-81.80
+Cerro Largo|7|7.84|-80.83
+Cerro Pelado|9|8.16|-81.54
+Cerro Plata|9|8.48|-81.55
+Cerro Plata|12|8.29|-81.37
+Cerro Punta|1|8.85|-82.57|1
+Cerro Silvestre|11|8.94|-79.68
+Cerro Venado|9|8.23|-81.57
+Cerro Viejo|1|8.25|-81.58
+Chacarero|1|8.49|-82.60|1
+Chame|11|8.58|-79.88
+Changuinola||9.43|-82.52|1
+Chepigana|4|8.28|-78.04
+Chepillo|10|8.95|-79.13
+Chepo|10|9.17|-79.10
+Chichica|9|8.36|-81.67
+Chigoré|2|8.53|-80.35
+Chiguirí Arriba|2|8.68|-80.19
+Chilibre|10|9.15|-79.62
+Chimán|10|8.72|-78.63
+Chiriquí|1|8.40|-82.32
+Chiriquí Grande||8.95|-82.12
+Chitré|7|7.96|-80.43
+Chumical|7|7.85|-80.74
+Chupá|8|7.80|-80.57
+Chupampa|7|8.08|-80.78
+Churuquita Chiquita|2|8.57|-80.28
+Churuquita Grande|2|8.60|-80.27
+Ciricito Abajo|11|8.82|-80.07
+Ciricito de Los Sotos|11|8.98|-80.09
+Cochea Abajo|1|8.51|-82.36
+Coclé|2|8.47|-80.42
+Coclecito|3|8.81|-80.56
+Coclé del Norte|3|9.08|-80.57
+Colón|3|9.36|-79.90
+Contadora|10|8.62|-79.04
+Cordillera|1|8.71|-82.60|1
+Coronte|9|8.74|-81.79
+Corozal|5|8.20|-77.60
+Corozal|12|8.08|-81.44
+Cristóbal|3|9.35|-79.90
+Cuango|3|9.57|-79.31
+Cucunatí|4|8.58|-78.26
+Cuipo|3|9.08|-80.05
+Curundú|10|8.97|-79.55
+David|1|8.43|-82.43
+Divalá|1|8.41|-82.71|1
+Dolega District|1|8.57|-82.41
+Dos Ríos|1|8.53|-82.38
+El Alto|12|8.51|-81.04
+El Bale|9|8.35|-81.37
+El Barrero|7|7.93|-80.52
+El Barrito|12|7.96|-80.95
+El Bebedero|8|7.41|-80.46
+El Cacao|8|7.45|-80.40
+El Calabacito|7|7.72|-80.60
+El Cañafístulo|8|7.62|-80.23
+El Caño|2|8.41|-80.52
+El Capurí|7|7.73|-80.64
+El Carate|8|7.73|-80.30
+El Cedro|7|7.69|-80.66
+El Chirú|2|8.40|-80.19
+El Chorrillo|10|8.95|-79.55
+El Cocal|8|7.74|-80.28
+El Cocla|12|8.32|-80.92
+El Coco|2|8.40|-80.35
+El Coco|11|8.88|-79.81
+El Copé (Distrito de La Pintada)|2|8.62|-80.58
+El Copé (Distrito de Olá)|2|8.44|-80.68
+El Cortezo|2|8.35|-80.59
+El Cortezo|8|7.43|-80.63
+El Cristo|2|8.25|-80.62
+El Ejido|8|7.92|-80.38
+El Empalme||9.41|-82.52|1
+El Espinal|8|7.87|-80.32
+El Espino (Distrito de La Chorrera)|11|8.84|-79.85
+El Espino (Distrito de San Carlos)|11|8.48|-80.02
+El Espino Amarillo|8|7.68|-80.44
+El Espino de Santa Rosa|12|8.09|-80.82
+El Giral|3|9.25|-79.69
+El Guabo|3|9.09|-80.08
+El Guásimo|8|7.81|-80.53
+El Hato|8|7.80|-80.38
+El Higo|11|8.45|-80.04
+El Limón|7|8.06|-80.77
+El Macano|8|7.69|-80.41
+El Manantial|8|7.78|-80.24
+El Marañón|12|8.04|-81.21
+El María|12|8.03|-81.44
+El Muñoz|8|7.68|-80.32
+El Nancito|1|8.24|-81.73
+El Pájaro|7|7.95|-80.57
+El Pájaro|12|7.96|-81.12
+El Palmar|1|8.31|-82.85|1
+El Pantano|12|8.53|-81.07
+El Pedregoso|7|7.94|-80.64
+El Pedregoso|8|7.69|-80.33
+El Peñón|12|8.35|-80.97
+El Picador|12|8.38|-81.25
+El Piro|9|8.21|-81.53
+El Porvenir|1|8.23|-81.83
+El Porvenir|6|9.55|-78.95
+El Potrero|2|8.52|-80.52
+El Potrero|12|8.38|-80.80
+El Prado|12|8.24|-81.50
+El Progreso|10|9.26|-79.11
+El Puerto|1|8.22|-81.81
+El Quiteño|1|8.47|-82.39
+El Retiro|2|8.48|-80.16
+El Rincón|7|8.12|-80.62
+El Rincón|12|8.18|-81.43
+El Roble|2|8.17|-80.66
+El Sesteadero|8|7.75|-80.25
+El Silencio||9.39|-82.53|1
+El Tejar|1|8.43|-82.57|1
+El Toro|7|7.75|-80.87
+El Uvito|12|8.12|-80.98
+El Valle de La Unión|3|9.24|-79.66
+Entradero|2|8.57|-80.21
+Escobal|3|9.15|-79.96
+Espavé|11|8.66|-79.87
+Farallón|2|8.36|-80.14
+Finca Blanco|1|8.38|-82.87|1
+Flores|8|7.49|-80.41
+Garachiné|4|8.07|-78.36
+Gatú|12|8.53|-80.96
+Gatún|3|9.29|-79.77
+Gatuncillo|3|9.24|-79.65
+Gobea|3|9.17|-80.25
+Gobernadora|12|7.56|-81.19
+Gómez|1|8.56|-82.74|1
+Gonzalillo|10|9.10|-79.51
+Gonzalo Vásquez|10|8.42|-78.45
+Guabal|1|8.57|-82.54|1
+Guabito||9.49|-82.61|1
+Guacá Arriba|1|8.54|-82.49
+Guadalupe|11|8.86|-79.81
+Gualaca|1|8.53|-82.30
+Guararé|8|7.82|-80.28
+Guararé Arriba|8|7.81|-80.36
+Guarumal|1|8.35|-82.53|1
+Guarumal|12|7.80|-81.26
+Guayabal|1|8.62|-82.58|1
+Guayabito|9|8.54|-81.48
+Guayabito|11|8.55|-80.01
+Güibale|9|8.51|-81.36
+Guzmán|2|8.52|-80.59
+Hato Chamí|9|8.45|-81.77
+Hato Corotú|9|8.34|-81.97
+Hato Culantro|9|8.47|-81.86
+Hato Jobo|9|8.41|-81.89
+Hato Julí|9|8.35|-81.85
+Hato Montaña|11|8.92|-79.74
+Hato Pilón|9|8.40|-81.87
+Horconcitos|1|8.31|-82.15
+Howard|10|8.94|-79.59
+Isla Bastimentos||9.30|-82.13
+Jaqué|4|7.52|-78.16
+Jaramillo Arriba|1|8.79|-82.42
+Jingurudo|5|7.88|-78.08
+Juan Díaz|2|8.46|-80.29
+Juan Díaz|10|9.04|-79.44
+Juay|1|8.29|-81.95
+Kankintú|9|8.85|-81.81
+Kusapín|9|9.18|-81.89
+La Arena (Distrito de Chitré)|7|7.97|-80.46
+La Arena (Distrito de Los Pozos)|7|7.75|-80.59
+La Arenosa|11|9.04|-79.95
+La Boca del Guásimo|3|9.06|-80.33
+La Cabima|10|9.12|-79.53
+La Cabuya|7|7.99|-80.76
+La Carrillo|12|7.97|-80.88
+La Chorrera|11|8.88|-79.78
+La Colorada|8|7.83|-80.56
+La Colorada|10|9.11|-79.41
+La Colorada|12|8.01|-80.98
+La Concepción|1|8.52|-82.62|1
+La Encantada|3|9.10|-80.19
+La Enea|8|7.83|-80.27
+La Ensenada|10|8.37|-78.85
+La Ermita|11|8.46|-80.07
+La Esmeralda|10|8.27|-78.92
+La Esperanza|1|8.41|-82.79|1
+La Espigadilla|8|7.89|-80.39
+La Estrella|1|8.52|-82.67|1
+La Garceana|12|7.94|-81.02
+Lagarterita|11|9.08|-79.91
+La Guinea|10|8.34|-78.93
+La Herradura|11|8.85|-79.81
+Lajamina|8|7.59|-80.13
+Lajas Adentro|1|8.25|-81.88
+Lajas Blancas|5|8.41|-77.81
+Lajas de Tolé|1|8.17|-81.70
+Lajero|9|8.29|-81.77
+La Laguna (Distrito de La Chorrera)|11|9.04|-79.84
+La Laguna (Distrito de San Carlos)|11|8.61|-80.05
+La Laguna|12|8.34|-80.73
+La Laja|8|7.73|-80.25
+La Loma|2|8.17|-80.64
+La Mesa||9.50|-82.68|1
+La Mesa|8|7.66|-80.62
+La Mesa|10|9.18|-79.27
+La Mesa|12|8.15|-81.18
+La Miel|8|7.56|-80.33
+La Mitra|11|8.84|-79.78
+La Montañuela|12|8.02|-80.86
+La Palma|4|8.40|-78.14
+La Palma (Distrito de Guararé)|8|7.73|-80.38
+La Palma (Distrito de Las Tablas)|8|7.69|-80.19
+La Pasera|8|7.80|-80.30
+La Peña|12|8.13|-81.03
+La Pesa|11|8.85|-79.82
+La Pintada|2|8.60|-80.45
+La Raya de Calobre|12|8.22|-80.83
+La Raya de Santa María|12|8.17|-80.82
+Las Cabras|7|7.88|-80.55
+Las Colinas|11|8.55|-80.08
+Las Cruces|8|7.83|-80.43
+Las Cumbres|10|9.09|-79.54
+Las Guabas|7|7.91|-80.81
+Las Guabas|8|7.81|-80.50
+Las Guías Abajo|12|8.20|-80.76
+Las Huacas|12|7.90|-81.14
+Las Huacas del Quije|2|8.47|-80.75
+Las Lajas|1|8.25|-81.87
+Las Lajas|11|8.55|-79.93
+Las Lomas|1|8.43|-82.39
+Las Margaritas|10|9.19|-79.09
+Las Marias|2|8.89|-80.22
+Las Minas|2|8.64|-80.40
+Las Minas|7|7.80|-80.75
+La Soledad|12|7.88|-81.27
+Las Ollas Arriba|11|8.81|-79.90
+Las Palmas|8|7.68|-80.50
+Las Palmas|12|8.14|-81.45
+Las Palmitas|8|7.77|-80.29
+Las Sabanas|2|8.58|-80.68
+Las Tablas|8|7.77|-80.28
+Las Trancas|8|7.74|-80.37
+Las Uvas|11|8.46|-80.00
+Las Zangüengas|11|8.96|-79.87
+La Tiza|8|7.75|-80.29
+La Trinidad|7|7.92|-80.70
+La Tronosa|8|7.44|-80.59
+La Yeguada|12|8.43|-80.86
+Leones Arriba|7|7.77|-80.85
+Leones Arriba|12|7.75|-81.12
+Líbano|11|8.62|-79.83
+Lídice|10|8.75|-79.91
+Limón de Tijeras|7|7.82|-80.92
+Limones|1|8.10|-82.87|1
+Llano Abajo|8|7.79|-80.41
+Llano Bonito|7|7.97|-80.42
+Llano Culebra|1|8.30|-81.61
+Llano de La Cruz|7|7.96|-80.64
+Llano de Piedra|8|7.67|-80.56
+Llano Grande (Distrito de Antón)|2|8.46|-80.23
+Llano Grande (Distrito de La Pintada)|2|8.63|-80.44
+Llano Grande|7|7.97|-80.71
+Llano Grande|12|8.08|-81.13
+Llano Largo|8|7.91|-80.42
+Llano Largo|11|8.84|-79.80
+Llano Marín|2|8.49|-80.33
+Llano Ñopo|9|8.42|-81.62
+Llano Tugrí|9|8.48|-81.71
+Lolá|12|8.09|-81.47
+Loma Yuca|9|8.72|-81.40
+Los Algarrobos|1|8.50|-82.42
+Los Algarrobos|12|8.11|-81.02
+Los Algarrobos Arriba|1|8.52|-82.42
+Los Anastacios|1|8.53|-82.42
+Los Ángeles|1|8.53|-82.20
+Los Ángeles|8|7.88|-80.35
+Los Asientos|8|7.52|-80.13
+Los Canelos|7|8.12|-80.71
+Los Castillos|7|7.99|-80.62
+Los Castillos|12|8.02|-81.12
+Los Cerritos|7|7.80|-80.61
+Los Cerros de Paja|7|7.72|-80.67
+Los Corotúes|12|8.41|-81.10
+Los Higos|12|8.21|-80.86
+Los Llanitos|11|8.60|-80.09
+Los Lotes|10|9.13|-79.29
+Los Naranjos|1|8.79|-82.45
+Los Olivos|8|7.92|-80.49
+Los Pollos|2|8.41|-80.16
+Los Pozos|7|7.79|-80.65
+Los Santos|8|7.93|-80.41
+Los Valles|12|8.45|-81.20
+Macaracas|8|7.73|-80.55
+Manaca Civil|1|8.33|-82.82|1
+Manaca Norte|1|8.34|-82.81|1
+Maraca|9|8.38|-81.73
+Margarita|3|9.33|-79.89
+Mariabé|8|7.58|-80.06
+María Chiquita|3|9.44|-79.75
+Mata del Nance|1|8.45|-82.40
+Mendoza|11|9.02|-79.85
+Metetí|4|8.50|-77.98
+Miguel de La Borda|3|9.15|-80.31
+Miramar||9.00|-82.24
+Miramar|3|9.58|-79.34
+Mirones|9|8.56|-81.73
+Mogollón|8|7.65|-80.46
+Monagrillo|7|7.98|-80.43
+Monjarás|12|8.37|-80.87
+Monte Lirio|1|8.79|-82.82|1
+Montijo|12|7.99|-81.06
+Mortí|4|8.84|-77.98
+Mulatupo|6|8.95|-77.75
+Narganá|6|9.44|-78.59
+Natá|2|8.34|-80.52
+Nombre de Dios|3|9.58|-79.47
+Norteño|9|9.00|-82.31
+Nuario|8|7.53|-80.32
+Nuestro Amo|2|8.45|-80.59
+Nueva Arenosa|11|8.87|-80.00
+Nueva Esperanza|10|9.11|-79.33
+Nueva Gorgona|11|8.55|-79.87
+Nueva Providencia|3|9.26|-79.82
+Nuevo Arraiján|11|8.93|-79.72
+Nuevo Belén|10|9.09|-79.39
+Nuevo Chagres|3|9.24|-80.08
+Nuevo Emperador|11|9.00|-79.73
+Nuevo San Carlitos|1|8.46|-82.44
+Nuevo San Juan|3|9.23|-79.67
+Nuevo Vigía|3|9.24|-79.61
+Ocú|7|7.95|-80.78
+Olá|2|8.42|-80.65
+Oma|9|8.35|-81.80
+Oria Arriba|8|7.51|-80.21
+Pacora|10|9.08|-79.29
+Paja de Sombrero|1|8.69|-82.32
+Palenque|3|9.57|-79.36
+Palmas Bellas|3|9.23|-80.09
+Palmira|1|8.73|-82.46
+Palmira|3|9.55|-79.22
+Palmira|8|7.66|-80.36
+Palmira Centro|1|8.74|-82.45
+Palo Grande|1|8.35|-82.61|1
+Panama City|10|8.99|-79.52
+Paraíso|1|8.66|-82.59|1
+Paraíso|8|7.69|-80.16
+Paredón Arriba|9|8.45|-81.19
+París|7|8.05|-80.55
+Parita|7|8.00|-80.52
+Paritilla|8|7.63|-80.17
+Parque Lefevre|10|9.02|-79.48
+Pásiga|10|8.94|-78.91
+Paso Canoas Arriba|1|8.57|-82.82|1
+Paya|4|7.91|-77.40
+Pedasí|8|7.53|-80.03
+Pedregal|1|8.38|-82.43
+Pedregal|10|9.07|-79.43
+Peña Blanca|8|7.72|-80.28
+Peña Blanca|9|8.47|-81.69
+Peñas Chatas|7|8.02|-80.80
+Penonomé|2|8.52|-80.36
+Perales|8|7.78|-80.32
+Pesé|7|7.91|-80.61
+Piedra Roja|9|8.57|-81.75
+Piedras Gordas|2|8.64|-80.51
+Piedras Gordas|12|8.53|-80.91
+Pilón|12|7.96|-81.07
+Pinogana|4|8.12|-77.68
+Pitaloza Arriba|7|7.64|-80.67
+Plan de Chorcha|9|8.47|-82.16
+Platanillo|4|8.82|-78.38
+Playa Chiquita|3|9.57|-79.29
+Playa Leona|11|8.79|-79.77
+Playón Chico|6|9.31|-78.23
+Plaza de Caisán|1|8.74|-82.82|1
+Pocrí|2|8.26|-80.55
+Pocrí|8|7.66|-80.12
+Ponuga|12|7.88|-80.98
+Portobelillo|7|8.02|-80.60
+Portobelo|3|9.55|-79.66
+Potrerillos Abajo|1|8.65|-82.49
+Potrerillos Arriba|1|8.69|-82.49
+Potrero de Caña|9|8.29|-81.70
+Potrero Grande|11|8.88|-79.83
+Potuga|7|8.07|-80.62
+Progreso|1|8.45|-82.84|1
+Púcuro|4|7.98|-77.49
+Pueblo Nuevo|4|8.15|-78.24
+Pueblo Nuevo|9|8.88|-82.22
+Pueblo Viejo|1|8.25|-81.66
+Puerto Armuelles|1|8.28|-82.86|1
+Puerto Caimito|11|8.87|-79.72
+Puerto Escondido|3|9.19|-80.10
+Puerto Lindo|3|9.61|-79.59
+Puerto Obaldía|6|8.67|-77.42
+Puerto Pilón|3|9.36|-79.79
+Puerto Vidal|12|8.05|-81.60
+Punta Laurel||9.14|-82.13
+Punta Peña||8.92|-82.18
+Punta Róbalo||9.04|-82.25
+Quebrada Bonita Adentro|3|9.30|-79.71
+Quebrada de Loro|9|8.35|-81.92
+Quebrada del Rosario|7|7.71|-80.74
+Quebrada del Rosario Arriba|7|7.72|-80.74
+Quebrada de Oro|12|8.04|-81.39
+Quebrada de Piedra|1|8.10|-81.68
+Quebrada Tula|9|8.84|-82.00
+Quebro|12|7.44|-80.89
+Querévalo|1|8.37|-82.52|1
+Rambala||8.93|-82.18
+Remedios|1|8.23|-81.83
+Rincón|1|8.47|-82.28
+Rincón Hondo|7|7.84|-80.60
+Río Abajo|10|9.02|-79.49
+Río Alejandro|3|9.37|-79.79
+Río Congo|11|8.97|-79.76
+Río de Jesús|12|7.98|-81.16
+Río Duque|3|9.26|-79.68
+Río Grande|2|8.43|-80.49
+Río Grande|9|8.62|-81.30
+Río Grande|12|7.72|-81.33
+Río Hato|2|8.38|-80.17
+Río Hondo|8|7.71|-80.36
+Río Luís|12|8.68|-81.22
+Río Rita|3|9.31|-79.79
+Río Sereno|1|8.82|-82.86|1
+Rodeo Viejo|12|8.12|-81.32
+Rovira Arriba|1|8.64|-82.50|1
+Sabana Grande|7|7.88|-80.64
+Sabana Grande|8|7.84|-80.37
+Sabanitas|3|9.35|-79.81
+Salto Dupí|9|8.35|-81.89
+Salud|3|9.21|-80.13
+San Andrés|1|8.60|-82.72|1
+San Antonio|10|9.17|-79.55
+San Antonio|12|8.07|-80.93
+San Bartolo|12|8.21|-81.28
+San Carlos|1|8.52|-82.50|1
+San Carlos|11|8.47|-79.96
+San Felipe|10|8.95|-79.54
+San Félix|1|8.29|-81.87
+San Francisco|10|8.99|-79.51
+San Francisco (Distrito de San Francisco)|12|8.25|-80.97
+San Francisco (Distrito de Soná)|12|8.06|-81.37
+San Ignacio de Tupile|6|9.30|-78.16
+San Isidro|1|8.53|-82.83|1
+San José|8|7.68|-80.24
+San José (Distrito de Arraiján)|11|8.93|-79.73
+San José (Distrito de San Carlos)|11|8.54|-79.92
+San José (Distrito de Calobre)|12|8.47|-80.80
+San José (Distrito de Cañazas)|12|8.37|-81.42
+San Juan|1|8.28|-82.00
+San Juan|12|8.30|-81.01
+San Juan Bautista|7|7.96|-80.42
+San Juan de Dios|2|8.55|-80.23
+San Lorenzo|1|8.31|-82.10
+San Marcelo|12|8.27|-81.15
+San Miguel|10|8.46|-78.94
+San Miguelito|10|9.05|-79.47
+San Pablo Nuevo|1|8.43|-82.50|1
+San Pablo Viejo Abajo|1|8.45|-82.50|1
+San Pedro del Espino|12|8.14|-81.08
+Santa Ana Arriba|8|7.93|-80.36
+Santa Catalina|9|8.78|-81.34
+Santa Clara|1|8.83|-82.78|1
+Santa Clara|11|9.03|-79.75
+Santa Cruz (Distrito de Renacimiento)|1|8.65|-82.76|1
+Santa Cruz (Distrito de San Félix)|1|8.24|-81.91
+Santa Fé|4|8.66|-78.16
+Santa Fe|12|8.51|-81.08
+Santa Isabel|3|9.54|-79.20
+Santa Lucía|1|8.23|-81.83
+Santa María|7|8.11|-80.66
+Santa Marta|1|8.52|-82.70|1
+Santa Rita|2|8.50|-80.19
+Santa Rita|11|8.86|-79.88
+Santa Rita Arriba|3|9.33|-79.79
+Santa Rosa|1|8.60|-82.68|1
+Santa Rosa Número Uno|11|8.87|-80.10
+Santiago de Veraguas|12|8.10|-80.98
+Santo Domingo|1|8.51|-82.71|1
+Santo Domingo|8|7.75|-80.24
+Santo Tomás|1|8.40|-82.65|1
+San Vicente|10|9.12|-79.60
+San Vicente de Bique|11|8.92|-79.67
+Sardinilla|3|9.30|-79.64
+Setegantí|4|8.29|-78.09
+Sioguí Abajo|1|8.48|-82.66|1
+Sioguí Arriba|1|8.54|-82.68|1
+Sitio Prado|9|8.37|-81.58
+Soloy|9|8.50|-82.07
+Soná|12|8.01|-81.32
+Sorá|11|8.63|-80.01
+Sortová|1|8.55|-82.65|1
+Tebario|12|7.72|-80.97
+Tijeras|1|8.47|-82.55|1
+Tinajas|1|8.56|-82.46
+Toabré|2|8.65|-80.32
+Tobobe|9|9.12|-81.83
+Tocumen|10|9.09|-79.38
+Tolé|1|8.24|-81.67
+Tonosí|8|7.41|-80.44
+Tortí|10|8.92|-78.40
+Toza|2|8.35|-80.64
+Tres Quebradas|8|7.84|-80.41
+Tubualá|6|9.51|-79.04
+Tucutí|4|7.96|-77.93
+Unión Chocó|5|8.08|-77.54
+Unión de Azuero|10|9.16|-79.17
+Unión Santeña|10|8.84|-78.65
+Ustupo|6|9.13|-77.93
+Utirá|12|7.97|-81.22
+Valle de Las Minas|1|8.66|-82.22
+Valle de Riscó||9.23|-82.43
+Valle Rico|8|7.62|-80.35
+Vallerriquito|8|7.62|-80.32
+Veladero|1|8.23|-81.65
+Veracruz|11|8.89|-79.62
+Viento Frío|3|9.58|-79.41
+Viguí|12|8.34|-81.50
+Villa Carmen|11|8.80|-79.87
+Villa Lourdes|8|7.81|-80.47
+Villa Rosario|11|8.78|-79.87
+Villa Unida|10|9.19|-79.62
+Vista Alegre|11|8.93|-79.70
+Vista Hermosa|2|8.53|-80.37
+Vista Hermosa|10|9.12|-79.36
+Volcán|1|8.78|-82.64|1
+Yape|5|8.10|-77.60
+Yaviza|4|8.16|-77.69
+Zapotillo|12|8.01|-81.51

@@ -1,0 +1,5 @@
+America/Montserrat
+Saint Anthony|Saint Peter
+Brades|1|16.79|-62.21
+Plymouth||16.71|-62.21
+Saint Peters|1|16.77|-62.22

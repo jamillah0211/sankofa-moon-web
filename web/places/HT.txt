@@ -1,0 +1,111 @@
+America/Port-au-Prince|America/Santo_Domingo|America/Havana
+Artibonite|Centre|Grand'Anse|Nippes|Nord|Nord-Est|Nord-Ouest|Ouest|Sud|Sud-Est
+Acul du Nord|4|19.68|-72.32
+Anse à Galets|7|18.83|-72.87
+Anse-à-Pitre|9|18.05|-71.75|1
+Anse-à-Veau|2|18.50|-73.34
+Anse Rouge||19.63|-73.06
+Aquin|8|18.28|-73.39
+Arcahaie|6|19.82|-72.92
+Arcahaie|7|18.77|-72.51
+Bahon|4|19.47|-72.11
+Baie de Henne|6|19.66|-73.21|2
+Baradères|3|18.48|-73.64
+Belle-Anse|9|18.24|-72.07|1
+Bombardopolis|6|19.69|-73.34|2
+Borgne|4|19.85|-72.52
+Cabaret|7|18.74|-72.42
+Cap-Haïtien|4|19.76|-72.20
+Caracol|5|19.69|-72.02
+Carice|5|19.38|-71.83
+Carrefour|7|18.53|-72.40
+Cavaillon|8|18.30|-73.65
+Cayes-Jacmel|9|18.23|-72.40
+Cerca la Source|1|19.17|-71.79
+Chambellan|2|18.55|-74.31
+Chantal|8|18.20|-73.89
+Chardonnière|8|18.27|-74.17
+Cité Soleil|7|18.58|-72.34
+Corail|2|18.57|-73.89
+Cornillon|7|18.68|-71.95|1
+Croix-des-Bouquets|7|18.58|-72.23
+Dame-Marie|2|18.56|-74.42
+Delmas|7|18.54|-72.30
+Dérac|5|19.65|-71.81
+Désarmes||18.99|-72.39
+Dessalines||19.26|-72.52
+Dondon|4|19.53|-72.24
+Ennery||19.48|-72.49
+Ferrier|5|19.62|-71.78
+Fond Bassin Bleu|6|19.79|-72.80
+Fond des Blancs|8|18.28|-73.13
+Fond Parisien|7|18.51|-71.98|1
+Fonds Verrettes|7|18.40|-71.86|1
+Fort Liberté|5|19.66|-71.84
+Gonaïves||19.45|-72.69
+Grande Rivière du Nord|4|19.58|-72.17
+Grande Saline||19.27|-72.77
+Grand Gosier|9|18.19|-71.92|1
+Grangwav|7|18.43|-72.77
+Gressier|7|18.54|-72.53
+Gros Morne||19.67|-72.68
+Hinche|1|19.14|-72.01
+Jacmel|9|18.24|-72.54
+Jean-Rabel|6|19.85|-73.19|2
+Jérémie|2|18.65|-74.12
+Kenscoff|7|18.45|-72.28
+Kotdefè|9|18.19|-73.00
+Koto|8|18.21|-74.04
+Lascahobas|1|18.83|-71.94
+Lenbe|4|19.71|-72.40
+Léogâne|7|18.51|-72.63
+Les Abricots|2|18.65|-74.31
+Les Anglais|8|18.31|-74.22
+Les Cayes|8|18.19|-73.75
+Les Irois|2|18.40|-74.45
+Limonade|4|19.67|-72.12
+Marigot|9|18.23|-72.32
+Marmelade||19.52|-72.36
+Mayisad|1|19.18|-72.14
+Milot|4|19.61|-72.21
+Miragoâne|3|18.45|-73.09
+Mirebalais|1|18.83|-72.10
+Môle Saint-Nicolas|6|19.81|-73.38|2
+Montòrganize|5|19.41|-71.78
+Moron|2|18.56|-74.26
+Ouanaminthe|5|19.55|-71.72
+Perches|5|19.52|-71.92
+Pétionville|7|18.51|-72.29
+Petite Anse|6|19.63|-73.15|2
+Petite Rivière de Nippes|3|18.48|-73.23
+Petit Trou de Nippes|3|18.53|-73.51
+Phaëton|5|19.68|-71.90
+Pignon|4|19.34|-72.12
+Pilate|4|19.67|-72.55
+Plaine du Nord|4|19.68|-72.27
+Plaisance|4|19.60|-72.47
+Port-à-Piment|8|18.25|-74.10
+Port-au-Prince|7|18.54|-72.34
+Port-de-Paix|6|19.94|-72.83
+Port-Margot|4|19.75|-72.43
+Quartier Morin|4|19.70|-72.16
+Ranquitte|4|19.41|-72.08
+Roche-à-Bateau|8|18.18|-74.00
+Saint-Louis du Nord|6|19.93|-72.72
+Saint-Louis du Sud|8|18.26|-73.55
+Saint-Marc||19.11|-72.70
+Saint-Michel de l'Atalaye||19.37|-72.33
+Saint-Raphaël|4|19.44|-72.20
+Sassier|2|18.58|-74.12
+Sources Chaudes|2|18.48|-74.29
+Terrier Rouge|5|19.64|-71.95
+Thiotte|9|18.24|-71.84|1
+Thomassique|1|19.08|-71.84
+Thomazeau|7|18.65|-72.09|1
+Thomonde|1|19.02|-71.96
+Tiburon|8|18.33|-74.40
+Tigwav|7|18.43|-72.87
+Ti Port-de-Paix|6|19.93|-72.83
+Torbeck|8|18.16|-73.81
+Trou du Nord|5|19.62|-72.02
+Verrettes||19.05|-72.47

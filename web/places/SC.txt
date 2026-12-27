@@ -1,0 +1,28 @@
+Indian/Mahe
+|Anse Boileau|Anse Royale|Anse-aux-Pins|Baie Lazare|Baie Sainte Anne|Beau Vallon|Bel Air|Bel Ombre|Cascade|Glacis|Grand Anse Mahe|Grand Anse Praslin|La Digue and Inner Islands|La Rivière Anglaise|Les Mamelles|Mont Buxton|Mont Fleuri|Pointe La Rue|Port Glaud|Roche Caiman|Saint Louis|Takamaka
+Anse aux Pins|3|-4.69|55.52
+Anse Boileau|1|-4.72|55.48
+Anse Royale|2|-4.73|55.52
+Baie Lazare|4|-4.75|55.48
+Baie Sainte Anne|5|-4.32|55.75
+Beau Vallon|6|-4.62|55.43
+Bel Air|7|-4.63|55.45
+Bel Ombre|8|-4.62|55.42
+Cascade|9|-4.67|55.50
+English River|14|-4.61|55.45
+Glacis|10|-4.58|55.44
+Grand'Anse|11|-4.67|55.47
+Grand'Anse|12|-4.33|55.72
+La Digue|13|-4.36|55.84
+La Passe|13|-4.35|55.83
+Les Mamelles|15|-4.65|55.47
+Mont Buxton|16|-4.62|55.45
+Mont Fleuri|7|-4.63|55.45
+Perseverance||-4.60|55.46
+Plaisance|17|-4.64|55.46
+Pointe La Rue|18|-4.67|55.51
+Port Glaud|19|-4.66|55.42
+Roche Caïman|20|-4.64|55.47
+Saint Louis|21|-4.62|55.44
+Takamaka|22|-4.77|55.50
+Victoria|14|-4.62|55.46

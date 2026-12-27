@@ -1,0 +1,103 @@
+America/Jamaica
+Clarendon|Hanover|Kingston|Manchester|Portland Parish|Saint Andrew Parish|Saint Ann Parish|Saint Catherine Parish|Saint James Parish|Saint Mary Parish|Saint Thomas Parish|St. Elizabeth|Trelawny Parish|Westmoreland
+Above Rocks|7|18.11|-76.88
+Albert Town|12|18.29|-77.54
+Alexandria|6|18.31|-77.35
+Alligator Pond|3|17.87|-77.57
+Anchovy|8|18.41|-77.93
+Annotto Bay|9|18.27|-76.77
+Balaclava|11|18.17|-77.64
+Bamboo|6|18.39|-77.26
+Barbican|1|18.45|-78.10
+Barrett Town|8|18.51|-77.80
+Bath|10|17.95|-76.35
+Bethel Town|13|18.30|-77.95
+Black River|11|18.03|-77.85
+Bluefields|13|18.17|-78.03
+Bog Walk|7|18.10|-77.01
+Buff Bay|4|18.23|-76.66
+Bull Savannah|11|17.89|-77.59
+Cambridge|8|18.31|-77.90
+Cascade|1|18.40|-78.10
+Chapelton||18.08|-77.27
+Clarks Town|12|18.42|-77.55
+Coleyville|3|18.21|-77.51
+Constant Spring|5|18.05|-76.79
+Dalvey|10|17.91|-76.25
+Darliston|13|18.24|-77.98
+Discovery Bay|6|18.46|-77.40
+Duncans|12|18.47|-77.54
+Easington|10|17.92|-76.59
+Ewarton|7|18.18|-77.09
+Falmouth|12|18.49|-77.66
+Gayle|9|18.33|-77.01
+Golden Grove|10|17.93|-76.27
+Gordon Town|5|18.04|-76.72
+Grange Hill|13|18.31|-78.18
+Half Way Tree|5|18.01|-76.80
+Hayes||17.88|-77.24
+Hope Bay|4|18.20|-76.57
+Islington|9|18.31|-76.85
+Kellits||18.17|-77.23
+Kingston|2|18.00|-76.79
+Lacovia|11|18.09|-77.77
+Limit||18.15|-77.47
+Linstead|7|18.14|-77.03
+Lionel Town||17.81|-77.24
+Little London|13|18.25|-78.22
+Lluidas Vale|7|18.13|-77.15
+Lucea|1|18.45|-78.17
+Maggotty|11|18.16|-77.76
+Malvern|11|17.97|-77.70
+Manchioneal|4|18.04|-76.28
+Mandeville|3|18.04|-77.51
+Maroon Town|8|18.34|-77.80
+Mavis Bank|5|18.03|-76.66
+May Pen||17.96|-77.25
+Mona Heights|5|18.01|-76.75
+Moneague|6|18.28|-77.11
+Montego Bay|8|18.47|-77.92
+Moore Town|4|18.08|-76.43
+Morant Bay|10|17.88|-76.41
+Mountain View Gardens|5|17.99|-76.77
+Nain|11|17.97|-77.61
+Negril|13|18.27|-78.35
+New Kingston|5|18.01|-76.78
+Ocho Rios|6|18.41|-77.10
+Old Harbour|7|17.94|-77.11
+Old Harbour Bay|7|17.91|-77.10
+Oracabessa|9|18.40|-76.95
+Orange Bay|1|18.37|-78.31
+Penwood|5|18.01|-76.83
+Petersfield|13|18.26|-78.07
+Point Hill|7|18.09|-77.11
+Port Antonio|4|18.18|-76.45
+Port Maria|9|18.37|-76.89
+Portmore|7|17.97|-76.89
+Port Royal|2|17.94|-76.84
+Porus|3|18.04|-77.41
+Quickstep|12|18.25|-77.70
+Race Course||17.84|-77.29
+Richmond|9|18.25|-76.89
+Riversdale|7|18.17|-76.96
+Rocky Point||17.77|-77.26
+Runaway Bay|6|18.46|-77.34
+Saint Ann’s Bay|6|18.44|-77.20
+Sandy Bay|1|18.45|-78.07
+Santa Cruz|11|18.05|-77.70
+Savanna-la-Mar|13|18.22|-78.13
+Seaforth|10|17.94|-76.46
+Sherwood Content|12|18.39|-77.63
+Siloah|11|18.17|-77.70
+Southfield|11|17.89|-77.67
+Spanish Town|7|17.99|-76.96
+Stony Hill|5|18.08|-76.79
+Torrington Park|5|17.99|-76.79
+Tower Hill|5|18.01|-76.65
+Trinity Ville|10|17.96|-76.51
+Ulster Spring|12|18.31|-77.52
+Wakefield|12|18.41|-77.72
+Whitehouse|13|18.09|-77.97
+Whithorn|13|18.26|-78.03
+Williamsfield|3|18.07|-77.47
+Yallahs|10|17.87|-76.56

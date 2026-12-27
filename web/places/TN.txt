@@ -1,0 +1,287 @@
+Africa/Tunis|Africa/Algiers
+Ariana Governorate|Ben Arous Governorate|Bizerte Governorate|Béja Governorate|Gabès Governorate|Gafsa|Jendouba Governorate|Kairouan|Kasserine Governorate|Kebili Governorate|Kef Governorate|Mahdia Governorate|Manouba|Medenine Governorate|Monastir Governorate|Nabeul Governorate|Sfax Governorate|Sidi Bouzid Governorate|Siliana Governorate|Sousse Governorate|Tataouine|Tozeur Governorate|Tunis Governorate|Zaghouan Governorate
+Agareb|16|34.74|10.53
+Ailet Jridani|7|35.10|10.03
+Aïne Draham|6|36.78|8.69
+Ain Jaloulah|7|35.80|9.80
+Ajim|13|33.73|10.76
+Akouda|19|35.87|10.57
+Al Matlīn|2|37.25|10.05
+Amiret El Fhoul|14|35.44|10.83
+Amiret Hajjaj|14|35.50|10.82
+Amiret Touazra|14|35.49|10.76
+Aousja|2|37.14|10.10
+Ar Rudayyif|5|34.38|8.16
+Aryanah||36.86|10.19
+As Sanad|5|34.46|9.26
+As Sars|10|36.08|9.02
+Banbalah|14|35.70|10.80
+Béja|3|36.73|9.18
+Bekalta|14|35.62|10.99
+Bembla et Mnara|14|35.70|10.80
+Ben Aoun|17|34.85|9.14
+Ben Arous|1|36.75|10.22
+Ben Gardane|13|33.14|11.22
+Beni Hassane|14|35.57|10.81
+Beni Khalled|15|36.65|10.59
+Beni Kheddache|13|33.25|10.20
+Beni Khiar|15|36.47|10.78
+Ben Metir|6|36.75|8.75
+Bennane Bodheur|14|35.68|10.84
+Bir Ali Ben Khalifa|16|34.74|10.09
+Bir el Hafey|17|34.93|9.19
+Bir Lahmar|20|33.15|10.37
+Bir M’cherga|23|36.52|9.96
+Bizerte|2|37.27|9.87
+Borj Cedria|1|36.70|10.39
+Borj el Amri|12|36.71|9.88
+Borj Mejen Bel Abbès|8|34.75|8.52
+Bou Arada|18|36.35|9.62
+Bou Arkoub|15|36.54|10.55
+Bou Attouche|4|33.90|9.78
+Bou Chemma|4|33.90|10.06
+Bou Ficha|19|36.30|10.45
+Bou Hadjar|14|35.68|10.87
+Bou Merdès|11|35.46|10.73
+Boumhel El Bassatine|1|36.73|10.23
+Bou Salem|6|36.61|8.97
+Carthage|22|36.86|10.33
+Chebba|11|35.24|11.12
+Chebika|21|34.32|7.94|1
+Chehimet Nord|11|35.43|10.39
+Chenini Nahal|4|33.87|10.06
+Cheylus|23|36.56|10.06
+Chorbane|11|35.29|10.39
+Dahmani|10|35.94|8.83
+Dar Ali Ben Hassene|14|35.50|10.70
+Dar Chabanne|15|36.47|10.75
+Dar el Haj Taïeb|16|34.78|10.74
+Dar Haj Ahmed Ben Ameur|7|35.67|9.97
+Dar Ouled Khalifa|8|35.35|8.62
+Degache|21|33.98|8.21
+Dehiba|20|32.01|10.70
+Den Den|12|36.81|10.11
+Djebel Abiod|3|36.98|9.08
+Djebeniana|16|35.03|10.91
+Djebibina|23|36.12|10.10
+Djemmal|14|35.62|10.76
+Douane|15|36.45|10.76
+Douar Hicher|12|36.83|10.09
+Douar Tindja|2|37.17|9.75
+Douz|9|33.47|9.02
+El Abadlia|17|35.14|9.85
+El Ain|16|34.80|10.78
+El Ala|7|35.61|9.56
+El Alia|2|37.17|10.03
+El Amra|17|35.15|9.28
+El Aroussa|18|36.38|9.45
+El Bahira|11|35.33|11.00
+El Battan|12|36.80|9.84
+El Borma|20|31.69|9.21|1
+El Fahs|23|36.37|9.91
+El Golaa|9|33.48|9.01
+El Guetar|5|34.34|8.95
+El Hamma|4|33.89|9.80
+El-Hamma-Djerid|21|34.01|8.15
+El Haouaria|15|37.05|11.01
+El Jem|11|35.30|10.72
+El Kef|10|36.17|8.70
+El Ksar|5|34.40|8.80
+El Ksour|10|35.90|8.88
+El Maamoura|15|36.46|10.81
+El Maknassi|17|34.60|9.61
+El Masdour|14|35.68|10.73
+El Mgarsa|13|33.82|10.99
+El Mida|15|36.73|10.86
+El Mourouj|1|36.71|10.21
+Enfidha|19|36.14|10.38
+Er Regueb|17|34.86|9.79
+Erriadh|13|33.82|10.85
+Es Somaa|15|36.54|10.78
+Ettadhamen||36.83|10.11
+Ez Zahra|1|36.75|10.31
+Ezzouhour|19|35.79|10.58
+Feriana|8|34.95|8.57
+Fernana|6|36.66|8.70
+Fouchana|1|36.70|10.17
+Gabès|4|33.88|10.10
+Gafour|18|36.32|9.32
+Gafsa|5|34.42|8.78
+Galaat el Andeless||37.06|10.12
+Ghardimaou|6|36.45|8.44
+Ghomrassen|20|33.06|10.34
+Ghraiba|16|34.50|10.21
+Goubellat|3|36.54|9.66
+Gremda|16|34.79|10.72
+Grombalia|15|36.60|10.50
+Haffouz|7|35.63|9.68
+Haïdra|8|35.57|8.44
+Hajeb el Aïoun|7|35.40|9.54
+Hamadet el Kebalou|14|35.50|10.87
+Hammam el Rhezez|15|36.87|11.11
+Hammamet|15|36.40|10.62
+Hammam-Lif|1|36.73|10.34
+Hammam Sousse|19|35.86|10.60
+Harqalah|19|36.03|10.51
+Hebira|11|35.17|10.23
+Hencha|16|35.12|10.74
+Hennchir Ksar Rhaleb|15|36.98|11.05
+Houmt Souk|13|33.88|10.86
+Jedeïda|12|36.83|9.92
+Jedelienne|8|35.59|9.06
+Jemna|9|33.58|9.01
+Jendouba|6|36.50|8.78
+Jerissa|10|35.85|8.63
+Jilma|17|35.27|9.42
+Kairouan|7|35.68|10.10
+Kalaa Srira|19|35.82|10.56
+Kalaat es Senam|10|35.77|8.34
+Kalaat Khasba|10|35.66|8.59
+Kasserine|8|35.17|8.84
+Kebili|9|33.70|8.97
+Kelaa Kebira|19|35.87|10.54
+Kélibia|15|36.85|11.09
+Kellabine|16|34.71|11.21
+Kerker|11|35.48|10.64
+Kesra|18|35.81|9.36
+Khledia|1|36.65|10.19
+Khunays|14|35.72|10.82
+Kondhar|19|35.93|10.30
+Korba|15|36.58|10.86
+Korbous|15|36.82|10.57
+Ksar Hellal|14|35.65|10.89
+Ksiba|19|35.77|10.63
+Ksibet el Mediouni|14|35.69|10.84
+Ksour Essaf|11|35.42|10.99
+La Goulette|22|36.82|10.31
+La Marsa|22|36.88|10.32
+La Mohammedia|22|36.67|10.16
+La Mornaghia|12|36.76|10.02
+La Sebala du Mornag|1|36.68|10.29
+Le Bardo|22|36.81|10.13
+Le Kram|22|36.84|10.32
+Le Krib|18|36.33|9.14
+Lemta|14|35.67|10.88
+Maagoula|3|36.71|9.21
+Maatmeur|14|35.75|10.69
+Mahdia|11|35.50|11.06
+Mahires|16|34.53|10.50
+Maktar|18|35.86|9.20
+Manouba|12|36.81|10.10
+Mareth|4|33.62|10.29
+Mateur|2|37.04|9.67
+Matmata|4|33.54|9.97
+M’dhilla|5|34.25|8.75
+Medenine|13|33.35|10.51
+Medjez el Bab|3|36.65|9.61
+Mégrine|22|36.77|10.24
+Melloulèche|11|35.17|11.04
+Mennzel Bou Zelfa|15|36.68|10.58
+Menzel Abderhaman|2|37.24|9.86
+Menzel Bourguiba|2|37.15|9.79
+Menzel Bouzaiane|17|34.57|9.43
+Menzel Chaker|16|34.96|10.37
+Menzel Ennour|14|35.67|10.78
+Menzel Fersi|14|35.55|10.87
+Menzel Hayet|14|35.54|10.57
+Menzel Heurr|15|36.73|10.96
+Menzel Jemil|2|37.24|9.91
+Menzel Kamel|14|35.62|10.67
+Menzel M’heri|7|35.42|9.85
+Menzel Salem|10|35.86|8.48
+Menzel Temime|15|36.78|10.99
+Messadine|19|35.76|10.60
+Metlaoui|5|34.32|8.40
+Métouia|4|33.96|10.00
+Mezzouna|17|34.58|9.84
+Midoun|13|33.81|10.99
+Mnihla||36.85|10.11
+Moknine|14|35.63|10.90
+Monastir|14|35.78|10.83
+Moularès|5|34.49|8.27
+Msaken|19|35.73|10.58
+Nabeul|15|36.46|10.74
+Nasrallah|7|35.36|9.83
+Nefta|21|33.87|7.88
+Nibbar|10|36.29|8.77
+Nouvelle Matmata|4|33.63|10.06
+Ouardenine|14|35.71|10.67
+Oued Lill|12|36.83|10.04
+Ouerdanine|14|35.69|10.68
+Ousseltia|7|35.85|9.59
+Port el Kantaoui|19|35.89|10.59
+Radès|1|36.77|10.27
+Rafrāf|2|37.19|10.18
+Rass el Djebel|2|37.22|10.13
+Rawad||36.89|10.19
+Rejiche|11|35.47|11.04
+Remada|20|32.32|10.40
+Rhar el Melah|2|37.17|10.19
+Rhennouch|4|33.94|10.06
+Robâa Ouled Yahia|18|36.09|9.57
+Rohia|8|35.65|9.05
+Rouhia|18|35.70|9.15
+Sahline|14|35.75|10.71
+Sakiet ed Daier|16|34.79|10.81
+Sakiet ez Zit|16|34.80|10.76
+Sakiet Sidi Youssef|10|36.22|8.36|1
+Salakta|11|35.39|11.04
+Sbeitla|8|35.23|9.12
+Sbiba|8|35.54|9.07
+Sbikha|7|35.93|10.02
+Seïada|14|35.67|10.89
+Sejenane|2|37.06|9.24
+Sfax|16|34.74|10.76
+Sidi Abid|16|34.70|10.70
+Sidi Alouane|11|35.38|10.94
+Sidi Ameur|14|35.75|10.70
+Sidi Amor Bou Hajela|7|35.40|10.05
+Sidi Ben Nour|14|35.53|10.92
+Sidi Bou Ali|19|35.96|10.47
+Sidi Bou Rouis|18|36.18|9.12
+Sidi Bou Said|22|36.87|10.34
+Sidi Bouzid|17|35.04|9.48
+Sidi el Hani|19|35.67|10.32
+Sīdī Ḥusayn|22|36.76|10.12
+Sidi Tabet||36.91|10.04
+Siliana|18|36.08|9.37
+Skanes|14|35.77|10.79
+Skhira|16|34.30|10.07
+Soliman|15|36.70|10.49
+Souassi|11|35.34|10.55
+Souk Lahad|9|33.78|8.86
+Sousse|19|35.83|10.64
+Sukrah||36.88|10.25
+Tabarka|6|36.95|8.76
+Tabursuq|3|36.46|9.25
+Tajerouine|10|35.89|8.55
+Takelsa|15|36.78|10.63
+Tamaghzah|21|34.39|7.94|1
+Tataouine|20|32.93|10.45
+Tazarka|15|36.55|10.84
+Teboulba|14|35.64|10.97
+Teboulbou|4|33.85|10.11
+Tebourba|12|36.83|9.84
+Testour|3|36.55|9.44
+Thala|8|35.57|8.67
+Thelepte|8|34.98|8.59
+Tinja|2|37.16|9.76
+Touiref|10|36.34|8.59
+Touza|14|35.64|10.83
+Tozeur|21|33.92|8.13
+Tunis|22|36.82|10.17
+Wadhraf|4|33.98|9.97
+Wadi Maliz|6|36.47|8.55
+Zaafrane|9|33.44|8.92
+Zaghouan|23|36.40|10.14
+Zahānah|2|37.04|10.04
+Zaouiat Djedidi|15|36.64|10.57
+Zaouiet Azmour|15|36.92|11.01
+Zaouiet Kountech|14|35.63|10.77
+Zaouiet Medien|3|36.77|9.09
+Zaouiet Sousse|19|35.79|10.63
+Zarat|4|33.67|10.35
+Zarzis|13|33.50|11.11
+Zeramedine|14|35.58|10.73
+Zouila|11|35.50|11.06
+Zriba-Village|23|36.34|10.25

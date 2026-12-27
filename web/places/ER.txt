@@ -1,0 +1,20 @@
+Africa/Asmara|Africa/Addis_Ababa
+Anseba|Debub|Gash-Barka|Maekel|Northern Red Sea|Southern Red Sea
+Adi Keyh|1|14.84|39.38
+Af’abet|1|16.19|38.69
+Ak’ordat|2|15.55|37.88
+Āreza|1|14.93|38.57
+Asmara|3|15.34|38.93
+Assab|5|13.01|42.74
+Badme|2|14.73|37.80|1
+Barentu|2|15.11|37.59
+Dbarwa|1|15.10|38.83
+Dehalak’ Kebīr|4|15.68|40.02
+Dek’emhāre|1|15.07|39.05
+Edd|5|13.93|41.69
+Himora|2|14.30|36.61
+Keren||15.78|38.45
+Mai-Mne|1|14.55|38.50
+Massawa|4|15.61|39.47
+Mendefera|1|14.89|38.82
+Teseney|2|15.11|36.66

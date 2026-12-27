@@ -1,0 +1,36 @@
+Atlantic/Reykjavik
+Capital Region|East|Northeast|Northwest|South|Southern Peninsula|West|Westfjords
+Akranes|6|64.32|-22.07
+Akureyri|2|65.68|-18.09
+Álftanes||64.10|-22.02
+Borgarnes (Borgarbyggð)|6|64.54|-21.92
+Dalvík|2|65.97|-18.53
+Egilsstaðir|1|65.27|-14.39
+Eskifjörður|1|65.07|-14.02
+Garðabær||64.09|-21.92
+Garður|5|64.07|-22.65
+Grindavík|5|63.84|-22.44
+Hafnarfjörður||64.07|-21.94
+Höfn|1|64.25|-15.21
+Hveragerði|4|64.00|-21.19
+Hvolsvöllur|4|63.75|-20.22
+Ísafjörður|7|66.07|-23.13
+Keflavík|5|64.00|-22.56
+Kópavogur||64.11|-21.91
+Laugar|2|65.72|-17.37
+Mosfellsbær||64.17|-21.70
+Neskaupstaður|1|65.15|-13.68
+Norðurþing|2|66.04|-17.34
+Ólafsvík|6|64.89|-23.71
+Reykjanesbær|5|64.00|-22.56
+Reykjavík||64.14|-21.90
+Reyðarfjörður|1|65.03|-14.22
+Sandgerði|5|64.04|-22.71
+Sauðárkrókur|3|65.75|-19.64
+Selfoss|4|63.93|-21.00
+Seltjarnarnes||64.15|-21.99
+Siglufjörður|2|66.15|-18.91
+Stykkishólmur|6|65.08|-22.73
+Vestmannaeyjar|4|63.44|-20.27
+Vogar|5|63.98|-22.38
+Þorlákshöfn|4|63.86|-21.38

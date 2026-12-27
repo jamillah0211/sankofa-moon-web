@@ -1,0 +1,334 @@
+Africa/Nairobi|Africa/Kampala|Africa/Addis_Ababa|Africa/Dar_es_Salaam|Africa/Juba
+|Baringo|Bomet County|Bungoma County|Busia County|Elegeyo-Marakwet|Embu County|Garissa County|Homa Bay County|Isiolo County|Kajiado County|Kakamega County|Kericho County|Kiambu County|Kilifi County|Kirinyaga County|Kisii County|Kisumu County|Kitui County|Kwale County|Laikipia|Lamu|Machakos County|Makueni County|Mandera County|Marsabit County|Meru County|Migori County|Mombasa County|Murang'A|Nairobi County|Nakuru County|Nandi|Narok County|Nyamira county|Nyandarua County|Nyeri County|Samburu County|Siaya County|Taita Taveta|Tana River County|Tharaka - Nithi|Trans Nzoia|Turkana County|Uasin Gishu County|Vihiga County|Wajir County|West Pokot County
+Ahero|17|-0.17|34.92
+Amagoru|4|0.63|34.33
+Archers Post|37|0.64|37.67
+Athi River|22|-1.46|36.98
+Awasi|17|-0.17|35.08
+Awendo|8|-0.50|34.40
+Awendo|27|-0.91|34.53
+Bahati|31|-0.15|36.15
+Bamba|14|-3.54|39.52
+Banissa|24|3.94|40.34|2
+Baragoi|37|1.78|36.79
+Baraton|32|0.26|35.08
+Baringo|1|0.47|35.97
+Bomet|2|-0.78|35.34
+Bondo|38|0.24|34.28
+Brooke|12|-0.33|35.33
+Bungoma|3|0.56|34.56
+Bura|7|-1.09|39.94
+Bura Tana|40|-1.19|39.84
+Burnt Forest|44|0.22|35.43
+Busia|4|0.47|34.11|1
+Bute|46|3.36|39.42
+Butere|11|0.21|34.49
+Chaka|36|-0.36|37.00
+Chavakali|45|0.12|34.73
+Chepareria|47|1.31|35.20
+Cheptai|3|0.80|34.48
+Chogoria|41|-0.23|37.63
+Chuka|41|-0.33|37.65
+Chwele|3|0.76|34.55
+Dadaab|7|0.05|40.31
+Dundori|31|-0.25|36.24
+Elburgon|31|-0.30|35.81
+Eldama Ravine|1|0.05|35.73
+Eldas|46|2.49|39.57
+Eldoret|44|0.52|35.27
+El Wak|24|2.81|40.93
+Emali|23|-2.08|37.47
+Embu|6|-0.54|37.46
+Endarasha|36|-0.31|36.80
+Engineer|35|-0.61|36.58
+Ewuaso|10|-1.15|36.50
+Faza|21|-2.06|41.11
+Funyula|4|0.28|34.12|1
+Funzi|19|-4.58|39.44
+Garba Tula|9|0.53|38.52
+Garissa|7|-0.45|39.65
+Garsen|40|-2.27|40.11
+Gatundu|13|-1.05|36.90
+Gazi|19|-4.42|39.51
+Gilgil|31|-0.50|36.32
+Giriftu|46|2.00|39.75
+Githiga A|13|-1.09|36.73
+Githunguri|13|-1.06|36.78
+Githunguri|22|-1.30|36.99
+Gongoni|14|-3.04|40.14
+Habaswein|46|1.02|39.49
+Hola|40|-1.48|40.03
+Homa Bay|8|-0.53|34.46
+Ijara|7|-1.60|40.51
+Ikinu|13|-1.11|36.79
+Il|10|-2.10|36.79
+Illasit|10|-2.96|37.57
+Imara Daima Estate|30|-1.32|36.88
+Isebania|27|-1.23|34.46
+Isineti|10|-2.74|37.51
+Isinya|10|-1.68|36.85
+Isiolo|9|0.35|37.58
+Iten|5|0.67|35.51
+Jebilat|34|-0.69|35.07
+Jomvu|28|-3.99|39.61
+Juja|13|-1.10|37.01
+Kabarnet|1|0.49|35.74
+Kagio|15|-0.62|37.26
+Kagumo|15|-0.47|37.24
+Kainuk|43|1.77|35.51
+Kajiado|10|-1.85|36.78
+Kakamega|11|0.28|34.75
+Kakuma|43|3.71|34.86|1
+Kaloleni|14|-3.81|39.63
+Kampi Ya Moto|31|-0.12|35.94
+Kangare|29|-0.80|36.88
+Kangema|29|-0.69|36.96
+Kangundo|22|-1.30|37.35
+Kapcherop|42|1.04|35.32
+Kapenguria|47|1.24|35.11
+Kapkatet|12|-0.63|35.19
+Kapsabet|32|0.20|35.10
+Kapsoit|12|-0.32|35.22
+Kapsokwony|3|0.85|34.70
+Kapsowar|5|0.98|35.56
+Karatina|36|-0.48|37.13
+Karuga|20|0.04|36.29
+Karuri|13|-1.18|36.76
+Karuri|29|-0.70|37.18
+Kasuku|35|-0.13|36.38
+Kathwana|41|-0.33|37.87
+Katito|17|-0.27|34.97
+Kavati|18|-1.23|37.92
+Kawaida|13|-1.15|36.76
+Kebirigo|34|-0.60|34.96
+Kendu Bay|8|-0.36|34.65
+Kenol|29|-0.94|37.12
+Kenyenya|16|-0.89|34.73
+Kericho|12|-0.37|35.28
+Keringet|31|-0.47|35.68
+Keroka|34|-0.78|34.95
+Kerugoya|15|-0.50|37.28
+Kesses|44|0.30|35.31
+Khayega|11|0.21|34.77
+Khwisero|11|0.17|34.59
+Kiambu|13|-1.17|36.84
+Kiambur|20|0.41|36.30
+Kianyaga|15|-0.50|37.35
+Kiboko|23|-2.21|37.72
+Kibwezi|23|-2.41|37.97
+Kiganjo|36|-0.40|37.00
+Kihancha|27|-1.19|34.62
+Kiirua|26|0.12|37.56
+Kijabe|31|-0.95|36.60
+Kikima|23|-1.66|37.45
+Kikuyu|13|-1.25|36.66
+Kilgoris|33|-1.01|34.88
+Kilifi|14|-3.63|39.85
+Kimana|10|-2.80|37.54
+Kimbimbi|15|-0.62|37.36
+Kimende|13|-0.98|36.63
+Kimilili|3|0.79|34.72
+Kiminini|42|0.89|34.92
+Kinango|19|-4.14|39.32
+Kinna|9|0.32|38.20
+Kinoi|22|-1.66|37.37
+Kinungi|31|-0.80|36.53
+Kipini|40|-2.53|40.53
+Kipkelion|12|-0.20|35.47
+Kiriaini|29|-0.88|36.89
+Kiserian|10|-1.43|36.69
+Kisii|16|-0.68|34.77
+Kisumu|17|-0.10|34.76
+Kitale|42|1.02|35.01
+Kitengela|10|-1.48|36.96
+Kithii|22|-1.40|37.31
+Kithimani|22|-1.18|37.45
+Kitui|18|-1.37|38.01
+Konza|22|-1.74|37.13
+Kutus|15|-0.58|37.33
+Kwale|19|-4.17|39.45
+Lafey|24|3.15|41.19
+Laisamis|25|1.59|37.81
+Lamu|21|-2.27|40.90
+Lang'ata|30|-1.37|36.73
+Lare|26|0.34|37.94
+Limuru|13|-1.11|36.64
+Litein|12|-0.58|35.19
+Lodwar|43|3.12|35.60|1
+Loiyangalani|25|2.74|36.71
+Lokichar|43|2.38|35.65
+Lokichokio|43|4.21|34.35|4
+Lolgorien|33|-1.23|34.81
+Londiani|12|-0.17|35.59
+Luanda|4|0.31|34.07|1
+Luanda|45|0.02|34.59
+Lugulu|4|0.39|34.30
+Lunga-Lunga|19|-4.55|39.12
+Maai Mahiu|31|-0.99|36.59
+Machakos|22|-1.52|37.27
+Mackinnon Road|19|-3.72|39.03
+Mado Gashi|7|0.73|39.17
+Magadi|10|-1.90|36.29|3
+Magena Marabu|16|-0.91|34.80
+Mai|31|-0.98|36.59
+Mairo Inya|35|0.03|36.41
+Majengo|45|0.05|34.72
+Maji Mazuri|1|-0.02|35.69
+Makindu|23|-2.28|37.82
+Makueni Boma|23|-1.80|37.62
+Makutano|22|-1.41|37.47
+Makutano|47|1.26|35.10
+Malaba|4|0.64|34.28
+Malava|11|0.45|34.85
+Malikisi|3|0.68|34.42
+Malindi|14|-3.22|40.12
+Mandera|24|3.94|41.86|2
+Maragua|29|-0.80|37.13
+Maralal|37|1.10|36.70
+Marereni|14|-2.86|40.15
+Mariakani|14|-3.86|39.47
+Marigat|1|0.47|35.99
+Marimanti|41|-0.15|37.98
+Marsabit|25|2.33|37.99
+Masalani|40|-1.69|40.17
+Maseno|17|-0.01|34.60
+Masii|22|-1.46|37.44
+Matuga|19|-4.17|39.57
+Matunda|44|0.84|35.14
+Matuu|22|-1.15|37.55
+Maua|26|0.23|37.94
+Mau Narok|31|-0.61|36.01
+Maungu|39|-3.56|38.75
+Mazeras|19|-3.96|39.55
+Mbale|45|0.08|34.72
+Mbita|8|-0.42|34.21
+Merti|9|1.07|38.67
+Meru|26|0.05|37.66
+Migori|27|-1.06|34.47
+Mitunguu|26|-0.11|37.78
+Mlolongo|22|-1.40|36.94
+Mogonga|16|-0.86|34.76
+Mogotio|1|-0.02|35.96
+Moi‘s Bridge|44|0.87|35.12
+Mokowe|21|-2.24|40.85
+Molo|31|-0.25|35.73
+Mombasa|28|-4.05|39.66
+Mosocho|16|-0.59|34.73
+Mosoriot|32|0.32|35.18
+Moyale|25|3.53|39.06
+Mpeketoni|21|-2.39|40.70
+Msambweni|19|-4.46|39.48
+Mtito Andei|23|-2.69|38.17
+Mtwapa|14|-3.94|39.75
+Muchorwi|31|-0.33|35.69
+Muhoroni|17|-0.16|35.20
+Muhuru|27|-1.00|34.10|3
+Mukurwe-ini|36|-0.56|37.05
+Mulot|2|-0.94|35.42
+Mumias|11|0.33|34.49
+Murang’a|29|-0.72|37.15
+Mwala|22|-1.35|37.45
+Mwatate|39|-3.50|38.38
+Mweiga|36|-0.32|36.90
+Mwingi|18|-0.94|38.06
+Nairagi Enkare|33|-1.04|36.16
+Nairobi|30|-1.28|36.82
+Naivasha|31|-0.71|36.43
+Nakuru|31|-0.31|36.07
+Nambare|4|0.46|34.25
+Nandi Hills|32|0.10|35.18
+Nanyuki|20|0.01|37.07
+Narok|33|-1.08|35.87
+Naro Moru|36|-0.16|37.02
+Ndhiwa|8|-0.73|34.37
+Ndori|38|-0.08|34.36
+Ndunyu Njeru|35|-0.55|36.56
+Ngewa|13|-1.09|36.87
+Ngong|10|-1.35|36.67
+Njoro|31|-0.33|35.94
+Nkubu|26|-0.07|37.67
+North Horr|25|3.32|37.07
+Ntulelei|33|-1.10|36.09
+Nunguni|23|-1.79|37.36
+Nyahururu|20|0.04|36.36
+Nyambunwa|16|-0.68|34.71
+Nyamira|34|-0.56|34.94
+Nyandiwa|8|-0.72|34.06
+Nyangusu|16|-0.93|34.84
+Nyansiongo|34|-0.76|35.01
+Nyeri|36|-0.42|36.95
+Ogembo|16|-0.80|34.73
+Ogunja|38|0.19|34.30
+Ol Donyo|22|-1.08|37.25
+Olenguruone|31|-0.59|35.69
+Ol Joro Orok|35|-0.07|36.36
+Ol Kalau South Settlement|35|-0.27|36.34
+Ol Kalou|35|-0.27|36.38
+Oloitokitok|10|-2.93|37.51
+Olulung’a|33|-1.00|35.66
+Ongata Rongai|10|-1.40|36.76
+Ortum|47|1.44|35.36
+Othaya|36|-0.55|36.93
+Oyugis|8|-0.51|34.73
+Port Victoria|4|0.10|33.97|1
+Pumwani|30|-1.28|36.85
+Rabuor|17|-0.15|34.83
+Ramu|24|3.93|41.22|2
+Rironi|13|-1.15|36.64
+Rodi|8|-0.62|34.50
+Rombo|10|-3.05|37.70
+Rongai|31|-0.17|35.86
+Rongo|27|-0.76|34.60
+Ruiru|13|-1.15|36.96
+Rumuruti|20|0.27|36.54
+Runyenjes|6|-0.42|37.57
+Saba Saba|29|-0.88|37.14
+Sagana|15|-0.67|37.21
+Samburu|19|-3.79|39.26
+Sawa Sawa|19|-4.47|39.48
+Sega|38|0.25|34.23
+Serem|45|0.08|34.85
+Shianda|11|0.32|34.57
+Shimoni|19|-4.65|39.38
+Siakago|6|-0.58|37.64
+Siaya|38|0.06|34.29
+Simba|10|-2.16|37.59
+Sindo|8|-0.54|34.17
+Sirisia|3|0.75|34.50
+Sololo||3.56|38.64
+Sondu|12|-0.39|35.01
+Sori|27|-0.84|34.16
+Sotik|2|-0.69|35.11
+South Kinangop|35|-0.73|36.65
+Subukia|31|-0.02|36.21
+Suguta|37|0.82|36.69
+Sultan Hamud|23|-2.02|37.37
+Tabaka|16|-0.75|34.67
+Takaba|24|3.36|40.22
+Takaungu|14|-3.68|39.86
+Tala|22|-1.27|37.32
+Tarbaj|46|2.21|40.12
+Taveta|39|-3.40|37.68
+Tetu|36|-0.43|36.92
+Thika|30|-1.03|37.07
+Thomas Magena home|16|-0.77|34.75
+Timau|26|0.08|37.24
+Timboroa||0.09|35.53
+Tinganga|13|-1.13|36.81
+Turbo|44|0.63|35.05
+Ukunda|19|-4.29|39.56
+Upper Gilgil|35|-0.21|36.27
+Usenge|38|-0.07|34.06
+Vipingo|14|-3.81|39.81
+Voi|39|-3.40|38.56
+Wajir|46|1.75|40.06
+Wamba|37|0.98|37.32
+Wamunyu|22|-1.41|37.56
+Wanguru|15|-0.68|37.36
+Watamu|14|-3.35|40.02
+Webuye|3|0.60|34.77
+Witu|21|-2.39|40.44
+Wiyumiririe|20|-0.08|36.58
+Wote|23|-1.78|37.63
+Wundanyi|39|-3.40|38.36
+Yala|38|0.09|34.54

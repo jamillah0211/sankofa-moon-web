@@ -1,0 +1,469 @@
+America/Tegucigalpa|America/Guatemala|America/El_Salvador|America/Managua
+Atlántida Department|Bay Islands|Choluteca Department|Colón Department|Comayagua Department|Copán Department|Cortés Department|El Paraíso Department|Francisco Morazán Department|Gracias a Dios Department|Intibucá Department|La Paz Department|Lempira Department|Ocotepeque Department|Olancho Department|Santa Bárbara Department|Valle Department|Yoro Department
+Agalteca|8|14.45|-87.27
+Agua Azul|6|14.92|-87.97
+Agua Azul Rancho|6|14.90|-87.95
+Agua Blanca Sur|17|15.25|-87.88
+Agua Caliente|5|14.88|-88.82
+Agua Fría|16|13.47|-87.55
+Agualote|15|15.34|-88.55|1
+Aguanqueterique|11|13.95|-87.66|2
+Aguas del Padre|4|14.58|-87.88
+Ajuterique|4|14.38|-87.71
+Alauca|7|13.85|-86.68
+Alubarén|8|13.80|-87.47
+Amapala|16|13.29|-87.65
+Antigua Ocotepeque|13|14.40|-89.20|1
+Arada|15|14.85|-88.30
+Aramecina|16|13.74|-87.71|2
+Araulí|7|13.97|-86.55
+Arenal|17|15.35|-86.83
+Arimís|14|14.78|-86.00|3
+Arizona||15.63|-87.32
+Armenia|17|15.47|-86.37
+Armenta|6|15.50|-88.05
+Atenas de San Cristóbal||15.68|-87.32
+Atima|15|14.93|-88.49
+Auas|9|15.48|-84.33
+Auka|9|14.94|-83.83|3
+Ayapa|17|15.11|-87.18
+Azacualpa (Azacualpa)|15|15.34|-88.55|1
+Azacualpa (San Pedro Zacapa)|15|14.71|-88.09
+Baja Mar|6|15.89|-87.86
+Bálsamo Oriental|17|15.48|-86.33
+Baracoa|6|15.78|-87.85
+Barra Patuca|9|15.80|-84.28
+Bejuco|6|15.13|-87.93
+Belén Gualcho|13|14.48|-88.80
+Berlín|15|14.84|-88.49
+Bonito Oriental|3|15.75|-85.74
+Brus Laguna|9|15.75|-84.48
+Buenos Aires|5|15.03|-88.97|1
+Callejones|15|15.17|-88.65|1
+Camalote|15|15.33|-88.33|1
+Camasca|10|14.00|-88.38|2
+Campamento|14|14.55|-86.65
+Cañaveral|6|14.98|-88.02
+Cane|11|14.28|-87.66
+Carbajales|17|15.52|-86.35
+Caridad|16|13.83|-87.69|2
+Casa Quemada|6|15.12|-88.08
+Casa Quemada|15|15.27|-88.55|1
+Catacamas|14|14.85|-85.89|3
+Cedros|8|14.60|-87.12
+Ceguaca|15|14.80|-88.20
+Cerro Blanco|4|14.66|-87.79
+Cerro Grande|8|13.82|-87.25
+Chalmeca|5|15.10|-88.68|1
+Chinacla|11|14.17|-88.00
+Chinda|15|15.12|-88.20|1
+Chivana|6|15.75|-87.98
+Choloma|6|15.61|-87.95
+Chotepe|6|15.42|-87.98
+Ciudad Choluteca|2|13.31|-87.18
+Cofradía|6|15.40|-88.15|1
+Cofradía|8|14.22|-87.18
+Cololaca|12|14.30|-88.88
+Colomoncagua|10|13.95|-88.28|2
+Comayagua|4|14.46|-87.64
+Concepción de Guasistagua|4|14.61|-87.65
+Concepción de la Barranca|5|15.17|-88.72|1
+Concepción del Norte|15|15.17|-88.13|1
+Concepción del Sur|15|14.80|-88.17
+Concordia|14|14.62|-86.65
+Copán Ruinas|5|14.84|-89.16|1
+Corocito|3|15.75|-85.78
+Corozal||15.80|-86.72
+Corpus|2|13.29|-87.03
+Corquín|5|14.57|-88.87
+Correderos|15|15.42|-88.46|1
+Coxen Hole|1|16.32|-86.54
+Coyoles Central|17|15.40|-86.67
+Cucuyagua|5|14.65|-88.87
+Cusuna|3|15.85|-85.23
+Cuyalí|7|13.88|-86.55
+Cuyamel|6|15.67|-88.19|1
+Danlí|7|14.03|-86.58
+Dolores|5|14.87|-88.82
+Dolores|13|14.53|-89.12|1
+Dulce Nombre|5|14.85|-88.83
+Dulce Nombre de Culmí|14|15.10|-85.53
+Duyure|2|13.63|-86.82
+El Achiotal|12|14.08|-88.75
+El Agua Dulcita|4|14.70|-87.75
+El Bálsamo|17|15.07|-87.47
+El Benque|7|14.03|-86.47
+El Chichicaste|7|14.07|-86.30
+El Chimbo|8|14.14|-87.12
+El Ciruelo|15|15.29|-88.51|1
+El Corozal|15|15.07|-88.62|1
+El Corpús|5|14.70|-88.91
+El Cubolero|16|13.47|-87.67|2
+El Escanito|8|14.67|-87.10
+El Escaño de Tepale|8|14.75|-87.07
+El Guante|8|14.55|-87.10
+El Guantillo|8|14.60|-87.30
+El Guapinol|8|13.77|-87.47
+El Guayabito|14|14.83|-86.03|3
+Elíxir|3|15.48|-86.30
+El Juncal|17|15.50|-86.43
+El Llano|6|15.18|-87.88
+El Lolo|8|14.13|-87.25
+El Marañón|6|15.40|-88.05
+El Milagro|6|15.40|-87.97
+El Mochito|15|14.87|-88.08
+El Negrito|17|15.32|-87.70
+El Níspero|15|14.77|-88.33
+El Obraje|2|13.15|-87.13
+El Obraje|7|14.00|-86.43
+El Ocote|17|15.42|-86.57
+El Ocotón|5|15.03|-88.88|1
+El Olivar|6|15.08|-87.88
+El Paraíso|7|13.87|-86.55
+El Pedernal|8|14.70|-87.12
+El Perico|6|15.08|-88.10
+El Pino||15.70|-86.93
+El Plan|6|15.33|-87.95
+El Porvenir||15.75|-86.93
+El Porvenir|4|14.59|-87.89
+El Porvenir|6|15.83|-87.93
+El Porvenir|8|13.76|-87.35
+El Progreso|17|15.40|-87.80
+El Puente|2|13.28|-87.12
+El Rancho|6|15.67|-87.95
+El Rincón|4|14.58|-87.93
+El Rosario (El Rosario)|4|14.58|-87.73
+El Rosario (Meámbar)|4|14.80|-87.77
+El Rusio|14|14.47|-86.37
+El Sauce|4|14.53|-87.67
+El Socorro|4|14.63|-87.91
+El Suyatal|8|14.52|-87.22
+El Tablón|8|14.03|-87.17
+El Terrero|8|14.06|-87.07
+El Tigre|6|14.93|-87.98
+El Tránsito|13|14.38|-88.92
+El Triunfo|2|13.12|-87.00|3
+El Triunfo de la Cruz||15.77|-87.43
+El Tular|16|13.47|-87.52
+El Zapotal del Norte|6|15.52|-88.05
+Erandique|12|14.24|-88.46
+Esquías|4|14.74|-87.37
+Esquipulas del Norte|14|15.30|-86.53
+Flores|4|14.29|-87.57
+Florida|5|15.03|-88.84|1
+Francia|3|15.85|-85.58
+French Harbor|1|16.35|-86.43
+Goascorán|16|13.58|-87.62
+Gracias|12|14.59|-88.59
+Guacamaya|15|15.02|-88.15|1
+Guaimaca|8|14.53|-86.82
+Guaimitas|17|15.50|-87.72
+Guajiquiro|11|14.12|-87.83
+Gualaco|14|15.03|-86.07
+Gualcince|12|14.12|-88.55
+Gualjoco|15|14.96|-88.24
+Guanaja|1|16.44|-85.89
+Guarita|12|14.18|-88.82
+Guarizama|14|14.92|-86.33
+Guayape|14|14.72|-86.83
+Güinope|7|13.88|-86.93
+Humuya|4|14.25|-87.67
+Ilama|15|15.07|-88.22|1
+Intibucá|10|14.31|-88.18
+Iralaya|9|15.00|-83.23
+Iriona|3|15.97|-85.09
+Jacaleapa|7|14.02|-86.67
+Jamalteca|4|14.70|-87.58
+Jericó|3|15.95|-85.97
+Jesús de Otoro|10|14.49|-87.98
+Jícaro Galán|16|13.53|-87.44
+Jiquinlaca|10|14.01|-88.35|2
+Jocón|17|15.28|-86.97
+Joconal|15|15.36|-88.63|1
+Jutiapa||15.77|-86.52
+Jutiapa|7|13.98|-86.40
+Juticalpa|14|14.66|-86.22|3
+Jutiquile|14|14.72|-86.08|3
+La Alianza|16|13.51|-87.72|2
+La Brea|3|15.80|-85.97
+La Bueso|6|15.62|-87.86
+La Ceiba (La Ceiba)||15.76|-86.78
+La Concepción|14|14.70|-86.23|3
+La Criba|16|13.45|-87.41
+La Encarnación|13|14.67|-89.09|1
+La Entrada|5|15.06|-88.75|1
+La Ermita|8|14.47|-87.07
+La Esperanza|3|15.63|-85.77
+La Esperanza|10|14.30|-88.17
+La Estancia|14|15.05|-86.35
+La Estancia|17|15.28|-87.55
+La Flecha|15|15.29|-88.49|1
+La Guacamaya|17|15.25|-87.80
+La Guama|6|14.89|-87.94
+La Guata|14|15.08|-86.38
+Laguna Seca|14|14.70|-86.10|3
+Laguna Verde|15|15.20|-88.17|1
+La Iguala|12|14.62|-88.47
+La Jutosa|6|15.64|-87.99
+La Labor|13|14.49|-89.00
+La Libertad|4|14.76|-87.61
+La Libertad|12|14.81|-88.59
+La Lima|6|15.43|-87.92
+Lamaní|4|14.20|-87.62
+La Masica||15.62|-87.12
+La Mina|17|15.32|-87.83
+Langue|16|13.62|-87.65
+La Paz|11|14.32|-87.68
+La Playona|5|15.12|-88.98|1
+La Rosa|17|15.35|-87.07
+La Sabana|6|15.37|-87.93
+Las Ánimas|7|14.25|-86.57
+La Sarrosa|17|15.23|-87.83
+Las Lajas|4|14.78|-87.75
+Las Tejeras|12|14.80|-88.60
+Las Trojes|7|14.07|-85.98|3
+Las Vegas|17|15.02|-87.45
+Las Vegas, Santa Barbara|15|14.88|-88.07
+La Trinidad|17|15.10|-87.20
+La Unión||15.72|-87.00
+La Unión|12|14.81|-88.41
+Lauterique|11|13.85|-87.66|2
+La Virtud|12|14.06|-88.69|2
+La Zumbadora|5|15.01|-88.90|1
+Lejamaní|4|14.37|-87.71
+Lepaera|12|14.78|-88.59
+Lepaterique|8|14.07|-87.47
+Limón|3|15.87|-85.50
+Liure|7|13.54|-87.09
+Loma Alta|15|15.40|-88.56|1
+Lomitas|17|15.10|-87.22
+Los Caminos|6|14.95|-87.98
+Los Llanitos|2|13.29|-87.33
+Los Naranjos|6|14.94|-88.04
+Los Planes|11|14.05|-88.02|2
+Los Tangos|5|15.15|-88.68|1
+Lucerna|13|14.56|-88.93
+Macuelizo|15|15.31|-88.54|1
+Mangrove Bight|1|16.47|-85.88
+Mangulile|14|15.07|-86.80
+Manto|14|14.92|-86.38
+Mapulaca|12|14.03|-88.62|2
+Maraita|8|13.88|-87.04
+Marale|8|14.88|-87.15
+Marcala|11|14.16|-88.03
+Marcovia|2|13.29|-87.31
+Mata de Plátano|8|14.60|-87.28
+Mateo|8|14.08|-87.32
+Meámbar|4|14.78|-87.77
+Mercedes de Oriente|11|13.91|-87.78|2
+Mezapa||15.58|-87.65
+Minas de Oro|4|14.80|-87.35
+Mojimán|17|15.28|-87.59
+Monjarás|2|13.20|-87.37
+Monterrey|6|15.59|-87.88
+Morazán|17|15.32|-87.60
+Morocelí|7|14.12|-86.87
+Morolica|2|13.57|-86.90
+Nacaome|16|13.54|-87.49
+Naco|6|15.39|-88.18|1
+Namasigüe|2|13.20|-87.14
+Naranjito|15|14.95|-88.68
+Nombre de Jesús|17|15.35|-86.68
+Nueva Armenia||15.80|-86.50
+Nueva Esperanza|17|15.27|-87.60
+Nueva Jalapa|15|14.92|-88.33
+Nueva Ocotepeque|13|14.43|-89.18|1
+Nuevo Celilac|15|14.98|-88.33
+Nuevo Chamelecón|6|15.38|-88.02
+Ocote Paulino|17|15.42|-87.60
+Ojo de Agua|7|14.02|-86.35
+Ojojona|8|13.93|-87.30
+Ojos de Agua|4|14.60|-87.93
+Ojos de Agua|5|14.71|-88.82
+Olanchito|17|15.48|-86.57
+Omoa|6|15.78|-88.04
+Opatoro|11|14.08|-87.90
+Orica|8|14.70|-86.95
+Orocuina|2|13.48|-87.11
+Oropéndolas|6|15.02|-87.93
+Oropolí|7|13.82|-86.82
+Paptalaya|9|15.50|-84.32
+Paujiles|17|15.10|-87.35
+Peña Blanca|6|15.53|-88.05
+Pespire|2|13.59|-87.36
+Petoa|15|15.27|-88.29|1
+Pimienta Vieja|6|15.23|-87.97
+Pinalejo|15|15.39|-88.39|1
+Piraera|12|14.07|-88.47
+Potrerillos|4|14.55|-87.88
+Potrerillos (Omoa)|6|15.63|-88.30|1
+Potrerillos (Potrerillos)|6|15.23|-87.96
+Prieta|3|15.58|-86.14
+Protección|15|15.03|-88.65|1
+Pueblo Nuevo|5|15.00|-88.75|1
+Pueblo Nuevo|6|15.35|-87.99
+Puerto Alto|6|15.70|-87.87
+Puerto Castilla|3|16.02|-85.97
+Puerto Cortez|6|15.83|-87.93
+Puerto Lempira|9|15.27|-83.77
+Punta Ocote|17|15.20|-87.28
+Punta Piedra|3|15.90|-85.28
+Punuare|14|14.73|-85.97|3
+Quebrada de Arena|3|15.77|-85.92
+Quebrada Larga|7|14.10|-86.37
+Quebradas|8|14.50|-87.35
+Quebrada Seca|6|15.66|-87.95
+Quezailica|5|14.88|-88.73
+Quimistán|15|15.35|-88.41|1
+Rancho Grande|4|14.69|-87.50
+Reitoca|8|13.83|-87.47
+Río Abajo|8|14.17|-87.21
+Río Blanquito|6|15.73|-87.90
+Río Bonito|4|14.77|-87.88
+Río Chiquito|6|15.63|-88.24|1
+Río Esteban|3|15.83|-86.30
+Río Lindo|6|15.05|-87.99
+Sabá|3|15.47|-86.25
+Sabanagrande|8|13.81|-87.26
+Salamá|3|15.75|-85.97
+Salamá|14|14.83|-86.58
+Sambo Creek||15.82|-86.68
+San Agustín|5|14.82|-88.94
+San Andrés|12|14.22|-88.55
+San Antonio||15.60|-87.15
+San Antonio|17|15.33|-87.15
+San Antonio de Cortés|6|15.12|-88.04
+San Antonio de la Cuesta|4|14.64|-87.60
+San Antonio del Norte|11|13.88|-87.70|2
+San Buenaventura|6|15.02|-87.99
+San Diego|7|14.05|-86.47
+Sandy Bay|1|16.33|-86.56
+San Esteban|14|15.21|-85.77
+San Fernando|13|14.68|-89.12|1
+San Francisco||15.65|-87.05
+San Francisco|12|14.12|-88.37
+San Francisco de Becerra|14|14.63|-86.10|3
+San Francisco de Cones|13|14.52|-88.90
+San Francisco de Coray|16|13.66|-87.53
+San Francisco de la Paz|14|14.90|-86.20|3
+San Francisco del Valle|13|14.44|-88.96
+San Francisco de Ojuera|15|14.75|-88.18
+San Francisco de Yojoa|6|15.01|-87.97
+San Ignacio|8|14.65|-87.03
+San Jerónimo|2|13.18|-87.14
+San Jerónimo|4|14.63|-87.61
+San Jerónimo|5|14.97|-88.87
+San Joaquín|5|15.06|-88.91|1
+San José|5|14.90|-88.72
+San José|11|14.25|-87.96
+San José|17|15.32|-87.17
+San José de Colinas|15|15.04|-88.30|1
+San José de Comayagua|4|14.73|-88.03
+San José de Las Conchas|2|13.33|-87.40
+San José del Boquerón|6|15.52|-87.90
+San José del Potrero|4|14.84|-87.28
+San José de Río Tinto|14|14.93|-85.70|3
+San José de Tarros|15|15.30|-88.70|1
+San Juan de Flores|8|14.27|-87.03
+San Juan de Opoa|5|14.78|-88.70
+San Juan de Planes|5|14.93|-88.78
+San Juan Guarita|12|14.18|-88.82
+San Juan Pueblo||15.58|-87.23
+San Lorenzo|16|13.42|-87.45
+San Lucas|7|13.73|-86.95
+San Luis|4|14.75|-87.41
+San Luis|15|15.13|-88.44|1
+San Luis de Planes|15|14.98|-88.13
+San Manuel|6|15.33|-87.92
+San Manuel de Colohete|12|14.45|-88.67
+San Marcos|13|14.41|-88.96
+San Marcos|15|15.30|-88.42|1
+San Marcos de Colón|2|13.43|-86.80
+San Matías|7|13.98|-86.63
+San Nicolás|5|15.00|-88.75|1
+San Nicolás|14|14.55|-86.25
+San Nicolás|15|14.94|-88.33
+San Pedro de Copán|5|14.62|-88.87
+San Pedro de Tutule|11|14.25|-87.85
+San Pedro Sula|6|15.51|-88.03
+San Pedro Zacapa|15|14.76|-88.11
+San Sebastián|4|14.25|-87.64
+San Sebastián|12|14.25|-88.50
+Santa Ana||15.65|-87.07
+Santa Ana|8|13.93|-87.27
+Santa Ana de Yusguare|2|13.30|-87.11
+Santa Bárbara|15|14.92|-88.24
+Santa Cruz|2|13.26|-87.35
+Santa Cruz|7|13.87|-86.63
+Santa Cruz|10|14.02|-88.38|2
+Santa Cruz de Yojoa|6|14.98|-87.89
+Santa Elena|6|15.38|-88.13|1
+Santa Lucía|8|14.12|-87.11
+Santa Lucía|13|14.42|-89.20|1
+Santa María del Real|14|14.77|-85.95|3
+Santa Rita|15|14.92|-88.22
+Santa Rita (Santa Rita)|17|15.20|-87.88
+Santa Rita (Yoro)|17|15.17|-87.28
+Santa Rita, Copan|5|14.87|-89.10|1
+Santa Rosa de Aguán|3|15.95|-85.72
+Santa Rosa de Copán|5|14.77|-88.78
+Santiago de Puringla|11|14.36|-87.90
+San Vicente Centenario|15|14.89|-88.29
+Savannah Bight|1|16.48|-85.84
+Sensenti|13|14.49|-88.94
+Siguatepeque|4|14.60|-87.83
+Silca|14|14.83|-86.53
+Sinuapa|13|14.44|-89.19|1
+Sonaguera|3|15.63|-86.33
+Subirana|17|15.20|-87.45
+Sula|15|15.25|-88.56|1
+Sulaco|17|14.92|-87.27
+Talanga|8|14.40|-87.08
+Talgua|12|14.70|-88.70
+Támara|8|14.17|-87.34
+Taragual|12|14.75|-88.48
+Taujica|3|15.70|-85.92
+Taulabé|4|14.69|-87.97
+Teguajinal|17|15.37|-86.60
+Tegucigalpa|8|14.08|-87.21
+Tela||15.77|-87.47
+Tepanguare|11|14.33|-87.75
+Tepusteca|17|15.42|-86.32
+Teupasenti|7|14.22|-86.70
+Texíguat|7|13.65|-87.02
+Tocoa|3|15.68|-86.00
+Tomalá|12|14.23|-88.78
+Tornabé||15.75|-87.55
+Toyós|17|15.55|-87.65
+Tras Cerros|15|15.30|-88.67|1
+Travesía|6|15.86|-87.90
+Trinidad|15|15.14|-88.23|1
+Trinidad de Copán|5|14.95|-88.74
+Trojas|17|15.35|-86.70
+Trujillo|3|15.92|-85.95
+Valladolid|12|14.15|-88.73
+Vallecillo|8|14.52|-87.40
+Valle de Ángeles|4|14.50|-87.64
+Valle de Ángeles|8|14.16|-87.04
+Veracruz|5|14.92|-88.78
+Victoria (El Progreso)|17|15.50|-87.83
+Victoria (Victoria)|17|14.94|-87.39
+Villa de San Antonio|4|14.33|-87.61
+Villa de San Francisco|8|14.17|-86.97
+Villanueva|6|15.31|-87.99
+Villa Nueva|8|14.03|-87.14
+Virginia|12|14.02|-88.57|2
+Wawina|9|15.42|-84.43
+Yaguacire|8|14.02|-87.22
+Yamaranguila|10|14.28|-88.24
+Yaruchel|13|14.53|-88.82
+Yarula|11|14.12|-88.08
+Yarumela|11|14.34|-87.65
+Yauyupe|7|13.74|-87.06
+Yocón|14|15.02|-86.70
+Yorito|17|15.07|-87.28
+Yoro|17|15.14|-87.13
+Yuscarán|7|13.94|-86.85
+Zambrano|8|14.27|-87.40
+Zamora|3|15.63|-86.07
+Zopilotepe|14|14.60|-86.27

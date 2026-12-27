@@ -1,0 +1,121 @@
+Africa/Tripoli|Africa/Cairo|Africa/Tunis
+Al Butnan|Al Jabal al Akhdar|Al Jafarah|Al Jufrah|Al Kufrah|Al Marj|Al Marqab|Al Wahat|An Nuqat al Khams|Az Zawiyah|Banghazi|Darnah|Ghat|Jabal al Gharbi|Misratah|Murzuq District|Nalut|Sabha District|Surt|Tripoli|Wadi al Hayat|Wadi ash Shati'
+Abū Zayyān|13|32.10|12.98
+Ajdabiya|7|30.76|20.23
+Al Abraq|1|32.79|22.00
+Al Abyār|5|32.19|20.60
+Al Ajaylat|8|32.76|12.38
+Al-'Alūaṣ|6|32.71|13.97
+Al Aşābi‘ah|13|32.03|12.87
+Al ‘Awinat|12|25.78|10.56
+Al ‘Azīzīyah|2|32.53|13.02
+Al Barakāt|12|24.89|10.18
+Al Bardīyah||31.76|25.09|1
+Al Bayḑā’|1|32.76|21.76
+Al Burayqah|7|30.41|19.57
+Al Ghurayfah|20|26.52|13.01
+Al Ḩawāmid|16|31.98|11.16|2
+Al Ḩurshah|9|32.76|12.67
+Al Jadīd|17|27.05|14.40
+Al Jaghbūb||29.74|24.52
+Al Jawf|4|24.20|23.29
+Al Jumayl|8|32.85|12.06
+Al Khaḑrā’|6|32.44|13.77
+Al Khums|6|32.65|14.26
+Al Marj|5|32.49|20.83
+Al Māyah|2|32.80|12.88
+Al Qaţrūn|15|24.95|14.65
+Al Qawāsim|13|32.18|13.06
+Al Qubbah|11|32.76|22.24
+An Nāşirīyah|2|32.63|12.87
+Āqār|21|27.54|14.16
+Ar-Raḥaībāt|13|31.85|11.84
+Ar Rayāyinah|13|32.03|12.36
+Ar Rujbān|13|31.95|12.17
+As Sawānī|2|32.72|13.07
+At Tāj|4|24.20|23.29
+Awjilah|7|29.11|21.29
+Az Zahrā’|2|32.68|12.87
+Az Zāwīyah|9|32.76|12.73
+Az Zuwaytīnah|7|30.95|20.12
+Bani Walid|14|31.75|13.98
+Barqin|21|27.55|13.63
+Benghazi|10|32.11|20.07
+Bin Jawwād|18|30.80|18.08
+Bi’r al Ghanam|9|32.31|12.57
+Brak|21|27.55|14.27
+Daraj|16|30.17|10.46
+Darnah|11|32.77|22.64
+Daryānah|10|32.35|20.31
+Ghadames|16|30.13|9.50
+Gharyan|13|32.17|13.02
+Ghat|12|24.96|10.18
+Hūn|3|29.13|15.95
+Idrī|21|27.45|13.05
+Jādū|13|31.96|12.03
+Jālū|7|29.03|21.55
+Janzūr|2|32.82|13.02
+Jardas al ‘Abīd|5|32.30|20.99
+Kābāw|16|31.85|11.33
+Kambūt||31.90|24.48
+Kiklah|13|32.08|12.70
+Marādah|7|29.22|19.20
+Martūbah|11|32.57|22.76
+Massah|1|32.75|21.63
+Misratah|14|32.38|15.09
+Mizdah|13|31.45|12.99
+Msalātah|6|32.58|14.04
+Mukhaylá|11|32.16|22.28
+Murzuk|15|25.92|13.92
+Nālūt|16|31.87|10.98
+Qamīnis|10|31.66|20.02
+Qandūlah|1|32.54|21.58
+Qarqūzah|9|32.75|12.84
+Qaryat al Bayyāḑah|5|32.57|21.25
+Qaryat al Qī‘ān|16|32.06|11.54
+Qaryat Sulūq|10|31.67|20.25
+Qaryat ‘Umar al Mukhtār|1|32.63|21.68
+Qasr Abu Hadi|18|31.06|16.66
+Qaşr al Qarabūllī|19|32.75|13.71
+Qaşr Bin Ghashīr|19|32.68|13.18
+Qaşr Khiyār|19|32.70|13.85
+Qaşr Lībiyā|1|32.63|21.42
+Qīrah|21|27.59|14.35
+Qirnādah|1|32.73|21.90
+Sabha|17|27.04|14.43
+Şabrātah|9|32.79|12.49
+Samnū|17|27.27|14.88
+Shahhat|1|32.80|21.87
+Sīdī aş Şayd|19|32.33|13.48
+Sīdī Bin Zīnah|8|32.89|11.99
+Sīnāwin|16|31.03|10.60
+Sirte|18|31.21|16.59
+Sūknah|3|29.07|15.78
+Sulţān|10|31.09|20.22
+Şurmān|9|32.76|12.57
+Sūsah|1|32.90|21.97
+Tājūrā’|19|32.88|13.35
+Tamzāwah|21|27.57|14.20
+Tarāghin|15|25.92|14.42
+Tarhuna|6|32.44|13.63
+Tāzirbū|4|25.67|21.07
+Tījī|16|32.01|11.35
+Tobruk||32.09|23.95
+Tripoli|19|32.89|13.19
+Tūkrah|5|32.53|20.58
+Ubari|20|26.59|12.78
+Umm al Arānib|15|26.13|14.74
+Umm ar Rizam|11|32.53|23.01
+Umm Sā'ad||31.61|25.05|1
+Waddān|3|29.16|16.14
+Wādī 'Utbah|15|26.10|13.56
+Wardāmah|1|32.80|21.79
+Wāzin|16|31.94|10.67|2
+Yafran|13|32.06|12.53
+Zalţan|8|32.95|11.87
+Zawīlah|15|26.16|15.13
+Zawiya|9|32.75|12.73
+Zillah|3|28.55|17.54
+Zintan|13|31.93|12.25
+Zliten|14|32.47|14.57
+Zuwarah|8|32.93|12.08

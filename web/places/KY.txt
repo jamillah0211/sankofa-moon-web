@@ -1,0 +1,69 @@
+America/Cayman
+|Bodden Town|East End|George Town|North Side|Sister Island|West Bay
+Ally Land||19.34|-81.12
+Battle Ground||19.38|-81.39
+Belford Estates||19.28|-81.25
+Birch Tree Hill||19.38|-81.40
+Blakes||19.30|-81.10
+Bodden Town|1|19.28|-81.25
+Botabano||19.38|-81.38
+Breakers||19.30|-81.20
+Breezy Castle||19.30|-81.36
+Brinkleys||19.35|-81.24
+Cayman Palms||19.28|-81.27
+Channel Land||19.34|-81.22
+Colliers||19.34|-81.09
+Coral Gables||19.37|-81.41
+Creek||19.74|-79.77
+Dog City||19.31|-81.38
+Driftwood Village||19.35|-81.25
+Dusty Place||19.38|-81.40
+East End|2|19.30|-81.12
+Frank Sound||19.30|-81.18
+Further Ground||19.34|-81.20
+George Town|3|19.29|-81.37
+Gun Bay||19.31|-81.09
+Half Moon Bay||19.30|-81.15
+Half Way Ground||19.72|-79.82
+Half Way Pond||19.29|-81.37
+Hell||19.38|-81.41
+High Rock||19.29|-81.13
+High Rock Estates||19.30|-81.15
+Hutland||19.35|-81.21
+Little Cayman|5|19.66|-80.11
+Lower Valley||19.28|-81.28
+Midland Acres||19.30|-81.22
+Molusca Heights||19.73|-79.79
+Mount Pleasant||19.38|-81.39
+Newlands||19.29|-81.30
+North Side|4|19.35|-81.21
+North Sound Estates||19.29|-81.30
+North Ward||19.28|-81.27
+Old Man Bay||19.34|-81.18
+Old Stores||19.39|-81.39
+Omega Gardens||19.29|-81.33
+Pease Bay||19.29|-81.24
+Pedro||19.28|-81.27
+Prospect||19.28|-81.33
+Prospect Park||19.28|-81.33
+Red Bay Estate||19.29|-81.34
+Rock Hole||19.30|-81.38
+Rum Point||19.36|-81.26
+Saint James||19.27|-81.29
+Sand Bluff||19.32|-81.09
+Savannah||19.28|-81.30
+Savannah Acres||19.28|-81.30
+Seven Miles||19.33|-81.38
+Spotts||19.27|-81.31
+The Common||19.38|-81.40
+The Moorings|5|19.73|-79.78
+The Mountain||19.33|-81.20
+Tibbetts Turn||19.73|-79.78
+Town Hall Crescent||19.37|-81.41
+Tropical Gardens||19.29|-81.35
+Upper Land||19.36|-81.39
+Vicksville||19.38|-81.42
+Water Ground||19.38|-81.40
+Watering Place||19.74|-79.78
+West Bay|6|19.38|-81.39
+Whitehall Estates||19.31|-81.38

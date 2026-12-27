@@ -1,0 +1,303 @@
+Europe/Ljubljana|Europe/Zagreb|Europe/Vienna|Europe/Budapest|Europe/Rome
+Destrnik|Dobrna|Dol pri Ljubljani|Dolenjske Toplice|Gorje|Grad|Hajdina|Komenda|Ljubljana|Ljutomer|Logatec|Log–Dragomer|Lukovica|Municipality of Ajdovščina|Municipality of Ankaran|Municipality of Apače|Municipality of Beltinci|Municipality of Benedikt|Municipality of Bistrica ob Sotli|Municipality of Bled|Municipality of Bloke|Municipality of Bohinj|Municipality of Borovnica|Municipality of Bovec|Municipality of Braslovče|Municipality of Brda|Municipality of Brezovica|Municipality of Brežice|Municipality of Cankova|Municipality of Cerklje na Gorenjskem|Municipality of Cerknica|Municipality of Cerkno|Municipality of Cerkvenjak|Municipality of Cirkulane|Municipality of Divača|Municipality of Dobje|Municipality of Dobrepolje|Municipality of Dobrova–Polhov Gradec|Municipality of Dobrovnik|Municipality of Domžale|Municipality of Dornava|Municipality of Dravograd|Municipality of Duplek|Municipality of Gorenja Vas–Poljane|Municipality of Gorišnica|Municipality of Gornja Radgona|Municipality of Gornji Grad|Municipality of Gornji Petrovci|Municipality of Grosuplje|Municipality of Hodoš|Municipality of Horjul|Municipality of Hoče–Slivnica|Municipality of Hrastnik|Municipality of Hrpelje–Kozina|Municipality of Idrija|Municipality of Ig|Municipality of Ilirska Bistrica|Municipality of Ivančna Gorica|Municipality of Izola|Municipality of Jesenice|Municipality of Jezersko|Municipality of Juršinci|Municipality of Kamnik|Municipality of Kanal ob Soči|Municipality of Kidričevo|Municipality of Kobarid|Municipality of Kobilje|Municipality of Komen|Municipality of Kostanjevica na Krki|Municipality of Kostel|Municipality of Kozje|Municipality of Kočevje|Municipality of Kranjska Gora|Municipality of Križevci|Municipality of Kungota|Municipality of Kuzma|Municipality of Laško|Municipality of Lenart|Municipality of Lendava|Municipality of Litija|Municipality of Ljubno|Municipality of Lovrenc na Pohorju|Municipality of Loška Dolina|Municipality of Loški Potok|Municipality of Luče|Municipality of Majšperk|Municipality of Makole|Municipality of Markovci|Municipality of Medvode|Municipality of Mengeš|Municipality of Metlika|Municipality of Mežica|Municipality of Miklavž na Dravskem Polju|Municipality of Miren–Kostanjevica|Municipality of Mirna|Municipality of Mirna Peč|Municipality of Mislinja|Municipality of Mokronog–Trebelno|Municipality of Moravske Toplice|Municipality of Moravče|Municipality of Mozirje|Municipality of Muta|Municipality of Naklo|Municipality of Nazarje|Municipality of Odranci|Municipality of Oplotnica|Municipality of Ormož|Municipality of Osilnica|Municipality of Piran|Municipality of Podlehnik|Municipality of Podvelka|Municipality of Podčetrtek|Municipality of Poljčane|Municipality of Polzela|Municipality of Postojna|Municipality of Preddvor|Municipality of Prevalje|Municipality of Puconci|Municipality of Radenci|Municipality of Radeče|Municipality of Radlje ob Dravi|Municipality of Ravne na Koroškem|Municipality of Razkrižje|Municipality of Rače–Fram|Municipality of Renče–Vogrsko|Municipality of Rečica ob Savinji|Municipality of Ribnica|Municipality of Ribnica na Pohorju|Municipality of Rogatec|Municipality of Rogaška Slatina|Municipality of Rogašovci|Municipality of Ruše|Municipality of Selnica ob Dravi|Municipality of Semič|Municipality of Sevnica|Municipality of Sežana|Municipality of Slovenska Bistrica|Municipality of Slovenske Konjice|Municipality of Sodražica|Municipality of Solčava|Municipality of Središče ob Dravi|Municipality of Starše|Municipality of Straža|Municipality of Sveta Ana|Municipality of Sveta Trojica v Slovenskih Goricah|Municipality of Sveti Andraž v Slovenskih Goricah|Municipality of Sveti Jurij ob Ščavnici|Municipality of Sveti Jurij v Slovenskih Goricah|Municipality of Sveti Tomaž|Municipality of Tabor|Municipality of Tišina|Municipality of Tolmin|Municipality of Trbovlje|Municipality of Trnovska Vas|Municipality of Trzin|Municipality of Tržič|Municipality of Turnišče|Municipality of Velika Polana|Municipality of Velike Lašče|Municipality of Veržej|Municipality of Videm|Municipality of Vipava|Municipality of Vitanje|Municipality of Vodice|Municipality of Vojnik|Municipality of Vransko|Municipality of Vrhnika|Municipality of Vuzenica|Municipality of Zagorje ob Savi|Municipality of Zavrč|Municipality of Zreče|Municipality of Črenšovci|Municipality of Črna na Koroškem|Municipality of Črnomelj|Municipality of Šalovci|Municipality of Šempeter–Vrtojba|Municipality of Šentilj|Municipality of Šentjernej|Municipality of Šentrupert|Municipality of Šenčur|Municipality of Škocjan|Municipality of Škofljica|Municipality of Šmarje pri Jelšah|Municipality of Šmarješke Toplice|Municipality of Šmartno ob Paki|Municipality of Šmartno pri Litiji|Municipality of Šoštanj|Municipality of Štore|Municipality of Žalec|Municipality of Železniki|Municipality of Žetale|Municipality of Žiri|Municipality of Žirovnica|Municipality of Žužemberk|Pesnica|Pivka|Prebold|Radovljica|Sentjur|Trebnje|Urban Municipality of Celje|Urban Municipality of Koper|Urban Municipality of Kranj|Urban Municipality of Krško|Urban Municipality of Maribor|Urban Municipality of Murska Sobota|Urban Municipality of Nova Gorica|Urban Municipality of Novo Mesto|Urban Municipality of Ptuj|Urban Municipality of Slovenj Gradec|Urban Municipality of Velenje|Škofja Loka
+Ajdovščina|13|45.89|13.91
+Ankaran|14|45.58|13.74
+Apače|15|46.70|15.91|2
+Bakovci|205|46.62|16.15
+Beltinci|16|46.61|16.24
+Benedikt|17|46.61|15.89
+Bilje|93|45.89|13.63
+Bistrica ob Dravi|131|46.55|15.55
+Bistrica ob Sotli|18|46.06|15.66
+Bistrica pri Tržiču|155|46.35|14.29
+Bled|19|46.37|14.12
+Bohinjska Bistrica|21|46.27|13.95
+Borovnica|22|45.92|14.36
+Bovec|23|46.34|13.55
+Braslovče|24|46.29|15.04
+Bresternica|204|46.57|15.57
+Brežice|27|45.91|15.59
+Breznica|192|46.39|14.15
+Brezovica pri Ljubljani|26|46.02|14.41
+Britof|202|46.26|14.39
+Buč|62|46.22|14.72
+Bukovica|124|45.90|13.67
+Cankova|28|46.72|16.02
+Celje|200|46.23|15.26
+Cerklje na Gorenjskem|29|46.25|14.49
+Cerknica|30|45.80|14.36
+Cerkno|31|46.13|13.98
+Cerkvenjak|32|46.57|15.94
+Černelavci|205|46.67|16.13
+Cirkulane|33|46.34|15.99|1
+Črenšovci|171|46.56|16.30
+Črna na Koroškem|172|46.47|14.85
+Črnomelj|173|45.57|15.19
+Dekani|201|45.55|13.81
+Deskle|63|46.05|13.61
+Destrnik||46.49|15.88
+Divača|34|45.68|13.97
+Dob|39|46.15|14.63
+Dobje pri Planini|35|46.14|15.39
+Dobrna|1|46.34|15.23
+Dobrova|37|46.05|14.39
+Dobrovnik|38|46.65|16.35
+Dobrovo|25|46.00|13.53
+Dolenjske Toplice|3|45.76|15.06
+Dol pri Hrastniku|52|46.14|15.11
+Dol pri Ljubljani|2|46.09|14.60
+Domžale|39|46.14|14.59
+Dornava|40|46.44|15.95
+Dragomer|11|46.02|14.38
+Dravograd|41|46.59|15.02
+Fram|123|46.46|15.63
+Gančani|16|46.63|16.25
+Golnik|202|46.33|14.33
+Gorenja Vas|43|46.11|14.15
+Gorišnica|44|46.41|16.01
+Gornja Radgona|45|46.67|15.99
+Gornji Grad|46|46.30|14.81
+Gornji Petrovci|47|46.80|16.22
+Gotovlje|188|46.27|15.15
+Grad|5|46.80|16.10
+Grosuplje|48|45.96|14.66
+Hodoš|49|46.82|16.33|3
+Horjul|50|46.02|14.30
+Hotinja Vas|51|46.47|15.67
+Hrastje|179|46.22|14.40
+Hrastnik|52|46.15|15.08
+Hrib-Loški Potok|83|45.71|14.62
+Hrpelje|53|45.61|13.94
+Hrušica|59|46.45|14.02
+Hrvatini|201|45.58|13.76
+Idrija|54|46.00|14.03
+Ig|55|45.96|14.53
+Ilirska Bistrica|56|45.57|14.25
+Ivančna Gorica|57|45.94|14.81
+Izlake|168|46.15|14.95
+Izola|58|45.54|13.66
+Jagodje|58|45.53|13.65
+Jesenice|59|46.43|14.06
+Jurovski Dol|147|46.61|15.78
+Juršinci|61|46.49|15.97
+Kamnica|204|46.57|15.61
+Kamnik|62|46.23|14.61
+Kanal|63|46.09|13.63
+Kidričevo|64|46.40|15.80
+Kisovec|168|46.14|14.96
+Kobarid|65|46.25|13.58
+Kobilje|66|46.69|16.39
+Kočevje|71|45.64|14.86
+Kokrica|202|46.27|14.36
+Komen|67|45.82|13.75
+Komenda|7|46.20|14.54
+Koper|201|45.55|13.73
+Koroška Bela|59|46.45|14.11
+Kostanjevica na Krki|68|45.85|15.42
+Kostel|69|45.51|14.91
+Kotlje|121|46.52|14.99
+Kozje|70|46.07|15.56
+Kranj|202|46.24|14.36
+Kranjska Gora|72|46.46|13.78
+Križevci pri Ljutomeru|73|46.57|16.14
+Krog|205|46.64|16.14
+Kromberk|206|45.96|13.67
+Krško|203|45.96|15.49
+Kuzma|75|46.84|16.08
+Laško|76|46.15|15.24
+Lavrica|181|46.00|14.56
+Legen|209|46.51|15.14
+Lenart v Slovenskih Goricah|77|46.58|15.83
+Lendava|78|46.56|16.45
+Lesce|197|46.36|14.16
+Leskova Dolina|82|45.62|14.46
+Leskovec pri Krškem|203|45.94|15.47
+Limbuš|204|46.55|15.58
+Lipovci|16|46.63|16.23
+Litija|79|46.06|14.82
+Ljubečna|200|46.26|15.32
+Ljubljana|8|46.05|14.51
+Ljubno ob Savinji|80|46.34|14.83
+Ljutomer|9|46.52|16.20
+Logatec|10|45.92|14.23
+Log pri Brezovici|11|46.02|14.37
+Lokavec|13|45.90|13.88
+Lovrenc na Pohorju|81|46.54|15.39
+Luče|84|46.35|14.75
+Lucija|108|45.51|13.60
+Lukovica pri Domžalah|12|46.17|14.69
+Majšperk|85|46.35|15.73
+Makole|86|46.32|15.67
+Maribor|204|46.56|15.65
+Markovci|87|46.40|15.93
+Medvode|88|46.14|14.41
+Mekinje|62|46.23|14.62
+Mengeš|89|46.17|14.57
+Metlika|90|45.65|15.31|1
+Mežica|91|46.52|14.85
+Miklavž na Dravskem Polju|92|46.51|15.70
+Miren|93|45.90|13.61|4
+Mirna|94|45.95|15.06
+Mirna Peč|95|45.86|15.08
+Mislinja|96|46.44|15.20
+Mlaka pri Kranju|202|46.28|14.35
+Mojstrana|72|46.42|13.88
+Mokronog|97|45.94|15.14
+Moravče|99|46.14|14.74
+Moravske Toplice|98|46.68|16.22
+Morje|123|46.44|15.62
+Moste|7|46.20|14.55
+Mozirje|100|46.34|14.96
+Murska Sobota|205|46.66|16.17
+Muta|101|46.61|15.17
+Naklo|102|46.27|14.32
+Nazarje|103|46.32|14.95
+Notranje Gorice|26|45.99|14.40
+Nova Gorica|206|45.96|13.65
+Nova Vas|20|45.77|14.51
+Novo Mesto|207|45.80|15.17
+Odranci|104|46.59|16.28
+Oplotnica|105|46.39|15.45
+Ormož|106|46.41|16.15
+Osilnica|107|45.53|14.70
+Pameče|209|46.53|15.08
+Pekre|204|46.55|15.60
+Pesnica|194|46.61|15.68
+Piran|108|45.53|13.57
+Pivka|195|45.68|14.20
+Pobegi|201|45.54|13.80
+Podčetrtek|111|46.16|15.60
+Podlehnik|109|46.34|15.88
+Podvelka|110|46.59|15.33
+Poljčane|112|46.31|15.58
+Polzela|113|46.28|15.07
+Portorož|108|45.51|13.59
+Postojna|114|45.77|14.22
+Prade|201|45.54|13.78
+Pragersko|136|46.40|15.66
+Prebold|196|46.24|15.09
+Preddvor|115|46.30|14.42
+Preserje pri Radomljah|89|46.17|14.60
+Prevalje|116|46.55|14.92
+Prvačina|206|45.89|13.72
+Ptuj|208|46.42|15.87
+Puconci|117|46.70|16.16
+Rače|123|46.45|15.68
+Radeče|119|46.07|15.18
+Radenci|118|46.64|16.04
+Radizel|51|46.47|15.66
+Radlje ob Dravi|120|46.62|15.22
+Radomlje|39|46.17|14.61
+Radovljica|197|46.34|14.18
+Rakek|30|45.81|14.31
+Rakičan|205|46.65|16.20
+Ravne|186|46.41|15.06
+Ravne na Koroškem|121|46.54|14.97
+Razkrižje|122|46.52|16.28
+Razvanje|204|46.51|15.64
+Rečica ob Savinji|125|46.32|14.92
+Renče|124|45.89|13.67
+Ribnica|126|45.74|14.73
+Ribnica na Pohorju|127|46.53|15.27
+Rogaška Slatina|129|46.24|15.64
+Rogašovci|130|46.80|16.04|2
+Rogatec|128|46.23|15.70
+Rogoza|51|46.50|15.68
+Rožna Dolina|175|45.94|13.67
+Ruše|131|46.54|15.52
+Šalovci|174|46.82|16.30|3
+Seča|108|45.50|13.61
+Selnica ob Dravi|132|46.55|15.49
+Selnica ob Muri|176|46.68|15.70
+Semič|133|45.65|15.18
+Šempas|206|45.93|13.74
+Šempeter pri Gorici|175|45.93|13.64
+Šempeter v Savinjski Dolini|188|46.26|15.12
+Šenčur|179|46.25|14.42
+Senovo|203|46.02|15.48
+Šentilj v Slov. Goricah|176|46.68|15.65
+Šentjernej|177|45.84|15.33
+Šentjur|198|46.22|15.40
+Šentrupert na Dolenjskem|178|45.98|15.09
+Šentvid pri Stični|57|45.95|14.84
+Sevnica|134|46.01|15.32
+Sežana|135|45.71|13.87
+Škocjan|180|45.91|15.29
+Škofja Loka|211|46.17|14.31
+Škofljica|181|45.98|14.57
+Slovenj Gradec|209|46.51|15.08
+Slovenska Bistrica|136|46.39|15.57
+Slovenske Konjice|137|46.34|15.42
+Slovenski Javornik|59|46.43|14.09
+Šmarca|62|46.19|14.60
+Šmarje pri Jelšah|182|46.23|15.52
+Šmarje–Sap|48|45.98|14.61
+Šmarjeta|183|45.88|15.25
+Šmartno ob Paki|184|46.33|15.03
+Šmartno pri Litiji|185|46.04|14.84
+Šmartno pri Slovenj Gradcu|209|46.49|15.11
+Sodražica|138|45.76|14.64
+Solčava|139|46.42|14.69|2
+Solkan|206|45.97|13.65
+Šoštanj|186|46.38|15.05
+Spodnja Idrija|54|46.03|14.03
+Spodnje Hoče|51|46.50|15.65
+Spodnje Škofije|201|45.57|13.79
+Spodnji Duplek|42|46.50|15.75
+Središče ob Dravi|140|46.39|16.27|1
+Starše|141|46.47|15.77
+Štore|187|46.22|15.31
+Straža|142|45.78|15.08
+Sv. Ana v Slov. Goricah|143|46.65|15.84|2
+Sveti Anton|201|45.53|13.83
+Sveti Duh|211|46.18|14.33
+Sveti Jurij|146|46.57|16.02
+Sveti Tomaž|148|46.48|16.08
+Sv. Trojica v Slov. Goricah|144|46.58|15.88
+Tabor|149|46.23|15.02
+Tišina|150|46.65|16.09
+Tolmin|151|46.18|13.73
+Topolšica|186|46.40|15.02
+Trbovlje|152|46.15|15.05
+Trebnje|199|45.90|15.02
+Trnovlje pri Celju|200|46.26|15.30
+Trnovska Vas|153|46.52|15.89
+Tržič|155|46.36|14.31
+Trzin|154|46.14|14.56
+Turnišče|156|46.63|16.31
+Velenje|210|46.36|15.11
+Velika Polana|157|46.57|16.35
+Velike Lašče|158|45.83|14.64
+Verd|166|45.96|14.31
+Veržej|159|46.58|16.16
+Videm|36|45.85|14.69
+Videm pri Ptuju|160|46.37|15.91
+Vipava|161|45.85|13.96
+Vir|39|46.15|14.61
+Vitanje|162|46.38|15.30
+Vitomarci|145|46.53|15.94
+Vnanje Gorice|26|46.01|14.42
+Vodice|163|46.19|14.49
+Vojnik|164|46.29|15.30
+Vransko|165|46.24|14.95
+Vrhnika|166|45.96|14.29
+Vrtojba|175|45.91|13.63
+Vuzenica|167|46.60|15.16
+Zabukovica|188|46.21|15.16
+Zagorje ob Savi|168|46.13|15.00
+Žalec|188|46.25|15.16
+Zasip|19|46.39|14.11
+Zavrč|169|46.39|16.05|1
+Železniki|189|46.22|14.17
+Žetale|190|46.27|15.83
+Zgornja Hajdina|6|46.41|15.84
+Zgornja Kungota|74|46.64|15.61
+Zgornja Polskava|136|46.43|15.61
+Zgornje Bitnje|202|46.22|14.34
+Zgornje Gorje|4|46.38|14.07
+Zgornje Jezersko|60|46.39|14.51
+Zgornje Pirniče|88|46.14|14.43
+Zgornji Duplek|42|46.51|15.72
+Žiri|191|46.04|14.11
+Zreče|170|46.38|15.38
+Žužemberk|193|45.83|14.93

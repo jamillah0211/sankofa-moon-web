@@ -1,0 +1,48 @@
+Asia/Muscat
+Ad Dakhiliyah|Ad Dhahirah|Al Batinah North|Al Batinah South|Al Buraimi|Al Wusta Governorate|Dhofar|Musandam Governorate|Muscat|Northeastern Governorate|Southeastern Governorate
+Adam||22.38|57.53
+Al Buraymī|4|24.25|55.79
+Al Khābūrah|2|23.97|57.09
+Al Māzim|1|23.40|56.28
+Al Mazyūnah|6|17.84|52.66
+Al Qābil|9|22.57|58.69
+Anjartī|6|17.09|54.20
+An Najdah|10|20.85|58.72
+As Suwayq|2|23.85|57.44
+Badīyah|9|22.45|58.80
+Bahlā’||22.98|57.30
+Barkā’|3|23.68|57.89
+Bawshar|8|23.58|58.40
+Bayt al ‘Awābī|3|23.30|57.52
+Bidbid||23.41|58.13
+Dib Dibba|7|26.20|56.26
+Haymā’|5|19.96|56.28
+Ḩilf|10|20.66|58.87
+Ibrā’|9|22.69|58.53
+‘Ibrī|1|23.23|56.52
+Izkī||22.93|57.77
+Jibjāt|6|17.25|54.50
+Khasab|7|26.18|56.25
+Līmā’|7|25.94|56.42
+Liwá|2|24.53|56.56
+Madḩā’|7|25.28|56.33
+Madḩā’ al Jadīdah|7|25.28|56.33
+Madīnat al Ḩaqq|6|17.18|54.39
+Maşīrah|10|20.65|58.87
+Mazāri‘ al ‘Uqdah|4|24.24|55.84
+Mīnā’ Dabā|7|25.65|56.27
+Muscat|8|23.58|58.41
+Nizwá||22.93|57.53
+Qurayyāt|8|23.26|58.92
+Rustaq|3|23.39|57.42
+Şaḩam|2|24.17|56.89
+Şalālah|6|17.02|54.09
+Samā’il||23.30|57.95
+Seeb|8|23.67|58.19
+Shināş|2|24.74|56.47
+Sohar|2|24.35|56.71
+Sufālat Samā’il||23.32|58.02
+Sur|10|22.57|59.53
+Ţāqah|6|17.05|54.39
+Thamarīt|6|17.67|54.03
+Yanqul|1|23.59|56.54

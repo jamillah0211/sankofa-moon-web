@@ -1,0 +1,4643 @@
+Europe/London|Europe/Dublin|Europe/Isle_of_Man|Asia/Nicosia
+|England|Northern Ireland|Scotland|Wales
+Abbey Dore|1|51.97|-2.90
+Abbey Road|1|51.53|-0.18
+Abbey Wood|1|51.49|0.11
+Abbots Bromley|1|52.82|-1.88
+Abbotskerswell|1|50.51|-3.61
+Abbots Langley|1|51.71|-0.42
+Abbotts Ann|1|51.19|-1.53
+Aber|4|53.23|-4.02
+Aberaeron|4|52.24|-4.26
+Abercanaid|4|51.72|-3.37
+Abercarn|4|51.65|-3.13
+Aberchirder|3|57.56|-2.63
+Abercynon|4|51.65|-3.33
+Aberdare|4|51.71|-3.45
+Aberdeen|3|57.14|-2.10
+Aberdour|3|56.05|-3.30
+Aberfan|4|51.69|-3.34
+Aberfeldy|3|56.62|-3.87
+Aberford|1|53.83|-1.34
+Abergavenny|4|51.82|-3.02
+Abergele|4|53.28|-3.58
+Aberkenfig|4|51.54|-3.60
+Aberlady|3|56.01|-2.86
+Abernant|4|51.88|-4.42
+Abernethy|3|56.33|-3.31
+Aberporth|4|52.13|-4.54
+Abertillery|4|51.73|-3.13
+Abertridwr|4|51.60|-3.27
+Aberystwyth|4|52.42|-4.08
+Abingdon|1|51.67|-1.28
+Aboyne|3|57.08|-2.78
+Abram|1|53.51|-2.59
+Abridge|1|51.65|0.12
+Accrington|1|53.75|-2.36
+Acklington|1|55.30|-1.63
+Acle|1|52.64|1.55
+Acocks Green|1|52.45|-1.82
+Acomb|1|54.99|-2.11
+Acton (Greater London)|1|51.51|-0.28
+Acton (Shropshire)|1|52.45|-3.02
+Adderbury|1|52.02|-1.31
+Addiebrownhill|3|55.84|-3.62
+Addingham|1|53.94|-1.88
+Addlestone|1|51.37|-0.49
+Adlington (Cheshire East)|1|53.32|-2.14
+Adlington (Lancashire)|1|53.61|-2.61
+Adwick le Street|1|53.57|-1.18
+Ahoghill|2|54.87|-6.37
+Aigburth|1|53.37|-2.92
+Ailsworth|1|52.58|-0.35
+Airdrie|3|55.87|-3.98
+Airmyn|1|53.72|-0.90
+Airth|3|56.07|-3.77
+Albrighton|1|52.64|-2.28
+Alcester|1|52.22|-1.87
+Alconbury|1|52.37|-0.26
+Aldbourne|1|51.48|-1.62
+Aldbrough|1|53.83|-0.11
+Aldeburgh|1|52.15|1.60
+Alderbury|1|51.04|-1.73
+Alderholt|1|50.91|-1.83
+Alderley Edge|1|53.30|-2.24
+Aldershot|1|51.25|-0.76
+Aldford|1|53.13|-2.87
+Aldridge|1|52.61|-1.92
+Alexandria|3|55.99|-4.59
+Alford|1|53.26|0.18
+Alford|3|57.23|-2.70
+Alfreton|1|53.10|-1.38
+Allanton (North Lanarkshire)|3|55.80|-3.83
+Allanton (The Scottish Borders)|3|55.78|-2.22
+Allerton|1|53.37|-2.89
+Allhallows|1|51.47|0.64
+Allington|1|51.15|-1.70
+Alloa|3|56.12|-3.79
+Almondbank|3|56.42|-3.52
+Almondsbury|1|51.55|-2.57
+Alness|3|57.70|-4.26
+Alnmouth|1|55.40|-1.60
+Alnwick|1|55.41|-1.71
+Alresford|1|51.85|1.00
+Alrewas|1|52.73|-1.75
+Alsager|1|53.10|-2.31
+Alston|1|54.81|-2.44
+Althorne|1|51.66|0.76
+Alton|1|51.15|-0.97
+Altrincham|1|53.39|-2.35
+Alva|3|56.15|-3.81
+Alvechurch|1|52.35|-1.97
+Alveley|1|52.46|-2.35
+Alveston|1|51.59|-2.53
+Alyth|3|56.62|-3.23
+Amble|1|55.33|-1.58
+Ambleside|1|54.43|-2.96
+Ambleston|4|51.90|-4.91
+Ambrosden|1|51.87|-1.12
+Amersham|1|51.67|-0.62
+Amersham on the Hill|1|51.67|-0.61
+Amesbury|1|51.18|-1.78
+Amlwch|4|53.41|-4.35
+Ammanford|4|51.79|-3.99
+Ampthill|1|52.03|-0.50
+Ancaster|1|52.98|-0.54
+Ancroft|1|55.70|-2.00
+Andover|1|51.21|-1.49
+Annahilt|2|54.43|-6.00
+Annalong|2|54.11|-5.90
+Annan|3|54.99|-3.26
+Anna Valley|1|51.19|-1.51
+Annfield Plain|1|54.86|-1.74
+Anstey|1|52.67|-1.19
+Anstruther|3|56.22|-2.70
+Ansty|1|51.04|-2.06
+Antrim|2|54.72|-6.21
+Appleby|1|53.62|-0.57
+Appleby-in-Westmorland|1|54.58|-2.49
+Appledore|1|51.05|-4.20
+Appleton|1|53.35|-2.57
+Appleton Thorn|1|53.35|-2.54
+Appley Bridge|1|53.58|-2.72
+Apsley|1|51.74|-0.47
+Arbroath|3|56.56|-2.59
+Archway|1|51.57|-0.13
+Ardersier|3|57.57|-4.04
+Ardglass|2|54.26|-5.61|2
+Ardingly|1|51.05|-0.08
+Ardrishaig|3|56.02|-5.45
+Ardrossan|3|55.65|-4.81
+Arlesey|1|52.01|-0.27
+Armadale|3|55.88|-3.70
+Armagh|2|54.35|-6.67
+Armitage|1|52.74|-1.88
+Armthorpe|1|53.54|-1.05
+Arne|1|50.69|-2.04
+Arnold|1|53.00|-1.13
+Arnside|1|54.20|-2.83
+Arundel|1|50.85|-0.55
+Ascot|1|51.41|-0.67
+Asfordby|1|52.76|-0.96
+Ash (Kent)|1|51.28|1.28
+Ash (Shropshire)|1|52.95|-2.65
+Ashbourne|1|53.02|-1.73
+Ashburton|1|50.52|-3.76
+Ashby-de-la-Zouch|1|52.75|-1.47
+Ashford (Kent)|1|51.15|0.87
+Ashford (Surrey)|1|51.43|-0.46
+Ashgill|3|55.73|-3.93
+Ashill|1|52.60|0.79
+Ashington (Northumberland)|1|55.18|-1.56
+Ashington (West Sussex)|1|50.93|-0.39
+Ashley|1|53.35|-2.33
+Ashtead|1|51.31|-0.30
+Ashton in Makerfield|1|53.48|-2.65
+Ashton Keynes|1|51.65|-1.93
+Ashton-under-Lyne|1|53.49|-2.10
+Ashurst|1|50.93|-0.32
+Ash Vale|1|51.26|-0.72
+Ashwell (District of Rutland)|1|52.71|-0.72
+Ashwell (Hertfordshire)|1|52.04|-0.15
+Askam in Furness|1|54.19|-3.20
+Askern|1|53.62|-1.15
+Askham Richard|1|53.92|-1.18
+Aslockton|1|52.95|-0.90
+Aspatria|1|54.77|-3.33
+Aspley Guise|1|52.01|-0.63
+Astley|1|52.77|-2.70
+Aston (City and Borough of Birmingham)|1|52.50|-1.88
+Aston (Oxfordshire)|1|51.73|-1.51
+Aston Clinton|1|51.80|-0.73
+Aston-on-Trent|1|52.86|-1.39
+Astwick|1|52.03|-0.23
+Astwood|1|52.10|-0.60
+Astwood Bank|1|52.26|-1.94
+Atherstone|1|52.58|-1.55
+Atherton|1|53.52|-2.49
+Attleborough (Norfolk)|1|52.52|1.02
+Attleborough (Warwickshire)|1|52.51|-1.45
+Atwick|1|53.94|-0.19
+Atworth|1|51.39|-2.19
+Auchinleck|3|55.47|-4.29
+Auchterarder|3|56.30|-3.71
+Auchtermuchty|3|56.29|-3.23
+Auckley|1|53.50|-1.02
+Audlem|1|52.99|-2.51
+Audley|1|53.05|-2.30
+Aughnacloy|2|54.41|-6.98
+Avebury|1|51.42|-1.87
+Aveley|1|51.50|0.25
+Avening|1|51.68|-2.17
+Aviemore|3|57.20|-3.83
+Awsworth|1|52.99|-1.28
+Axbridge|1|51.28|-2.82
+Axminster|1|50.78|-3.00
+Aylesbury|1|51.82|-0.81
+Aylesford|1|51.30|0.48
+Aylesham|1|51.23|1.20
+Aylestone|1|52.60|-1.15
+Aylsham|1|52.80|1.25
+Ayr|3|55.46|-4.63
+Babworth|1|53.32|-0.98
+Backworth|1|55.04|-1.53
+Bacton (Herefordshire)|1|51.98|-2.92
+Bacton (Suffolk)|1|52.27|1.02
+Bacup|1|53.70|-2.20
+Badsey|1|52.09|-1.90
+Badsworth|1|53.63|-1.30
+Bagillt|4|53.27|-3.17
+Bagshot|1|51.36|-0.69
+Bagworth|1|52.67|-1.34
+Baildon|1|53.85|-1.79
+Bainton|1|53.95|-0.53
+Bakewell|1|53.21|-1.67
+Bala|4|52.91|-3.60
+Balcombe|1|51.06|-0.13
+Baldock|1|51.99|-0.19
+Balerno|3|55.88|-3.34
+Balfron|3|56.07|-4.34
+Balham|1|51.45|-0.15
+Balintore|3|57.76|-3.91
+Ballater|3|57.05|-3.04
+Ballinamallard|2|54.40|-7.58
+Ballingry|3|56.16|-3.33
+Ballintoy Harbour|2|55.24|-6.37
+Balloch (Highland)|3|57.49|-4.12
+Balloch (West Dunbartonshire)|3|56.00|-4.58
+Ballycastle|2|55.20|-6.24
+Ballyclare|2|54.75|-6.00
+Ballygowan|2|54.50|-5.79
+Ballykelly|2|55.04|-7.02
+Ballymena|2|54.86|-6.28
+Ballymoney|2|55.07|-6.51
+Ballynahinch|2|54.40|-5.90
+Ballypatrick|2|55.18|-6.15
+Ballywalter|2|54.54|-5.48
+Balmedie|3|57.25|-2.06
+Balmullo|3|56.38|-2.93
+Balsall Common|1|52.39|-1.65
+Balsham|1|52.13|0.32
+Bamburgh|1|55.61|-1.72
+Bampton|1|51.73|-1.55
+Banbridge|2|54.35|-6.28
+Banbury|1|52.06|-1.34
+Banchory|3|57.05|-2.49
+Banff|3|57.66|-2.53
+Bangor|2|54.66|-5.67
+Bangor|4|53.23|-4.13
+Banham|1|52.45|1.04
+Bankfoot|3|56.50|-3.52
+Banknock|3|55.99|-3.96
+Banks|1|53.68|-2.92
+Bannockburn|3|56.09|-3.91
+Banstead|1|51.32|-0.21
+Banwell|1|51.33|-2.87
+Barbican|1|51.52|-0.09
+Bardney|1|53.21|-0.32
+Bardon Mill|1|54.98|-2.34
+Bardsey|1|53.88|-1.45
+Bargeddie|3|55.85|-4.08
+Bargoed|4|51.68|-3.23
+Barham|1|51.21|1.16
+Bar Hill|1|52.25|0.03
+Barkham|1|51.40|-0.88
+Barking|1|51.53|0.08
+Barkingside|1|51.58|0.07
+Barkisland|1|53.68|-1.92
+Barlaston|1|52.94|-2.17
+Barlborough|1|53.29|-1.29
+Barlby|1|53.80|-1.04
+Barlestone|1|52.65|-1.37
+Barmby on the Marsh|1|53.75|-0.96
+Barmouth|4|52.72|-4.06
+Barmston|1|54.01|-0.23
+Barnack|1|52.63|-0.41
+Barnard Castle|1|54.54|-1.92
+Barnburgh|1|53.52|-1.27
+Barnes|1|51.47|-0.25
+Barnet|1|51.65|-0.20
+Barnetby le Wold|1|53.57|-0.41
+Barnham|1|50.83|-0.64
+Barningham|1|54.49|-1.87
+Barnoldswick|1|53.92|-2.19
+Barnsbury|1|51.54|-0.12
+Barnsley|1|53.55|-1.48
+Barnstaple|1|51.08|-4.06
+Barnt Green|1|52.36|-2.01
+Barnwood|1|51.86|-2.20
+Barra|3|56.98|-7.46
+Barrhead|3|55.80|-4.39
+Barrowby|1|52.92|-0.69
+Barrowford|1|53.85|-2.22
+Barrow in Furness|1|54.11|-3.23
+Barrow upon Humber|1|53.68|-0.38
+Barrow upon Soar|1|52.75|-1.15
+Barry|4|51.40|-3.28
+Barston|1|52.40|-1.70
+Bartley Green|1|52.44|-2.00
+Barton-le-Clay|1|51.97|-0.43
+Barton on Sea|1|50.74|-1.68
+Barton under Needwood|1|52.76|-1.72
+Barton upon Humber|1|53.69|-0.44
+Baschurch|1|52.79|-2.85
+Basford|1|52.97|-1.18
+Basford, Stoke-on-Trent|1|53.02|-2.21
+Basildon|1|51.57|0.46
+Basingstoke|1|51.26|-1.09
+Baslow|1|53.25|-1.62
+Bassingbourn|1|52.08|-0.05
+Bassingham|1|53.13|-0.64
+Baston|1|52.71|-0.35
+Batchworth|1|51.63|-0.46
+Bath|1|51.38|-2.36
+Bathford|1|51.40|-2.30
+Bathgate|3|55.90|-3.64
+Batley|1|53.70|-1.63
+Battersea|1|51.47|-0.16
+Battle|1|50.92|0.48
+Battlesden|1|51.95|-0.60
+Bawtry|1|53.43|-1.02
+Bay Horse|1|53.97|-2.78
+Bayston Hill|1|52.68|-2.76
+Bayswater|1|51.51|-0.18
+Beaconsfield|1|51.61|-0.65
+Beadnell|1|55.56|-1.63
+Beaminster|1|50.81|-2.74
+Bearsden|3|55.92|-4.33
+Beauly|3|57.48|-4.46
+Beaumaris|4|53.26|-4.09
+Bebington|1|53.35|-3.02
+Beccles|1|52.46|1.56
+Beckenham|1|51.41|-0.03
+Beckingham|1|53.40|-0.83
+Becontree|1|51.55|0.13
+Bedale|1|54.29|-1.59
+Beddau|4|51.55|-3.36
+Bedford|1|52.13|-0.47
+Bedlington|1|55.13|-1.59
+Bedlinog|4|51.70|-3.31
+Bedwas|4|51.59|-3.20
+Bedworth|1|52.48|-1.47
+Beeford|1|53.97|-0.29
+Beer|1|50.70|-3.10
+Beeston|1|53.12|-2.68
+Beighton|1|53.33|-1.33
+Beith|3|55.75|-4.64
+Belbroughton|1|52.39|-2.12
+Belfast|2|54.60|-5.93
+Belford|1|55.60|-1.83
+Belgrave|1|52.65|-1.12
+Bellaghy|2|54.81|-6.52
+Belle Vale|1|53.39|-2.86
+Bellingham|1|55.14|-2.25
+Bellsbank|3|55.31|-4.40
+Bellshill|3|55.82|-4.02
+Belmont (Greater London)|1|51.34|-0.20
+Belmont (Herefordshire)|1|52.04|-2.74
+Belper|1|53.02|-1.48
+Belsize Park|1|51.55|-0.17
+Belton|1|53.55|-0.82
+Belvedere|1|51.49|0.15
+Bembridge|1|50.69|-1.08
+Bempton|1|54.13|-0.18
+Benbecula|3|57.45|-7.34
+Benllech|4|53.32|-4.23
+Bennetts End|1|51.74|-0.45
+Benson|1|51.62|-1.11
+Bentley|1|53.53|-1.15
+Benwell|1|54.97|-1.67
+Bere Alston|1|50.48|-4.19
+Bere Regis|1|50.75|-2.22
+Berkeley|1|51.69|-2.46
+Berkhamsted|1|51.76|-0.57
+Berkswell|1|52.41|-1.64
+Bernards Heath|1|51.76|-0.33
+Berrington|1|52.65|-2.70
+Berwick-Upon-Tweed|1|55.77|-2.01
+Bethesda|4|53.18|-4.06
+Bethnal Green|1|51.53|-0.06
+Betley|1|53.03|-2.37
+Betws|4|51.57|-3.59
+Betws-y-Coed|4|53.09|-3.81
+Beverley|1|53.85|-0.42
+Bewbush|1|51.10|-0.22
+Bewdley|1|52.38|-2.32
+Bexhill-on-Sea|1|50.85|0.47
+Bexley|1|51.44|0.15
+Bexleyheath|1|51.46|0.14
+Bicester|1|51.90|-1.15
+Bickenhill|1|52.44|-1.73
+Bickley (Cheshire West and Chester)|1|53.03|-2.70
+Bickley (Greater London)|1|51.40|0.05
+Bicknacre|1|51.69|0.59
+Bicton|1|52.73|-2.82
+Biddenden|1|51.11|0.64
+Biddenham|1|52.14|-0.51
+Biddestone|1|51.46|-2.20
+Biddulph|1|53.12|-2.18
+Bideford|1|51.02|-4.21
+Bidford-on-Avon|1|52.17|-1.86
+Bierton|1|51.83|-0.79
+Biggar|3|55.62|-3.52
+Biggin Hill|1|51.31|0.03
+Biggleswade|1|52.09|-0.26
+Bildeston|1|52.11|0.91
+Billericay|1|51.63|0.42
+Billingborough|1|52.89|-0.34
+Billinge|1|53.50|-2.71
+Billingham|1|54.59|-1.29
+Billinghay|1|53.08|-0.28
+Billingshurst|1|51.02|-0.45
+Billington|1|53.82|-2.42
+Bilsdale|1|54.37|-1.12
+Bilsthorpe|1|53.14|-1.03
+Bilston|1|52.57|-2.07
+Bilston|3|55.87|-3.18
+Binfield|1|51.43|-0.79
+Bingham|1|52.95|-0.96
+Bingley|1|53.85|-1.84
+Birchington-on-Sea|1|51.38|1.30
+Bircotes|1|53.42|-1.05
+Birdham|1|50.80|-0.83
+Birdwell|1|53.51|-1.48
+Birkenhead|1|53.39|-3.01
+Birmingham|1|52.48|-1.90
+Birstall|1|52.67|-1.12
+Birtley|1|55.08|-2.18
+Bisham|1|51.56|-0.78
+Bishop Auckland|1|54.66|-1.68
+Bishopbriggs|3|55.91|-4.22
+Bishop Middleham|1|54.68|-1.49
+Bishop's Castle|1|52.49|-3.00
+Bishops Cleeve|1|51.95|-2.06
+Bishops Lydeard|1|51.06|-3.19
+Bishops Stortford|1|51.87|0.16
+Bishopsteignton|1|50.55|-3.54
+Bishopstoke|1|50.97|-1.33
+Bishopston|4|51.58|-4.05
+Bishopstone (Borough of Swindon)|1|51.55|-1.65
+Bishopstone (Wiltshire)|1|51.03|-1.90
+Bishopstrow|1|51.19|-2.16
+Bishop Sutton|1|51.33|-2.59
+Bishops Waltham|1|50.96|-1.21
+Bishopsworth|1|51.41|-2.62
+Bishopthorpe|1|53.92|-1.10
+Bishopton|1|54.58|-1.43
+Bishopton|3|55.91|-4.51
+Bishton|4|51.58|-2.88
+Bitton|1|51.42|-2.46
+Blaby|1|52.58|-1.16
+Blackburn|1|53.75|-2.48
+Blackburn (Aberdeenshire)|3|57.20|-2.29
+Blackburn (West Lothian)|3|55.87|-3.63
+Blackheath|1|51.46|0.01
+Blackheath Westcombe|1|51.47|0.02
+Blackley|1|53.52|-2.21
+Blackmoorfoot|1|53.61|-1.86
+Black Notley|1|51.85|0.57
+Blackpool|1|53.82|-3.05
+Blackridge|3|55.89|-3.77
+Blackrod|1|53.59|-2.58
+Blackwall|1|51.51|-0.00
+Blackwell|1|53.12|-1.33
+Blackwood|3|55.67|-3.92
+Blackwood|4|51.67|-3.21
+Blacon|1|53.21|-2.93
+Blaenau-Ffestiniog|4|52.99|-3.94
+Blaenavon|4|51.77|-3.09
+Blaengwynfi|4|51.66|-3.60
+Blagdon|1|51.33|-2.72
+Blairgowrie and Rattray|3|56.59|-3.34
+Blandford Forum|1|50.86|-2.16
+Blantyre|3|55.80|-4.09
+Blaydon-on-Tyne|1|54.96|-1.71
+Bleadon|1|51.31|-2.95
+Blean|1|51.31|1.04
+Bletchingley|1|51.24|-0.10
+Bletchley|1|51.99|-0.73
+Blewbury|1|51.57|-1.23
+Blidworth|1|53.10|-1.12
+Blindley Heath|1|51.19|-0.05
+Blisworth|1|52.17|-0.94
+Blockley|1|52.01|-1.76
+Bloxham|1|52.02|-1.37
+Bloxwich|1|52.62|-2.00
+Blunham|1|52.15|-0.32
+Bluntisham|1|52.35|0.01
+Blyth (Northumberland)|1|55.13|-1.51
+Blyth (Nottinghamshire)|1|53.38|-1.06
+Blyton|1|53.44|-0.72
+Boddam|3|57.47|-1.78
+Bodedern|4|53.29|-4.50
+Bodelwyddan|4|53.27|-3.50
+Bodenham|1|52.15|-2.68
+Bodle Street|1|50.91|0.34
+Bodmin|1|50.47|-4.72
+Bognor Regis|1|50.78|-0.68
+Bollington|1|53.29|-2.11
+Bolsover|1|53.23|-1.29
+Bolton|1|53.58|-2.43
+Bolton le Sands|1|54.10|-2.80
+Bolton upon Dearne|1|53.52|-1.32
+Bo’ness|3|56.02|-3.62
+Bonhill|3|55.98|-4.56
+Bonnybridge|3|56.00|-3.89
+Bonnyrigg|3|55.87|-3.11
+Boosbeck|1|54.54|-0.98
+Bootle|1|53.47|-3.02
+Bordon|1|51.11|-0.86
+Boreham (Essex)|1|51.76|0.54
+Boreham (Wiltshire)|1|51.20|-2.17
+Borehamwood|1|51.65|-0.28
+Boroughbridge|1|54.09|-1.40
+Borough Green|1|51.29|0.30
+Borrowash|1|52.91|-1.38
+Borth|4|52.49|-4.05
+Bosham|1|50.83|-0.85
+Boston|1|52.98|-0.03
+Boston Spa|1|53.90|-1.35
+Botesdale|1|52.34|1.00
+Bothwell|3|55.80|-4.07
+Botley|1|50.91|-1.27
+Bottesford (Leicestershire)|1|52.94|-0.80
+Bottesford (North Lincolnshire)|1|53.55|-0.65
+Bottisham|1|52.22|0.26
+Boughton|1|53.20|-0.98
+Bourne|1|52.77|-0.38
+Bourne End|1|51.58|-0.71
+Bournemouth|1|50.72|-1.88
+Bourton|1|51.07|-2.33
+Bourton on the Water|1|51.89|-1.75
+Bovey Tracey|1|50.59|-3.68
+Bovingdon|1|51.72|-0.54
+Bovington Camp|1|50.70|-2.24
+Bow (Devon)|1|50.80|-3.82
+Bow (Greater London)|1|51.53|-0.02
+Bow Brickhill|1|52.00|-0.68
+Bowburn|1|54.74|-1.53
+Bowdon|1|53.38|-2.37
+Bower Chalke|1|51.00|-1.97
+Bowes|1|54.52|-2.02
+Bow Street|4|52.44|-4.03
+Bowthorpe|1|52.64|1.22
+Box|1|51.41|-2.25
+Boxgrove|1|50.86|-0.71
+Boxted|1|51.95|0.91
+Boynton|1|54.10|-0.26
+Boyton (Cornwall)|1|50.70|-4.38
+Boyton (Wiltshire)|1|51.16|-2.07
+Bozeat|1|52.22|-0.67
+Bracebridge Heath|1|53.20|-0.53
+Brackley|1|52.03|-1.15
+Bracknell|1|51.41|-0.75
+Bradfield (Sheffield)|1|53.42|-1.60
+Bradfield (West Berkshire)|1|51.45|-1.13
+Bradford|1|53.79|-1.75
+Bradford on Avon|1|51.35|-2.25
+Brading|1|50.68|-1.15
+Bradley|1|53.55|-0.13
+Bradninch|1|50.82|-3.42
+Bradwell (Milton Keynes)|1|52.05|-0.79
+Bradwell (Norfolk)|1|52.57|1.70
+Braintree|1|51.88|0.55
+Bramcote|1|52.93|-1.25
+Bramford|1|52.08|1.10
+Bramhall|1|53.36|-2.17
+Bramham|1|53.88|-1.35
+Bramhope|1|53.88|-1.62
+Bramley (Hampshire)|1|51.33|-1.06
+Bramley (Rotherham)|1|53.42|-1.27
+Bramley (Surrey)|1|51.19|-0.56
+Brampton (Cambridgeshire)|1|52.32|-0.22
+Brampton (Cumbria)|1|54.95|-2.73
+Brandesburton|1|53.91|-0.30
+Brandon (County Durham)|1|54.75|-1.62
+Brandon (Warwickshire)|1|52.38|-1.40
+Bransgore|1|50.78|-1.74
+Branston|1|53.20|-0.47
+Brantingham|1|53.75|-0.58
+Bratton|1|51.27|-2.12
+Braunston|1|52.29|-1.20
+Braunstone|1|52.62|-1.18
+Braunton|1|51.11|-4.16
+Bray|1|51.50|-0.69
+Brayton|1|53.77|-1.09
+Bream|1|51.75|-2.58
+Brechin|3|56.73|-2.66
+Brecon|4|51.95|-3.39
+Bredbury|1|53.42|-2.12
+Bredon|1|52.03|-2.12
+Bremhill|1|51.46|-2.03
+Brenchley|1|51.15|0.40
+Brent|1|51.55|-0.30
+Brentford|1|51.49|-0.31
+Brent Knoll|1|51.25|-2.96
+Brentwood|1|51.62|0.31
+Brewood|1|52.68|-2.17
+Bricket Wood|1|51.71|-0.37
+Bridge|1|51.25|1.13
+Bridgend|4|51.51|-3.58
+Bridge of Allan|3|56.15|-3.95
+Bridge of Earn|3|56.35|-3.41
+Bridge of Weir|3|55.86|-4.58
+Bridge Sollers|1|52.08|-2.86
+Bridgnorth|1|52.54|-2.42
+Bridgwater|1|51.13|-3.00
+Bridlington|1|54.08|-0.19
+Bridport|1|50.73|-2.76
+Brierfield|1|53.82|-2.23
+Brierley Hill|1|52.48|-2.12
+Brigg|1|53.55|-0.49
+Brighouse|1|53.70|-1.78
+Brighstone|1|50.64|-1.39
+Brightlingsea|1|51.81|1.02
+Brighton|1|50.83|-0.14
+Brightons|3|55.98|-3.72
+Brignall|1|54.51|-1.89
+Brigstock|1|52.46|-0.61
+Brill|1|51.82|-1.05
+Brimscombe|1|51.72|-2.19
+Brinklow|1|52.41|-1.36
+Brinscall|1|53.69|-2.57
+Bristol|1|51.46|-2.60
+Briston|1|52.85|1.06
+Briton Ferry|4|51.63|-3.82
+Britwell|1|51.54|-0.63
+Brixham|1|50.39|-3.52
+Brixton (Devon)|1|50.35|-4.03
+Brixton (Greater London)|1|51.47|-0.11
+Brixton Hill|1|51.45|-0.12
+Brixworth|1|52.33|-0.90
+Broad Blunsdon|1|51.61|-1.78
+Broadfield|1|51.10|-0.21
+Broadstairs|1|51.36|1.44
+Broadstone|1|50.76|-1.99
+Broadwater|1|50.83|-0.38
+Broadway|1|52.04|-1.86
+Brockenhurst|1|50.82|-1.57
+Brockhampton|1|51.98|-2.58
+Brockley (Greater London)|1|51.46|-0.04
+Brockley (North Somerset)|1|51.40|-2.77
+Bromborough|1|53.35|-2.98
+Bromfield|1|52.38|-2.77
+Bromham|1|52.15|-0.53
+Bromley|1|51.41|0.02
+Brompton|1|54.36|-1.42
+Bromsgrove|1|52.34|-2.06
+Bromyard|1|52.19|-2.51
+Brooke (District of Rutland)|1|52.64|-0.75
+Brooke (Norfolk)|1|52.54|1.37
+Brookmans Park|1|51.72|-0.20
+Broomfleet|1|53.73|-0.67
+Brora|3|58.01|-3.85
+Broseley|1|52.61|-2.48
+Brotton|1|54.57|-0.94
+Brough|1|53.73|-0.57
+Broughshane|2|54.89|-6.21
+Broughton (Milton Keynes)|1|52.05|-0.69
+Broughton (North Lincolnshire)|1|53.57|-0.55
+Broughton (North Northamptonshire)|1|52.37|-0.77
+Broughton|4|53.16|-2.99
+Broughton Astley|1|52.53|-1.22
+Brownhills|1|52.63|-1.93
+Broxbourne|1|51.75|-0.02
+Broxburn|3|55.93|-3.47
+Brundall|1|52.62|1.44
+Bruton|1|51.11|-2.45
+Brymbo|4|53.07|-3.07
+Bryn|4|51.62|-3.71
+Brynamman|4|51.80|-3.87
+Bryneglwys|4|53.02|-3.28
+Brynmawr|4|51.80|-3.18
+Brynna|4|51.54|-3.46
+Bubwith|1|53.82|-0.92
+Buckden|1|52.29|-0.25
+Buckfastleigh|1|50.48|-3.78
+Buckhaven|3|56.17|-3.03
+Buckhurst Hill|1|51.62|0.03
+Buckie|3|57.68|-2.96
+Buckingham|1|52.00|-0.99
+Buckley|4|53.17|-3.08
+Bucknell|1|52.36|-2.95
+Bude|1|50.82|-4.54
+Budleigh Salterton|1|50.63|-3.32
+Bugbrooke|1|52.21|-1.01
+Bugle|1|50.40|-4.79
+Bugthorpe|1|54.01|-0.82
+Builth Wells|4|52.15|-3.40
+Bulford|1|51.19|-1.76
+Bulkington|1|51.32|-2.08
+Bulphan|1|51.55|0.36
+Bunbury|1|53.12|-2.65
+Bungay|1|52.45|1.44
+Buntingford|1|51.95|-0.02
+Burbage|1|51.35|-1.67
+Bures Saint Mary|1|51.97|0.77
+Burford|1|51.81|-1.64
+Burgess Hill|1|50.96|-0.13
+Burgh by Sands|1|54.92|-3.06
+Burghead|3|57.70|-3.49
+Burgh Heath|1|51.31|-0.22
+Burgh le Marsh|1|53.16|0.24
+Burham|1|51.33|0.48
+Burley (District of Rutland)|1|52.69|-0.70
+Burley (Hampshire)|1|50.83|-1.70
+Burley in Wharfedale|1|53.91|-1.76
+Burnage|1|53.43|-2.20
+Burneside|1|54.35|-2.76
+Burngreave|1|53.39|-1.46
+Burnham|1|51.54|-0.67
+Burnham-on-Crouch|1|51.63|0.81
+Burnham-on-Sea|1|51.24|-3.00
+Burniston|1|54.32|-0.45
+Burnley|1|53.80|-2.23
+Burnopfield|1|54.91|-1.72
+Burntisland|3|56.06|-3.24
+Burntwood|1|52.68|-1.93
+Burpham|1|51.26|-0.54
+Burringham|1|53.57|-0.74
+Burrington (Herefordshire)|1|52.35|-2.82
+Burrington (North Somerset)|1|51.33|-2.75
+Burry Port|4|51.68|-4.25
+Burscough|1|53.60|-2.84
+Bursledon|1|50.89|-1.32
+Burstwick|1|53.73|-0.14
+Burton|1|53.27|-0.57
+Burton|4|51.72|-4.92
+Burton Constable|1|53.82|-0.20
+Burton Joyce|1|52.99|-1.03
+Burton Latimer|1|52.36|-0.68
+Burton on the Wolds|1|52.79|-1.13
+Burton Pidsea|1|53.76|-0.11
+Burton upon Stather|1|53.65|-0.68
+Burton upon Trent|1|52.81|-1.64
+Burtonwood|1|53.43|-2.66
+Burwash|1|51.00|0.39
+Burwell (Cambridgeshire)|1|52.28|0.33
+Burwell (Lincolnshire)|1|53.29|0.03
+Bury|1|53.60|-2.30
+Bury St Edmunds|1|52.25|0.71
+Busby|3|55.78|-4.28
+Bushey|1|51.64|-0.36
+Bushmills|2|55.20|-6.52
+Butcombe|1|51.35|-2.70
+Butterwick|1|52.98|0.07
+Buxted|1|50.99|0.13
+Buxton (Derbyshire)|1|53.26|-1.91
+Buxton (Norfolk)|1|52.75|1.30
+Byfield|1|52.18|-1.25
+Byram|1|53.72|-1.26
+Caddington|1|51.87|-0.46
+Cadnam|1|50.92|-1.58
+Caergwrle|4|53.11|-3.04
+Caerleon|4|51.61|-2.95
+Caernarfon|4|53.14|-4.27
+Caerphilly|4|51.57|-3.22
+Caerwent|4|51.61|-2.77
+Cairneyhill|3|56.06|-3.54
+Cairnryan|3|54.97|-5.02
+Caister-on-Sea|1|52.65|1.73
+Caistor|1|53.50|-0.32
+Calcot|1|51.44|-1.05
+Calderbank|3|55.84|-3.97
+Caldercruix|3|55.89|-3.89
+Caldicot|4|51.59|-2.76
+Callander|3|56.24|-4.22
+Callington|1|50.50|-4.31
+Callow|1|52.02|-2.73
+Calne|1|51.44|-2.01
+Calverton (Milton Keynes)|1|52.04|-0.85
+Calverton (Nottinghamshire)|1|53.04|-1.08
+Camber|1|50.93|0.80
+Camberley|1|51.34|-0.74
+Camberwell|1|51.47|-0.09
+Camblesforth|1|53.73|-1.02
+Camborne|1|50.21|-5.30
+Cambourne|1|52.22|-0.07
+Cambridge|1|52.20|0.12
+Cambusbarron|3|56.11|-3.97
+Cambuslang|3|55.81|-4.16
+Camden Town|1|51.54|-0.14
+Cameley|1|51.32|-2.56
+Camelford|1|50.62|-4.68
+Camelon|3|56.00|-3.82
+Camerton|1|51.32|-2.46
+Campbeltown|3|55.43|-5.61
+Campsall|1|53.62|-1.18
+Camrose|4|51.84|-5.01
+Canary Wharf|1|51.51|-0.02
+Canewdon|1|51.62|0.74
+Canford Heath|1|50.75|-1.97
+Canning Town|1|51.51|0.02
+Cannock|1|52.69|-2.03
+Canonbury|1|51.54|-0.09
+Canterbury|1|51.28|1.08
+Cantley|1|53.50|-1.05
+Canvey Island|1|51.52|0.58
+Caol|3|56.84|-5.10
+Capel|1|51.15|-0.32
+Capel le Ferne|1|51.10|1.21
+Capel Saint Mary|1|52.00|1.04
+Carcroft|1|53.58|-1.18
+Carden|1|53.07|-2.80
+Cardenden|3|56.14|-3.26
+Cardiff|4|51.48|-3.18
+Cardigan|4|52.08|-4.66
+Cardington (Bedford)|1|52.12|-0.41
+Cardington (Shropshire)|1|52.55|-2.73
+Cardross|3|55.96|-4.65
+Carfin|3|55.81|-3.96
+Carlisle|1|54.90|-2.94
+Carlton|1|54.59|-1.39
+Carluke|3|55.74|-3.83
+Carmarthen|4|51.86|-4.31
+Carmunnock|3|55.79|-4.24
+Carnaby|1|54.06|-0.26
+Carnforth|1|54.13|-2.77
+Carnlough|2|54.99|-5.99
+Carnmoney|2|54.68|-5.95
+Carnoustie|3|56.50|-2.71
+Carnwath|3|55.70|-3.63
+Carpenders Park|1|51.63|-0.38
+Carrickfergus|2|54.72|-5.81
+Carrington|1|53.43|-2.38
+Carron|3|56.03|-3.79
+Carronshore|3|56.03|-3.78
+Carryduff|2|54.52|-5.89
+Carshalton|1|51.37|-0.17
+Carterton|1|51.76|-1.59
+Castle Cary|1|51.09|-2.51
+Castledawson|2|54.78|-6.56
+Castlederg|2|54.71|-7.59
+Castle Donington|1|52.84|-1.34
+Castle Douglas|3|54.94|-3.93
+Castleford|1|53.73|-1.36
+Castle Hedingham|1|51.99|0.60
+Castlemartin|4|51.65|-5.02
+Castlereagh|2|54.57|-5.88
+Castlerock|2|55.15|-6.78
+Castleside|1|54.83|-1.88
+Castlethorpe|1|52.09|-0.84
+Castle Vale|1|52.52|-1.80
+Castlewellan|2|54.26|-5.94
+Castor|1|52.57|-0.35
+Catcliffe|1|53.39|-1.36
+Caterham|1|51.28|-0.08
+Catford|1|51.44|-0.02
+Caton|1|54.08|-2.72
+Catrine|3|55.50|-4.33
+Catterall|1|53.88|-2.76
+Catterick|1|54.38|-1.63
+Catterick Garrison|1|54.38|-1.72
+Cawood|1|53.83|-1.13
+Cawston|1|52.77|1.17
+Cawthorne|1|53.57|-1.57
+Caythorpe|1|53.02|-0.60
+Cefn Cribwr|4|51.53|-3.65
+Cemaes Bay|4|53.41|-4.45
+Chacewater|1|50.26|-5.16
+Chadderton|1|53.54|-2.14
+Chaddesden|1|52.93|-1.43
+Chaddleworth|1|51.49|-1.40
+Chadwell Heath|1|51.57|0.13
+Chadwell St Mary|1|51.48|0.36
+Chafford Hundred|1|51.49|0.29
+Chagford|1|50.68|-3.84
+Chale|1|50.60|-1.32
+Chalfont Saint Peter|1|51.61|-0.56
+Chalfont St Giles|1|51.63|-0.57
+Chalford|1|51.73|-2.15
+Chalgrove|1|51.66|-1.08
+Chalk Farm|1|51.54|-0.15
+Chalton|1|51.93|-0.50
+Chapel Allerton|1|53.83|-1.54
+Chapel en le Frith|1|53.32|-1.91
+Chapelhall|3|55.84|-3.95
+Chapel Saint Leonards|1|53.22|0.32
+Chapeltown|1|53.47|-1.47
+Chapmanslade|1|51.23|-2.25
+Chard|1|50.87|-2.97
+Charfield|1|51.63|-2.41
+Charing|1|51.21|0.79
+Charlbury|1|51.87|-1.48
+Charlestown of Aberlour|3|57.47|-3.23
+Charlton (Greater London)|1|51.48|0.04
+Charlton (Wiltshire)|1|51.60|-2.06
+Charlton Kings|1|51.88|-2.04
+Charlton Marshall|1|50.84|-2.14
+Charminster|1|50.73|-2.45
+Charmouth|1|50.74|-2.90
+Chartham|1|51.26|1.02
+Charvil|1|51.48|-0.89
+Chasetown|1|52.67|-1.93
+Chatburn|1|53.89|-2.35
+Chatham|1|51.38|0.53
+Chatteris|1|52.46|0.05
+Cheadle|1|52.98|-1.98
+Cheadle Heath|1|53.40|-2.19
+Cheadle Hulme|1|53.38|-2.19
+Cheam|1|51.36|-0.22
+Cheddar|1|51.28|-2.78
+Cheddington|1|51.85|-0.66
+Cheddleton|1|53.07|-2.04
+Cheetham Hill|1|53.50|-2.24
+Chelford|1|53.27|-2.28
+Chelmsford|1|51.74|0.47
+Chelmsley Wood|1|52.48|-1.74
+Chelsea|1|51.49|-0.17
+Chelsfield|1|51.36|0.13
+Cheltenham|1|51.90|-2.08
+Chepstow|4|51.64|-2.68
+Cherry Burton|1|53.87|-0.50
+Chertsey|1|51.39|-0.51
+Chesham|1|51.70|-0.60
+Chesham Bois|1|51.71|-0.61
+Cheshunt|1|51.70|-0.03
+Chessington|1|51.36|-0.30
+Chester|1|53.19|-2.89
+Chesterfield|1|53.25|-1.42
+Chester-le-Street|1|54.86|-1.57
+Cheswick Green|1|52.38|-1.81
+Chetwynd|1|52.78|-2.40
+Chew Magna|1|51.37|-2.61
+Chicheley|1|52.10|-0.69
+Chichester|1|50.84|-0.78
+Chickerell|1|50.62|-2.50
+Chicklade|1|51.11|-2.13
+Chicksands|1|52.05|-0.36
+Chiddingfold|1|51.12|-0.62
+Chigwell|1|51.62|0.08
+Chilcompton|1|51.26|-2.51
+Child Okeford|1|50.91|-2.24
+Childwall|1|53.40|-2.90
+Chilton Foliat|1|51.43|-1.54
+Chilwell|1|52.91|-1.24
+Chilworth (Hampshire)|1|50.96|-1.42
+Chilworth (Surrey)|1|51.22|-0.53
+Chingford|1|51.63|0.00
+Chinley|1|53.34|-1.94
+Chinnor|1|51.70|-0.91
+Chippenham|1|51.46|-2.12
+Chipping Campden|1|52.05|-1.78
+Chipping Norton|1|51.94|-1.55
+Chipping Ongar|1|51.70|0.25
+Chipping Sodbury|1|51.54|-2.39
+Chipstead|1|51.32|-0.17
+Chirk|4|52.94|-3.06
+Chirnside|3|55.80|-2.21
+Chiseldon|1|51.52|-1.73
+Chislehurst|1|51.42|0.07
+Chiswell Green|1|51.73|-0.36
+Chiswick|1|51.49|-0.26
+Chobham|1|51.35|-0.61
+Cholsey|1|51.57|-1.15
+Choppington|1|55.15|-1.60
+Chopwell|1|54.92|-1.82
+Chorley|1|53.65|-2.62
+Chorleywood|1|51.65|-0.51
+Chorlton|1|53.05|-2.41
+Chorlton cum Hardy|1|53.44|-2.26
+Christchurch|1|50.74|-1.78
+Chryston|3|55.90|-4.11
+Chudleigh|1|50.60|-3.60
+Chudleigh Knighton|1|50.59|-3.63
+Chulmleigh|1|50.91|-3.87
+Church|1|53.75|-2.39
+Churchdown|1|51.88|-2.17
+Church Fenton|1|53.83|-1.22
+Churchill|1|51.34|-2.78
+Church Street|1|51.52|-0.17
+Church Stretton|1|52.54|-2.80
+Churt|1|51.14|-0.78
+Cinderford|1|51.82|-2.50
+Cirencester|1|51.72|-1.97
+City of London|1|51.51|-0.09
+City of Westminster|1|51.50|-0.14
+Clackmannan|3|56.11|-3.75
+Clacton-on-Sea|1|51.79|1.16
+Clapham|1|52.16|-0.50
+Clapham Junction|1|51.46|-0.17
+Clarborough|1|53.35|-0.90
+Clare|1|52.08|0.58
+Clarkston|3|55.79|-4.28
+Claydon (Oxfordshire)|1|52.15|-1.33
+Claydon (Suffolk)|1|52.11|1.11
+Claypole|1|53.03|-0.73
+Clayton|1|53.77|-1.82
+Clayton le Moors|1|53.77|-2.38
+Clayton-le-Woods|1|53.70|-2.67
+Clayton West|1|53.60|-1.61
+Cleator Moor|1|54.52|-3.52
+Cleckheaton|1|53.72|-1.71
+Cleethorpes|1|53.56|-0.03
+Cleland|3|55.80|-3.91
+Clenchwarton|1|52.76|0.36
+Cleobury Mortimer|1|52.38|-2.48
+Clerkenwell|1|51.52|-0.11
+Clevedon|1|51.44|-2.86
+Cleveleys|1|53.88|-3.04
+Cliffe|1|51.46|0.50
+Clifford (City and Borough of Leeds)|1|53.90|-1.35
+Clifford (Herefordshire)|1|52.10|-3.10
+Clifton|1|52.04|-0.30
+Clipsham|1|52.74|-0.57
+Clitheroe|1|53.87|-2.40
+Clive|1|52.81|-2.72
+Clophill|1|52.03|-0.42
+Clowne|1|53.27|-1.26
+Clutton|1|51.33|-2.54
+Clydach|4|51.68|-3.90
+Clydach Vale|4|51.63|-3.48
+Clydebank|3|55.90|-4.41
+Coalburn|3|55.59|-3.89
+Coalisland|2|54.54|-6.70
+Coaltown of Balgonie|3|56.18|-3.13
+Coalville|1|52.72|-1.37
+Coatbridge|3|55.86|-4.02
+Coates|1|51.71|-2.03
+Coatham Mundeville|1|54.58|-1.56
+Cobham|1|51.33|-0.41
+Cockenzie|3|55.97|-2.97
+Cockermouth|1|54.66|-3.36
+Cockfield|1|54.61|-1.81
+Cockfosters|1|51.65|-0.15
+Cockington|1|50.46|-3.56
+Coddington|1|53.08|-2.82
+Codford|1|51.15|-2.05
+Codicote|1|51.85|-0.24
+Codsall|1|52.63|-2.20
+Coedpoeth|4|53.05|-3.06
+Cogenhoe|1|52.24|-0.78
+Coggeshall|1|51.87|0.69
+Coity|4|51.52|-3.56
+Colchester|1|51.89|0.90
+Cold Ash|1|51.42|-1.26
+Cold Ashton|1|51.45|-2.36
+Colden Common|1|50.99|-1.31
+Cold Norton|1|51.67|0.67
+Coldstream|3|55.65|-2.25
+Coleford|1|51.80|-2.61
+Coleraine|2|55.13|-6.67
+Colerne|1|51.44|-2.26
+Colinton|3|55.91|-3.26
+Collier Row|1|51.60|0.17
+Collingbourne Kingston|1|51.30|-1.66
+Collingham|1|53.91|-1.41
+Collington|1|52.25|-2.52
+Colmworth|1|52.22|-0.38
+Colnbrook|1|51.48|-0.52
+Colne|1|53.86|-2.17
+Colsterworth|1|52.81|-0.62
+Coltishall|1|52.73|1.37
+Colwich|1|52.79|-1.98
+Colwyn Bay|4|53.29|-3.73
+Colyton|1|50.74|-3.07
+Combe Martin|1|51.20|-4.02
+Comber|2|54.55|-5.74
+Comberton|1|52.19|0.02
+Compton (Hampshire)|1|51.02|-1.34
+Compton (Surrey)|1|51.21|-0.78
+Compton (West Berkshire)|1|51.52|-1.26
+Compton Dando|1|51.38|-2.51
+Compton Martin|1|51.31|-2.66
+Comrie|3|56.37|-3.98
+Congleton|1|53.16|-2.21
+Congresbury|1|51.37|-2.81
+Coningsby|1|53.11|-0.18
+Conisbrough|1|53.48|-1.23
+Connor|2|54.80|-6.20
+Conon Bridge|3|57.57|-4.44
+Consett|1|54.85|-1.83
+Conwy|4|53.28|-3.83
+Cookham|1|51.56|-0.71
+Cookley|1|52.32|1.45
+Cookstown|2|54.64|-6.75
+Cooling|1|51.45|0.52
+Cople|1|52.12|-0.39
+Copmanthorpe|1|53.91|-1.14
+Copplestone|1|50.81|-3.75
+Coppull|1|53.63|-2.66
+Copthorne|1|51.14|-0.12
+Corbridge|1|54.97|-2.02
+Corby|1|52.50|-0.69
+Corby Glen|1|52.81|-0.52
+Corfe Castle|1|50.64|-2.06
+Cornforth|1|54.70|-1.52
+Cornholme|1|53.73|-2.14
+Corris|4|52.65|-3.84
+Corse|1|51.96|-2.31
+Corsenside|1|55.18|-2.17
+Corsham|1|51.43|-2.18
+Corsley|1|51.22|-2.25
+Corston|1|51.38|-2.44
+Cosby|1|52.55|-1.19
+Cosham|1|50.85|-1.06
+Costessey|1|52.66|1.21
+Cotgrave|1|52.91|-1.04
+Cottenham|1|52.29|0.13
+Cottesmore|1|52.71|-0.66
+Cottingham (East Riding of Yorkshire)|1|53.78|-0.42
+Cottingham (North Northamptonshire)|1|52.50|-0.76
+Coulsdon|1|51.32|-0.14
+Coundon|1|54.66|-1.63
+Countesthorpe|1|52.55|-1.15
+Coupar Angus|3|56.55|-3.27
+Cove|1|51.30|-0.79
+Cove|3|57.10|-2.08
+Coven|1|52.66|-2.14
+Coventry|1|52.41|-1.51
+Cowbit|1|52.75|-0.13
+Cowbridge|4|51.46|-3.44
+Cowdenbeath|3|56.11|-3.34
+Cowes|1|50.76|-1.30
+Cowfold|1|50.99|-0.27
+Cowie|3|56.08|-3.87
+Cowley|1|51.73|-1.21
+Cowpen|1|55.13|-1.54
+Cowplain|1|50.89|-1.02
+Coxhoe|1|54.71|-1.50
+Coylton|3|55.45|-4.52
+Cradley Heath|1|52.47|-2.08
+Craigavon|2|54.45|-6.39
+Crail|3|56.26|-2.63
+Cramlington|1|55.09|-1.59
+Cranbrook|1|51.10|0.54
+Cranfield|1|52.07|-0.61
+Cranford|1|51.48|-0.41
+Cranham|1|51.57|0.27
+Cranleigh|1|51.14|-0.48
+Cranwell|1|53.04|-0.46
+Craven Arms|1|52.44|-2.84
+Crawley|1|51.11|-0.18
+Crawley Down|1|51.12|-0.08
+Cray|4|51.90|-3.62
+Credenhill|1|52.08|-2.81
+Crediton|1|50.78|-3.65
+Creech Saint Michael|1|51.02|-3.04
+Cresswell|1|55.22|-1.55
+Creswell|1|53.26|-1.22
+Crewe|1|53.10|-2.44
+Crewkerne|1|50.88|-2.80
+Criccieth|4|52.92|-4.23
+Crick|1|52.35|-1.14
+Crickhowell|4|51.86|-3.14
+Cricklade|1|51.64|-1.86
+Cricklewood|1|51.56|-0.22
+Crieff|3|56.37|-3.84
+Crigglestone|1|53.64|-1.53
+Cringleford|1|52.60|1.24
+Croeserw|4|51.64|-3.64
+Croft (Leicestershire)|1|52.56|-1.25
+Croft (Warrington)|1|53.43|-2.55
+Crofton|1|53.66|-1.43
+Crofton Park|1|51.45|-0.03
+Crofty|4|51.63|-4.13
+Cromer|1|52.93|1.30
+Cromford|1|53.11|-1.56
+Crondall|1|51.23|-0.86
+Crook|1|54.71|-1.75
+Cropwell Bishop|1|52.91|-0.98
+Crossford|3|56.06|-3.50
+Crossgar|2|54.40|-5.76
+Crossgates|3|56.08|-3.38
+Cross Hands|4|51.79|-4.09
+Cross Hills|1|53.91|-1.98
+Crosshouse|3|55.61|-4.55
+Crosskeys|4|51.62|-3.12
+Crossmaglen|2|54.08|-6.60|1
+Croston|1|53.66|-2.78
+Crouch End|1|51.58|-0.12
+Crowborough|1|51.06|0.16
+Crowland|1|52.68|-0.17
+Crowle|1|53.61|-0.83
+Crowthorne|1|51.37|-0.79
+Croxley Green|1|51.63|-0.45
+Croxteth|1|53.45|-2.90
+Croxton|1|53.60|-0.35
+Croy|3|55.96|-4.04
+Croydon|1|51.38|-0.10
+Cruden Bay|3|57.42|-1.85
+Crumlin|2|54.62|-6.21
+Crumlin|4|51.68|-3.14
+Crumpsall|1|53.52|-2.24
+Crymych|4|51.97|-4.65
+Crynant|4|51.73|-3.75
+Crystal Palace|1|51.42|-0.08
+Cuckfield|1|51.01|-0.14
+Cuddington|1|53.24|-2.62
+Cudworth|1|53.57|-1.42
+Cuffley|1|51.71|-0.11
+Culcheth|1|53.45|-2.52
+Cullen|3|57.69|-2.82
+Cullingworth|1|53.82|-1.90
+Culloden|3|57.49|-4.14
+Cullompton|1|50.86|-3.39
+Cullybackey|2|54.89|-6.35
+Culmore|2|55.05|-7.27|1
+Cults|3|57.12|-2.17
+Culverstone Green|1|51.34|0.35
+Cumbernauld|3|55.95|-3.99
+Cumnock|3|55.45|-4.27
+Cunningham|1|51.74|-0.31
+Cupar|3|56.32|-3.01
+Curdworth|1|52.53|-1.74
+Currie|3|55.90|-3.31
+Curry Rivel|1|51.02|-2.87
+Cushendall|2|55.08|-6.06
+Cuxton|1|51.37|0.46
+Cwm (Blaenau Gwent)|4|51.74|-3.18
+Cwm (Denbighshire)|4|53.28|-3.40
+Cwmafan|4|51.62|-3.76
+Cwmbach|4|51.71|-3.41
+Cwmbran|4|51.65|-3.02
+Cwmtillery|4|51.74|-3.13
+Dagenham|1|51.55|0.17
+Dalbeattie|3|54.93|-3.82
+Dale|4|51.71|-5.17
+Dalgety Bay|3|56.03|-3.35
+Dalkeith|3|55.89|-3.07
+Dalmellington|3|55.32|-4.40
+Dalmuir|3|55.91|-4.43
+Dalry|3|55.71|-4.72
+Dalrymple|3|55.40|-4.59
+Dalserf|3|55.73|-3.92
+Dalston|1|54.84|-2.98
+Dalton in Furness|1|54.16|-3.18
+Danbury|1|51.72|0.58
+Danby|1|54.47|-0.91
+Danderhall|3|55.91|-3.11
+Darenth|1|51.42|0.26
+Daresbury|1|53.34|-2.63
+Darfield|1|53.53|-1.38
+Darlaston|1|52.57|-2.03
+Darlington|1|54.52|-1.55
+Darras Hall|1|55.04|-1.76
+Darrington|1|53.68|-1.27
+Dartford|1|51.45|0.21
+Dartmouth|1|50.35|-3.58
+Darton|1|53.59|-1.53
+Darvel|3|55.61|-4.28
+Darwen|1|53.70|-2.46
+Datchet|1|51.48|-0.58
+Datchworth|1|51.85|-0.16
+Daventry|1|52.26|-1.16
+Dawlish|1|50.58|-3.47
+Deal|1|51.22|1.40
+Deanshanger|1|52.05|-0.89
+Dearham|1|54.71|-3.44
+Debenham|1|52.22|1.18
+Deddington|1|51.98|-1.32
+Dedham|1|51.96|0.99
+Deepcut|1|51.31|-0.71
+Deeside|4|53.20|-3.04
+Deganwy|4|53.30|-3.83
+Deighton|1|53.90|-1.05
+Deiniolen|4|53.15|-4.13
+Delabole|1|50.62|-4.73
+Delph|1|53.57|-2.02
+Denbigh|4|53.18|-3.42
+Denby Dale|1|53.57|-1.66
+Denham|1|51.57|-0.50
+Denholme|1|53.80|-1.90
+Denmead|1|50.90|-1.07
+Denny|3|56.02|-3.91
+Dennyloanhead|3|56.00|-3.91
+Denton (Borough of Tameside)|1|53.46|-2.12
+Denton (Darlington)|1|54.57|-1.67
+Denton Holme|1|54.88|-2.94
+Derby|1|52.92|-1.48
+Deri|4|51.71|-3.26
+Derry|2|55.00|-7.31
+Dersingham|1|52.85|0.50
+Derwen|4|53.03|-3.40
+Desborough|1|52.44|-0.82
+Desford|1|52.63|-1.29
+Devizes|1|51.35|-1.99
+Dewsbury|1|53.69|-1.63
+Deysbrook|1|53.43|-2.88
+Dhekelia||34.98|33.73|3
+Dickens Heath|1|52.39|-1.84
+Dickleburgh|1|52.40|1.18
+Didcot|1|51.61|-1.24
+Didsbury|1|53.42|-2.23
+Diggle|1|53.57|-2.00
+Dinas Powys|4|51.43|-3.21
+Dingle|1|53.38|-2.96
+Dingwall|3|57.60|-4.43
+Dinmore|1|52.15|-2.75
+Dinnington (Newcastle upon Tyne)|1|55.05|-1.68
+Dinnington (Rotherham)|1|53.37|-1.20
+Dinton|1|51.08|-1.98
+Disley|1|53.36|-2.04
+Diss|1|52.38|1.11
+Distington|1|54.60|-3.54
+Ditchingham|1|52.47|1.44
+Ditchling|1|50.92|-0.12
+Ditton Hill|1|51.38|-0.31
+Doagh|2|54.75|-6.08
+Dobcross|1|53.56|-2.01
+Dobwalls|1|50.46|-4.52
+Doddington (Cambridgeshire)|1|52.50|0.06
+Doddington (Northumberland)|1|55.59|-2.00
+Dodworth|1|53.54|-1.53
+Dolgellau|4|52.74|-3.89
+Dollar|3|56.16|-3.67
+Donaghadee|2|54.64|-5.54
+Donaghcloney|2|54.42|-6.26
+Doncaster|1|53.52|-1.13
+Donington|1|52.90|-0.21
+Donington le Heath|1|52.71|-1.38
+Donisthorpe|1|52.72|-1.54
+Donnington (Gloucestershire)|1|51.95|-1.72
+Donnington (Herefordshire)|1|52.00|-2.42
+Dorchester|1|50.72|-2.43
+Dorking|1|51.23|-0.33
+Dormansland|1|51.16|0.01
+Dornoch|3|57.88|-4.03
+Dorridge|1|52.37|-1.75
+Dorstone|1|52.07|-3.00
+Douglas|3|55.55|-3.85
+Doune|3|56.19|-4.05
+Dove Holes|1|53.30|-1.89
+Dover|1|51.13|1.31
+Dovercourt|1|51.94|1.28
+Doveridge|1|52.91|-1.82
+Downham Market|1|52.61|0.38
+Downpatrick|2|54.33|-5.72
+Downside|1|51.31|-0.41
+Downton (Herefordshire)|1|52.37|-2.83
+Downton (Wiltshire)|1|50.99|-1.75
+Draperstown|2|54.80|-6.77
+Draycott|1|51.26|-2.75
+Dreghorn|3|55.61|-4.62
+Driffield|1|54.01|-0.44
+Drighlington|1|53.76|-1.66
+Droitwich|1|52.27|-2.15
+Dromore (Armagh City Banbridge and Craigavon)|2|54.41|-6.15
+Dromore (Fermanagh and Omagh)|2|54.51|-7.46
+Dronfield|1|53.30|-1.48
+Drongan|3|55.43|-4.46
+Droylsden|1|53.48|-2.15
+Drumnadrochit|3|57.33|-4.48
+Drybrook|1|51.86|-2.52
+Ducklington|1|51.77|-1.48
+Dudley|1|52.50|-2.08
+Duffield|1|52.99|-1.49
+Dufftown|3|57.45|-3.13
+Dukinfield|1|53.47|-2.09
+Duloe|1|50.38|-4.48
+Dulverton|1|51.04|-3.55
+Dumbarton|3|55.94|-4.57
+Dumfries|3|55.07|-3.61
+Dunbar|3|56.00|-2.51
+Dunblane|3|56.19|-3.96
+Dunchurch|1|52.34|-1.29
+Dundee|3|56.47|-2.97
+Dundonald|2|54.59|-5.80
+Dundonald|3|55.58|-4.59
+Dundrum|2|54.26|-5.84
+Dundry|1|51.40|-2.64
+Dunfermline|3|56.07|-3.46
+Dungannon|2|54.50|-6.77
+Dungiven|2|54.93|-6.92
+Dunholme|1|53.30|-0.47
+Dunipace|3|56.03|-3.91
+Dunkeld|3|56.57|-3.59
+Dunkeswell|1|50.86|-3.22
+Dunlop|3|55.71|-4.54
+Dunloy|2|55.01|-6.41
+Dunnington|1|53.95|-0.25
+Dunoon|3|55.95|-4.93
+Duns|3|55.78|-2.35
+Dunstable|1|51.89|-0.52
+Dunswell|1|53.80|-0.37
+Duntocher|3|55.92|-4.42
+Dunvant|4|51.63|-4.03
+Durham|1|54.78|-1.58
+Durnford|1|51.13|-1.82
+Durrington|1|51.20|-1.77
+Dursley|1|51.68|-2.35
+Duxford|1|52.09|0.16
+Dyce|3|57.21|-2.18
+Dyffryn Ardudwy|4|52.78|-4.06
+Dymchurch|1|51.03|0.99
+Dyserth|4|53.30|-3.41
+Eaglescliffe|1|54.53|-1.35
+Eaglesham|3|55.74|-4.27
+Ealing|1|51.51|-0.30
+Ealing Common|1|51.51|-0.30
+Earby|1|53.92|-2.14
+Earith|1|52.35|0.03
+Earley|1|51.44|-0.92
+Earls Barton|1|52.27|-0.75
+Earls Colne|1|51.93|0.70
+Earls Court|1|51.49|-0.20
+Earlsfield|1|51.44|-0.19
+Earl Shilton|1|52.58|-1.32
+Earlston|3|55.64|-2.67
+Earlswood|1|51.23|-0.18
+Easington (County Durham)|1|54.79|-1.36
+Easington (East Riding of Yorkshire)|1|53.65|0.12
+Easington Colliery|1|54.79|-1.33
+Easingwold|1|54.12|-1.19
+East Ayton|1|54.25|-0.47
+East Barnet|1|51.65|-0.16
+East Bergholt|1|51.98|1.02
+East Boldon|1|54.94|-1.43
+Eastbourne|1|50.77|0.28
+East Bridgford|1|52.98|-0.97
+East Calder|3|55.89|-3.46
+East Chevington|1|55.28|-1.58
+Eastchurch|1|51.41|0.86
+East Cowes|1|50.76|-1.29
+East Dean|1|51.04|-1.61
+East Dereham|1|52.68|0.93
+East Dulwich|1|51.45|-0.07
+East Grinstead|1|51.12|-0.01
+East Ham|1|51.53|0.05
+East Hanney|1|51.63|-1.40
+East Harling|1|52.44|0.93
+East Harptree|1|51.30|-2.62
+East Horsley|1|51.27|-0.43
+Eastington|1|51.75|-2.33
+East Keswick|1|53.89|-1.45
+East Kilbride|3|55.76|-4.18
+East Leake|1|52.83|-1.18
+Eastleigh|1|50.97|-1.35
+East Linton|3|55.99|-2.66
+East Markham|1|53.25|-0.89
+East Molesey|1|51.40|-0.35
+Eastoft|1|53.64|-0.78
+Easton|1|50.53|-2.45
+Easton-in-Gordano|1|51.48|-2.70
+Easton on the Hill|1|52.63|-0.51
+East Peckham|1|51.21|0.39
+East Rainton|1|54.83|-1.48
+Eastriggs|3|54.99|-3.18
+Eastrington|1|53.76|-0.79
+Eastry|1|51.25|1.31
+East Sheen|1|51.46|-0.27
+East Tilbury|1|51.48|0.42
+East Wemyss|3|56.16|-3.06
+East Whitburn|3|55.87|-3.66
+East Wittering|1|50.77|-0.87
+Eastwood|1|53.00|-1.30
+Eaton|1|53.18|-2.20
+Eaton Bray|1|51.88|-0.59
+Eaton Socon|1|52.22|-0.29
+Ebbw Vale|4|51.78|-3.21
+Eccles|1|53.48|-2.33
+Eccleshall|1|52.86|-2.25
+Eccleston (Cheshire West and Chester)|1|53.15|-2.88
+Eccleston (Lancashire)|1|53.64|-2.72
+Eccleston (St. Helens)|1|53.45|-2.78
+Eckington|1|52.07|-2.12
+Edenbridge|1|51.19|0.07
+Edenfield|1|53.67|-2.30
+Edgmond|1|52.77|-2.41
+Edgware|1|51.61|-0.28
+Edgwarebury|1|51.63|-0.27
+Edgworth|1|53.65|-2.39
+Edinburgh|3|55.95|-3.20
+Edington|1|51.28|-2.11
+Edith Weston|1|52.64|-0.63
+Edmonton|1|51.63|-0.06
+Edwinstowe|1|53.19|-1.06
+Edworth|1|52.06|-0.22
+Eggleston|1|54.61|-2.00
+Egham|1|51.43|-0.55
+Eglinton|2|55.02|-7.18
+Egremont|1|54.48|-3.53
+Eight Ash Green|1|51.90|0.82
+Elderslie|3|55.83|-4.49
+Elgin|3|57.65|-3.32
+Elland|1|53.69|-1.84
+Ellerker|1|53.75|-0.60
+Ellerton|1|53.85|-0.93
+Ellesmere|1|52.91|-2.90
+Ellesmere Port Town|1|53.28|-2.90
+Ellingham|1|55.53|-1.74
+Ellon|3|57.36|-2.07
+Elm Park|1|51.54|0.19
+Elmstead Market|1|51.88|0.99
+Elmswell|1|52.24|0.91
+Elsenham|1|51.91|0.23
+Elstead|1|51.19|-0.71
+Elstow|1|52.11|-0.46
+Elstree|1|51.64|-0.30
+Elswick|1|53.84|-2.88
+Eltham|1|51.45|0.05
+Elton (Cheshire West and Chester)|1|53.27|-2.82
+Elton (Herefordshire)|1|52.33|-2.80
+Elton (Stockton-on-Tees)|1|54.55|-1.37
+Elvington|1|53.92|-0.93
+Elwick|1|54.68|-1.30
+Ely|1|52.40|0.26
+Emberton|1|52.14|-0.71
+Embleton|1|55.50|-1.64
+Embsay|1|53.98|-1.99
+Emerson Park|1|51.58|0.23
+Emley|1|53.61|-1.63
+Emneth|1|52.64|0.21
+Empingham|1|52.67|-0.60
+Emsworth|1|50.85|-0.94
+Enderby|1|52.59|-1.21
+Endon|1|53.08|-2.11
+Enfield Lock|1|51.67|-0.03
+Enfield Town|1|51.65|-0.08
+Enniskillen|2|54.35|-7.64|1
+Epping|1|51.70|0.11
+Epsom|1|51.33|-0.27
+Epworth|1|53.53|-0.82
+Erith|1|51.48|0.17
+Erlestoke|1|51.28|-2.05
+Errol|3|56.39|-3.21
+Erskine|3|55.90|-4.45
+Esher|1|51.37|-0.37
+Essendine|1|52.70|-0.45
+Essington|1|52.63|-2.06
+Eston|1|54.56|-1.14
+Eton|1|51.49|-0.61
+Eton Wick|1|51.50|-0.63
+Ettington|1|52.14|-1.61
+Etton|1|53.88|-0.51
+Etwall|1|52.88|-1.60
+Euxton|1|53.67|-2.68
+Evanton|3|57.66|-4.34
+Evenwood|1|54.62|-1.76
+Evercreech|1|51.15|-2.51
+Eversholt|1|51.99|-0.56
+Eversley|1|51.35|-0.89
+Everton|1|52.15|-0.25
+Evesbatch|1|52.13|-2.45
+Evesham|1|52.09|-1.95
+Evington|1|52.60|-1.07
+Ewell|1|51.35|-0.25
+Ewhurst|1|51.15|-0.44
+Ewyas Harold|1|51.95|-2.89
+Exeter|1|50.72|-3.53
+Exhall|1|52.46|-1.48
+Exminster|1|50.68|-3.50
+Exmouth|1|50.62|-3.40
+Exning|1|52.27|0.37
+Exton|1|52.69|-0.63
+Eye (Peterborough)|1|52.61|-0.19
+Eye (Suffolk)|1|52.32|1.15
+Eyemouth|3|55.87|-2.09
+Eynsford|1|51.37|0.21
+Eynsham|1|51.78|-1.37
+Eythorne|1|51.20|1.27
+Eyton|1|52.25|-2.75
+Eyton upon the Weald Moors|1|52.73|-2.52
+Faifley|3|55.93|-4.39
+Failsworth|1|53.50|-2.17
+Fairford|1|51.71|-1.78
+Fairlands|1|51.26|-0.62
+Fairlie|3|55.76|-4.86
+Fairlight|1|50.88|0.66
+Fair Oak|1|50.96|-1.30
+Fakenham|1|52.83|0.85
+Falfield|1|51.64|-2.46
+Falkirk|3|56.00|-3.79
+Falkland|3|56.25|-3.20
+Fallin|3|56.10|-3.88
+Fallowfield|1|53.44|-2.22
+Falmouth|1|50.15|-5.07
+Fareham|1|50.85|-1.18
+Faringdon|1|51.66|-1.59
+Farnborough (Greater London)|1|51.36|0.07
+Farnborough (Hampshire)|1|51.29|-0.76
+Farnborough (Warwickshire)|1|52.14|-1.37
+Farnborough (West Berkshire)|1|51.53|-1.37
+Farndon (Cheshire West and Chester)|1|53.08|-2.87
+Farndon (Nottinghamshire)|1|53.05|-0.85
+Farnham|1|51.21|-0.80
+Farnham Royal|1|51.54|-0.62
+Farnsfield|1|53.10|-1.03
+Farnworth|1|53.55|-2.40
+Fauldhouse|3|55.83|-3.71
+Faversham|1|51.31|0.89
+Fazakerley|1|53.46|-2.93
+Fazeley|1|52.61|-1.70
+Featherstone (City and Borough of Wakefield)|1|53.68|-1.36
+Featherstone (Staffordshire)|1|52.64|-2.09
+Felbridge|1|51.14|-0.04
+Felixstowe|1|51.96|1.35
+Felling|1|54.95|-1.57
+Feltham|1|51.45|-0.41
+Felton|1|55.30|-1.71
+Feltwell|1|52.49|0.52
+Fenstanton|1|52.30|-0.07
+Fenwick|1|53.64|-1.10
+Fenwick|3|55.66|-4.44
+Ferndale|4|51.66|-3.45
+Ferndown|1|50.81|-1.90
+Fernhill Heath|1|52.23|-2.20
+Fernhurst|1|51.05|-0.72
+Ferrybridge|1|53.71|-1.28
+Ferryhill|1|54.68|-1.55
+Fetcham|1|51.29|-0.36
+Ffestiniog|4|52.96|-3.93
+Filey|1|54.21|-0.29
+Fimber|1|54.03|-0.63
+Finchampstead|1|51.36|-0.86
+Finchley|1|51.60|-0.20
+Findern|1|52.87|-1.54
+Findochty|3|57.70|-2.90
+Findon|1|50.87|-0.41
+Finedon|1|52.34|-0.65
+Finningley|1|53.49|-0.99
+Fintona|2|54.50|-7.32
+Fishbourne|1|50.84|-0.82
+Fishburn|1|54.68|-1.44
+Fishguard|4|51.99|-4.98
+Fishtoft|1|52.96|0.03
+Fitzwilliam|1|53.63|-1.38
+Fivemiletown|2|54.38|-7.30
+Five Oak Green|1|51.18|0.36
+Flackwell Heath|1|51.60|-0.71
+Flamborough|1|54.12|-0.12
+Fleckney|1|52.53|-1.05
+Fleet (Hampshire)|1|51.28|-0.83
+Fleet (Lincolnshire)|1|52.79|0.06
+Fleetville|1|51.75|-0.31
+Fleetwood|1|53.93|-3.01
+Flexbury|1|50.84|-4.54
+Flimby|1|54.69|-3.52
+Flimwell|1|51.06|0.45
+Flint|4|53.24|-3.13
+Flitwick|1|52.00|-0.49
+Flockton|1|53.63|-1.64
+Flookburgh|1|54.17|-2.97
+Flore|1|52.24|-1.06
+Fochabers|3|57.61|-3.10
+Fochriw|4|51.74|-3.30
+Folkestone|1|51.08|1.17
+Fontwell|1|50.86|-0.65
+Ford (Northumberland)|1|55.63|-2.08
+Ford (Shropshire)|1|52.72|-2.87
+Fordham|1|52.31|0.39
+Fordingbridge|1|50.93|-1.79
+Forest Hill|1|51.45|-0.04
+Forest Row|1|51.10|0.03
+Forfar|3|56.64|-2.89
+Formby|1|53.56|-3.07
+Forres|3|57.61|-3.62
+Forth|3|55.77|-3.69
+Fortrose|3|57.58|-4.13
+Fortuneswell|1|50.56|-2.44
+Fort William|3|56.82|-5.11
+Foulridge|1|53.88|-2.17
+Foulsham|1|52.78|1.01
+Four Crosses|4|52.76|-3.08
+Four Lanes|1|50.20|-5.24
+Four Marks|1|51.11|-1.05
+Fowey|1|50.34|-4.64
+Fowlmere|1|52.09|0.07
+Framlingham|1|52.22|1.34
+Frampton on Severn|1|51.77|-2.36
+Fraserburgh|3|57.69|-2.02
+Freckleton|1|53.75|-2.86
+Fremington|1|51.07|-4.14
+Freshford|1|51.34|-2.30
+Freshwater|1|50.68|-1.53
+Freuchie|3|56.25|-3.16
+Freystrop|4|51.76|-4.96
+Friern Barnet|1|51.61|-0.16
+Frimley|1|51.32|-0.75
+Frimley Green|1|51.31|-0.73
+Frinton-on-Sea|1|51.83|1.24
+Friockheim|3|56.64|-2.67
+Friston|1|50.76|0.20
+Frizington|1|54.54|-3.49
+Frodsham|1|53.29|-2.73
+Frogmore|1|51.72|-0.33
+Frome|1|51.23|-2.32
+Fulbourn|1|52.18|0.22
+Fulford|1|53.93|-1.07
+Fulham|1|51.48|-0.20
+Full Sutton|1|53.99|-0.87
+Fulwood|1|53.35|-1.55
+Furnace Green|1|51.11|-0.17
+Furzedown|1|51.42|-0.15
+Furze Platt|1|51.54|-0.74
+Fyfield|1|51.42|-1.78
+Fylde|1|53.83|-2.92
+Gaerwen|4|53.22|-4.27
+Gainford|1|54.55|-1.74
+Gainsborough|1|53.38|-0.77
+Galashiels|3|55.61|-2.81
+Galgate|1|53.99|-2.79
+Galston|3|55.60|-4.38
+Gamlingay|1|52.16|-0.19
+Garelochhead|3|56.08|-4.83
+Garforth|1|53.79|-1.38
+Gargrave|1|53.98|-2.10
+Garsington|1|51.72|-1.16
+Garstang|1|53.90|-2.77
+Garston (Hertfordshire)|1|51.69|-0.40
+Garston (Liverpool)|1|53.33|-2.90
+Garswood|1|53.49|-2.67
+Gartcosh|3|55.89|-4.08
+Garvagh|2|54.98|-6.67
+Gateacre|1|53.38|-2.86
+Gateshead|1|54.96|-1.60
+Gayhurst|1|52.11|-0.76
+Geddington|1|52.44|-0.69
+Gedling|1|52.98|-1.08
+Gedney Hill|1|52.68|-0.02
+Gelligaer|4|51.66|-3.26
+Germoe|1|50.12|-5.38
+Gerrards Cross|1|51.59|-0.56
+Giffnock|3|55.80|-4.29
+Gilberdyke|1|53.75|-0.74
+Gildersome|1|53.76|-1.63
+Gilfach Goch|4|51.59|-3.47
+Gilford|2|54.37|-6.36
+Gillingham (Dorset)|1|51.04|-2.28
+Gillingham (Medway)|1|51.39|0.55
+Gillmoss|1|53.46|-2.89
+Gilwern|4|51.82|-3.09
+Gipsy Hill|1|51.43|-0.09
+Girton|1|52.23|0.08
+Girvan|3|55.24|-4.86
+Glanamman|4|51.80|-3.93
+Glandwr|4|51.93|-4.63
+Glapwell|1|53.19|-1.28
+Glasgow|3|55.87|-4.26
+Glastonbury|1|51.15|-2.72
+Glazebury|1|53.47|-2.50
+Glemsford|1|52.10|0.67
+Glenariff|2|55.05|-6.07
+Glenavy|2|54.59|-6.21
+Glenboig|3|55.89|-4.05
+Glenfield|1|52.65|-1.19
+Glenmavis|3|55.89|-3.99
+Glen Parva|1|52.59|-1.17
+Glenrothes|3|56.20|-3.17
+Glinton|1|52.64|-0.30
+Glossop|1|53.44|-1.95
+Gloucester|1|51.87|-2.24
+Glusburn|1|53.90|-2.00
+Glyncorrwg|4|51.68|-3.63
+Glyn-neath|4|51.75|-3.62
+Gnosall|1|52.79|-2.25
+Gobowen|1|52.90|-3.04
+Godalming|1|51.19|-0.61
+Godmanchester|1|52.32|-0.18
+Godshill|1|50.63|-1.25
+Godstone|1|51.25|-0.07
+Golborne|1|53.48|-2.60
+Goldcliff|4|51.54|-2.92
+Golders Green|1|51.58|-0.20
+Golspie|3|57.97|-3.98
+Goodmayes|1|51.56|0.11
+Goodwick|4|52.00|-5.00
+Goole|1|53.70|-0.88
+Goosnargh|1|53.82|-2.67
+Goostrey|1|53.23|-2.34
+Gorebridge|3|55.85|-3.05
+Goring|1|51.52|-1.13
+Goring-by-Sea|1|50.81|-0.42
+Gorleston-on-Sea|1|52.57|1.73
+Gorseinon|4|51.67|-4.04
+Gosberton|1|52.87|-0.16
+Gosfield|1|51.94|0.59
+Gosforth|1|55.00|-1.62
+Gosport|1|50.80|-1.13
+Gossops Green|1|51.11|-0.22
+Gotham|1|52.87|-1.21
+Goudhurst|1|51.11|0.46
+Gourock|3|55.96|-4.82
+Govilon|4|51.82|-3.06
+Goxhill|1|53.68|-0.34
+Grain|1|51.46|0.71
+Grange Hill|1|51.61|0.09
+Grangemouth|3|56.01|-3.72
+Grange-over-Sands|1|54.19|-2.92
+Grantham|1|52.91|-0.64
+Grantown on Spey|3|57.33|-3.61
+Grappenhall|1|53.37|-2.55
+Grassington|1|54.07|-2.00
+Gravenhurst|1|52.01|-0.38
+Gravesend|1|51.44|0.37
+Grays|1|51.48|0.33
+Grayshott|1|51.11|-0.75
+Greasby|1|53.37|-3.12
+Great Amwell|1|51.79|-0.02
+Great Ayton|1|54.49|-1.14
+Great Bardfield|1|51.95|0.44
+Great Barford|1|52.16|-0.35
+Great Barton|1|52.27|0.77
+Great Bedwyn|1|51.38|-1.60
+Great Bentley|1|51.85|1.06
+Great Bookham|1|51.28|-0.37
+Great Chesterford|1|52.06|0.20
+Great Coates|1|53.57|-0.14
+Great Corby|1|54.88|-2.82
+Great Dunmow|1|51.87|0.36
+Great Eccleston|1|53.85|-2.87
+Great Glen|1|52.58|-1.03
+Great Gonerby|1|52.94|-0.67
+Great Gransden|1|52.19|-0.15
+Greatham|1|54.64|-1.24
+Great Hanwood|1|52.68|-2.82
+Great Harwood|1|53.79|-2.41
+Great Haywood|1|52.81|-2.00
+Great Horkesley|1|51.94|0.88
+Great Horwood|1|51.97|-0.88
+Great Houghton|1|53.55|-1.35
+Great Leighs|1|51.83|0.51
+Great Malvern|1|52.11|-2.33
+Great Marton|1|53.81|-3.02
+Great Missenden|1|51.70|-0.71
+Great Ness|1|52.76|-2.89
+Great Paxton|1|52.26|-0.23
+Great Sankey|1|53.39|-2.64
+Great Torrington|1|50.95|-4.14
+Great Wakering|1|51.55|0.80
+Great Waldingfield|1|52.06|0.77
+Great Wyrley|1|52.66|-2.01
+Great Yarmouth|1|52.61|1.73
+Great Yeldham|1|52.01|0.57
+Greenfield|1|52.00|-0.47
+Greenfield|4|53.28|-3.22
+Greenford|1|51.53|-0.36
+Greenham|1|51.39|-1.31
+Greenhead|1|54.97|-2.52
+Greenhill|1|51.58|-0.34
+Greenhill|3|55.99|-3.89
+Greenhithe|1|51.45|0.29
+Greenisland|2|54.70|-5.87
+Greenock|3|55.95|-4.76
+Greenwich|1|51.48|-0.01
+Greetham|1|52.72|-0.63
+Gresford|4|53.09|-2.97
+Gretna|3|54.99|-3.07
+Greyabbey|2|54.53|-5.56
+Grimethorpe|1|53.58|-1.38
+Grimsby|1|53.57|-0.08
+Grimston (Leicestershire)|1|52.79|-0.99
+Grimston (Norfolk)|1|52.77|0.55
+Grindale|1|54.12|-0.27
+Grindon|1|54.62|-1.38
+Griston|1|52.56|0.86
+Groby|1|52.66|-1.22
+Gronant|4|53.34|-3.36
+Groombridge|1|51.12|0.18
+Grosmont|4|51.92|-2.87
+Grove|1|51.61|-1.42
+Grovesend|4|51.68|-4.04
+Grundisburgh|1|52.11|1.25
+Guilden Sutton|1|53.21|-2.83
+Guildford|1|51.24|-0.57
+Guilsfield|4|52.70|-3.16
+Guisborough|1|54.53|-1.06
+Guiseley|1|53.88|-1.71
+Gullane|3|56.04|-2.83
+Gunness|1|53.59|-0.73
+Gunnislake|1|50.52|-4.21
+Gurnard|1|50.76|-1.32
+Hackleton|1|52.19|-0.82
+Hackney|1|51.55|-0.05
+Haddenham (Buckinghamshire)|1|51.77|-0.93
+Haddenham (Cambridgeshire)|1|52.36|0.15
+Haddington|3|55.96|-2.78
+Hadleigh (Essex)|1|51.55|0.61
+Hadleigh (Suffolk)|1|52.04|0.95
+Hadley|1|52.70|-2.48
+Hadley Wood|1|51.67|-0.17
+Hadlow|1|51.22|0.34
+Hadston|1|55.29|-1.60
+Hagley|1|52.43|-2.13
+Haigh|1|53.60|-2.58
+Hailsham|1|50.86|0.26
+Hainault|1|51.61|0.11
+Hale (Borough of Halton)|1|53.33|-2.80
+Hale (Surrey)|1|51.23|-0.79
+Hale (Trafford)|1|53.38|-2.33
+Hale Barns|1|53.37|-2.31
+Halesowen|1|52.45|-2.05
+Halesworth|1|52.35|1.50
+Halewood|1|53.36|-2.83
+Halifax|1|53.72|-1.85
+Halkirk|3|58.51|-3.49
+Halkyn|4|53.23|-3.19
+Hallglen|3|55.99|-3.79
+Halling|1|51.35|0.45
+Hallow|1|52.22|-2.25
+Halsham|1|53.73|-0.07
+Halstead|1|51.95|0.64
+Halton (Borough of Halton)|1|53.32|-2.70
+Halton (Lancashire)|1|54.08|-2.76
+Haltwhistle|1|54.97|-2.46
+Hamble-le-Rice|1|50.86|-1.32
+Hambleton|1|53.77|-1.17
+Hameldon Hill|1|53.76|-2.29
+Hamilton|3|55.77|-4.03
+Hammersmith|1|51.49|-0.23
+Hampton|1|51.41|-0.37
+Hampton in Arden|1|52.43|-1.70
+Hampton Wick|1|51.42|-0.32
+Hamsterley|1|54.68|-1.82
+Handcross|1|51.05|-0.20
+Hankerton|1|51.61|-2.04
+Hannington|1|51.63|-1.75
+Hanslope|1|52.11|-0.83
+Hanworth|1|51.43|-0.38
+Hapton|1|53.78|-2.32
+Harbury|1|52.24|-1.46
+Hardingstone|1|52.21|-0.89
+Hardwick Village|1|53.27|-1.04
+Harefield|1|51.60|-0.49
+Harlech|4|52.86|-4.11
+Harlesden|1|51.54|-0.25
+Harleston|1|52.40|1.30
+Harley|1|52.60|-2.60
+Harlington|1|51.96|-0.49
+Harlow|1|51.78|0.11
+Harold Wood|1|51.59|0.23
+Harpenden|1|51.82|-0.36
+Harpole|1|52.24|-0.99
+Harrietsham|1|51.24|0.67
+Harringay|1|51.58|-0.10
+Harrogate|1|53.99|-1.54
+Harrold|1|52.20|-0.61
+Harrow|1|51.58|-0.33
+Harrow on the Hill|1|51.57|-0.33
+Harrow Road|1|51.53|-0.20
+Harrow Weald|1|51.61|-0.34
+Harston|1|52.14|0.08
+Hartburn|1|55.17|-1.85
+Hartford|1|53.25|-2.55
+Harthill (Cheshire West and Chester)|1|53.08|-2.75
+Harthill (Rotherham)|1|53.32|-1.27
+Harthill|3|55.86|-3.75
+Hartlebury|1|52.33|-2.23
+Hartlepool|1|54.69|-1.21
+Hartley|1|51.39|0.30
+Hartley Wintney|1|51.30|-0.90
+Hartshill|1|52.55|-1.52
+Hartwell|1|52.15|-0.85
+Harvington|1|52.14|-1.92
+Harwell|1|51.60|-1.29
+Harwich|1|51.94|1.28
+Haslemere|1|51.09|-0.71
+Haslingden|1|53.70|-2.32
+Haslingfield|1|52.15|0.06
+Hassocks|1|50.93|-0.17
+Hastings|1|50.86|0.58
+Haswell|1|54.78|-1.42
+Hatch End|1|51.61|-0.37
+Hatfield (Doncaster)|1|53.58|-1.00
+Hatfield (Hertfordshire)|1|51.76|-0.22
+Hatfield Heath|1|51.81|0.21
+Hatfield Peverel|1|51.78|0.59
+Hatherleigh|1|50.82|-4.07
+Hathern|1|52.80|-1.26
+Hathersage|1|53.33|-1.65
+Hatton|1|52.30|-1.63
+Haughley|1|52.22|0.97
+Haughton Green|1|53.44|-2.10
+Havant|1|50.86|-0.99
+Haverfordwest|4|51.80|-4.97
+Haverhill|1|52.08|0.44
+Haverigg|1|54.20|-3.29
+Hawarden|4|53.18|-3.03
+Hawick|3|55.42|-2.79
+Hawkhurst|1|51.05|0.51
+Hawkinge|1|51.11|1.16
+Haworth|1|53.83|-1.95
+Hawthorn|1|54.80|-1.35
+Haxby|1|54.01|-1.07
+Haxey|1|53.49|-0.84
+Hay|4|52.07|-3.13
+Haydock|1|53.47|-2.68
+Haydon Bridge|1|54.97|-2.25
+Hayes (Greater London)|1|51.52|-0.42
+Hayfield|1|53.38|-1.95
+Hayle|1|50.18|-5.42
+Hayling Island|1|50.78|-0.97
+Haynes|1|52.07|-0.40
+Hayton|1|53.90|-0.75
+Haywards Heath|1|51.00|-0.10
+Hazel Grove|1|53.38|-2.12
+Hazlerigg|1|55.04|-1.64
+Heacham|1|52.91|0.49
+Headcorn|1|51.17|0.62
+Head of Muir|3|56.01|-3.91
+Headstone|1|51.59|-0.34
+Heage|1|53.05|-1.45
+Healey|1|54.92|-1.97
+Healing|1|53.58|-0.16
+Heanor|1|53.01|-1.35
+Heath and Reach|1|51.95|-0.66
+Heathfield|1|50.97|0.26
+Heaton Chapel|1|53.43|-2.18
+Heavitree|1|50.72|-3.50
+Hebburn|1|54.97|-1.52
+Hebden Bridge|1|53.74|-2.01
+Hebron|1|55.18|-1.68
+Heckington|1|52.98|-0.30
+Heckmondwike|1|53.71|-1.68
+Heddon on the Wall|1|55.00|-1.79
+Hedge End|1|50.91|-1.30
+Hedon|1|53.74|-0.20
+Heighington (Darlington)|1|54.60|-1.62
+Heighington (Lincolnshire)|1|53.21|-0.46
+Helensburgh|3|56.01|-4.73
+Hellaby|1|53.42|-1.24
+Helland|1|50.50|-4.72
+Hellifield|1|54.00|-2.22
+Helmsley|1|54.25|-1.06
+Helpston|1|52.63|-0.35
+Helsby|1|53.27|-2.77
+Helston|1|50.10|-5.27
+Hemel Hempstead|1|51.75|-0.45
+Hemingbrough|1|53.77|-0.98
+Hemingford Grey|1|52.32|-0.10
+Hemsby|1|52.70|1.69
+Hemsworth|1|53.61|-1.35
+Hemyock|1|50.91|-3.23
+Hendon|1|51.60|-0.22
+Henfield|1|50.93|-0.27
+Hengoed|4|51.65|-3.23
+Henley in Arden|1|52.29|-1.78
+Henley-on-Thames|1|51.53|-0.90
+Henllan|4|53.20|-3.47
+Henlow|1|52.03|-0.29
+Henstridge|1|50.98|-2.40
+Herbrandston|4|51.73|-5.09
+Hereford|1|52.06|-2.71
+Hermitage|1|51.46|-1.27
+Herne Bay|1|51.37|1.13
+Herstmonceux|1|50.89|0.32
+Hertford|1|51.80|-0.08
+Heslington|1|53.95|-1.05
+Hessle|1|53.72|-0.44
+Heston|1|51.48|-0.38
+Heswall|1|53.33|-3.10
+Hethersett|1|52.60|1.17
+Hetton-Le-Hole|1|54.82|-1.45
+Hexham|1|54.97|-2.10
+Heysham|1|54.04|-2.89
+Heywood|1|53.59|-2.22
+Hibaldstow|1|53.51|-0.52
+Higham Ferrers|1|52.31|-0.59
+Highams Park|1|51.61|-0.01
+High Barnet|1|51.66|-0.21
+High Bentham|1|54.12|-2.51
+High Blantyre|3|55.78|-4.10
+Highbridge|1|51.22|-2.98
+Highbury|1|51.55|-0.10
+Highcoems|1|51.34|-1.38
+High Coniscliffe|1|54.53|-1.65
+High Etherley|1|54.65|-1.74
+Highgate|1|51.57|-0.16
+High Halden|1|51.10|0.71
+High Halstow|1|51.45|0.56
+High Legh|1|53.35|-2.45
+Highley|1|52.45|-2.38
+High Ongar|1|51.71|0.26
+High Peak|1|53.37|-1.85
+Hightown|1|53.52|-3.06
+High Valleyfield|3|56.06|-3.60
+Highworth|1|51.63|-1.71
+High Wycombe|1|51.63|-0.75
+Hill|1|51.65|-2.52
+Hillingdon|1|51.53|-0.45
+Hillsborough|2|54.46|-6.08
+Hillside|3|56.74|-2.47
+Hilton|1|52.28|-0.11
+Hinchley Wood|1|51.37|-0.34
+Hinckley|1|52.54|-1.38
+Hindhead|1|51.11|-0.73
+Hindley|1|53.53|-2.58
+Hindon|1|51.09|-2.13
+Hingham|1|52.58|0.98
+Hinton (South Gloucestershire)|1|51.49|-2.38
+Hinton (West Northamptonshire)|1|52.17|-1.22
+Hinton Charterhouse|1|51.32|-2.33
+Hirwaun|4|51.74|-3.51
+Histon|1|52.25|0.11
+Hitchin|1|51.95|-0.28
+Hockley|1|52.50|-1.92
+Hockley Heath|1|52.35|-1.78
+Hockliffe|1|51.93|-0.59
+Hockwold cum Wilton|1|52.46|0.55
+Hoddesdon|1|51.76|-0.01
+Holbeach|1|52.80|0.01
+Holbeck|1|53.78|-1.57
+Holborn|1|51.52|-0.12
+Holbrook|1|51.98|1.16
+Hollingworth|1|53.46|-1.99
+Hollinwood|1|53.52|-2.13
+Holloway|1|51.55|-0.12
+Hollym|1|53.70|0.04
+Holmes Chapel|1|53.20|-2.36
+Holmfirth|1|53.57|-1.79
+Holmpton|1|53.69|0.07
+Holmwood|1|51.18|-0.32
+Holsworthy|1|50.81|-4.35
+Holt (Norfolk)|1|52.91|1.09
+Holt (Wiltshire)|1|51.36|-2.20
+Holt|4|53.07|-2.88
+Holtby|1|53.98|-0.97
+Holton le Clay|1|53.51|-0.06
+Holwick|1|54.64|-2.14
+Holyhead|4|53.31|-4.63
+Holytown|3|55.82|-3.97
+Holywell|1|51.65|-0.43
+Holywell|4|53.27|-3.23
+Holywell Green|1|53.67|-1.87
+Holywood|2|54.64|-5.82
+Honeybourne|1|52.10|-1.83
+Honiton|1|50.80|-3.19
+Hoo|1|51.42|0.56
+Hook (East Riding of Yorkshire)|1|53.72|-0.85
+Hook (Greater London)|1|51.37|-0.31
+Hook (Hampshire)|1|51.28|-0.96
+Hook|4|51.77|-4.93
+Hook Norton|1|52.00|-1.48
+Hoole|1|53.20|-2.88
+Hope|4|53.12|-3.03
+Hopeman|3|57.71|-3.43
+Hope under Dinmore|1|52.18|-2.72
+Hope Valley|1|53.35|-1.74
+Hopton|1|52.53|1.73
+Horam|1|50.94|0.24
+Horbury|1|53.66|-1.56
+Horley|1|51.17|-0.16
+Horncastle|1|53.21|-0.12
+Hornchurch|1|51.56|0.22
+Horndon on the Hill|1|51.52|0.40
+Horning|1|52.70|1.46
+Hornsea|1|53.91|-0.17
+Hornsey|1|51.59|-0.12
+Horrabridge|1|50.51|-4.10
+Horsford|1|52.70|1.24
+Horsforth|1|53.84|-1.64
+Horsham|1|51.06|-0.33
+Horsley|1|54.98|-1.85
+Horsmonden|1|51.14|0.43
+Horsted Keynes|1|51.04|-0.03
+Horton (Royal Borough of Windsor and Maidenhead)|1|51.47|-0.54
+Horton (South Gloucestershire)|1|51.56|-2.35
+Horton Kirby|1|51.39|0.24
+Horwich|1|53.60|-2.55
+Hotham|1|53.80|-0.64
+Houghton|1|52.33|-0.12
+Houghton Conquest|1|52.06|-0.48
+Houghton-Le-Spring|1|54.84|-1.46
+Houghton on the Hill|1|52.63|-1.00
+Houghton Regis|1|51.90|-0.52
+Hounslow|1|51.47|-0.36
+Houston|3|55.87|-4.55
+Hove|1|50.83|-0.17
+Hoveton|1|52.71|1.41
+Howden|1|53.75|-0.87
+How Wood|1|51.72|-0.35
+Howwood|3|55.81|-4.56
+Hoylake|1|53.39|-3.18
+Hoyland Nether|1|53.50|-1.45
+Hucknall|1|53.03|-1.20
+Huddersfield|1|53.65|-1.78
+Hugh Town|1|49.91|-6.31
+Huish|1|51.37|-1.79
+Hulme|1|53.47|-2.25
+Humber|1|52.20|-2.67
+Humberston|1|53.53|-0.02
+Humberstone|1|52.65|-1.09
+Humbleton|1|53.78|-0.15
+Huncote|1|52.57|-1.24
+Hundleton|4|51.67|-4.95
+Hungerford|1|51.42|-1.52
+Hunmanby|1|54.18|-0.32
+Hunstanton|1|52.95|0.50
+Huntingdon|1|52.33|-0.19
+Huntington|1|54.00|-1.05
+Huntley|1|51.87|-2.40
+Huntly|3|57.45|-2.79
+Hunts Cross|1|53.36|-2.87
+Huntspill|1|51.21|-2.99
+Hunwick|1|54.69|-1.71
+Hurley|1|51.55|-0.81
+Hurst|1|51.46|-0.85
+Hurstpierpoint|1|50.93|-0.18
+Hurworth|1|54.49|-1.53
+Husbands Bosworth|1|52.45|-1.06
+Husborne Crawley|1|52.02|-0.61
+Hutton|1|51.32|-2.93
+Hutton Magna|1|54.51|-1.81
+Huyton|1|53.41|-2.84
+Hyde|1|53.45|-2.08
+Hyde Heath|1|51.69|-0.65
+Hyde Park|1|51.52|-0.17
+Hythe (Hampshire)|1|50.86|-1.40
+Hythe (Kent)|1|51.07|1.08
+Ibstock|1|52.69|-1.40
+Ickenham|1|51.56|-0.44
+Ilchester|1|51.01|-2.68
+Ilford|1|51.56|0.07
+Ilfracombe|1|51.21|-4.11
+Ilkeston|1|52.97|-1.31
+Ilkley|1|53.92|-1.82
+Ilminster|1|50.93|-2.91
+Immingham|1|53.61|-0.22
+Ince|1|53.28|-2.83
+Ince Blundell|1|53.52|-3.03
+Ince-in-Makerfield|1|53.53|-2.62
+Inchinnan|3|55.89|-4.44
+Inchture|3|56.45|-3.17
+Ingatestone|1|51.67|0.38
+Ingleby Greenhow|1|54.45|-1.11
+Ingleton (County Durham)|1|54.58|-1.74
+Ingleton (North Yorkshire)|1|54.15|-2.47
+Ingoldmells|1|53.19|0.33
+Ingrave|1|51.60|0.34
+Inkberrow|1|52.21|-1.98
+Innerleithen|3|55.62|-3.06
+Insch|3|57.34|-2.61
+Inverbervie|3|56.84|-2.28
+Invergordon|3|57.69|-4.17
+Invergowrie|3|56.46|-3.06
+Inverkeithing|3|56.03|-3.40
+Inverkip|3|55.91|-4.87
+Inverness|3|57.48|-4.22
+Inverurie|3|57.28|-2.38
+Ipplepen|1|50.49|-3.64
+Ipswich|1|52.06|1.16
+Irchester|1|52.28|-0.65
+Irlam|1|53.44|-2.42
+Ironbridge|1|52.63|-2.48
+Irthlingborough|1|52.33|-0.61
+Irvine|3|55.62|-4.66
+Irvinestown|2|54.47|-7.63
+Isleham|1|52.34|0.41
+Isle of Arran|3|55.58|-5.21
+Isle of Bute|3|55.84|-5.06
+Isle of Cumbrae|3|55.77|-4.92
+Isle of Islay|3|55.79|-6.24
+Isle of Lewis|3|58.22|-6.39
+Isle Of Mull|3|56.45|-5.77
+Isle of North Uist|3|57.61|-7.34
+Isle of South Uist|3|57.25|-7.33
+Isles of Scilly|1|49.93|-6.30
+Isleworth|1|51.48|-0.34
+Islington|1|51.54|-0.10
+Istead Rise|1|51.41|0.35
+Iver|1|51.50|-0.50
+Iver Heath|1|51.54|-0.52
+Ivinghoe|1|51.84|-0.63
+Ivington|1|52.21|-2.77
+Ivybridge|1|50.39|-3.92
+Iwade|1|51.38|0.73
+Ixworth|1|52.30|0.83
+Jacobstow|1|50.73|-4.55
+Jarrow|1|54.98|-1.48
+Jedburgh|3|55.48|-2.55
+Jeffreyston|4|51.73|-4.77
+Jersey Farm|1|51.77|-0.30
+Johnston|4|51.76|-5.00
+Johnstone|3|55.83|-4.52
+Jordanstown|2|54.68|-5.90
+Keadby|1|53.59|-0.74
+Keady|2|54.25|-6.70
+Kearsley|1|53.53|-2.38
+Kedington|1|52.09|0.49
+Keelby|1|53.58|-0.25
+Keele|1|53.00|-2.29
+Kegworth|1|52.83|-1.28
+Keighley|1|53.87|-1.91
+Keith|3|57.54|-2.95
+Kelloe|1|54.72|-1.47
+Kelsall|1|53.21|-2.71
+Kelso|3|55.60|-2.43
+Kelty|3|56.13|-3.39
+Kelvedon|1|51.84|0.71
+Kelvedon Hatch|1|51.67|0.27
+Kemnay|3|57.24|-2.44
+Kempsey|1|52.14|-2.22
+Kempston|1|52.12|-0.50
+Kempston Hardwick|1|52.09|-0.50
+Kemsing|1|51.31|0.23
+Kendal|1|54.33|-2.75
+Kenilworth|1|52.35|-1.58
+Kenley (Greater London)|1|51.33|-0.10
+Kenley (Shropshire)|1|52.60|-2.63
+Kenn|1|51.42|-2.85
+Kennington (Greater London)|1|51.49|-0.11
+Kennington (Kent)|1|51.17|0.88
+Kennoway|3|56.21|-3.05
+Kensal Green|1|51.53|-0.23
+Kensington (Greater London)|1|51.50|-0.19
+Kensington (Liverpool)|1|53.41|-2.95
+Kensworth|1|51.85|-0.50
+Kenton|1|50.64|-3.47
+Keresley|1|52.45|-1.53
+Kesgrave|1|52.06|1.24
+Kessingland|1|52.42|1.71
+Keswick|1|54.60|-3.13
+Kettering|1|52.40|-0.73
+Ketton|1|52.63|-0.55
+Kew|1|51.48|-0.29
+Kewstoke|1|51.37|-2.96
+Keyingham|1|53.71|-0.11
+Keynsham|1|51.41|-2.50
+Keyworth|1|52.87|-1.09
+Kibworth Harcourt|1|52.54|-0.99
+Kidbrooke|1|51.47|0.03
+Kidderminster|1|52.39|-2.25
+Kidlington|1|51.82|-1.29
+Kidsgrove|1|53.09|-2.24
+Kidwelly|4|51.74|-4.30
+Kilbarchan|3|55.84|-4.55
+Kilbirnie|3|55.75|-4.69
+Kilburn (Derbyshire)|1|53.01|-1.44
+Kilburn (Greater London)|1|51.55|-0.19
+Kilcreggan|3|55.98|-4.82
+Kilgetty|4|51.73|-4.72
+Kilham|1|54.06|-0.38
+Kilkeel|2|54.06|-6.00
+Killamarsh|1|53.32|-1.32
+Killearn|3|56.04|-4.37
+Killyleagh|2|54.40|-5.65
+Kilmacolm|3|55.89|-4.63
+Kilmarnock|3|55.61|-4.50
+Kilmaurs|3|55.64|-4.53
+Kilmington|1|51.13|-2.33
+Kilpin|1|53.73|-0.83
+Kilrea|2|54.95|-6.56
+Kilsby|1|52.33|-1.18
+Kilsyth|3|55.98|-4.06
+Kilwinning|3|55.65|-4.71
+Kimberley|1|52.98|-1.27
+Kimbolton (Cambridgeshire)|1|52.30|-0.39
+Kimbolton (Herefordshire)|1|52.25|-2.70
+Kimpton|1|51.85|-0.30
+Kincardine|3|56.07|-3.72
+Kineton|1|52.16|-1.51
+Kinghorn|3|56.07|-3.18
+Kinglassie|3|56.17|-3.24
+Kingsbridge|1|50.28|-3.78
+Kingsbury|1|52.56|-1.68
+Kingsclere|1|51.32|-1.24
+King's Clipstone|1|53.18|-1.10
+King's Cross|1|51.53|-0.12
+Kings Hill|1|51.27|0.40
+Kingskerswell|1|50.50|-3.58
+Kingskettle|3|56.26|-3.12
+Kingsland|1|52.25|-2.82
+Kings Langley|1|51.71|-0.45
+Kingsley|1|53.27|-2.67
+King's Lynn|1|52.75|0.40
+Kings Sutton|1|52.02|-1.28
+Kingsteignton|1|50.55|-3.58
+Kingston Bagpuize|1|51.68|-1.42
+Kingstone|1|52.02|-2.83
+Kingston Seymour|1|51.40|-2.86
+Kingston upon Hull|1|53.74|-0.34
+Kingston upon Thames|1|51.41|-0.30
+Kingswells|3|57.16|-2.22
+Kingswinford|1|52.50|-2.17
+Kingswood (Gloucestershire)|1|51.63|-2.37
+Kingswood (South Gloucestershire)|1|51.45|-2.51
+Kingswood (Surrey)|1|51.29|-0.21
+Kings Worthy|1|51.09|-1.30
+Kington (Herefordshire)|1|52.20|-3.03
+Kington (Worcestershire)|1|52.20|-2.02
+Kingussie|3|57.08|-4.05
+Kinloss|3|57.63|-3.57
+Kinnersley|1|52.13|-2.95
+Kinross|3|56.20|-3.42
+Kinsham|1|52.28|-2.93
+Kintbury|1|51.40|-1.45
+Kintore|3|57.24|-2.35
+Kinvere|1|52.45|-2.23
+Kippax|1|53.77|-1.37
+Kippen|3|56.13|-4.17
+Kirby Muxloe|1|52.63|-1.23
+Kirby Underdale|1|54.02|-0.77
+Kircubbin|2|54.49|-5.53
+Kirkburton|1|53.61|-1.70
+Kirkby|1|53.48|-2.89
+Kirkby in Ashfield|1|53.10|-1.24
+Kirkby Lonsdale|1|54.20|-2.60
+Kirkbymoorside|1|54.27|-0.93
+Kirkby Stephen|1|54.47|-2.35
+Kirkcaldy|3|56.12|-3.16
+Kirkconnel|3|55.39|-4.00
+Kirkcudbright|3|54.84|-4.05
+Kirkdale|1|53.43|-2.98
+Kirk Ella|1|53.75|-0.45
+Kirkham|1|53.78|-2.87
+Kirkintilloch|3|55.94|-4.15
+Kirkleatham|1|54.59|-1.08
+Kirkliston|3|55.95|-3.40
+Kirknewton|1|55.55|-2.13
+Kirknewton|3|55.89|-3.42
+Kirk Sandall|1|53.56|-1.07
+Kirkwall|3|58.98|-2.96
+Kirriemuir|3|56.67|-3.00
+Kirton|1|52.93|-0.06
+Kirton in Lindsey|1|53.48|-0.60
+Kislingbury|1|52.23|-0.98
+Kiveton Park|1|53.34|-1.25
+Knaphill|1|51.32|-0.62
+Knaresborough|1|54.01|-1.47
+Knebworth|1|51.87|-0.18
+Knighton|4|52.34|-3.05
+Knightsbridge and Belgravia|1|51.50|-0.17
+Knottingley|1|53.71|-1.26
+Knotty Ash|1|53.42|-2.90
+Knowle|1|52.38|-1.73
+Knowsley|1|53.45|-2.85
+Knutsford|1|53.30|-2.37
+Laceby|1|53.54|-0.17
+Lacock|1|51.42|-2.12
+Ladybank|3|56.27|-3.12
+Ladywell|1|51.45|-0.02
+Lakenheath|1|52.42|0.52
+Lamberhurst|1|51.10|0.39
+Lambeth|1|51.50|-0.11
+Lambourn|1|51.51|-1.53
+Lamesley|1|54.92|-1.61
+Lamlash|3|55.53|-5.13
+Lampeter|4|52.11|-4.08
+Lanark|3|55.67|-3.78
+Lancaster|1|54.05|-2.80
+Lancaster Gate|1|51.51|-0.19
+Lanchester|1|54.82|-1.74
+Lancing|1|50.83|-0.32
+Landewednack|1|49.97|-5.20
+Landore|4|51.64|-3.94
+Landrake|1|50.42|-4.29
+Langford|1|52.05|-0.27
+Langham|1|52.69|-0.75
+Langho|1|53.80|-2.45
+Langholm|3|55.15|-3.00
+Langley Green|1|51.13|-0.20
+Langley Park|1|54.80|-1.67
+Langport|1|51.04|-2.83
+Langstone|4|51.61|-2.91
+Langtoft|1|52.70|-0.34
+Lansallos|1|50.34|-4.57
+Larbert|3|56.02|-3.83
+Largs|3|55.80|-4.86
+Larkfield|1|51.30|0.45
+Larkhall|3|55.73|-3.97
+Lark Hill|1|51.20|-1.82
+Larne|2|54.85|-5.82
+Lartington|1|54.55|-1.97
+Latchingdon and Snoreham|1|51.67|0.73
+Latchmere|1|51.47|-0.17
+Lathbury|1|52.10|-0.72
+Lauder|3|55.72|-2.75
+Launceston|1|50.64|-4.36
+Laurencekirk|3|56.83|-2.47
+Laurieston|3|56.00|-3.75
+Lavendon|1|52.17|-0.66
+Lavenham|1|52.11|0.80
+Law|3|55.75|-3.88
+Laxton|1|53.72|-0.80
+Layer de la Haye|1|51.85|0.86
+Lea|1|51.90|-2.50
+Leasingham|1|53.03|-0.43
+Leatherhead|1|51.30|-0.33
+Leavesden Green|1|51.69|-0.41
+Lechlade|1|51.69|-1.69
+Leconfield|1|53.88|-0.46
+Ledbury|1|52.04|-2.43
+Ledsham (Cheshire West and Chester)|1|53.27|-2.97
+Ledsham (City and Borough of Leeds)|1|53.76|-1.31
+Ledston|1|53.75|-1.34
+Lee|1|51.46|0.01
+Leeds|1|53.80|-1.55
+Leek|1|53.10|-2.02
+Leek Wootton|1|52.32|-1.58
+Lee-on-the-Solent|1|50.80|-1.20
+Lees|1|53.54|-2.07
+Leeswood|4|53.13|-3.09
+Leicester|1|52.64|-1.13
+Leicester Forest East|1|52.62|-1.22
+Leigh (Borough of Wigan)|1|53.50|-2.52
+Leigh (Wiltshire)|1|51.62|-1.90
+Leigh-on-Sea|1|51.54|0.65
+Leighton Buzzard|1|51.92|-0.66
+Leiston|1|52.21|1.58
+Lenham|1|51.24|0.72
+Lennoxtown|3|55.97|-4.20
+Lenzie|3|55.93|-4.15
+Leominster|1|52.23|-2.74
+Lerwick|3|60.15|-1.14
+Lesbury|1|55.40|-1.63
+Leslie|3|56.20|-3.22
+Lesmahagow|3|55.64|-3.89
+Letchworth Garden City|1|51.98|-0.23
+Letham|3|56.63|-2.77
+Letterston|4|51.93|-4.99
+Leuchars|3|56.38|-2.88
+Leven|1|53.89|-0.32
+Leven|3|56.20|-3.00
+Leverstock Green|1|51.75|-0.43
+Lewes|1|50.87|0.01
+Leyburn|1|54.31|-1.83
+Leyland|1|53.70|-2.69
+Leysdown-on-Sea|1|51.40|0.92
+Leyton|1|51.56|-0.01
+Leytonstone|1|51.57|0.01
+Lhanbryde|3|57.64|-3.22
+Lichfield|1|52.68|-1.83
+Lidlington|1|52.04|-0.56
+Lifton|1|50.64|-4.28
+Lightwater|1|51.35|-0.67
+Limavady|2|55.05|-6.95
+Limehouse|1|51.51|-0.03
+Limekilns|3|56.03|-3.48
+Limpley Stoke|1|51.34|-2.31
+Lincoln|1|53.23|-0.54
+Lingdale|1|54.54|-0.96
+Lingen|1|52.30|-2.93
+Lingfield|1|51.18|-0.02
+Lingwood|1|52.62|1.49
+Linlithgow|3|55.98|-3.60
+Linthwaite|1|53.62|-1.85
+Linton (Cambridgeshire)|1|52.10|0.28
+Linton (Herefordshire)|1|51.93|-2.50
+Linton upon Ouse|1|54.05|-1.25
+Linwood|3|55.85|-4.49
+Liphook|1|51.08|-0.80
+Lisburn|2|54.52|-6.04
+Liskeard|1|50.45|-4.47
+Lisnaskea|2|54.25|-7.45
+Liss|1|51.04|-0.89
+Litherland|1|53.47|-3.00
+Little Amwell|1|51.78|-0.03
+Little Barford|1|52.20|-0.27
+Little Bookham|1|51.28|-0.39
+Littleborough|1|53.64|-2.10
+Littlebourne|1|51.27|1.17
+Little Chalfont|1|51.67|-0.57
+Little Clacton|1|51.83|1.14
+Little Dunmow|1|51.86|0.41
+Little Eaton|1|52.97|-1.46
+Little Hallingbury|1|51.83|0.18
+Littlehampton|1|50.81|-0.54
+Little Houghton|1|53.55|-1.36
+Little Hulton|1|53.53|-2.42
+Little Lever|1|53.56|-2.38
+Little Marlow|1|51.58|-0.74
+Little Paxton|1|52.25|-0.26
+Littleport|1|52.46|0.31
+Littlethorpe|1|52.57|-1.20
+Little Venice|1|51.52|-0.18
+Little Weighton|1|53.79|-0.51
+Liverpool|1|53.41|-2.98
+Liversedge|1|53.71|-1.69
+Livingston|3|55.90|-3.52
+Llanarth (County of Ceredigion)|4|52.19|-4.31
+Llanarth (Monmouthshire)|4|51.78|-2.90
+Llanbadoc|4|51.70|-2.90
+Llanbedr|4|52.82|-4.10
+Llanberis|4|53.12|-4.13
+Llanboidy|4|51.88|-4.59
+Llanbradach|4|51.61|-3.23
+Llancillo|1|51.92|-2.93
+Llandaff|4|51.49|-3.22
+Llanddarog|4|51.83|-4.17
+Llanddeusant|4|51.91|-3.78
+Llanddowror|4|51.80|-4.53
+Llandegla|4|53.06|-3.20
+Llandeilo|4|51.88|-3.99
+Llandovery|4|51.99|-3.80
+Llandrillo|4|52.92|-3.44
+Llandrindod Wells|4|52.24|-3.38
+Llandudno|4|53.32|-3.83
+Llandybie|4|51.82|-4.01
+Llandysul|4|52.04|-4.31
+Llanelli|4|51.68|-4.16
+Llanerchymedd|4|53.33|-4.38
+Llanfachraeth|4|53.31|-4.53
+Llanfaethlu|4|53.35|-4.53
+Llanfair|4|52.84|-4.12
+Llanfair Caereinion|4|52.65|-3.33
+Llanfairfechan|4|53.26|-3.97
+Llanfairpwllgwyngyll|4|53.22|-4.20
+Llanfechain|4|52.77|-3.20
+Llanfyllin|4|52.77|-3.27
+Llanfynydd|4|51.93|-4.10
+Llangain|4|51.82|-4.35
+Llangan|4|51.49|-3.50
+Llangathen|4|51.88|-4.06
+Llangefni|4|53.26|-4.31
+Llangeler|4|52.03|-4.37
+Llangoed|4|53.29|-4.09
+Llangollen|4|52.97|-3.17
+Llangwm (Conwy)|4|52.98|-3.53
+Llangwm (Monmouthshire)|4|51.70|-2.83
+Llangwm (Pembrokeshire)|4|51.75|-4.91
+Llangybi (County of Ceredigion)|4|52.15|-4.05
+Llangybi (Monmouthshire)|4|51.67|-2.91
+Llangynidr|4|51.87|-3.23
+Llangynog (Carmarthenshire)|4|51.82|-4.41
+Llangynog (Sir Powys)|4|52.83|-3.40
+Llanharan|4|51.54|-3.44
+Llanharry|4|51.51|-3.43
+Llanidloes|4|52.45|-3.54
+Llanilar|4|52.36|-4.03
+Llanllwchaiarn|4|52.18|-4.37
+Llanrhaeadr-ym-Mochnant|4|52.83|-3.30
+Llanrhian|4|51.94|-5.17
+Llanrothal|1|51.87|-2.77
+Llanrug|4|53.15|-4.20
+Llanrwst|4|53.14|-3.80
+Llansadwrn|4|51.95|-3.90
+Llansantffraid Glan Conwy|4|53.27|-3.80
+Llansawel|4|52.00|-4.02
+Llansteffan|4|51.77|-4.39
+Llantrisant|4|51.54|-3.37
+Llantwit Fardre|4|51.55|-3.33
+Llantwit Major|4|51.41|-3.49
+Llanvaches|4|51.62|-2.82
+Llanveynoe|1|51.97|-3.00
+Llanwern|4|51.59|-2.91
+Llanwinio|4|51.91|-4.53
+Llanwnda|4|53.10|-4.28
+Lledrod|4|52.30|-3.98
+Llwynypia|4|51.63|-3.45
+Llysfaen|4|53.28|-3.67
+Loanhead|3|55.88|-3.16
+Locharbriggs|3|55.10|-3.58
+Lochgelly|3|56.13|-3.31
+Lochgilphead|3|56.04|-5.43
+Lochmaben|3|55.13|-3.44
+Lochwinnoch|3|55.80|-4.63
+Lockerbie|3|55.12|-3.36
+Locking|1|51.33|-2.91
+Lockington|1|53.91|-0.49
+Loddon|1|52.53|1.48
+Lofthouse|1|53.73|-1.50
+Loftus|1|54.56|-0.89
+Logan|3|55.45|-4.24
+Londesborough|1|53.88|-0.68
+London|1|51.51|-0.13
+London Colney|1|51.72|-0.30
+Londonderry County Borough|2|55.00|-7.31
+Long Ashton|1|51.43|-2.66
+Long Bennington|1|52.99|-0.76
+Long Buckby|1|52.30|-1.08
+Long Clawson|1|52.84|-0.93
+Long Crendon|1|51.77|-1.00
+Longdendale|1|53.47|-2.00
+Long Ditton|1|51.38|-0.32
+Long Eaton|1|52.90|-1.27
+Longfield|1|51.40|0.30
+Longforgan|3|56.46|-3.11
+Longhope|1|51.87|-2.45
+Longhorsley|1|55.25|-1.77
+Longhoughton|1|55.43|-1.62
+Long Itchington|1|52.28|-1.39
+Long Lawford|1|52.38|-1.31
+Long Melford|1|52.07|0.72
+Longniddry|3|55.98|-2.90
+Longnor|1|52.60|-2.75
+Longridge|1|53.83|-2.60
+Longsight|1|53.46|-2.20
+Longstanton|1|52.28|0.05
+Long Stratton|1|52.49|1.23
+Long Sutton|1|51.22|-0.94
+Longton|1|52.98|-2.13
+Longtown (Cumbria)|1|55.01|-2.97
+Longtown (Herefordshire)|1|51.95|-2.98
+Long Whatton|1|52.81|-1.29
+Longwick|1|51.74|-0.86
+Looe|1|50.36|-4.45
+Lossiemouth|3|57.72|-3.28
+Lostwithiel|1|50.41|-4.67
+Loudwater|1|51.61|-0.70
+Loughborough|1|52.77|-1.20
+Loughton (Milton Keynes)|1|52.03|-0.79
+Loughton (Shropshire)|1|52.43|-2.57
+Louth|1|53.37|-0.00
+Low Ackworth|1|53.65|-1.32
+Low Bradley|1|53.93|-2.00
+Lowdham|1|53.01|-1.00
+Lower Brailes|1|52.05|-1.54
+Lower Broadheath|1|52.21|-2.28
+Lower Bullingham|1|52.03|-2.70
+Lower Earley|1|51.43|-0.92
+Lower Halstow|1|51.37|0.67
+Lower Kingswood|1|51.27|-0.21
+Lowestoft|1|52.48|1.75
+Low Etherley|1|54.65|-1.74
+Lowick|1|55.65|-1.98
+Luckington|1|51.55|-2.24
+Luddenden Foot|1|53.72|-1.95
+Ludgershall|1|51.26|-1.62
+Ludlow|1|52.37|-2.71
+Lugwardine|1|52.07|-2.66
+Luncarty|3|56.45|-3.47
+Lund|1|53.92|-0.52
+Lundin Links|3|56.21|-2.95
+Luton|1|51.88|-0.42
+Lutterworth|1|52.46|-1.20
+Lydbrook|1|51.84|-2.58
+Lydd|1|50.95|0.91
+Lydham|1|52.51|-2.98
+Lydiard Millicent|1|51.57|-1.86
+Lydiard Tregoze|1|51.55|-1.85
+Lydney|1|51.73|-2.53
+Lyme Regis|1|50.73|-2.93
+Lyminge|1|51.13|1.09
+Lymington|1|50.76|-1.54
+Lymm|1|53.38|-2.48
+Lympne|1|51.08|1.03
+Lympstone|1|50.65|-3.43
+Lyndhurst|1|50.87|-1.58
+Lyneham|1|51.52|-1.97
+Lynemouth|1|55.21|-1.54
+Lynton|1|51.23|-3.84
+Lytchett Matravers|1|50.76|-2.08
+Lytham St Annes|1|53.74|-3.00
+Mablethorpe|1|53.34|0.26
+Macclesfield|1|53.26|-2.13
+Macduff|3|57.67|-2.50
+Machen|4|51.60|-3.14
+Machynlleth|4|52.59|-3.85
+Macmerry|3|55.94|-2.91
+Maddiston|3|55.97|-3.70
+Madeley (Staffordshire)|1|53.00|-2.33
+Madeley (Telford and Wrekin)|1|52.63|-2.43
+Maentwrog|4|52.95|-3.99
+Maerdy|4|51.68|-3.49
+Maesteg|4|51.61|-3.66
+Maesycwmmer|4|51.64|-3.23
+Maghera|2|54.84|-6.67
+Magherafelt|2|54.75|-6.61
+Magheralin|2|54.47|-6.26
+Maghull|1|53.52|-2.94
+Magor|4|51.58|-2.83
+Maida Hill|1|51.53|-0.19
+Maidenbower|1|51.11|-0.15
+Maidenhead|1|51.52|-0.72
+Maiden Newton|1|50.78|-2.57
+Maidstone|1|51.27|0.52
+Mainstone|1|52.48|-3.08
+Maldon|1|51.73|0.67
+Malmesbury|1|51.58|-2.10
+Malpas|1|53.02|-2.77
+Maltby|1|53.42|-1.20
+Malton|1|54.14|-0.80
+Manby|1|53.36|0.10
+Manchester|1|53.48|-2.24
+Manchester City Centre|1|53.48|-2.25
+Manea|1|52.48|0.18
+Mangotsfield|1|51.49|-2.50
+Manningtree|1|51.95|1.06
+Manorbier|4|51.65|-4.80
+Manor Park|1|51.55|0.05
+Mansfield|1|53.13|-1.20
+Mansfield Woodhouse|1|53.16|-1.19
+Manston|1|50.95|-2.27
+Manton (District of Rutland)|1|52.63|-0.70
+Manton (North Lincolnshire)|1|53.51|-0.59
+Maple Cross|1|51.62|-0.51
+Mappleton|1|53.88|-0.14
+Marazion|1|50.13|-5.48
+March|1|52.55|0.09
+Marcham|1|51.67|-1.34
+Marchwiel|4|53.02|-2.96
+Marchwood|1|50.89|-1.45
+Marden|1|51.17|0.49
+Margate|1|51.38|1.39
+Marholm|1|52.60|-0.31
+Market Bosworth|1|52.62|-1.40
+Market Deeping|1|52.68|-0.32
+Market Drayton|1|52.91|-2.49
+Market Harborough|1|52.48|-0.92
+Market Lavington|1|51.29|-1.98
+Market Overton|1|52.74|-0.69
+Market Rasen|1|53.39|-0.34
+Market Warsop|1|53.21|-1.15
+Market Weighton|1|53.86|-0.67
+Markfield|1|52.69|-1.27
+Markinch|3|56.20|-3.14
+Marks Tey|1|51.88|0.76
+Markyate|1|51.84|-0.46
+Marlborough|1|51.42|-1.73
+Marldon|1|50.46|-3.60
+Marlow|1|51.57|-0.77
+Marnhull|1|50.97|-2.31
+Marple|1|53.39|-2.06
+Marr|1|53.54|-1.22
+Marsden|1|53.60|-1.92
+Marshalswick|1|51.76|-0.31
+Marshfield|1|51.46|-2.32
+Marshfield|4|51.53|-3.07
+Marske-by-the-Sea|1|54.59|-1.02
+Marston (Cheshire West and Chester)|1|53.27|-2.50
+Marston (Oxfordshire)|1|51.78|-1.24
+Marston (Wiltshire)|1|51.31|-2.05
+Marston Moretaine|1|52.06|-0.55
+Marstow|1|51.87|-2.65
+Martham|1|52.70|1.64
+Martock|1|50.97|-2.77
+Maryburgh|3|57.57|-4.44
+Marylebone|1|51.53|-0.17
+Maryport|1|54.71|-3.50
+Masham|1|54.22|-1.66
+Mathry|4|51.95|-5.09
+Matlock|1|53.14|-1.56
+Mattishall|1|52.66|1.03
+Mauchline|3|55.52|-4.38
+Maulden|1|52.03|-0.47
+Maxwellheugh|3|55.59|-2.43
+Maybole|3|55.36|-4.68
+Mayfield|1|53.00|-1.77
+Mayfield|3|55.87|-3.04
+Mayford|1|51.30|-0.57
+Mayland|1|51.68|0.77
+Measham|1|52.71|-1.51
+Meikle Earnock|3|55.75|-4.03
+Melbourn|1|52.08|0.02
+Melbourne (Derbyshire)|1|52.82|-1.43
+Melbourne (East Riding of Yorkshire)|1|53.89|-0.86
+Meldon|1|55.13|-1.80
+Meldreth|1|52.09|0.01
+Melksham|1|51.37|-2.14
+Melling|1|53.48|-2.92
+Melrose|3|55.60|-2.73
+Meltham|1|53.59|-1.85
+Meltham Mills|1|53.59|-1.84
+Melton Mowbray|1|52.77|-0.89
+Menai Bridge|4|53.23|-4.17
+Mendip|1|51.24|-2.63
+Menston|1|53.89|-1.74
+Menstrie|3|56.15|-3.85
+Meopham|1|51.37|0.36
+Meppershall|1|52.02|-0.34
+Mere (Cheshire East)|1|53.33|-2.41
+Mere (Wiltshire)|1|51.09|-2.27
+Meriden (Hertfordshire)|1|51.68|-0.38
+Meriden (Solihull)|1|52.44|-1.64
+Merriott|1|50.91|-2.80
+Merrow|1|51.25|-0.53
+Merstham|1|51.26|-0.16
+Merthyr Mawr|4|51.49|-3.61
+Merthyr Tydfil|4|51.75|-3.38
+Messingham|1|53.53|-0.65
+Metheringham|1|53.14|-0.40
+Methil|3|56.19|-3.02
+Methley|1|53.73|-1.40
+Methven|3|56.42|-3.58
+Mevagissey|1|50.27|-4.79
+Mexborough|1|53.49|-1.29
+Mickleton (County Durham)|1|54.61|-2.05
+Mickleton (Gloucestershire)|1|52.09|-1.77
+Mickle Trafford|1|53.22|-2.83
+Mid Calder|3|55.89|-3.48
+Middle Rasen|1|53.39|-0.36
+Middlesbrough|1|54.58|-1.23
+Middlestown|1|53.65|-1.60
+Middleton|1|53.55|-2.20
+Middlewich|1|53.19|-2.44
+Middle Winterslow|1|51.09|-1.65
+Midhurst|1|50.99|-0.74
+Midsomer Norton|1|51.29|-2.49
+Milborne Port|1|50.97|-2.46
+Milborne St Andrew|1|50.78|-2.28
+Mildenhall (Suffolk)|1|52.34|0.51
+Mildenhall (Wiltshire)|1|51.43|-1.70
+Milford|1|51.17|-0.65
+Milford Haven|4|51.71|-5.03
+Milford on Sea|1|50.73|-1.59
+Millbrook (Central Bedfordshire)|1|52.04|-0.52
+Millbrook (Cornwall)|1|50.35|-4.22
+Mill End|1|51.64|-0.50
+Millhouse Green|1|53.52|-1.67
+Millington|1|53.95|-0.73
+Millisle|2|54.61|-5.53
+Millom|1|54.21|-3.27
+Millport|3|55.75|-4.93
+Milltimber|3|57.10|-2.24
+Milnathort|3|56.23|-3.42
+Milngavie|3|55.94|-4.32
+Milnrow|1|53.61|-2.11
+Milnthorpe|1|54.23|-2.77
+Milston|1|51.21|-1.77
+Milton Bryan|1|51.95|-0.58
+Milton Keynes|1|52.04|-0.76
+Milton of Campsie|3|55.96|-4.17
+Milton of Leys|3|57.45|-4.18
+Milverton|1|51.02|-3.25
+Minchinhampton|1|51.71|-2.19
+Minehead|1|51.20|-3.48
+Minety|1|51.62|-1.95
+Minsterley|1|52.64|-2.93
+Minster Lovell|1|51.79|-1.55
+Mintlaw|3|57.52|-2.00
+Mirfield|1|53.67|-1.70
+Misterton|1|53.44|-0.85
+Mistley|1|51.94|1.08
+Mitcham|1|51.40|-0.17
+Mitcheldean|1|51.86|-2.49
+Mitchel Troy|4|51.79|-2.74
+Mobberley|1|53.32|-2.32
+Mochdre (Conwy)|4|53.28|-3.75
+Mochdre (Sir Powys)|4|52.48|-3.37
+Modbury|1|50.35|-3.89
+Moelfre|4|53.35|-4.24
+Moffat|3|55.34|-3.44
+Moira|1|52.74|-1.53
+Moira|2|54.48|-6.23
+Mold|4|53.17|-3.14
+Mollington|1|53.23|-2.92
+Moneymore|2|54.69|-6.67
+Monifieth|3|56.48|-2.82
+Monk Fryston|1|53.76|-1.24
+Monkhams|1|51.62|0.03
+Monkton Farleigh|1|51.39|-2.28
+Monmouth|4|51.81|-2.71
+Montrose|3|56.72|-2.47
+Moodiesburn|3|55.92|-4.08
+Moor Park|1|51.63|-0.43
+Morchard Bishop|1|50.85|-3.75
+Morcott|1|52.60|-0.64
+Morden|1|51.40|-0.20
+Morecambe|1|54.07|-2.86
+Moreton|1|53.40|-3.12
+Moretonhampstead|1|50.66|-3.76
+Moreton in Marsh|1|51.99|-1.70
+Moreton Jeffries|1|52.14|-2.58
+Morley|1|53.74|-1.60
+Morpeth|1|55.17|-1.69
+Morriston|4|51.67|-3.93
+Mortlake|1|51.47|-0.27
+Moss|1|53.62|-1.10
+Mossblown|3|55.49|-4.53
+Mossend|3|55.82|-4.00
+Mossley|1|53.51|-2.03
+Mossley Hill|1|53.38|-2.91
+Mostyn|4|53.31|-3.27
+Motcombe|1|51.03|-2.22
+Motherwell|3|55.79|-3.99
+Mottingham|1|51.45|0.04
+Mottram St. Andrew|1|53.31|-2.18
+Mouldsworth|1|53.23|-2.73
+Moulsoe|1|52.07|-0.67
+Moulton|1|52.25|0.48
+Moulton Chapel|1|52.75|-0.08
+Mountain Ash|4|51.68|-3.38
+Mount Hawke|1|50.28|-5.21
+Mountsorrel|1|52.72|-1.15
+Moy|2|54.45|-6.67
+Much Birch|1|51.97|-2.72
+Much Hadham|1|51.85|0.07
+Much Wenlock|1|52.60|-2.56
+Muggleswick|1|54.83|-1.93
+Muirhead (Angus)|3|56.50|-3.07
+Muirhead (North Lanarkshire)|3|55.90|-4.11
+Muirkirk|3|55.52|-4.07
+Muir of Ord|3|57.52|-4.46
+Mulbarton|1|52.56|1.23
+Mullion|1|50.03|-5.24
+Mundesley|1|52.88|1.43
+Mundford|1|52.51|0.65
+Murton (City of York)|1|53.97|-1.01
+Murton (County Durham)|1|54.82|-1.39
+Musselburgh|3|55.94|-3.05
+Muswell Hill|1|51.59|-0.14
+Mylor Bridge|1|50.19|-5.08
+Mytchett|1|51.29|-0.73
+Mytholmroyd|1|53.73|-1.98
+Nafferton|1|54.02|-0.39
+Nailsea|1|51.43|-2.76
+Nailsworth|1|51.69|-2.22
+Nairn|3|57.58|-3.88
+Nanpean|1|50.37|-4.87
+Nantwich|1|53.07|-2.52
+Napsbury Park|1|51.72|-0.31
+Narberth|4|51.80|-4.74
+Narborough (Leicestershire)|1|52.58|-1.21
+Narborough (Norfolk)|1|52.68|0.58
+Nash|4|51.55|-2.95
+Nash Mills|1|51.72|-0.45
+Navenby|1|53.11|-0.52
+Neath|4|51.66|-3.80
+Necton|1|52.65|0.78
+Needham Market|1|52.16|1.05
+Needingworth|1|52.33|-0.03
+Nefyn|4|52.94|-4.52
+Neilston|3|55.79|-4.43
+Nelson|1|53.83|-2.20
+Nelson|4|51.65|-3.28
+Neston (Cheshire West and Chester)|1|53.28|-3.05
+Neston (Wiltshire)|1|51.41|-2.20
+Netheravon|1|51.24|-1.79
+Nether Edge|1|53.36|-1.49
+Nether Heyford|1|52.22|-1.03
+Netherlee|3|55.80|-4.27
+Netherley|1|53.39|-2.84
+Nether Poppleton|1|53.99|-1.15
+Nether Stowey|1|51.15|-3.16
+Netherton|1|52.48|-2.08
+Netley|1|50.87|-1.35
+Nettleham|1|53.27|-0.49
+Nettleton|1|51.50|-2.26
+Nevern|4|52.02|-4.80
+New Alresford|1|51.09|-1.17
+Newark on Trent|1|53.07|-0.82
+Newarthill|3|55.82|-3.94
+New Barnet|1|51.65|-0.18
+New Basford|1|52.97|-1.17
+Newbiggin|1|54.64|-2.14
+Newbiggin-by-the-Sea|1|55.19|-1.51
+Newbold Verdon|1|52.63|-1.34
+Newborough|1|52.64|-0.22
+Newbridge|3|55.93|-3.40
+Newbridge|4|51.67|-3.13
+New Buildings|2|54.96|-7.36
+Newburgh (Aberdeenshire)|3|57.32|-2.00
+Newburgh (Fife)|3|56.35|-3.24
+Newburn|1|54.99|-1.74
+Newbury|1|51.40|-1.32
+Newbury Park|1|51.58|0.09
+Newcastle|2|54.22|-5.89
+Newcastle Emlyn|4|52.04|-4.47
+Newcastle under Lyme|1|53.00|-2.23
+Newcastle upon Tyne|1|54.97|-1.61
+Newchurch|1|50.67|-1.21
+New Cross|1|51.48|-0.04
+New Cumnock|3|55.40|-4.18
+New Denham|1|51.55|-0.49
+Newent|1|51.93|-2.41
+New Ferry|1|53.36|-2.99
+New Greens|1|51.77|-0.34
+Newhaven|1|50.80|0.06
+Newick|1|50.98|0.02
+Newington|1|51.35|0.67
+New Inn|4|51.69|-3.01
+Newmacher|3|57.27|-2.18
+Newmains|3|55.79|-3.87
+New Malden|1|51.40|-0.26
+Newmarket|1|52.24|0.40
+New Marske|1|54.58|-1.04
+New Mill|1|53.57|-1.75
+New Mills|1|53.37|-2.00
+Newmilns|3|55.61|-4.32
+New Milton|1|50.76|-1.67
+New Pitsligo|3|57.59|-2.20
+Newport (East Riding of Yorkshire)|1|53.76|-0.70
+Newport (Essex)|1|51.98|0.21
+Newport (Isle of Wight)|1|50.70|-1.29
+Newport (Telford and Wrekin)|1|52.77|-2.38
+Newport (Newport)|4|51.59|-3.00
+Newport (Pembrokeshire)|4|52.02|-4.83
+Newport-on-Tay|3|56.44|-2.94
+Newport Pagnell|1|52.09|-0.72
+Newquay|1|50.42|-5.07
+New Quay|4|52.22|-4.36
+New Romney|1|50.99|0.94
+Newry|2|54.18|-6.34
+New Stevenston|3|55.82|-3.97
+Newton Abbot|1|50.53|-3.61
+Newton Aycliffe|1|54.62|-1.57
+Newton Ferrers|1|50.31|-4.04
+Newtonhill|3|57.03|-2.15
+Newton-le-Willows|1|53.45|-2.60
+Newton Longville|1|51.98|-0.77
+Newton Mearns|3|55.77|-4.33
+Newtonmore|3|57.07|-4.12
+Newton Poppleford|1|50.70|-3.30
+Newton Stewart|3|54.96|-4.48
+Newtown|4|52.52|-3.30
+Newtownabbey|2|54.66|-5.91
+Newtownards|2|54.59|-5.69
+Newtownhamilton|2|54.19|-6.58
+Newtown St Boswells|3|55.58|-2.67
+Newtownstewart|2|54.72|-7.38
+New Tredegar|4|51.72|-3.24
+Neyland|4|51.71|-4.95
+Nigg|3|57.12|-2.09
+Ninfield|1|50.89|0.43
+Niton|1|50.59|-1.28
+Norbiton|1|51.41|-0.28
+Norbury (Greater London)|1|51.42|-0.12
+Norbury (Shropshire)|1|52.53|-2.95
+Normandy|1|51.26|-0.67
+Normanton|1|53.70|-1.42
+Norris Green|1|53.45|-2.92
+Northallerton|1|54.34|-1.43
+Northam|1|51.03|-4.22
+Northampton|1|52.25|-0.88
+North Anston|1|53.35|-1.22
+North Baddesley|1|50.98|-1.45
+North Berwick|3|56.06|-2.72
+Northborough|1|52.66|-0.30
+North Bradley|1|51.30|-2.20
+North Cave|1|53.78|-0.65
+Northchurch|1|51.77|-0.59
+North Collingham|1|53.15|-0.75
+North Duffield|1|53.83|-0.96
+North Elmham|1|52.75|0.95
+North Elmsall|1|53.61|-1.28
+North Ferriby|1|53.72|-0.51
+North Hill|1|50.55|-4.43
+Northiam|1|50.99|0.60
+Northleach|1|51.83|-1.84
+North Leigh|1|51.81|-1.44
+North Luffenham|1|52.62|-0.62
+North Newbald|1|53.82|-0.62
+Northolt|1|51.55|-0.37
+Northop|4|53.21|-3.13
+Northorpe|1|53.46|-0.65
+North Petherton|1|51.09|-3.02
+North Queensferry|3|56.01|-3.39
+North Shields|1|55.02|-1.45
+North Somercotes|1|53.45|0.14
+North Sunderland|1|55.58|-1.66
+North Tawton|1|50.80|-3.90
+North Thoresby|1|53.47|-0.06
+Northumberland Park|1|51.60|-0.06
+North Walsham|1|52.82|1.39
+North Watford|1|51.68|-0.39
+Northwich|1|53.26|-2.52
+Northwood (Greater London)|1|51.61|-0.42
+Northwood (Isle of Wight)|1|50.74|-1.31
+Northwood Hills|1|51.60|-0.41
+North Wootton|1|52.78|0.43
+North Wraxall|1|51.47|-2.26
+Norton (Doncaster)|1|53.63|-1.18
+Norton (North Yorkshire)|1|54.13|-0.79
+Norton (Wiltshire)|1|51.56|-2.17
+Norton Canes|1|52.67|-1.96
+Norwich|1|52.63|1.30
+Nottingham|1|52.95|-1.15
+Notting Hill|1|51.51|-0.21
+Notton|1|53.61|-1.47
+Nuneaton|1|52.52|-1.47
+Nunthorpe|1|54.53|-1.18
+Nutfield|1|51.25|-0.14
+Oadby|1|52.61|-1.08
+Oakengates|1|52.70|-2.45
+Oakham|1|52.67|-0.73
+Oakington|1|52.26|0.07
+Oakley (Bedford)|1|52.17|-0.53
+Oakley (Bournemouth, Christchurch and Poole Council)|1|50.78|-1.97
+Oakley (Buckinghamshire)|1|51.80|-1.07
+Oakley|3|56.08|-3.56
+Oakmere|1|53.22|-2.64
+Oakwood (Derby)|1|52.94|-1.43
+Oakwood (Greater London)|1|51.65|-0.13
+Oban|3|56.42|-5.47
+Ochiltree|3|55.46|-4.37
+Ocle Pychard|1|52.12|-2.60
+Odell|1|52.21|-0.59
+Odiham|1|51.25|-0.94
+Ogmore Vale|4|51.60|-3.54
+Okehampton|1|50.74|-4.00
+Old Basing|1|51.27|-1.03
+Oldbury|1|52.50|-2.02
+Oldham|1|53.54|-2.12
+Old Harlow|1|51.78|0.13
+Old Kilpatrick|3|55.92|-4.46
+Old Leake|1|53.03|0.10
+Oldmeldrum|3|57.33|-2.32
+Old Swan|1|53.41|-2.91
+Old Trafford|1|53.46|-2.29
+Old Windsor|1|51.46|-0.59
+Old Woking|1|51.30|-0.54
+Olney|1|52.15|-0.70
+Olveston|1|51.58|-2.58
+Omagh|2|54.60|-7.30
+Orgreave|1|53.38|-1.37
+Orleton|1|52.30|-2.75
+Ormesby St Margaret|1|52.68|1.69
+Ormiston|3|55.91|-2.94
+Ormskirk|1|53.57|-2.88
+Orpington|1|51.37|0.10
+Orsett|1|51.51|0.37
+Orwell|1|52.14|-0.01
+Ossett|1|53.68|-1.58
+Osterley|1|51.48|-0.35
+Oswestry|1|52.86|-3.05
+Otford|1|51.31|0.19
+Otley|1|53.91|-1.69
+Otterburn|1|55.23|-2.18
+Ottershaw|1|51.36|-0.53
+Ottery St Mary|1|50.75|-3.27
+Ottringham|1|53.70|-0.08
+Oughtibridge|1|53.44|-1.54
+Oundle|1|52.48|-0.47
+Outwell|1|52.61|0.23
+Over (Cambridgeshire)|1|52.32|0.02
+Over (Cheshire West and Chester)|1|53.18|-2.55
+Overcombe|1|50.64|-2.43
+Overstrand|1|52.92|1.34
+Overton (Hampshire)|1|51.24|-1.26
+Overton (Lancashire)|1|54.02|-2.86
+Overton|4|52.97|-2.93
+Overtown|3|55.76|-3.92
+Ovington|1|54.53|-1.80
+Owston Ferry|1|53.49|-0.78
+Oxenhope|1|53.81|-1.95
+Oxford|1|51.75|-1.26
+Oxshott|1|51.33|-0.36
+Oxted|1|51.26|-0.01
+Paddock Wood|1|51.18|0.38
+Padiham|1|53.80|-2.32
+Padstow|1|50.54|-4.94
+Paignton|1|50.44|-3.57
+Painswick|1|51.79|-2.20
+Paisley|3|55.83|-4.43
+Palmers Green|1|51.62|-0.11
+Pangbourne|1|51.48|-1.09
+Pannal|1|53.96|-1.54
+Pant|1|52.79|-3.08
+Papworth Everard|1|52.25|-0.12
+Par|1|50.35|-4.70
+Parbold|1|53.59|-2.77
+Parkstone|1|50.73|-1.94
+Park Street|1|51.72|-0.33
+Partington|1|53.42|-2.43
+Partridge Green|1|50.96|-0.31
+Pateley Bridge|1|54.09|-1.76
+Patna|3|55.36|-4.51
+Patrington|1|53.68|-0.01
+Pattingham|1|52.59|-2.27
+Paull|1|53.72|-0.23
+Paulton|1|51.30|-2.50
+Peacehaven|1|50.79|-0.01
+Peakirk|1|52.65|-0.27
+Peasedown Saint John|1|51.32|-2.42
+Peaslake|1|51.19|-0.45
+Peckham|1|51.47|-0.07
+Peebles|3|55.65|-3.19
+Pegswood|1|55.18|-1.65
+Pelsall|1|52.63|-1.97
+Pelton|1|54.87|-1.61
+Pembroke|4|51.67|-4.91
+Pembroke Dock|4|51.69|-4.94
+Pembury|1|51.14|0.32
+Penally|4|51.66|-4.72
+Penarth|4|51.44|-3.17
+Pencader|4|52.00|-4.27
+Pencaitland|3|55.91|-2.89
+Pen-clawdd|4|51.64|-4.10
+Pencoed|4|51.52|-3.50
+Pencoyd|1|51.93|-2.70
+Pengam|4|51.67|-3.23
+Penicuik|3|55.83|-3.23
+Penistone|1|53.53|-1.63
+Penkridge|1|52.73|-2.12
+Penllyn|4|51.47|-3.48
+Penmaenmawr|4|53.27|-3.93
+Pennard|4|51.58|-4.09
+Penparcau|4|52.40|-4.07
+Penrhyndeudraeth|4|52.93|-4.07
+Penrith|1|54.67|-2.76
+Penryn|1|50.17|-5.10
+Pensilva|1|50.50|-4.41
+Pentre|4|51.65|-3.49
+Pentyrch|4|51.53|-3.29
+Penybont|4|52.27|-3.30
+Penyffordd|4|53.15|-3.05
+Penygroes|4|53.06|-4.29
+Penzance|1|50.12|-5.54
+Peover Superior|1|53.25|-2.35
+Perranarworthal|1|50.21|-5.12
+Perranporth|1|50.34|-5.16
+Perranwell|1|50.21|-5.12
+Perry Vale|1|51.44|-0.04
+Pershore|1|52.11|-2.08
+Pertenhall|1|52.28|-0.41
+Perth|3|56.40|-3.43
+Peterborough|1|52.57|-0.25
+Peterculter|3|57.10|-2.27
+Peterhead|3|57.51|-1.78
+Peterlee|1|54.76|-1.34
+Petersfield|1|51.00|-0.93
+Petton|1|52.83|-2.83
+Petworth|1|50.99|-0.61
+Pevensey|1|50.82|0.34
+Pevensey Bay|1|50.81|0.35
+Pewsey|1|51.34|-1.77
+Pickering|1|54.25|-0.77
+Pickworth|1|52.71|-0.53
+Pillaton|1|50.45|-4.30
+Pilning|1|51.56|-2.64
+Pilsley|1|53.15|-1.37
+Pimlico|1|51.49|-0.14
+Pimperne|1|50.88|-2.14
+Pinchbeck|1|52.81|-0.16
+Pinkneys Green|1|51.53|-0.76
+Pinner|1|51.59|-0.38
+Pinxton|1|53.09|-1.32
+Pirbright|1|51.29|-0.65
+Pirton|1|51.97|-0.33
+Pitlochry|3|56.71|-3.73
+Pitmedden|3|57.34|-2.18
+Pitsea|1|51.56|0.51
+Pitstone|1|51.83|-0.64
+Pittenweem|3|56.21|-2.73
+Pittington|1|54.80|-1.48
+Plains|3|55.88|-3.92
+Plean|3|56.07|-3.88
+Plumpton Green|1|50.93|-0.06
+Plumstead|1|51.48|0.08
+Plymouth|1|50.37|-4.14
+Plympton|1|50.39|-4.06
+Plymstock|1|50.36|-4.09
+Pocklington|1|53.93|-0.78
+Podington|1|52.25|-0.62
+Polbeth|3|55.86|-3.55
+Polesworth|1|52.62|-1.61
+Pollington|1|53.67|-1.07
+Polmont|3|55.99|-3.71
+Polperro|1|50.33|-4.52
+Polzeath|1|50.57|-4.92
+Ponders End|1|51.64|-0.05
+Pontarddulais|4|51.71|-4.04
+Pontefract|1|53.69|-1.31
+Ponteland|1|55.05|-1.75
+Pontesbury|1|52.65|-2.89
+Ponthir|4|51.63|-2.98
+Pontlliw|4|51.69|-4.01
+Pont Rhyd-y-cyff|4|51.59|-3.64
+Pontyates|4|51.75|-4.22
+Pontyberem|4|51.78|-4.17
+Pontyclun|4|51.52|-3.39
+Pontycymer|4|51.61|-3.58
+Pontypool|4|51.70|-3.04
+Pontypridd|4|51.60|-3.34
+Pool|1|53.90|-1.62
+Poole|1|50.71|-1.98
+Poplar|1|51.51|-0.02
+Poringland|1|52.57|1.35
+Porlock|1|51.21|-3.60
+Portadown|2|54.42|-6.44
+Portaferry|2|54.38|-5.55
+Portavogie|2|54.46|-5.44
+Port Bannatyne|3|55.86|-5.07
+Port Erroll|3|57.41|-1.85
+Port Glasgow|3|55.93|-4.69
+Portglenone|2|54.87|-6.47
+Porth|4|51.61|-3.40
+Porthcawl|4|51.48|-3.70
+Porthleven|1|50.09|-5.32
+Porthmadog|4|52.93|-4.13
+Portishead|1|51.48|-2.77
+Portknockie|3|57.70|-2.86
+Portland|1|50.57|-2.44
+Portlethen|3|57.07|-2.13
+Portree|3|57.41|-6.19
+Portrush|2|55.20|-6.65
+Portscatho|1|50.17|-4.97
+Portslade|1|50.84|-0.22
+Portsmouth|1|50.80|-1.09
+Portsoy|3|57.68|-2.69
+Portstewart|2|55.18|-6.71
+Portswood|1|50.93|-1.39
+Port Talbot|4|51.59|-3.78
+Potsgrove|1|51.96|-0.62
+Potterne|1|51.33|-2.01
+Potters Bar|1|51.69|-0.18
+Potterspury|1|52.08|-0.90
+Potton|1|52.13|-0.22
+Pott Shrigley|1|53.31|-2.08
+Poulton-le-Fylde|1|53.83|-2.98
+Poundstock|1|50.77|-4.55
+Poynton|1|53.35|-2.12
+Prees|1|52.90|-2.66
+Preesall|1|53.92|-2.97
+Prenton|1|53.37|-3.05
+Prescot|1|53.43|-2.80
+Prestatyn|4|53.34|-3.41
+Prestbury|1|53.28|-2.15
+Presteigne|4|52.27|-3.01
+Preston (District of Rutland)|1|52.61|-0.71
+Preston (East Riding of Yorkshire)|1|53.76|-0.20
+Preston (Lancashire)|1|53.76|-2.70
+Prestonpans|3|55.96|-2.98
+Prestwich|1|53.53|-2.28
+Prestwick|3|55.48|-4.62
+Price Town|4|51.62|-3.54
+Primrose Place|1|52.56|-0.11
+Princes Risborough|1|51.73|-0.83
+Princetown|1|50.54|-3.99
+Priston|1|51.34|-2.44
+Probus|1|50.29|-4.95
+Prudhoe|1|54.96|-1.85
+Publow|1|51.38|-2.54
+Puckeridge|1|51.89|0.01
+Pucklechurch|1|51.49|-2.43
+Puddletown|1|50.75|-2.35
+Pudsey|1|53.80|-1.66
+Pulborough|1|50.96|-0.51
+Pulloxhill|1|51.99|-0.45
+Purfleet-on-Thames|1|51.48|0.24
+Puriton|1|51.17|-2.97
+Purley|1|51.34|-0.11
+Purton|1|51.59|-1.87
+Putney|1|51.46|-0.22
+Pwllheli|4|52.89|-4.41
+Pyle|4|51.52|-3.70
+Pyrford|1|51.31|-0.51
+Queenborough|1|51.42|0.74
+Queensbury|1|53.77|-1.85
+Queensferry|3|55.99|-3.40
+Queensferry|4|53.20|-3.03
+Queen's Park|1|51.53|-0.21
+Queenstown|1|51.48|-0.15
+Queniborough|1|52.71|-1.05
+Quorndon|1|52.74|-1.17
+Rackheath|1|52.66|1.38
+Radcliffe|1|53.56|-2.32
+Radcliffe on Trent|1|52.95|-1.04
+Radlett|1|51.69|-0.32
+Radley|1|51.69|-1.24
+Radstock|1|51.29|-2.44
+Radyr|4|51.52|-3.26
+Raglan|4|51.77|-2.85
+Rainford|1|53.50|-2.79
+Rainham (Greater London)|1|51.52|0.19
+Rainham (Medway)|1|51.36|0.61
+Rainhill|1|53.42|-2.77
+Rainworth|1|53.12|-1.12
+Rake|1|51.04|-0.86
+Ramsbottom|1|53.65|-2.32
+Ramsbury|1|51.44|-1.60
+Ramsey|1|52.45|-0.11
+Ramsgate|1|51.34|1.42
+Randalstown|2|54.75|-6.30
+Ranskill|1|53.38|-1.01
+Rastrick|1|53.69|-1.79
+Ratby|1|52.65|-1.24
+Rathfriland|2|54.25|-6.17
+Ratho|3|55.92|-3.38
+Ratho Station|3|55.94|-3.39
+Raunds|1|52.34|-0.54
+Ravenshead|1|53.09|-1.16
+Ravenstone (Leicestershire)|1|52.72|-1.41
+Ravenstone (Milton Keynes)|1|52.15|-0.76
+Rawcliffe|1|53.70|-0.96
+Rawmarsh|1|53.46|-1.34
+Rawtenstall|1|53.70|-2.28
+Rayleigh|1|51.59|0.60
+Rayne|1|51.87|0.58
+Reading|1|51.46|-0.97
+Redbourn|1|51.80|-0.40
+Redbourne|1|53.49|-0.54
+Redcar|1|54.62|-1.06
+Redding|3|55.99|-3.73
+Reddingmuirhead|3|55.98|-3.75
+Redditch|1|52.31|-1.95
+Redhill|1|51.24|-0.17
+Redlynch|1|51.10|-2.43
+Redruth|1|50.23|-5.22
+Red Scar|1|53.79|-2.65
+Redwick|4|51.55|-2.85
+Reedham|1|52.56|1.57
+Reepham (Lincolnshire)|1|53.23|-0.43
+Reepham (Norfolk)|1|52.76|1.11
+Regent's Park|1|51.53|-0.16
+Reigate|1|51.24|-0.21
+Remenham|1|51.55|-0.89
+Rendlesham|1|52.13|1.42
+Renfrew|3|55.87|-4.39
+Renton|3|55.97|-4.58
+Repton|1|52.84|-1.55
+Resolven|4|51.71|-3.70
+Retford|1|53.32|-0.94
+Rhayader|4|52.30|-3.51
+Rhiwbina|4|51.53|-3.21
+Rhondda|4|51.66|-3.45
+Rhoose|4|51.39|-3.35
+Rhosllannerchrugog|4|53.01|-3.06
+Rhosneigr|4|53.23|-4.51
+Rhu|3|56.02|-4.77
+Rhuddlan|4|53.29|-3.47
+Rhyl|4|53.32|-3.49
+Rhymney|4|51.76|-3.29
+Riccall|1|53.83|-1.06
+Richmond (Greater London)|1|51.46|-0.31
+Richmond (North Yorkshire)|1|54.40|-1.73
+Rickinghall|1|52.34|0.99
+Rickmansworth|1|51.64|-0.48
+Ridgmont|1|52.02|-0.58
+Ridlington|1|52.61|-0.76
+Rillington|1|54.16|-0.69
+Rimswell|1|53.74|-0.02
+Ringmer|1|50.89|0.05
+Ringstead|1|52.37|-0.55
+Ringway|1|53.35|-2.28
+Ringwood|1|50.85|-1.79
+Ripley (Derbyshire)|1|53.03|-1.40
+Ripley (Surrey)|1|51.30|-0.49
+Ripon|1|54.14|-1.53
+Ripponden|1|53.67|-1.94
+Risca|4|51.61|-3.10
+Riseley|1|52.25|-0.48
+Rishton|1|53.77|-2.41
+Roade|1|52.16|-0.90
+Robertsbridge|1|50.99|0.47
+Rochdale|1|53.62|-2.16
+Roche|1|50.41|-4.83
+Rochester (Medway)|1|51.39|0.51
+Rochester (Northumberland)|1|55.28|-2.26
+Rochford|1|51.58|0.71
+Rock|1|50.55|-4.90
+Rode|1|51.28|-2.28
+Rode Heath|1|53.11|-2.29
+Roehampton|1|51.45|-0.24
+Rogiet|4|51.59|-2.78
+Rokeby|1|54.52|-1.87
+Romaldkirk|1|54.59|-2.01
+Romford|1|51.58|0.19
+Romney Marsh|1|51.02|0.92
+Romsey|1|50.99|-1.50
+Romsley (Shropshire)|1|52.45|-2.32
+Romsley (Worcestershire)|1|52.42|-2.06
+Roos|1|53.75|-0.04
+Rosehearty|3|57.70|-2.11
+Rosewell|3|55.85|-3.14
+Roslin|3|55.86|-3.17
+Rosneath|3|56.01|-4.80
+Rossendale|1|53.68|-2.28
+Rossett|4|53.11|-2.94
+Rossington|1|53.48|-1.06
+Ross on Wye|1|51.92|-2.57
+Rostrevor|2|54.10|-6.20
+Rosyth|3|56.04|-3.44
+Rothbury|1|55.31|-1.91
+Rotherfield Peppard|1|51.53|-0.98
+Rotherham|1|53.43|-1.36
+Rotherhithe|1|51.50|-0.05
+Rothes|3|57.53|-3.21
+Rothesay|3|55.84|-5.06
+Rothienorman|3|57.41|-2.46
+Rothley (Leicestershire)|1|52.71|-1.14
+Rothley (Northumberland)|1|55.18|-1.92
+Rothwell|1|52.42|-0.80
+Rottingdean|1|50.81|-0.06
+Rowde|1|51.36|-2.03
+Rowhedge|1|51.86|0.95
+Rowlands Gill|1|54.92|-1.74
+Rowledge|1|51.18|-0.82
+Rowley Regis|1|52.48|-2.04
+Rowlstone|1|51.93|-2.92
+Roxton|1|52.18|-0.32
+Royal Leamington Spa|1|52.29|-1.52
+Royal Tunbridge Wells|1|51.13|0.26
+Royal Wootton Bassett|1|51.54|-1.90
+Roydon|1|51.77|0.04
+Royston (Barnsley)|1|53.60|-1.45
+Royston (Hertfordshire)|1|52.05|-0.02
+Royton|1|53.57|-2.12
+Ruabon|4|52.99|-3.04
+Ruardean|1|51.86|-2.55
+Ruddington|1|52.89|-1.15
+Rudgwick|1|51.09|-0.45
+Rufford|1|53.63|-2.82
+Rugby|1|52.37|-1.26
+Rugeley|1|52.76|-1.94
+Ruislip|1|51.57|-0.42
+Ruislip Manor|1|51.57|-0.41
+Runcorn|1|53.34|-2.73
+Rushall|1|51.28|-1.82
+Rushden|1|52.29|-0.60
+Ruskington|1|53.05|-0.39
+Rusthall|1|51.14|0.23
+Rustington|1|50.81|-0.51
+Rutherglen|3|55.83|-4.21
+Ruthin|4|53.11|-3.32
+Ruyton-XI-Towns|1|52.80|-2.90
+Ryde|1|50.73|-1.16
+Rye|1|50.95|0.73
+Ryhall|1|52.69|-0.47
+Ryhill|1|53.62|-1.41
+Ryhope|1|54.87|-1.37
+Ryton|1|52.62|-2.35
+Ryton on Dunsmore|1|52.37|-1.43
+Sabden|1|53.83|-2.34
+Sacriston|1|54.82|-1.62
+Saddleworth|1|53.55|-2.00
+Saffron Walden|1|52.02|0.24
+Saint Agnes|1|50.31|-5.20
+Saint Andrews|3|56.34|-2.80
+Saint Andrews Quay|1|53.73|-0.38
+Saint Asaph|4|53.26|-3.45
+Saint Bees|1|54.49|-3.59
+Saint Blazey|1|50.36|-4.72
+Saint Boswells|3|55.57|-2.64
+Saint Clears|4|51.82|-4.50
+Saint Columb Major|1|50.43|-4.94
+Saint Cyrus|3|56.78|-2.42
+Saint Davids|4|51.88|-5.27
+Saint Dennis|1|50.38|-4.88
+Saintfield|2|54.46|-5.83
+Saint Ives|1|52.33|-0.08
+Saint Leonards-on-Sea|1|50.86|0.55
+Saint Monans|3|56.21|-2.77
+Saint Neots|1|52.22|-0.27
+Saint Osyth|1|51.80|1.08
+Saint Peters|1|51.37|1.42
+Saint Stephen|1|50.34|-4.90
+Salcombe|1|50.24|-3.77
+Sale|1|53.43|-2.32
+Salford|1|53.49|-2.29
+Salfords|1|51.20|-0.17
+Saline|3|56.11|-3.57
+Salisbury|1|51.07|-1.80
+Salsburgh|3|55.84|-3.87
+Saltaire|1|53.83|-1.78
+Saltash|1|50.41|-4.23
+Saltburn-by-the-Sea|1|54.58|-0.97
+Saltcoats|3|55.64|-4.79
+Saltford|1|51.40|-2.46
+Sampford Peverell|1|50.92|-3.38
+Sandbach|1|53.15|-2.36
+Sandbank|3|55.98|-4.95
+Sanderstead|1|51.34|-0.08
+Sandford|1|51.33|-2.83
+Sandhurst|1|51.35|-0.79
+Sandown|1|50.65|-1.16
+Sandridge|1|51.78|-0.31
+Sandwich|1|51.27|1.34
+Sandwick|3|60.00|-1.25
+Sandy|1|52.13|-0.29
+Sanquhar|3|55.37|-3.92
+Sapcote|1|52.54|-1.28
+Sarratt|1|51.68|-0.49
+Sauchie|3|56.13|-3.77
+Saughall|1|53.23|-2.96
+Saundersfoot|4|51.71|-4.70
+Sawbridgeworth|1|51.82|0.15
+Sawston|1|52.12|0.17
+Sawtry|1|52.44|-0.28
+Saxilby|1|53.27|-0.66
+Saxmundham|1|52.21|1.49
+Scalby|1|53.77|-0.72
+Scalloway|3|60.14|-1.28
+Scarborough|1|54.28|-0.40
+Scarcroft|1|53.87|-1.45
+Scawby|1|53.54|-0.54
+Scholes|1|53.82|-1.43
+Scissett|1|53.59|-1.62
+Scleddau|4|51.97|-4.99
+Scole|1|52.37|1.16
+Scone|3|56.42|-3.41
+Scorton|1|54.40|-1.61
+Scotby|1|54.89|-2.87
+Scotter|1|53.50|-0.67
+Scunthorpe|1|53.58|-0.65
+Seafield|3|55.88|-3.59
+Seaford|1|50.77|0.10
+Seaham|1|54.84|-1.35
+Seahouses|1|55.58|-1.65
+Seascale|1|54.40|-3.48
+Seaton (Devon)|1|50.70|-3.07
+Seaton (District of Rutland)|1|52.57|-0.67
+Seaton Delaval|1|55.07|-1.53
+Seaview|1|50.72|-1.11
+Sedbergh|1|54.32|-2.53
+Sedgefield|1|54.65|-1.45
+Seend|1|51.35|-2.08
+Seer Green|1|51.62|-0.61
+Seghill|1|55.06|-1.55
+Selby|1|53.78|-1.07
+Selkirk|3|55.55|-2.84
+Sellack|1|51.95|-2.63
+Selsey|1|50.74|-0.79
+Send|1|51.29|-0.53
+Sennen|1|50.08|-5.70
+Settle|1|54.07|-2.28
+Sevenoaks|1|51.27|0.19
+Seven Sisters|1|51.58|-0.08
+Seven Sisters|4|51.77|-3.72
+Severn Beach|1|51.56|-2.66
+Shadoxhurst|1|51.11|0.82
+Shadwell (City and Borough of Leeds)|1|53.85|-1.47
+Shadwell (Greater London)|1|51.51|-0.06
+Shaftesbury|1|51.01|-2.19
+Shafton|1|53.59|-1.41
+Shalbourne|1|51.36|-1.55
+Shalfleet|1|50.70|-1.42
+Shanklin|1|50.63|-1.18
+Shap|1|54.53|-2.68
+Sharlston|1|53.67|-1.41
+Sharnbrook|1|52.23|-0.54
+Sharpness|1|51.72|-2.48
+Shaw|1|53.57|-2.08
+Shawbury|1|52.79|-2.66
+Sheerness|1|51.44|0.76
+Sheerwater|1|51.34|-0.53
+Sheffield|1|53.38|-1.47
+Shefford|1|52.04|-0.33
+Shelley|1|53.60|-1.68
+Shenfield|1|51.63|0.33
+Shenley|1|51.69|-0.28
+Shenley Church End|1|52.03|-0.79
+Shenstone|1|52.64|-1.84
+Shepherds Bush|1|51.51|-0.22
+Shepherdswell|1|51.19|1.23
+Shepley|1|53.58|-1.72
+Shepperton|1|51.40|-0.45
+Shepshed|1|52.77|-1.29
+Shepton Mallet|1|51.19|-2.55
+Sherborne|1|50.95|-2.52
+Sherborne St John|1|51.30|-1.11
+Sherburn|1|54.78|-1.50
+Sherburn Hill|1|54.77|-1.48
+Sherburn in Elmet|1|53.80|-1.25
+Sheriff Hutton|1|54.09|-1.01
+Sheringham|1|52.94|1.21
+Sherington|1|52.11|-0.70
+Sherston|1|51.57|-2.21
+Shevington|1|53.57|-2.69
+Shieldhill|3|55.97|-3.77
+Shifnal|1|52.67|-2.37
+Shilbottle|1|55.37|-1.69
+Shildon|1|54.63|-1.64
+Shillingstone|1|50.90|-2.24
+Shillington|1|51.99|-0.36
+Shinfield|1|51.41|-0.95
+Shipdham|1|52.63|0.89
+Shipham|1|51.31|-2.80
+Shipley|1|53.83|-1.77
+Shipston on Stour|1|52.06|-1.63
+Shipton under Wychwood|1|51.86|-1.60
+Shirebrook|1|53.20|-1.21
+Shiremoor|1|55.04|-1.51
+Shirland|1|53.12|-1.40
+Shirley (Greater London)|1|51.38|-0.05
+Shirley (Solihull)|1|52.41|-1.82
+Shoreham-by-Sea|1|50.83|-0.27
+Shortlands|1|51.40|0.00
+Shotley Gate|1|51.96|1.27
+Shotton|1|54.78|-1.37
+Shotts|3|55.82|-3.80
+Shotwick|1|53.24|-2.99
+Shrewsbury|1|52.71|-2.75
+Shrewton|1|51.19|-1.90
+Shrivenham|1|51.60|-1.65
+Shurdington|1|51.86|-2.12
+Sible Hedingham|1|51.98|0.59
+Sibsey|1|53.04|0.02
+Sidcup|1|51.43|0.10
+Siddington|1|53.23|-2.23
+Sidmouth|1|50.69|-3.24
+Sileby|1|52.73|-1.11
+Silkstone|1|53.55|-1.56
+Silloth|1|54.87|-3.38
+Silsden|1|53.91|-1.94
+Silsoe|1|52.01|-0.42
+Silverdale|1|54.17|-2.82
+Silver End|1|51.85|0.62
+Silverstone|1|52.09|-1.03
+Silverton|1|50.82|-3.48
+Simpson|1|52.02|-0.70
+Sinfin|1|52.88|-1.49
+Sion Mills|2|54.79|-7.47
+Sissinghurst|1|51.11|0.56
+Siston|1|51.47|-2.45
+Sittingbourne|1|51.34|0.73
+Six Bells|4|51.72|-3.13
+Skegness|1|53.14|0.34
+Skellingthorpe|1|53.24|-0.62
+Skelmanthorpe|1|53.59|-1.65
+Skelmersdale|1|53.55|-2.77
+Skelmorlie|3|55.87|-4.88
+Skelton (City of York)|1|54.00|-1.13
+Skelton (East Riding of Yorkshire)|1|53.73|-0.84
+Skelton (Redcar and Cleveland)|1|54.56|-0.99
+Skidby|1|53.79|-0.46
+Skinningrove|1|54.57|-0.90
+Skipsea|1|53.98|-0.22
+Skipton|1|53.96|-2.02
+Slaley|1|54.91|-2.04
+Slamannan|3|55.94|-3.83
+Sleaford|1|53.00|-0.41
+Sleights|1|54.46|-0.66
+Slinfold|1|51.07|-0.41
+Slough|1|51.51|-0.60
+Smalley|1|53.00|-1.39
+Smethwick|1|52.49|-1.97
+Smithton|3|57.48|-4.15
+Snaith|1|53.69|-1.03
+Snaresbrook|1|51.58|0.02
+Snettisham|1|52.88|0.50
+Snodland|1|51.33|0.44
+Soham|1|52.34|0.34
+Soho|1|51.51|-0.14
+Solihull|1|52.41|-1.78
+Somersham|1|52.38|0.00
+Somerton|1|51.95|-1.28
+Sonning|1|51.47|-0.91
+Sonning Common|1|51.52|-0.98
+Sopwell|1|51.74|-0.33
+Southall|1|51.51|-0.37
+Southam|1|52.25|-1.39
+Southampton|1|50.90|-1.40
+South Bank|1|54.57|-1.15
+South Benfleet|1|51.55|0.56
+South Brent|1|50.43|-3.83
+South Cave|1|53.77|-0.60
+South Cerney|1|51.67|-1.93
+South Chailey|1|50.94|-0.02
+Southchurch Village|1|51.54|0.73
+South Collingham|1|53.13|-0.77
+South Croydon|1|51.36|-0.09
+South Elmsall|1|53.60|-1.28
+Southend-on-Sea|1|51.54|0.71
+Southery|1|52.53|0.39
+Southgate|1|51.62|-0.10
+Southgate|4|51.57|-4.09
+South Harefield|1|51.59|-0.48
+South Harting|1|50.97|-0.88
+South Hayling|1|50.79|-0.98
+South Hetton|1|54.80|-1.41
+South Hill|1|50.53|-4.35
+Southill|1|52.06|-0.32
+South Littleton|1|52.11|-1.89
+South Luffenham|1|52.61|-0.61
+South Milford|1|53.78|-1.25
+Southminster|1|51.66|0.83
+South Molton|1|51.02|-3.83
+South Norwood|1|51.40|-0.07
+South Nutfield|1|51.02|-0.13
+South Ockendon|1|51.51|0.28
+Southorpe|1|52.61|-0.41
+Southowram|1|53.71|-1.83
+South Petherton|1|50.95|-2.81
+Southport|1|53.65|-3.01
+South Ruislip|1|51.56|-0.41
+Southsea|1|50.78|-1.09
+South Shields|1|55.00|-1.43
+Southwater|1|51.02|-0.35
+Southwell|1|53.08|-0.96
+Southwick|1|51.30|-2.23
+South Wingfield|1|53.10|-1.44
+South Witham|1|52.76|-0.63
+Southwold|1|52.33|1.68
+Sowerby Bridge|1|53.71|-1.91
+Spalding|1|52.79|-0.15
+Speke|1|53.34|-2.84
+Speldhurst|1|51.15|0.22
+Spennymoor|1|54.70|-1.60
+Spilsby|1|53.17|0.09
+Spitalfields|1|51.52|-0.07
+Spittal|4|51.87|-4.94
+Spixworth|1|52.69|1.32
+Spofforth|1|53.95|-1.45
+Spratton|1|52.32|-0.95
+Springside|3|55.62|-4.59
+Sproatley|1|53.79|-0.19
+Stafford|1|52.81|-2.12
+Stagsden|1|52.13|-0.57
+Stainborough|1|53.53|-1.52
+Stainburn|1|53.93|-1.62
+Staindrop|1|54.58|-1.81
+Staines|1|51.43|-0.51
+Stainforth|1|53.60|-1.03
+Stainton|1|53.43|-1.17
+Stakeford|1|55.16|-1.58
+St Albans|1|51.75|-0.33
+Stalbridge|1|50.96|-2.38
+Stalham|1|52.77|1.52
+Stallingborough|1|53.59|-0.18
+Stalybridge|1|53.48|-2.06
+Stamford|1|52.65|-0.48
+Stamford Bridge|1|53.99|-0.92
+Stamford Hill|1|51.57|-0.07
+Stamperland|3|55.79|-4.27
+Stanbridge|1|51.91|-0.60
+Standlake|1|51.73|-1.42
+Standon|1|52.92|-2.28
+Stanford in the Vale|1|51.64|-1.51
+Stanford-le-Hope|1|51.52|0.43
+Stanhope|1|54.75|-2.02
+Stanley|1|54.87|-1.70
+Stanley|3|56.49|-3.45
+Stanmore|1|51.62|-0.32
+Stannington|1|55.11|-1.67
+St. Ann's|1|51.58|-0.09
+Stansted Mountfitchet|1|51.90|0.20
+Stanton Drew|1|51.37|-2.59
+Stanwell|1|51.45|-0.48
+Stanwick|1|52.33|-0.56
+Stapleford (Nottinghamshire)|1|52.92|-1.27
+Stapleford (Wiltshire)|1|51.12|-1.90
+Staplehurst|1|51.16|0.55
+Starcross|1|50.63|-3.45
+Startforth|1|54.54|-1.93
+St Austell|1|50.34|-4.77
+Staveley (Cumbria)|1|54.38|-2.82
+Staveley (Derbyshire)|1|53.27|-1.35
+St. Buryan|1|50.07|-5.62
+St. Day|1|50.24|-5.19
+Steeple Bumpstead|1|52.04|0.45
+Steeple Claydon|1|51.94|-0.98
+Steeton|1|53.88|-1.95
+Stenhousemuir|3|56.03|-3.81
+Stepney|1|51.52|-0.04
+Steppingley|1|52.01|-0.53
+Stepps|3|55.89|-4.15
+Stevenage|1|51.90|-0.20
+Stevenston|3|55.64|-4.75
+Steventon|1|51.62|-1.32
+Stevington|1|52.17|-0.56
+Stewartby|1|52.07|-0.51
+Stewarton|3|55.68|-4.51
+Stewkley|1|51.93|-0.76
+Steyning|1|50.89|-0.33
+Steynton|4|51.73|-5.02
+St. Georges|1|51.36|-2.90
+St. Helens|1|50.70|-1.11
+St Helens|1|53.45|-2.73
+St. Helier|1|51.38|-0.18
+Stickney|1|53.09|0.01
+Stillington|1|54.61|-1.42
+Stilton|1|52.49|-0.29
+Stirling|3|56.12|-3.94
+Stithians|1|50.19|-5.18
+St Ives|1|50.21|-5.49
+St James's|1|51.51|-0.14
+St Just|1|50.12|-5.68
+St Leonards|1|50.83|-1.84
+St Mary's|1|49.92|-6.30
+St Mary's Bay|1|51.01|0.98
+Stock|1|51.66|0.44
+Stockport|1|53.41|-2.16
+Stocksbridge|1|53.48|-1.59
+Stocksfield|1|54.94|-1.90
+Stockton (Warwickshire)|1|52.27|-1.36
+Stockton (Wiltshire)|1|51.15|-2.03
+Stockton Heath|1|53.37|-2.57
+Stockton-on-Tees|1|54.57|-1.32
+Stoke|1|53.25|-2.87
+Stoke Ferry|1|52.57|0.51
+Stoke Gabriel|1|50.40|-3.62
+Stoke Gifford|1|51.52|-2.54
+Stoke Golding|1|52.57|-1.41
+Stoke Goldington|1|52.13|-0.78
+Stokenchurch|1|51.66|-0.90
+Stoke-on-Trent|1|53.00|-2.19
+Stoke Poges|1|51.54|-0.59
+Stoke Prior|1|52.30|-2.08
+Stokesley|1|54.47|-1.19
+Stoke-sub-Hamdon|1|50.95|-2.75
+Stoke upon Tern|1|52.85|-2.53
+Stondon|1|52.00|-0.32
+Stone (Buckinghamshire)|1|51.80|-0.87
+Stone (Kent)|1|51.45|0.26
+Stone (Staffordshire)|1|52.91|-2.15
+Stonehaven|3|56.96|-2.21
+Stonehouse|1|51.75|-2.28
+Stonehouse|3|55.69|-3.99
+Stonesfield|1|51.85|-1.43
+Stoneyburn|3|55.84|-3.64
+Stoney Stanton|1|52.55|-1.28
+Stony Stratford|1|52.06|-0.85
+Stornoway|3|58.21|-6.39
+Storrington|1|50.92|-0.45
+Stotfold|1|52.02|-0.23
+Stourbridge|1|52.46|-2.14
+Stourport-on-Severn|1|52.34|-2.28
+Stowmarket|1|52.19|1.00
+Stow on the Wold|1|51.93|-1.72
+Strabane|2|54.82|-7.47
+Stradbroke|1|52.32|1.27
+Stranraer|3|54.90|-5.03
+Stratfield Mortimer|1|51.37|-1.03
+Stratford|1|51.53|0.00
+Stratford-upon-Avon|1|52.19|-1.71
+Strathaven|3|55.68|-4.07
+Strathblane|3|55.99|-4.31
+Strathpeffer|3|57.59|-4.54
+Stratton|1|51.73|-1.98
+Streatham|1|51.43|-0.13
+Streatley (Central Bedfordshire)|1|51.95|-0.44
+Streatley (West Berkshire)|1|51.52|-1.15
+Street|1|51.12|-2.74
+Streetly|1|52.58|-1.88
+Strensall|1|54.04|-1.04
+Stretford|1|53.45|-2.32
+Stretham|1|52.35|0.22
+Stretton|1|53.33|-2.57
+Stromness|3|58.96|-3.30
+Strood|1|51.39|0.48
+Stroud|1|51.75|-2.20
+Stroud Green|1|51.58|-0.11
+Studley|1|52.27|-1.89
+Sturminster Marshall|1|50.80|-2.08
+Sturminster Newton|1|50.93|-2.31
+Sturry|1|51.30|1.12
+Sudbrooke|1|53.27|-0.45
+Sudbury (Greater London)|1|51.56|-0.32
+Sudbury (Suffolk)|1|52.04|0.73
+Summerhouse|1|54.57|-1.69
+Sunbury-on-Thames|1|51.40|-0.42
+Sunderland|1|54.90|-1.38
+Sundridge|1|51.28|0.12
+Sunk Island|1|53.65|-0.08
+Sunningdale|1|51.40|-0.63
+Sunninghill|1|51.40|-0.66
+Surbiton|1|51.39|-0.30
+Sutterton|1|52.90|-0.09
+Sutton (Cambridgeshire)|1|52.39|0.12
+Sutton (Central Bedfordshire)|1|52.11|-0.21
+Sutton (Greater London)|1|51.35|-0.20
+Sutton (Herefordshire)|1|52.10|-2.68
+Sutton Benger|1|51.51|-2.08
+Sutton Bonington|1|52.82|-1.25
+Sutton Bridge|1|52.77|0.19
+Sutton Coldfield|1|52.57|-1.82
+Sutton Courtenay|1|51.64|-1.28
+Sutton in Ashfield|1|53.13|-1.26
+Sutton on Trent|1|53.18|-0.81
+Sutton upon Derwent|1|53.91|-0.92
+Swadlincote|1|52.77|-1.56
+Swaffham|1|52.65|0.69
+Swallowfield|1|51.38|-0.96
+Swanage|1|50.61|-1.96
+Swanley|1|51.40|0.17
+Swanmore|1|50.94|-1.18
+Swanscombe|1|51.45|0.31
+Swansea|4|51.62|-3.94
+Swarthmoor|1|54.18|-3.12
+Swavesey|1|52.30|-0.00
+Sway|1|50.79|-1.60
+Swillington|1|53.77|-1.42
+Swindon|1|51.56|-1.78
+Swineshead (Bedford)|1|52.28|-0.45
+Swineshead (Lincolnshire)|1|52.95|-0.16
+Swinton|1|53.50|-2.35
+Symington|3|55.55|-4.56
+Syston|1|52.68|-1.07
+Sywell|1|52.30|-0.80
+Tadcaster|1|53.88|-1.26
+Tadley|1|51.35|-1.13
+Tadworth|1|51.29|-0.24
+Taibach|4|51.58|-3.77
+Tain|3|57.81|-4.06
+Takeley|1|51.87|0.27
+Talgarth|4|52.00|-3.23
+Tal-y-bont|4|52.77|-4.09
+Talysarn|4|53.05|-4.26
+Tamworth|1|52.63|-1.70
+Tandragee|2|54.35|-6.41
+Tanfield|1|54.89|-1.71
+Tangmere|1|50.85|-0.72
+Tankerton|1|51.36|1.05
+Tansley|1|53.13|-1.52
+Taplow|1|51.53|-0.69
+Tarbert|3|55.86|-5.42
+Tarbolton|3|55.51|-4.49
+Tarleton|1|53.68|-2.83
+Tarporley|1|53.16|-2.67
+Tarvin|1|53.20|-2.77
+Tattenhall|1|53.12|-2.77
+Taunton|1|51.01|-3.10
+Tavistock|1|50.55|-4.14
+Tayport|3|56.45|-2.88
+Teddington|1|51.42|-0.33
+Teignmouth|1|50.55|-3.50
+Telford|1|52.68|-2.45
+Templecombe|1|51.00|-2.42
+Templepatrick|2|54.68|-6.08
+Templeton|4|51.77|-4.74
+Tempsford|1|52.17|-0.30
+Tenbury Wells|1|52.31|-2.60
+Tenby|4|51.67|-4.70
+Tenterden|1|51.07|0.69
+Terrington Saint John|1|52.71|0.27
+Terrington St Clement|1|52.76|0.30
+Tetbury|1|51.64|-2.16
+Tetney|1|53.49|-0.02
+Tewkesbury|1|51.99|-2.16
+Teynham|1|51.33|0.81
+Thame|1|51.75|-0.98
+Thames Ditton|1|51.39|-0.34
+Thamesmead|1|51.50|0.12
+Thatcham|1|51.40|-1.26
+Thaxted|1|51.95|0.34
+Theale|1|51.44|-1.08
+The Boldons|1|54.94|-1.45
+Thetford|1|52.42|0.75
+Theydon Bois|1|51.67|0.10
+Thirsk|1|54.23|-1.34
+Thornaby-on-Tees|1|54.53|-1.30
+Thornbury (Herefordshire)|1|52.23|-2.55
+Thornbury (South Gloucestershire)|1|51.61|-2.52
+Thorne|1|53.61|-0.96
+Thorner|1|53.86|-1.43
+Thorney|1|52.62|-0.11
+Thorngumbald|1|53.72|-0.17
+Thornhaugh|1|52.59|-0.42
+Thornhill|3|55.23|-3.77
+Thornhill|4|51.54|-3.19
+Thornley|1|54.75|-1.43
+Thornliebank|3|55.80|-4.32
+Thornton (Bradford)|1|53.79|-1.85
+Thornton (East Riding of Yorkshire)|1|53.90|-0.85
+Thornton (Sefton)|1|53.50|-3.00
+Thornton|3|56.17|-3.15
+Thornton-Cleveleys|1|53.87|-3.02
+Thornton Dale|1|54.24|-0.72
+Thornton Heath|1|51.40|-0.10
+Thorp Arch|1|53.92|-1.32
+Thorpe|1|51.41|-0.54
+Thorpe Hamlet|1|52.63|1.31
+Thorpe le Soken|1|51.86|1.17
+Thrapston|1|52.40|-0.54
+Three Crosses|4|51.63|-4.06
+Three Legged Cross|1|50.85|-1.88
+Thruxton|1|52.00|-2.82
+Thurlby|1|52.74|-0.38
+Thurlton|1|52.53|1.56
+Thurso|3|58.59|-3.53
+Thurston|1|52.25|0.81
+Thwing|1|54.12|-0.39
+Tibshelf|1|53.14|-1.34
+Ticehurst|1|51.05|0.41
+Tickencote|1|52.68|-0.54
+Tickhill|1|53.43|-1.11
+Tickton|1|53.86|-0.38
+Tidbury Green|1|52.38|-1.86
+Tideswell|1|53.28|-1.77
+Tidworth|1|51.23|-1.66
+Tilbury|1|51.46|0.36
+Tilehurst|1|51.46|-1.04
+Tillicoultry|3|56.15|-3.74
+Timperley|1|53.40|-2.33
+Timsbury|1|51.32|-2.48
+Tingewick|1|51.99|-1.05
+Tintagel|1|50.66|-4.75
+Tintern|4|51.70|-2.68
+Tinwell|1|52.65|-0.51
+Tipton|1|52.53|-2.07
+Tiptree|1|51.81|0.75
+Tisbury|1|51.06|-2.08
+Titchfield|1|50.85|-1.24
+Tiverton (Cheshire West and Chester)|1|53.13|-2.67
+Tiverton (Devon)|1|50.90|-3.49
+Toddington|1|51.95|-0.53
+Todmorden|1|53.71|-2.10
+Todwick|1|53.35|-1.26
+Tollesbury|1|51.76|0.83
+Tolleshunt Knights|1|51.80|0.78
+Tolworth|1|51.38|-0.28
+Tonbridge|1|51.20|0.27
+Tong|1|52.67|-2.30
+Tonypandy|4|51.62|-3.46
+Tonyrefail|4|51.58|-3.43
+Tooting|1|51.43|-0.16
+Topsham|1|50.69|-3.47
+Torphins|3|57.11|-2.62
+Torpoint|1|50.38|-4.20
+Torquay|1|50.46|-3.53
+Torrance|3|55.94|-4.21
+Totland|1|50.68|-1.54
+Totnes|1|50.43|-3.68
+Toton|1|52.91|-1.26
+Tottenham|1|51.60|-0.07
+Tottenham Hale|1|51.59|-0.06
+Totteridge|1|51.63|-0.20
+Totternhoe|1|51.89|-0.57
+Tottington|1|53.61|-2.34
+Totton|1|50.92|-1.49
+Towcester|1|52.13|-0.99
+Tow Law|1|54.74|-1.81
+Townhill|3|56.09|-3.44
+Town Row|1|51.05|0.23
+Townsend|1|51.76|-0.34
+Toxteth|1|53.39|-2.97
+Trafford Park|1|53.47|-2.31
+Tranent|3|55.94|-2.95
+Trawsfynydd|4|52.90|-3.92
+Trebarwith|1|50.64|-4.75
+Tredegar|4|51.77|-3.25
+Treeton|1|53.39|-1.35
+Trefnant|4|53.23|-3.42
+Tregaron|4|52.22|-3.93
+Tregarth|4|53.19|-4.09
+Tregoney|1|50.27|-4.92
+Treharris|4|51.66|-3.31
+Treherbert|4|51.67|-3.53
+Trelech|4|51.94|-4.50
+Treorchy|4|51.66|-3.51
+Treuddyn|4|53.11|-3.12
+Trewen|1|50.62|-4.47
+Trimdon|1|54.70|-1.43
+Trimdon Grange|1|54.71|-1.43
+Trimsaran|4|51.72|-4.24
+Tring|1|51.79|-0.66
+Troon|3|55.54|-4.66
+Trowbridge|1|51.32|-2.21
+Truro|1|50.27|-5.05
+Tullibody|3|56.13|-3.84
+Tumble|4|51.78|-4.11
+Tunstall|1|53.06|-2.21
+Turnastone|1|52.02|-2.95
+Turriff|3|57.54|-2.46
+Tuxford|1|53.23|-0.89
+Twechar|3|55.95|-4.08
+Tweedbank|3|55.60|-2.77
+Twickenham|1|51.44|-0.34
+Twyford|1|51.48|-0.86
+Tyberton|1|52.05|-2.90
+Tycroes|4|51.78|-4.02
+Tyldesley|1|53.51|-2.47
+Tynemouth|1|55.02|-1.43
+Tytherington|1|51.59|-2.48
+Tywyn|4|52.59|-4.09
+Uckfield|1|50.97|0.10
+Uddingston|3|55.82|-4.08
+Uffculme|1|50.91|-3.33
+Ufford|1|52.62|-0.38
+Ulceby|1|53.62|-0.33
+Ullapool|3|57.90|-5.16
+Ulley|1|53.38|-1.30
+Ulrome|1|53.99|-0.23
+Ulverston|1|54.20|-3.10
+Undy|4|51.58|-2.81
+Uny Lelant|1|50.18|-5.44
+Upchurch|1|51.38|0.65
+Upminster|1|51.56|0.26
+Upper Basildon|1|51.48|-1.14
+Upper Cumberworth|1|53.57|-1.69
+Upper Langwith|1|53.23|-1.21
+Uppermill|1|53.55|-2.01
+Upper Norwood|1|51.42|-0.09
+Upper Poppleton|1|53.98|-1.15
+Upper Stoke|1|51.45|0.62
+Uppingham|1|52.59|-0.72
+Upton (City and Borough of Wakefield)|1|53.61|-1.29
+Upton (Peterborough)|1|52.59|-0.37
+Upton Lea|1|51.52|-0.58
+Upton Scudamore|1|51.23|-2.19
+Upton upon Severn|1|52.06|-2.22
+Upwell|1|52.60|0.22
+Urmston|1|53.45|-2.35
+Ushaw Moor|1|54.78|-1.65
+Usk|4|51.70|-2.90
+Uttoxeter|1|52.90|-1.86
+Uxbridge|1|51.55|-0.48
+Vale of Leven|3|55.97|-4.58
+Valley|4|53.28|-4.57
+Vauxhall|1|53.42|-2.99
+Ventnor|1|50.59|-1.21
+Verwood|1|50.88|-1.87
+Viewpark|3|55.83|-4.06
+Vincent Square|1|51.49|-0.13
+Virginia Water|1|51.40|-0.57
+Wacton|1|52.22|-2.57
+Waddesdon|1|51.85|-0.92
+Waddington (Lancashire)|1|53.89|-2.41
+Waddington (Lincolnshire)|1|53.17|-0.53
+Wadebridge|1|50.52|-4.84
+Wadhurst|1|51.06|0.34
+Wadworth|1|53.47|-1.14
+Wainfleet All Saints|1|53.11|0.24
+Wakefield|1|53.68|-1.50
+Walberton|1|50.84|-0.62
+Wales|1|53.34|-1.28
+Walford|1|51.88|-2.60
+Walkden|1|53.52|-2.40
+Walkern|1|51.92|-0.13
+Walkington|1|53.82|-0.49
+Wall|1|55.00|-2.13
+Wallasey|1|53.42|-3.06
+Wallingford|1|51.60|-1.12
+Wallington|1|51.36|-0.15
+Wallsend|1|54.99|-1.53
+Walsall|1|52.59|-1.98
+Walsden|1|53.69|-2.10
+Waltham|1|53.52|-0.10
+Waltham Abbey|1|51.69|-0.00
+Waltham Cross|1|51.69|-0.04
+Walthamstow|1|51.59|-0.02
+Walton (City and Borough of Leeds)|1|53.93|-1.33
+Walton (City and Borough of Wakefield)|1|53.65|-1.47
+Walton (Derbyshire)|1|53.22|-1.46
+Walton (Liverpool)|1|53.45|-2.97
+Walton-on-Thames|1|51.39|-0.41
+Walton-on-the-Naze|1|51.85|1.27
+Walworth|1|54.57|-1.65
+Wanborough|1|51.54|-1.70
+Wandsworth|1|51.46|-0.21
+Wansford|1|52.58|-0.42
+Wanstead|1|51.58|0.02
+Wantage|1|51.59|-1.43
+Warboys|1|52.40|-0.08
+Warden|1|54.98|-2.13
+Wardle|1|53.65|-2.13
+Ware|1|51.81|-0.03
+Wareham|1|50.69|-2.11
+Warfield|1|51.44|-0.73
+Wargrave|1|51.50|-0.87
+Waringstown|2|54.43|-6.30
+Warkworth|1|55.35|-1.62
+Warlingham|1|51.31|-0.06
+Warminster|1|51.20|-2.18
+Warnham|1|51.09|-0.35
+Warrenpoint|2|54.10|-6.26
+Warrington (Milton Keynes)|1|52.18|-0.69
+Warrington (Warrington)|1|53.39|-2.58
+Warsop|1|53.21|-1.15
+Warton (Lancashire)|1|54.15|-2.76
+Warwick|1|52.28|-1.58
+Washingborough|1|53.22|-0.47
+Washington (Sunderland)|1|54.90|-1.52
+Washington (West Sussex)|1|50.90|-0.41
+Washwood Heath|1|52.50|-1.83
+Watchet|1|51.18|-3.33
+Waterbeach|1|52.27|0.19
+Water Eaton|1|51.99|-0.72
+Waterfoot|3|55.77|-4.28
+Wateringbury|1|51.26|0.42
+Waterloo|1|53.47|-3.03
+Waterlooville|1|50.88|-1.03
+Water Orton|1|52.52|-1.74
+Watford|1|51.66|-0.40
+Wath upon Dearne|1|53.50|-1.35
+Watlington|1|51.64|-1.00
+Wattisham|1|52.13|0.94
+Watton (East Riding of Yorkshire)|1|53.93|-0.45
+Watton (Norfolk)|1|52.57|0.83
+Watton at Stone|1|51.86|-0.11
+Wavendon|1|52.03|-0.67
+Waverton|1|53.17|-2.80
+Wavertree|1|53.40|-2.92
+Wealdstone|1|51.60|-0.34
+Weaverham|1|53.26|-2.57
+Wedmore|1|51.23|-2.81
+Wednesbury|1|52.55|-2.02
+Wednesfield|1|52.60|-2.09
+Weedon Bec|1|52.23|-1.08
+Weeting|1|52.46|0.61
+Welford (West Berkshire)|1|51.46|-1.41
+Welford (West Northamptonshire)|1|52.42|-1.06
+Welham Green|1|51.73|-0.22
+Wellesbourne|1|52.20|-1.59
+Wellesbourne Mountford|1|52.19|-1.61
+Welling|1|51.46|0.11
+Wellingborough|1|52.30|-0.69
+Wellington (Herefordshire)|1|52.13|-2.74
+Wellington (Telford and Wrekin)|1|52.70|-2.52
+Wellow|1|51.32|-2.37
+Wells|1|51.21|-2.65
+Wells-next-the-Sea|1|52.95|0.85
+Welshpool|4|52.66|-3.15
+Welton|1|53.73|-0.55
+Welwyn|1|51.83|-0.21
+Welwyn Garden City|1|51.80|-0.21
+Wem|1|52.86|-2.72
+Wembley|1|51.55|-0.30
+Wembury|1|50.32|-4.08
+Wemyss Bay|3|55.88|-4.89
+Wendover|1|51.76|-0.74
+Wendron|1|50.13|-5.25
+Wentworth|1|53.48|-1.42
+Wenvoe|4|51.45|-3.26
+Weobley|1|52.16|-2.88
+Werrington|1|50.67|-4.37
+West Bay|1|50.71|-2.76
+West Bergholt|1|51.91|0.85
+Westbourne|1|51.52|-0.19
+West Bridgford|1|52.93|-1.13
+West Bromwich|1|52.52|-1.99
+Westbury (Shropshire)|1|52.68|-2.95
+Westbury (Wiltshire)|1|51.26|-2.19
+West Byfleet|1|51.34|-0.51
+West Calder|3|55.85|-3.57
+West Clandon|1|51.26|-0.50
+Westcliff-on-Sea|1|51.54|0.69
+West Coker|1|50.92|-2.69
+Westcott|1|51.22|-0.37
+West Derby|1|53.43|-2.91
+West Drayton|1|51.50|-0.47
+West Ealing|1|51.51|-0.32
+West End (Greater London)|1|51.51|-0.14
+West End (Hampshire)|1|50.93|-1.33
+West End of London|1|51.51|-0.16
+Westergate|1|50.84|-0.67
+Westerham|1|51.27|0.07
+Westgate on Sea|1|51.38|1.34
+West Haddon|1|52.34|-1.08
+West Hallam|1|52.97|-1.36
+West Ham|1|51.53|0.02
+Westhill (Aberdeenshire)|3|57.15|-2.28
+Westhill (Highland)|3|57.47|-4.15
+West Horndon|1|51.57|0.34
+West Horsley|1|51.26|-0.46
+Westhoughton|1|53.55|-2.52
+West Ilsley|1|51.54|-1.32
+West Kilbride|3|55.69|-4.86
+West Kingsdown|1|51.34|0.26
+West Kirby|1|53.37|-3.18
+West Linton|3|55.75|-3.36
+West Malling|1|51.29|0.41
+West Mersea|1|51.78|0.92
+West Molesey|1|51.40|-0.38
+Weston|1|53.07|-2.40
+Westoning|1|51.98|-0.50
+Weston-super-Mare|1|51.35|-2.98
+Weston Turville|1|51.79|-0.76
+Weston Underwood|1|52.15|-0.74
+Westonzoyland|1|51.11|-2.93
+Westquarter|3|55.99|-3.74
+West Rainton|1|54.82|-1.50
+West Thurrock|1|51.48|0.28
+West Walton|1|52.70|0.17
+West Watford|1|51.66|-0.42
+West Wellow|1|50.97|-1.58
+West Wickham|1|51.37|-0.02
+Westwood|1|51.33|-2.28
+Wetheral|1|54.88|-2.83
+Wetherby|1|53.93|-1.39
+Wetwang|1|54.02|-0.58
+Weybridge|1|51.37|-0.46
+Weymouth|1|50.61|-2.46
+Whaley Bridge|1|53.33|-1.98
+Whalley|1|53.82|-2.41
+Whaplode|1|52.80|-0.04
+Wheathampstead|1|51.81|-0.29
+Wheatley|1|51.75|-1.14
+Wheaton Aston|1|52.71|-2.22
+Wheldrake|1|53.90|-0.96
+Whetstone|1|52.57|-1.18
+Whickham|1|54.95|-1.68
+Whimple|1|50.77|-3.36
+Whiston (Knowsley)|1|53.42|-2.79
+Whiston (Rotherham)|1|53.41|-1.32
+Whitburn|1|54.95|-1.37
+Whitburn|3|55.87|-3.68
+Whitby|1|54.49|-0.61
+Whitchurch (Bath and North East Somerset)|1|51.41|-2.56
+Whitchurch (Herefordshire)|1|51.85|-2.65
+Whitchurch (Shropshire)|1|52.97|-2.68
+Whitchurch|4|51.51|-3.22
+Whitechapel|1|51.51|-0.07
+Whitecraig|3|55.92|-3.04
+Whitefield|1|53.55|-2.30
+Whitehaven|1|54.55|-3.58
+Whitehead|2|54.75|-5.71
+Whitehills|3|57.68|-2.58
+Whiteparish|1|51.01|-1.65
+White Waltham|1|51.49|-0.77
+Whitford|4|53.28|-3.28
+Whitland|4|51.82|-4.62
+Whitley|1|51.40|-2.16
+Whitley Bay|1|55.04|-1.45
+Whitstable|1|51.36|1.03
+Whittingham|1|55.40|-1.89
+Whittington (Shropshire)|1|52.87|-3.00
+Whittington (Staffordshire)|1|52.67|-1.76
+Whittlesey|1|52.56|-0.13
+Whittlesford|1|52.11|0.15
+Whitton|1|53.70|-0.63
+Whitton|4|52.30|-3.07
+Whitwell|1|53.28|-1.22
+Whitworth|1|53.66|-2.18
+Whyteleafe|1|51.31|-0.08
+Wick|1|51.45|-2.42
+Wick|3|58.44|-3.09
+Wick|4|51.44|-3.55
+Wickford|1|51.61|0.52
+Wickham (Hampshire)|1|50.90|-1.19
+Wickham (West Berkshire)|1|51.44|-1.43
+Wickham Bishops|1|51.78|0.67
+Wickham Market|1|52.15|1.36
+Wickwar|1|51.59|-2.40
+Wideopen|1|55.05|-1.62
+Widnes|1|53.36|-2.73
+Wigan|1|53.54|-2.64
+Wigginton|1|54.02|-1.08
+Wigmore|1|52.31|-2.86
+Wigston Magna|1|52.58|-1.09
+Wigton|1|54.82|-3.16
+Wilberfoss|1|53.95|-0.89
+Wilburton|1|52.35|0.18
+Wilden|1|52.18|-0.40
+Willand|1|50.88|-3.37
+Willaston (Cheshire East)|1|53.07|-2.48
+Willaston (Cheshire West and Chester)|1|53.30|-3.00
+Willenhall|1|52.59|-2.06
+Willerby|1|53.76|-0.44
+Willesden|1|51.53|-0.23
+Willingham (Cambridgeshire)|1|52.31|0.06
+Willingham (Lincolnshire)|1|53.35|-0.68
+Willington (Bedford)|1|52.13|-0.37
+Willington (County Durham)|1|54.72|-1.70
+Williton|1|51.16|-3.32
+Wilmcote|1|52.22|-1.77
+Wilmslow|1|53.33|-2.23
+Wilsden|1|53.82|-1.86
+Wilsford|1|51.30|-1.85
+Wilstead|1|52.08|-0.45
+Wilton|1|51.08|-1.86
+Wimbledon|1|51.42|-0.21
+Wimbledon Park|1|51.43|-0.20
+Wimblington|1|52.51|0.08
+Wimborne Minster|1|50.78|-1.98
+Wincanton|1|51.06|-2.41
+Winchburgh|3|55.96|-3.46
+Winchcombe|1|51.95|-1.96
+Winchelsea Beach|1|50.92|0.72
+Winchester|1|51.07|-1.32
+Windermere|1|54.38|-2.91
+Windlesham|1|51.37|-0.65
+Windsor|1|51.48|-0.60
+Windygates|3|56.20|-3.05
+Winford|1|51.38|-2.66
+Wing (Buckinghamshire)|1|51.90|-0.72
+Wing (District of Rutland)|1|52.62|-0.68
+Wingate|1|54.73|-1.38
+Wingerworth|1|53.20|-1.43
+Wingfield|1|51.31|-2.26
+Wingham|1|51.27|1.21
+Wingrave|1|51.86|-0.74
+Winkleigh|1|50.86|-3.94
+Winnersh|1|51.43|-0.88
+Winscombe|1|51.32|-2.83
+Winsford|1|53.19|-2.52
+Winslow|1|51.94|-0.88
+Winston|1|54.55|-1.79
+Winterbourne (South Gloucestershire)|1|51.52|-2.50
+Winterbourne (West Berkshire)|1|51.45|-1.35
+Winterbourne Stoke|1|51.17|-1.90
+Winterton|1|53.65|-0.60
+Winwick|1|53.43|-2.60
+Wirksworth|1|53.08|-1.57
+Wisbech|1|52.67|0.16
+Wishaw|3|55.77|-3.92
+Wiston|4|51.83|-4.87
+Witchford|1|52.39|0.21
+Witham|1|51.80|0.64
+Witheridge|1|50.92|-3.70
+Withernsea|1|53.73|0.03
+Withington (Herefordshire)|1|52.10|-2.63
+Withington (Shropshire)|1|52.72|-2.60
+Witley|1|51.15|-0.65
+Witney|1|51.78|-1.49
+Wittering|1|52.61|-0.44
+Witton Gilbert|1|54.81|-1.64
+Wiveliscombe|1|51.04|-3.31
+Wivelsfield Green|1|50.96|-0.07
+Wivenhoe|1|51.86|0.96
+Woburn|1|51.99|-0.62
+Woburn Sands|1|52.02|-0.65
+Woking|1|51.32|-0.56
+Wokingham|1|51.41|-0.84
+Woldingham|1|51.29|-0.03
+Wold Newton (East Riding of Yorkshire)|1|54.14|-0.40
+Wold Newton (North East Lincolnshire)|1|53.45|-0.13
+Wollaston|1|52.26|-0.67
+Wolsingham|1|54.73|-1.88
+Wolston|1|52.38|-1.40
+Wolvercote|1|51.78|-1.29
+Wolverhampton|1|52.59|-2.12
+Wombourne|1|52.53|-2.18
+Wombwell|1|53.52|-1.40
+Wooburn|1|51.58|-0.69
+Wooburn Green|1|51.59|-0.68
+Woodborough|1|51.34|-1.84
+Woodbridge|1|52.09|1.32
+Woodbury|1|50.68|-3.40
+Woodchurch|1|51.08|0.77
+Woodcote|1|52.73|-2.33
+Woodford (North Northamptonshire)|1|52.38|-0.58
+Woodford (Wiltshire)|1|51.12|-1.83
+Woodford Green|1|51.61|0.02
+Wood Green|1|51.60|-0.12
+Woodhall Spa|1|53.15|-0.21
+Woodley|1|51.45|-0.88
+Woodsetts|1|53.35|-1.17
+Woodside|1|51.69|-0.40
+Woodstock|1|51.85|-1.35
+Wood Street Village|1|51.25|-0.64
+Wool|1|50.68|-2.22
+Woolavington|1|51.16|-2.94
+Wooler|1|55.55|-2.01
+Woolley|1|53.61|-1.51
+Woolpit|1|52.22|0.89
+Woolston|1|50.89|-1.38
+Woolton|1|53.37|-2.87
+Woolwich|1|51.49|0.06
+Wootton (Bedford)|1|52.10|-0.53
+Wootton (Isle of Wight)|1|50.73|-1.24
+Wootton (Kent)|1|51.17|1.18
+Wootton (North Lincolnshire)|1|53.63|-0.35
+Worcester|1|52.19|-2.22
+Worcester Park|1|51.38|-0.24
+Workington|1|54.64|-3.54
+Worksop|1|53.30|-1.12
+Worlaby|1|53.61|-0.47
+World's End|1|51.66|-0.11
+Wormley|1|51.14|-0.65
+Worthing|1|50.82|-0.38
+Wortley|1|53.48|-1.53
+Worton|1|51.32|-2.04
+Wotton-under-Edge|1|51.63|-2.35
+Wouldham|1|51.35|0.46
+Wragby|1|53.28|-0.30
+Wrawby|1|53.57|-0.46
+Wrea Green|1|53.78|-2.92
+Wrexham|4|53.05|-2.99
+Wrington|1|51.36|-2.76
+Writtle|1|51.73|0.43
+Wrotham|1|51.31|0.31
+Wroughton|1|51.52|-1.80
+Wroxall (Isle of Wight)|1|50.62|-1.22
+Wroxall (Warwickshire)|1|52.34|-1.67
+Wychbold|1|52.29|-2.12
+Wye|1|51.18|0.94
+Wylam|1|54.98|-1.82
+Wymeswold|1|52.81|-1.11
+Yalding|1|51.22|0.43
+Yapton|1|50.82|-0.61
+Yarm|1|54.50|-1.36
+Yarmouth|1|50.71|-1.50
+Yarnton|1|51.80|-1.31
+Yate|1|51.54|-2.42
+Yateley|1|51.34|-0.83
+Yatton (Herefordshire)|1|51.97|-2.53
+Yatton (North Somerset)|1|51.39|-2.82
+Yaxley|1|52.52|-0.26
+Yazor|1|52.12|-2.87
+Yeadon|1|53.86|-1.69
+Yealmpton|1|50.35|-4.00
+Yelverton|1|50.49|-4.08
+Yeovil|1|50.94|-2.63
+Yetminster|1|50.90|-2.58
+Y Felinheli|4|53.19|-4.20
+Ynysybwl|4|51.64|-3.36
+York|1|53.96|-1.08
+Youlgreave|1|53.17|-1.69
+Yoxall|1|52.77|-1.79
+Ystalyfera|4|51.77|-3.78
+Ystradgynlais|4|51.77|-3.77
+Ystrad Mynach|4|51.64|-3.24

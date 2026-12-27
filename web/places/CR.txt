@@ -1,0 +1,132 @@
+America/Costa_Rica
+Alajuela Province|Cartago Province|Guanacaste Province|Heredia Province|Limón Province|Puntarenas Province|San José
+Alajuela||10.02|-84.21
+Alajuelita|6|9.90|-84.10
+Ángeles|3|9.99|-84.06
+Aserrí|6|9.86|-84.09
+Atenas||9.97|-84.38
+Bagaces|2|10.53|-85.26
+Barrio Jesús||9.97|-84.42
+Batán|4|10.08|-83.33
+Bejuco|2|9.85|-85.33
+Belén|2|10.41|-85.59
+Bijagua||10.73|-85.06
+Buenos Aires|5|9.17|-83.33
+Calle Blancos|6|9.95|-84.07
+Cañas|2|10.43|-85.10
+Canoas|5|8.53|-82.84
+Cariari|4|10.36|-83.74
+Carrillos||10.03|-84.27
+Cartago|1|9.86|-83.92
+Chacarita|5|9.98|-84.78
+Colima|6|9.96|-84.08
+Colón|6|9.91|-84.24
+Concepción|1|9.93|-84.00
+Corredor|5|8.64|-82.95
+Cot|1|9.89|-83.87
+Curridabat|6|9.91|-84.04
+Daniel Flores|6|9.34|-83.67
+Desamparados||9.95|-84.51
+Dulce Nombre de Jesus|6|10.15|-83.98
+Escazú|6|9.92|-84.14
+Esparza|5|9.99|-84.67
+Esquipulas||10.06|-84.42
+Golfito|5|8.60|-83.11
+Granadilla|6|9.93|-84.02
+Guácimo|4|10.21|-83.69
+Guadalupe|6|9.95|-84.06
+Guápiles|4|10.22|-83.78
+Heredia|3|10.00|-84.12
+Hojancha|2|10.06|-85.42
+Ipís|6|9.97|-84.02
+Jacó|5|9.61|-84.63
+Juntas|2|10.28|-84.96
+La Asunción|3|9.98|-84.17
+La Cruz|2|11.07|-85.63
+La Fortuna||10.47|-84.65
+La Fortuna|2|10.67|-85.20
+La Suiza|1|9.85|-83.62
+La Virgen|3|10.40|-84.13
+Liberia|2|10.64|-85.44
+Limón|4|9.99|-83.04
+Llorente|3|10.00|-84.16
+Los Chiles||11.03|-84.72
+Matina|4|10.08|-83.28
+Mercedes|6|9.27|-83.58
+Mercedes Norte|3|10.01|-84.13
+Miramar|5|10.09|-84.73
+Monterrey|6|9.76|-84.11
+Nandayure|2|10.03|-85.20
+Naranjo||10.10|-84.38
+Nicoya|2|10.15|-85.45
+Orosi|1|9.80|-83.85
+Orotina||9.91|-84.52
+Pacayas|1|9.81|-84.05
+Palmichal|6|9.84|-84.20
+Paquera|5|9.82|-84.94
+Paraíso|1|9.84|-83.87
+Parrita|5|9.52|-84.32
+Patarrá|6|9.88|-84.04
+Pejivalle|1|9.81|-83.70
+Pital||10.45|-84.27
+Pocora|4|10.17|-83.60
+Poco Sol||10.36|-84.65
+Puerto Cortés|5|8.96|-83.52
+Puntarenas|5|9.98|-84.84
+Purral|6|9.96|-84.03
+Quepos|5|9.43|-84.16
+Quesada||10.33|-84.43
+Río Segundo||10.24|-84.32
+Roxana|4|10.27|-83.75
+Sabalito|5|8.82|-82.91
+Sabanilla||10.07|-84.22
+Sabanilla|6|9.95|-84.03
+Salitral|6|9.91|-84.18
+Salitrillos|6|9.85|-84.09
+Sámara|2|9.88|-85.53
+San Antonio|3|9.98|-84.19
+San Diego|1|9.90|-84.00
+San Felipe|6|9.90|-84.11
+San Francisco|3|9.99|-84.13
+San Ignacio|6|9.80|-84.16
+San Isidro|6|9.37|-83.70
+San José||10.95|-85.14
+San José|6|9.93|-84.08
+San Josecito|3|10.01|-84.11
+San Juan||10.10|-84.32
+San Juan|6|9.96|-84.08
+San Juan de Dios|6|9.88|-84.08
+San Marcos|6|9.66|-84.02
+San Miguel|6|9.87|-84.06
+San Pablo|3|10.00|-84.10
+San Pablo|6|9.68|-84.04
+San Pedro|6|9.93|-84.05
+San Rafael||10.06|-84.47
+San Rafael|3|10.02|-84.09
+San Rafael|6|9.93|-84.14
+San Rafael Abajo|6|9.83|-84.29
+San Rafael Arriba|6|9.88|-84.07
+San Ramón||10.09|-84.47
+Santa Ana|6|9.93|-84.18
+Santa Cruz|2|10.26|-85.59
+Santiago||10.02|-84.44
+Santiago|6|9.85|-84.31
+Santo Domingo|3|10.06|-84.15
+San Vicente|6|9.96|-84.05
+San Vicente de Moravia|6|9.96|-84.05
+San Vito|5|8.82|-82.97
+Sarchí||10.09|-84.35
+Sardinal|2|10.52|-85.65
+Siquirres|4|10.10|-83.51
+Sixaola|4|9.50|-82.61
+Tamarindo|2|10.30|-85.84
+Tejar|6|9.74|-84.23
+Tilarán|2|10.47|-84.97
+Tobosi|1|9.84|-83.98
+Tres Ríos|1|9.91|-83.99
+Tucurrique|1|9.85|-83.72
+Turrialba|1|9.90|-83.68
+Upala||10.90|-85.01
+Uvita|5|9.17|-83.74
+Zapotal|2|10.00|-85.30
+Zarcero||10.18|-84.39

@@ -1,0 +1,25 @@
+Africa/Juba|Africa/Lubumbashi|Africa/Khartoum
+Central Equatoria|Eastern Equatoria|Jonglei|Lakes|Northern Bahr al Ghazal|Unity|Upper Nile|Warrap|Western Bahr al Ghazal|Western Equatoria
+Aweil|4|8.76|27.39
+Bentiu|5|9.26|29.80
+Bor|2|6.21|31.56
+Gogrial|7|8.53|28.10
+Juba||4.85|31.58
+Kafia Kingi|8|9.27|24.42
+Kapoeta|1|4.77|33.59
+Kodok|6|9.89|32.11
+Kuacjok|7|8.30|27.98
+Leer|5|8.30|30.14
+Malakal|6|9.53|31.66|2
+Maridi|9|4.92|29.47
+Pajok|1|3.87|32.48
+Raja|8|8.47|25.68
+Rumbek|3|6.81|29.68
+Tambura|9|5.60|27.47|1
+Tonj|7|7.27|28.68
+Torit|1|4.41|32.57
+Wau|8|7.70|27.99
+Winejok|4|9.01|27.57
+Yambio|9|4.57|28.39
+Yei||4.09|30.68
+Yirol|3|6.55|30.50

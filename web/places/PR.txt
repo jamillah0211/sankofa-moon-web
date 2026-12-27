@@ -1,0 +1,222 @@
+America/Puerto_Rico
+Adjuntas|Aguada|Aguadilla|Aguas Buenas|Aibonito|Arecibo|Arroyo|Añasco|Barceloneta|Barranquitas|Bayamón|Cabo Rojo|Caguas|Camuy|Canóvanas|Carolina|Cataño|Cayey|Ceiba|Ciales|Cidra|Coamo|Comerío|Corozal|Culebra|Dorado|Fajardo|Florida|Guayama|Guayanilla|Guaynabo|Gurabo|Guánica|Hatillo|Hormigueros|Humacao|Isabela|Jayuya|Juana Díaz|Juncos|Lajas|Lares|Las Marías|Las Piedras|Loíza|Luquillo|Manatí|Maricao|Maunabo|Mayagüez|Moca|Morovis|Naguabo|Naranjito|Orocovis|Patillas|Peñuelas|Ponce|Quebradillas|Rincón|Río Grande|Sabana Grande|Salinas|San Germán|San Juan|San Lorenzo|San Sebastián|Santa Isabel|Toa Alta|Toa Baja|Trujillo Alto|Utuado|Vega Alta|Vega Baja|Vieques|Villalba|Yabucoa|Yauco
+Aceitunas|50|18.44|-67.06
+Adjuntas||18.16|-66.72
+Aguada|1|18.38|-67.19
+Aguadilla|2|18.43|-67.15
+Aguas Buenas|3|18.26|-66.10
+Aguas Claras|18|18.25|-65.65
+Aguilita|38|18.02|-66.53
+Aibonito|4|18.14|-66.27
+Añasco|7|18.28|-67.14
+Animas|5|18.45|-66.63
+Antón Ruiz|35|18.19|-65.81
+Arecibo|5|18.47|-66.72
+Arroyo|6|17.97|-66.06
+Bairoa|12|18.26|-66.04
+Bajadero|5|18.43|-66.68
+Bajandas|35|18.16|-65.78
+Barahona|51|18.35|-66.45
+Barceloneta|8|18.45|-66.54
+Barranquitas|9|18.19|-66.31
+Bartolo|60|18.36|-65.84
+Bayamón|10|18.40|-66.16
+Bayamon|20|18.18|-66.11
+Benitez|14|18.27|-65.88
+Boquerón|11|18.03|-67.17
+Boqueron|43|18.21|-65.85
+Brenas|72|18.47|-66.34
+Buena Vista|6|18.00|-66.05
+Bufalo|8|18.42|-66.57
+Caban|2|18.44|-67.14
+Cabo Rojo|11|18.09|-67.15
+Cacao|58|18.44|-66.94
+Caguas|12|18.23|-66.05
+Campanilla|69|18.42|-66.24
+Campo Rico|14|18.34|-65.90
+Camuy|13|18.48|-66.84
+Candelaria|69|18.40|-66.21
+Candelaria Arenas|69|18.42|-66.22
+Candelero Arriba|35|18.10|-65.84
+Canovanas|14|18.38|-65.90
+Capitanejo|38|18.01|-66.53
+Carolina|15|18.38|-65.96
+Carrizales|33|18.48|-66.79
+Cataño|16|18.44|-66.12
+Cayey|17|18.11|-66.17
+Cayuco|71|18.29|-66.74
+Ceiba|18|18.26|-65.65
+Ceiba|72|18.45|-66.35
+Celada|31|18.27|-65.97
+Central Aguirre|62|17.95|-66.22
+Ciales|19|18.34|-66.47
+Cidra|20|18.18|-66.16
+Coamo|21|18.08|-66.36
+Coco|62|18.01|-66.26
+Comerío|22|18.22|-66.23
+Comunas|76|18.09|-65.84
+Coquí|62|17.97|-66.23
+Corazón|28|17.99|-66.08
+Corcovado|33|18.46|-66.78
+Corozal|23|18.34|-66.32
+Coto Laurel|57|18.05|-66.55
+Coto Norte|73|18.43|-66.44
+Culebra|24|18.30|-65.30
+Daguao|52|18.23|-65.68
+Dorado|25|18.46|-66.27
+Duque|52|18.24|-65.74
+Eleanor Roosevelt|64|18.42|-66.06
+El Mangó|39|18.23|-65.88
+El Negro|76|18.04|-65.85
+El Ojo|67|18.00|-66.39
+Emajagua|48|18.00|-65.88
+Esperanza|74|18.10|-65.47
+Espino|7|18.28|-67.12
+Estancias de Florida|27|18.37|-66.57
+Fajardo|26|18.33|-65.65
+Florida|27|18.36|-66.56
+Franquez|51|18.34|-66.43
+Fuig|32|17.99|-66.92
+Galateo|68|18.36|-66.26
+Garrochales|8|18.45|-66.57
+G. L. Garcia|17|18.13|-66.10
+Guánica|32|17.97|-66.91
+Guayabal|38|18.08|-66.50
+Guayama|28|17.98|-66.11
+Guayanilla|29|18.02|-66.79
+Guaynabo|30|18.36|-66.11
+Gurabo|31|18.25|-65.97
+Hatillo|33|18.49|-66.83
+Hato Candal|60|18.37|-65.79
+Hormigueros|34|18.14|-67.13
+H. Rivera Colon|68|18.35|-66.27
+Humacao|35|18.15|-65.83
+Imbery|8|18.44|-66.55
+Indios|29|17.99|-66.82
+Ingenio|69|18.44|-66.23
+Isabela|36|18.50|-67.02
+Isabel Segunda|74|18.15|-65.44
+Jagual|65|18.16|-66.00
+Jauca|67|17.97|-66.37
+Jayuya|37|18.22|-66.59
+Jobos|28|17.96|-66.17
+Juana Díaz|38|18.05|-66.51
+Juncal|66|18.31|-66.92
+Juncos|39|18.23|-65.92
+La Alianza|5|18.40|-66.60
+La Dolores|60|18.38|-65.86
+La Fermina|43|18.18|-65.85
+Lajas|40|18.05|-67.06
+La Luisa|46|18.45|-66.51
+Lamboglia|55|17.98|-65.99
+La Parguera|40|17.97|-67.05
+La Playa|7|18.29|-67.19
+La Plena|62|18.05|-66.20
+Lares|41|18.29|-66.88
+Las Marias|7|18.29|-67.15
+Las Marías|42|18.25|-66.99
+Las Ochenta|62|17.98|-66.32
+Las Ollas|67|18.01|-66.42
+Las Piedras|43|18.18|-65.87
+Levittown|69|18.45|-66.18
+Liborio Negron Torres|61|18.04|-66.94
+Lluveras|61|18.04|-66.90
+Loíza|44|18.43|-65.88
+Los Llanos|21|18.06|-66.41
+Luis Llorens Torres|38|18.06|-66.53
+Luis M. Cintron|26|18.30|-65.64
+Luquillo|45|18.37|-65.72
+Luyando|1|18.36|-67.16
+Magas Arriba|29|18.02|-66.77
+Manatí|46|18.43|-66.49
+Maria Antonia|32|17.98|-66.89
+Mariano Colón|21|18.02|-66.33
+Maricao|47|18.18|-66.98
+Martorell|76|18.08|-65.90
+Maunabo|48|18.01|-65.90
+Mayagüez|49|18.20|-67.14
+Miranda|73|18.39|-66.38
+Moca|50|18.39|-67.11
+Monserrate|73|18.44|-66.36
+Monte Grande|11|18.09|-67.11
+Mora|36|18.46|-67.03
+Morovis|51|18.33|-66.41
+Mucarabones|68|18.39|-66.22
+Naguabo|52|18.21|-65.73
+Naranjito|53|18.30|-66.24
+Olimpo|28|18.00|-66.11
+Orocovis|54|18.23|-66.39
+Pájaros|68|18.37|-66.22
+Palmarejo|21|18.07|-66.33
+Palmarejo|40|18.04|-67.08
+Palmas|6|17.99|-66.03
+Palmer|60|18.37|-65.77
+Palomas|22|18.23|-66.26
+Palomas|77|18.01|-66.87
+Palo Seco|48|18.01|-65.94
+Parcelas La Milagrosa|20|18.17|-66.19
+Parcelas Nuevas|20|18.14|-66.17
+Parcelas Peñuelas|67|18.00|-66.34
+Pastos|4|18.12|-66.26
+Patillas|55|18.01|-66.02
+Peña Pobre|52|18.22|-65.82
+Peñuelas|56|18.06|-66.72
+Piedra Gorda|13|18.43|-66.89
+Playa Fortuna|45|18.38|-65.75
+Playita|76|18.04|-65.91
+Playita Cortada|67|17.98|-66.44
+Pole Ojea|11|17.97|-67.19
+Ponce|57|18.01|-66.62
+Potala Pastillo|38|17.99|-66.50
+Pueblito del Rio|43|18.23|-65.86
+Puerto Real|11|18.07|-67.19
+Punta Santiago|35|18.17|-65.75
+Quebrada|13|18.36|-66.83
+Quebradillas|58|18.47|-66.94
+Rafael Capo|33|18.41|-66.78
+Rafael Gonzalez|33|18.43|-66.79
+Rafael Hernandez|2|18.47|-67.08
+Ramos|45|18.34|-65.71
+Rincón|59|18.34|-67.25
+Río Blanco|52|18.22|-65.79
+Río Cañas Abajo|38|18.04|-66.47
+Río Grande|60|18.38|-65.83
+Río Lajas|25|18.39|-66.27
+Rosa Sanchez|76|18.06|-65.91
+Sabana|73|18.46|-66.36
+Sabana Eneas|63|18.09|-67.08
+Sabana Grande|61|18.08|-66.96
+Sabana Hoyos|5|18.43|-66.61
+Sabana Seca|69|18.43|-66.18
+Salinas|62|17.98|-66.30
+San Antonio|2|18.49|-67.10
+San Antonio|25|18.45|-66.30
+San Antonio|58|18.44|-66.93
+San Germán|63|18.08|-67.04
+San Isidro|14|18.39|-65.89
+San José|69|18.40|-66.26
+San Juan|64|18.47|-66.11
+San Lorenzo|65|18.19|-65.96
+San Sebastián|66|18.34|-66.99
+Santa Barbara|14|18.39|-65.92
+Santa Clara|3|18.21|-66.13
+Santa Isabel|67|17.97|-66.40
+Santo Domingo|56|18.06|-66.75
+Stella|59|18.32|-67.25
+Suárez|44|18.43|-65.85
+Sumidero|3|18.22|-66.13
+Tallaboa|56|17.99|-66.72
+Tallaboa Alta|56|18.05|-66.70
+Tierras Nuevas Poniente|46|18.46|-66.49
+Toa Alta|68|18.39|-66.25
+Toa Baja|69|18.44|-66.26
+Trujillo Alto|70|18.35|-66.01
+Utuado|71|18.27|-66.70
+Vázquez|62|18.07|-66.24
+Vega Alta|72|18.41|-66.33
+Vega Baja|73|18.44|-66.39
+Vieques|44|18.42|-65.83
+Villalba|75|18.13|-66.49
+Yabucoa|76|18.05|-65.88
+Yauco|77|18.03|-66.85
+Yaurel|6|18.03|-66.06

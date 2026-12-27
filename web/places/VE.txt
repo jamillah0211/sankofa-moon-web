@@ -1,0 +1,414 @@
+America/Caracas|America/Bogota|America/Guyana|America/Boa_Vista
+Amazonas|Anzoátegui|Apure|Aragua|Barinas|Bolívar|Carabobo|Cojedes|Delta Amacuro|Dependencias Federales|Distrito Federal|Falcón|Guárico|Lara|Miranda|Monagas|Mérida|Nueva Esparta|Portuguesa|Sucre|Trujillo|Táchira|Vargas|Yaracuy|Zulia
+Abejales|21|7.62|-71.51
+Acarigua|18|9.55|-69.20
+Achaguas|2|7.78|-68.22
+Agua Blanca|18|9.66|-69.11
+Aguasay|15|9.42|-63.73
+Altagracia de Orituco|12|9.86|-66.38
+Altamira|4|8.82|-70.50
+Alto Barinas|4|8.59|-70.23
+Anaco|1|9.43|-64.46
+Aragua|15|9.97|-63.49
+Aragua de Barcelona|1|9.46|-64.83
+Aragüita|1|9.91|-65.19
+Arapuey|16|9.26|-70.95
+Arauquita|4|8.71|-69.66
+Araure|18|9.58|-69.24
+Araya|19|10.58|-64.26
+Arenas|19|10.28|-63.94
+Aricagua|16|8.22|-71.14
+Aricagua|19|10.24|-63.90
+Arismendi|4|8.48|-68.37
+Aroa|23|10.44|-68.89
+Bachaquero|24|9.96|-71.12
+Bailadores|16|8.25|-71.83
+Barbacoas|3|9.48|-66.97
+Barcelona|1|10.14|-64.69
+Barinas|4|8.62|-70.23
+Barinitas|4|8.76|-70.41
+Barquisimeto|13|10.06|-69.36
+Barrancas|4|8.77|-70.11
+Barrancas|15|8.70|-62.20
+Baruta|14|10.43|-66.88
+Bejuma|6|10.17|-68.26
+Betijoque|20|9.38|-70.73
+Biruaca|2|7.84|-67.52
+Biscucuy|18|9.36|-69.98
+Bobures|24|9.24|-71.18
+Boca de Aroa|11|10.68|-68.30
+Boca de Río|17|10.97|-64.18
+Boca de Uchire|1|10.13|-65.42
+Boconó|20|9.25|-70.25
+Boconoito|18|8.85|-69.98
+Boraure|23|10.25|-68.77
+Bruzual|2|8.05|-69.33
+Bum Bum|4|8.28|-70.77
+Cabimas|24|10.40|-71.45
+Cabudare|13|10.03|-69.26
+Cabure|11|11.15|-69.61
+Cagua|3|10.19|-67.46
+Caicara|15|9.82|-63.61
+Caicara del Orinoco|5|7.64|-66.17
+Caja Seca|24|9.14|-71.07
+Calabozo|12|8.92|-67.43
+Calderas|4|8.91|-70.45
+Camaguán|12|8.11|-67.61
+Camatagua|3|9.79|-66.91
+Campo Elías|20|9.39|-70.06
+Canaguá|16|8.12|-71.46
+Canape Capatárida|11|11.18|-70.62
+Cantaura|1|9.31|-64.36
+Capacho Nuevo|21|7.82|-72.31
+Capacho Viejo|21|7.83|-72.32
+Capitanejo|4|8.01|-71.00
+Caraballeda|22|10.61|-66.85
+Caracas|10|10.49|-66.88
+Carache|20|9.63|-70.23
+Caramuca|4|8.60|-70.32
+Cariaco|19|10.50|-63.55
+Caricuao|10|10.43|-66.98
+Caripe|15|10.17|-63.50
+Caripito|15|10.11|-63.10
+Carora|13|10.17|-70.08
+Carrizal|14|10.35|-66.99
+Carúpano|19|10.67|-63.25
+Carvajal|20|9.31|-70.59
+Casanay|19|10.50|-63.42
+Casigua El Cubo|24|8.75|-72.52
+Catia La Mar|22|10.61|-67.03
+Caucagua|14|10.28|-66.38
+Caucagüito|14|10.49|-66.74
+Chacao|14|10.50|-66.85
+Chaguaramas|12|9.34|-66.25
+Chameta|4|8.10|-70.91
+Charallave|14|10.24|-66.86
+Chejendé|20|9.62|-70.36
+Chichiriviche|11|10.93|-68.27
+Chiquinquirá|24|10.44|-71.65
+Chivacoa|23|10.16|-68.89
+Churuguara|11|10.81|-69.54
+Ciudad Bolívar|5|8.12|-63.55
+Ciudad Bolivia|4|8.35|-70.57
+Ciudad De Nutrias|4|8.10|-69.31
+Ciudad Guayana|5|8.35|-62.64
+Ciudad Ojeda|24|10.20|-71.31
+Ciudad Piar|5|7.45|-63.32
+Clarines|1|9.94|-65.17
+Cocorote|23|10.32|-68.78
+Cojedes|7|9.62|-68.92
+Colón|21|8.03|-72.26|1
+Coloncito|21|8.33|-72.09
+Concepción (Municipio La Cañada de Urdaneta)|24|10.41|-71.69
+Cordero|21|7.86|-72.18
+Coro|11|11.41|-69.68
+Cúa|14|10.16|-66.88
+Cumaná|19|10.46|-64.18
+Cumanacoa|19|10.25|-63.92
+Cúpira|14|10.16|-65.70
+Curbatí|4|8.45|-70.55
+Curiapo|8|8.58|-61.00
+Dabajuro|11|11.02|-70.68
+Delicias|21|7.57|-72.45|1
+Dolores|4|8.29|-69.57
+Duaca|13|10.29|-69.16
+Ejido|16|8.55|-71.24
+El Baúl|7|8.96|-68.30
+El Cafetal|14|10.47|-66.83
+El Callao|5|7.35|-61.83|2
+El Cantón|4|7.48|-71.30|1
+El Chaparro|1|9.15|-65.02
+El Cobre|21|8.03|-72.06
+El Consejo|3|10.24|-67.27
+El Corozo|4|8.57|-70.36
+El Corozo|24|10.12|-71.04
+El Dividive|20|9.48|-70.73
+El Dorado|5|6.72|-61.64|2
+El Hatillo|14|10.42|-66.83
+El Junko|22|10.47|-67.08
+El Limón|3|10.31|-67.63
+Elorza|2|7.06|-69.50|1
+El Palmar|5|8.01|-61.91
+El Palmer|5|8.03|-61.88
+El Pao|7|9.64|-68.13
+El Paradero|20|9.77|-70.62
+El Pilar|19|10.55|-63.15
+El Playón|18|9.10|-69.05
+El Real|4|8.44|-70.00
+El Regalo|4|8.43|-69.18
+El Socorro|12|8.99|-65.74
+El Sombrero|12|9.39|-67.06
+El Tigre|1|8.89|-64.25
+El Tocuyo|13|9.79|-69.79
+El Toro|24|10.95|-71.65
+El Valle del Espíritu Santo|17|10.98|-63.88
+El Vigía|16|8.61|-71.66
+Encontrados|24|9.06|-72.23
+Escuque|20|9.30|-70.67
+Farriar|23|10.47|-68.56
+Garcia de Hevia Municipality|21|8.32|-72.25|1
+Guacara|6|10.23|-67.88
+Guadarrama|4|8.54|-68.05
+Guama|23|10.27|-68.82
+Guanare|18|9.04|-69.73
+Guanarito|18|8.70|-69.21
+Guanta|1|10.23|-64.60
+Guaraque|16|8.15|-71.74
+Guarenas|14|10.47|-66.62
+Guasdualito|2|7.24|-70.73|1
+Guasipati|5|7.48|-61.90
+Guatire|14|10.47|-66.54
+Guayabal|12|8.00|-67.40
+Güigüe|6|10.08|-67.78
+Güiria|19|10.58|-62.30
+Higuerote|14|10.48|-66.10
+Independencia|23|10.33|-68.76
+Irapa|19|10.57|-62.58
+Isla Ratón||5.07|-67.81|1
+Jacura|11|11.07|-68.86
+Juan Griego|17|11.08|-63.97
+Judibana|11|11.76|-70.18
+Kanavayén|5|5.63|-61.80|2
+La Aguada|11|11.28|-67.46
+La Asunción|17|11.03|-63.86
+La Azulita|16|8.71|-71.44
+La Concepción|24|10.62|-71.84
+La Cruz de Taratara|11|11.06|-69.71
+La Dolorita|14|10.49|-66.79
+La Esmeralda||3.17|-65.55
+La Fría|21|8.22|-72.25|1
+La Grita|21|8.13|-71.98
+La Guaira|22|10.60|-66.93
+La Guardia|17|11.00|-64.02
+Lagunillas|16|8.50|-71.39
+Lagunillas|24|10.13|-71.26
+La Luz|4|8.39|-69.82
+La Mula|4|8.57|-70.38
+Lander|14|10.18|-66.70
+La Paragua|5|6.83|-63.33
+La Plata|24|10.32|-71.27
+La Plaza Paraguachi|17|11.11|-63.86
+La Quebrada|20|9.16|-70.58
+La Sabana|22|10.62|-66.38
+Las Casitas del Vegon de Nutrias|4|8.24|-69.42
+Las Mercedes|12|9.11|-66.40
+Las Mesas|21|8.17|-72.16
+Las Tejerías|3|10.25|-67.17
+Las Vegas|7|9.54|-68.63
+La Tendida|21|8.51|-71.83
+La Unión|4|8.22|-67.77
+La Vela de Coro|11|11.46|-69.57
+La Victoria|3|10.23|-67.33
+La Villa del Rosario|24|10.33|-72.31|1
+La Yuca|4|8.73|-70.18
+Lecherías|1|10.19|-64.69
+Libertad|4|8.33|-69.63
+Libertad|7|9.36|-68.69
+Lobatera|21|7.93|-72.25
+Los Dos Caminos|14|10.49|-66.83
+Los Guasimitos|4|8.66|-70.23
+Los Guayos|6|10.19|-67.94
+Los Puertos de Altagracia|24|10.71|-71.52
+Los Rastrojos|13|10.03|-69.24
+Los Roques|9|11.95|-66.68
+Los Teques|14|10.35|-67.04
+Macapo|7|9.83|-68.44
+Machiques|24|10.06|-72.55
+Macuto|22|10.61|-66.90
+Maiquetía|22|10.59|-66.96
+Mamporal|14|10.37|-66.13
+Mapire|1|7.74|-64.71
+Maporal|4|7.64|-70.42
+Maracaibo|24|10.64|-71.61
+Maracay|3|10.25|-67.59
+Mariara|6|10.30|-67.72
+Marigüitar|19|10.45|-63.90
+Maripa|5|7.42|-65.19
+Maroa||2.72|-67.56|1
+Masparrito|4|9.00|-70.30
+Maturín|15|9.75|-63.18
+Mene de Mauroa|11|10.68|-71.04
+Mene Grande|24|9.85|-70.93
+Mérida|16|8.58|-71.17
+Michelena|21|7.96|-72.24
+Miranda|6|10.15|-68.39
+Mirimire|11|11.16|-68.73
+Montalbán|6|10.21|-68.33
+Monte Carmelo|20|9.19|-70.81
+Morón|6|10.49|-68.20
+Motatán|20|9.39|-70.59
+Mucuchíes|16|8.75|-70.92
+Naguanagua|6|10.26|-68.02
+Naiguatá|22|10.62|-66.74
+Nirgua|23|10.15|-68.56
+Nueva Bolivia|16|9.14|-71.09
+Obispos|4|8.61|-70.10
+Ocumare de la Costa|3|10.46|-67.77
+Ocumare del Tuy|14|10.12|-66.78
+Onoto|1|9.60|-65.19
+Ortiz|12|9.62|-67.29
+Ospino|18|9.30|-69.45
+Palmasola|11|10.59|-68.54
+Palmasola|12|9.23|-66.72
+Palmira|21|7.84|-72.23
+Palo Negro|3|10.17|-67.54
+Pampán|20|9.45|-70.48
+Pampanito|20|9.41|-70.50
+Pampatar|17|11.00|-63.79
+Papelón|18|8.94|-69.46
+Paraíso de Chabasquén|18|9.43|-69.95
+Pariaguán|1|8.84|-64.71
+Pedernales|8|9.97|-62.25
+Pedraza La Vieja|4|7.92|-71.06
+Pedregal|11|11.02|-70.12
+Petare|14|10.48|-66.81
+Píritu|1|10.04|-65.03
+Píritu|11|11.37|-69.14
+Píritu|18|9.37|-69.21
+Porlamar|17|10.96|-63.87
+Pregonero|21|8.02|-71.77
+Pueblo Llano|16|8.92|-70.66
+Pueblo Nuevo|11|11.95|-69.92
+Pueblo Nuevo El Chivo|24|8.96|-71.61
+Puerto Ayacucho||5.66|-67.58
+Puerto Cabello|6|10.47|-68.01
+Puerto Cumarebo|11|11.49|-69.35
+Puerto de Nutrias|4|8.07|-69.30
+Puerto La Cruz|1|10.21|-64.63
+Puerto Píritu|1|10.06|-65.04
+Puerto Vivas|4|7.50|-71.84
+Punta Cardón|11|11.66|-70.22
+Punta de Mata|15|9.69|-63.61
+Punta de Piedra|4|7.62|-71.49
+Punta de Piedras|17|10.90|-64.10
+Punta Gorda|24|10.33|-71.41
+Punto Fijo|11|11.69|-70.20
+Quebrada Seca|4|8.70|-70.32
+Queniquea|21|7.92|-72.02
+Quíbor|13|9.93|-69.62
+Quiriquire|15|9.98|-63.22
+Río Caribe|19|10.70|-63.11
+Río Chico|14|10.32|-65.98
+Rubio|21|7.70|-72.36
+Sabana de Mendoza|20|9.43|-70.77
+Sabana de Parra|23|10.12|-69.04
+Sabana Grande|20|9.40|-70.80
+Sabaneta|4|8.75|-69.93
+San Antonio|4|7.96|-68.43
+San Antonio|15|10.12|-63.73
+San Antonio del Golfo|19|10.44|-63.79
+San Antonio de Los Altos|14|10.39|-66.95
+San Antonio del Táchira|21|7.81|-72.44
+Sanare|13|9.75|-69.65
+San Carlos|7|9.66|-68.59
+San Carlos del Zulia|24|9.00|-71.93
+San Carlos de Río Negro||1.92|-67.06
+San Casimiro|3|10.00|-67.01
+San Cristóbal|21|7.77|-72.24
+San Diego|6|10.26|-67.95
+San Felipe|23|10.34|-68.74
+San Fernando de Apure|2|7.89|-67.47
+San Fernando de Atabapo||4.05|-67.70|1
+San Francisco|24|10.55|-71.70
+San Francisco de Yare|14|10.18|-66.75
+San Joaquín|6|10.26|-67.79
+San Josecito|21|7.66|-72.22
+San José de Aerocuar|19|10.60|-63.33
+San José de Barlovento|14|10.30|-65.99
+San José de Bolívar|21|7.91|-71.97
+San José de Guanipa|1|8.89|-64.17
+San José de Guaribe|12|9.86|-65.81
+San Juan Bautista|17|11.01|-63.94
+San Juan de los Cayos|11|11.17|-68.41
+San Juan de los Morros|12|9.91|-67.35
+San Juan de Manapiare||5.33|-66.05
+San Juan de Payara|2|7.65|-67.61
+San Lorenzo|19|10.22|-63.92
+San Luis|11|11.12|-69.68
+San Mateo|1|9.74|-64.55
+San Mateo|3|10.21|-67.42
+San Pablo|23|10.25|-68.84
+San Pedro de Coche|17|10.78|-64.00
+San Rafael|24|10.96|-71.73
+San Rafael de Canaguá|4|8.03|-70.01
+San Rafael del Piñal|21|7.53|-71.96
+San Rafael de Onoto|18|9.68|-68.97
+San Sebastián|3|9.94|-67.17
+San Silvestre|4|8.28|-70.11
+San Simón|21|8.35|-71.85
+Santa Ana|1|9.31|-64.65
+Santa Ana|17|11.07|-63.92
+Santa Ana (Municipio Córdoba)|21|8.12|-72.02
+Santa Apolonia|20|9.47|-71.01
+Santa Bárbara|4|7.81|-71.18
+Santa Bárbara|15|9.61|-63.61
+Santa Catalina|4|7.92|-68.92
+Santa Cruz|3|10.18|-67.51
+Santa Cruz de Bucaral|11|10.82|-69.28
+Santa Cruz de Guacas|4|7.44|-71.30|1
+Santa Cruz de los Taques|11|11.82|-70.26
+Santa Cruz de Mara|24|10.79|-71.69
+Santa Cruz de Mora|16|8.40|-71.64
+Santa Elena de Arenales|16|8.82|-71.47
+Santa Elena de Uairén|5|4.60|-61.11|3
+Santa Inés|4|8.26|-69.90
+Santa Isabel|20|9.63|-70.81
+Santa Lucía|4|8.10|-69.78
+Santa Lucía|14|10.30|-66.66
+Santa María de Caparo|16|7.71|-71.46
+Santa María de Ipire|12|8.82|-65.32
+Santa Rita|3|10.21|-67.56
+Santa Rita|24|10.54|-71.51
+Santa Rosa|4|8.44|-69.70
+Santa Teresa del Tuy|14|10.23|-66.66
+San Timoteo|24|9.79|-71.07
+Santo Domingo|16|8.86|-70.69
+Sarare|13|9.78|-69.16
+Seboruco|21|8.15|-72.07
+Sierra Imataca|8|8.39|-62.45
+Sinamaica|24|11.09|-71.86
+Siquisique|13|10.57|-69.70
+Socopó|4|8.23|-70.82
+Soledad|1|8.16|-63.57
+Tabay|16|8.63|-71.08
+Tacarigua|6|10.09|-67.92
+Táriba|21|7.82|-72.22
+Temblador|15|9.01|-62.64
+Tía Juana|24|10.26|-71.36
+Timotes|16|8.98|-70.74
+Tinaco|7|9.70|-68.43
+Tinaquillo|7|9.92|-68.30
+Tocópero|11|11.50|-69.26
+Tocuyito|6|10.11|-68.07
+Tocuyo de La Costa|11|11.04|-68.37
+Torondoy|16|9.03|-71.01
+Torunos|4|8.50|-70.08
+Tovar|16|8.33|-71.75
+Trujillo|20|9.37|-70.44
+Tucacas|11|10.79|-68.33
+Tucaní|16|8.97|-71.27
+Tucupido|12|9.27|-65.77
+Tucupita|8|9.06|-62.05
+Tumeremo|5|7.30|-61.50|2
+Tunapuy|19|10.57|-63.11
+Turmero|3|10.23|-67.47
+Umuquena|21|8.27|-72.06
+Upata|5|8.02|-62.41
+Urachiche|23|10.16|-69.01
+Uracoa|15|8.99|-62.35
+Ureña|21|7.92|-72.44
+Urica|1|9.71|-64.01
+Urumaco|11|11.20|-70.26
+Valencia|6|10.16|-68.00
+Valera|20|9.32|-70.60
+Valle de Guanape|1|9.91|-65.67
+Valle de La Pascua|12|9.22|-66.01
+Veguitas|4|8.82|-70.00
+Villa Bruzual|18|9.33|-69.12
+Villa de Cura|3|10.04|-67.49
+Yaguaraparo|19|10.57|-62.83
+Yaracal|11|10.97|-68.55
+Yaritagua|23|10.08|-69.12
+Yumare|23|10.60|-68.67
+Zaraza|12|9.35|-65.32
+Zea|16|8.38|-71.78

@@ -1,0 +1,50 @@
+Africa/Bissau|Africa/Dakar
+|Bafatá|Biombo|Bissau|Bolama|Cacheu|Gabú|Oio|Quinara|Tombali
+Ajuda|3|11.86|-15.61
+Bafatá|1|12.17|-14.66
+Bairro Militar|3|11.87|-15.62
+Bambadinca|1|12.02|-14.86
+Belem|3|11.85|-15.60
+Bissau|3|11.86|-15.60
+Bissorã|7|12.22|-15.45|1
+Bolama|4|11.58|-15.48
+Buba|8|11.59|-15.00
+Bubaque|4|11.28|-15.83
+Bula|5|12.10|-15.71
+Cacheu|5|12.27|-16.17
+Cacine|9|11.12|-15.02
+Caió|5|11.93|-16.20
+Canchungo|5|12.43|-16.08|1
+Catió|9|11.28|-15.25
+CIM|3|11.86|-15.58
+Contuboel|1|12.39|-14.57
+Contumo|3|11.85|-15.62
+Empada||11.55|-15.23
+Farim|7|12.48|-15.22|1
+Fulacunda|8|11.78|-15.17
+Gabú|6|12.28|-14.22
+Ingoré|5|12.41|-15.80|1
+Jabicunda||12.32|-14.55
+Luanda|3|11.88|-15.60
+Madina do Boé|6|11.75|-14.21
+Mansabá|7|12.29|-15.18|1
+Mansôa|7|12.07|-15.32
+Missira|3|11.86|-15.61
+Nhacra|7|11.97|-15.55
+Pefiné||11.87|-15.59
+Pirada|6|12.66|-14.15
+Pitche|6|12.32|-13.95
+Plaque|3|11.88|-15.62
+Prábis|2|11.80|-15.74
+Quebo|9|11.33|-14.93
+Quelele|3|11.87|-15.63
+Quinhámel|2|11.89|-15.86
+Reino de Antula|3|11.90|-15.58
+Reino de Bandim|3|11.85|-15.60
+Safim|2|11.95|-15.65
+Santa-Luzia|3|11.89|-15.59
+São Domingos|5|12.40|-16.20
+Sintra-Nema|3|11.86|-15.60
+Sonaco|6|12.40|-14.48
+Tite||11.78|-15.40
+Xitole|1|11.73|-14.82

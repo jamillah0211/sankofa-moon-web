@@ -1,0 +1,148 @@
+Asia/Amman|Asia/Jerusalem|Asia/Hebron|Asia/Damascus|Asia/Riyadh
+Ajloun|Amman|Aqaba|Balqa|Irbid|Jerash|Karak|Madaba|Mafraq|Ma’an|Tafielah|Zarqa
+Ad Dīsah|2|29.65|35.51
+Adhruḩ|9|30.33|35.60|1
+Adir|6|31.20|35.76
+‘Ajlūn||32.33|35.75
+Al ‘Abdallī|1|31.97|35.91
+Al ‘Arīḑ|7|31.56|35.66
+Al Azraq ash Shamālī|11|31.88|36.83
+Al Fayşalīyah|7|31.75|35.77
+Al Fuḩayş|3|32.00|35.78
+Al Ḩamrā’|8|32.44|36.15
+Al Ḩasā|10|30.82|35.97
+Al Hāshimīyah|11|32.13|36.12
+Al Ḩişn|4|32.48|35.88
+Al Ḩusaynīyah|6|31.03|35.72
+Al Ḩusaynīyah|9|30.60|35.80
+Al Jafr|9|30.32|36.18
+Al Jīzah|1|31.70|35.96
+Al Jubayhah|1|32.01|35.90
+Al Juwayyidah|1|31.89|35.93
+Al Karāmah|3|31.95|35.58|2
+Al Khālidīyah|8|32.18|36.30
+Al Khinzīrah|6|31.05|35.61
+Al Kittah|5|32.28|35.84
+‘Allān|3|32.12|35.74
+Al Maşţabah|5|32.18|35.86
+Al Mazār al Janūbī|6|31.07|35.69
+Al Mazār ash Shamālī|4|32.47|35.80
+Al Mughayyir|6|31.41|35.77
+Al Murayghah|9|30.10|35.52|1
+Al Muwaqqar|1|31.81|36.11
+Al Qaşr|6|31.31|35.74
+Al Qaţrānah|6|31.25|36.05
+Al Quwayrah|9|29.80|35.31
+Amman|1|31.96|35.95
+‘Anjarah||32.31|35.75
+Aqaba|2|29.53|35.01|4
+Ar Rabbah|6|31.27|35.74
+Ar Ramthā|4|32.56|36.01
+Ar Rīshah|2|30.22|35.22|1
+Ar Ruşayfah|11|32.02|36.03
+Ar Ruwayshid|8|32.50|38.20
+Ash Shajarah|4|32.64|35.94
+Ash Shawbak|9|30.52|35.57|1
+Ash-Shūbak|9|30.52|35.56|1
+Ash Shūnah al Janūbīyah|3|31.89|35.62|2
+Ash Shūnah ash Shamālīyah|4|32.62|35.61|1
+As Salţ|3|32.04|35.73
+Aş Şubayḩī|3|32.15|35.71
+Aţ Ţafīlah|10|30.84|35.60|1
+At-Taybeh|9|30.25|35.47|1
+Aţ Ţayyibah|4|32.54|35.72
+Aţ Ţurrah|4|32.64|35.99|3
+Aydūn|4|32.51|35.86
+Ayl|9|30.21|35.54|1
+‘Ayn al Bāshā|3|32.06|35.83
+‘Ayn Jannā||32.33|35.76
+‘Ayy|6|31.13|35.64
+Az̧ Z̧ulayl|11|32.12|36.28
+Bal‘amā|8|32.24|36.09
+Balīlā|5|32.39|35.94
+Bayt Īdis|4|32.44|35.70
+Bayt Yāfā|4|32.52|35.79
+Bīrayn|11|32.10|35.96
+Burmā|5|32.22|35.79
+Buşayrā|10|30.73|35.61|1
+Dayr Abū Sa‘īd|4|32.50|35.69
+Dayr al Kahf|8|32.28|36.84
+Dayr ‘Allā|3|32.20|35.62|2
+Dayr Yūsuf|4|32.49|35.80
+Dhībān|7|31.50|35.78
+Fuqū‘|6|31.37|35.70
+Ghawr al Mazra‘ah|6|31.27|35.52
+Ḩakamā|4|32.59|35.88
+Ḩalāwah||32.38|35.66
+Ḩātim|4|32.64|35.78
+Ḩawshā|8|32.45|36.10
+Ḩayy al Bunayyāt|1|31.90|35.88
+Ḩayy al Quwaysimah|1|31.91|35.95
+Ḩayy Khildā|1|31.99|35.84
+Ḩisbān|1|31.80|35.81
+Irbid|4|32.56|35.85
+‘Irjān||32.39|35.73
+‘Izrā|6|31.16|35.69
+Jarash|5|32.28|35.90
+Jāwā|1|31.85|35.94
+Judita|4|32.41|35.71
+Juraynah|7|31.76|35.79
+Kafr Abīl|4|32.42|35.66
+Kafr Asad|4|32.60|35.71
+Kafr Sawm|4|32.69|35.80
+Karak City|6|31.16|35.76
+Kharjā|4|32.66|35.89
+Khuraybat as Sūq|1|31.88|35.92
+Kitim|4|32.44|35.90
+Kufrinjah||32.30|35.70
+Kurayyimah|4|32.28|35.60|2
+Ma'an|9|30.20|35.73
+Mādabā|7|31.72|35.79
+Mafraq|8|32.34|36.21
+Māḩiş|3|31.99|35.77
+Mā‘īn|7|31.68|35.73
+Malkā|4|32.68|35.75
+Manshīyat Banī Ḩasan|8|32.37|36.08
+Marj Al Hamam|1|31.90|35.85
+Mulayḩ|7|31.59|35.81
+Muthallath al Azraq|11|31.83|36.81
+Muthallath Jāmi‘at Āl al Bayt|8|32.35|36.23
+Muthallath Şabḩā|8|32.26|36.47
+Nā‘ūr|1|31.87|35.82
+Qafqafā|5|32.35|35.94
+Qīr Moāv|9|31.18|35.70
+Qumaym|4|32.57|35.73
+Rāsūn||32.40|35.76
+Raymūn|5|32.28|35.83
+Rehab|8|32.32|36.09
+Rujm ash Shāmī al Gharbī|1|31.84|36.00
+Rukban|8|33.31|38.70
+Russeifa|11|32.02|36.05
+Ruwaished|8|32.50|38.20
+Şabḩā|8|32.33|36.50
+Safi|6|31.04|35.47
+Saḩāb|1|31.87|36.00
+Saḩam al Kaffārāt|4|32.70|35.77|3
+Şakhrah||32.37|35.84
+Sakib|5|32.28|35.81
+Sāl|4|32.57|35.91
+Samā as Sirḩān|8|32.47|36.24
+Şammā|4|32.57|35.69
+Sammā ar Rawsān|4|32.64|35.83
+Şarfā|6|31.33|35.65
+Sūf|5|32.31|35.84
+Ṣuwayliḥ|3|32.02|35.84
+Tala Bay|2|29.41|34.98|4
+Tibnah|4|32.48|35.73
+Umm al Basātīn|1|31.82|35.88
+Umm al Jimāl|8|32.33|36.37
+Umm al Qiţţayn|8|32.31|36.63
+Umm ar Raşāş|1|31.51|35.92
+Umm as Summāq|1|31.89|35.85
+Umm Qays|4|32.65|35.68
+Wādī as Sīr|1|31.95|35.82
+Wādī Mūsá|9|30.32|35.48|1
+Waqqāş|4|32.54|35.61|1
+Yarqā|3|31.98|35.70
+Zaḩar|4|32.57|35.78
+Zarqa|11|32.07|36.09

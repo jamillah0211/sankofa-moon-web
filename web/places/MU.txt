@@ -1,0 +1,115 @@
+Indian/Mauritius
+|Agalega Islands|Black River|Cargados Carajos|Flacq|Grand Port|Moka|Pamplemousses|Plaines Wilhems|Port Louis|Rivière du Rempart|Rodrigues|Savanne
+Albion|2|-20.21|57.41
+Amaury|10|-20.13|57.67
+Anse La Raye||-19.99|57.63
+Arsenal|7|-20.11|57.54
+Baie aux Huîtres|11|-19.69|63.41
+Baie du Tombeau|7|-20.12|57.49
+Bambous|2|-20.26|57.41
+Bambous Virieux|5|-20.34|57.76
+Beau Bassin-Rose Hill|8|-20.23|57.47
+Beau Vallon|5|-20.42|57.70
+Bel Air Rivière Sèche|4|-20.26|57.75
+Belle Vue Harel|7|-20.07|57.59
+Belle Vue Maurel|10|-20.12|57.66
+Belle Vue Pilot|7|-20.05|57.58
+Bel Ombre|12|-20.50|57.41
+Bois des Amourettes|5|-20.36|57.73
+Bon Accueil|4|-20.18|57.67
+Brisée Verdière|4|-20.16|57.65
+Calebasses|7|-20.11|57.55
+Calodyne|10|-20.00|57.64
+Camp de Masque|4|-20.24|57.68
+Camp Diable|12|-20.46|57.58
+Camp Ithier|4|-20.22|57.75
+Camp Thorel|6|-20.21|57.62
+Cap Malheureux|10|-19.98|57.61
+Cargados Carajos|3|-16.60|59.66
+Cascavelle|2|-20.29|57.41
+Centre de Flacq|4|-20.19|57.71
+Chamouny|12|-20.49|57.47
+Chemin Grenier|12|-20.49|57.47
+Clémencia|4|-20.26|57.71
+Cluny|5|-20.37|57.60
+Congomah|7|-20.15|57.59
+Cottage|10|-20.06|57.63
+Crève Coeur|7|-20.19|57.56
+Curepipe|8|-20.32|57.53
+Dagotière|6|-20.24|57.56
+Dubreuil|6|-20.30|57.60
+Ebene|8|-20.24|57.49
+Ecroignard|4|-20.23|57.74
+Espérance Trébuchet|10|-20.07|57.64
+Flic en Flac|2|-20.28|57.37
+Fond du Sac|7|-20.05|57.58
+Goodlands|10|-20.04|57.65
+Grand Baie|10|-20.02|57.58
+Grand Bois|12|-20.42|57.54
+Grande Rivière Noire|2|-20.36|57.37
+Grande Rivière Sud Est|4|-20.29|57.78
+Grand Gaube|10|-20.01|57.66
+Grand Sable|5|-20.31|57.76
+Gros Cailloux|2|-20.21|57.43
+Lallmatie||-20.02|57.58
+Lalmatie|4|-20.19|57.66
+Laventure|4|-20.15|57.68
+Le Hochet|7|-20.14|57.53
+L’Escalier|5|-20.47|57.61
+Long Mountain|7|-20.15|57.57
+Mahébourg|5|-20.41|57.70
+Mapou|10|-20.08|57.60
+Mare La Chaux|4|-20.20|57.75
+Melrose|6|-20.27|57.63
+Midlands|8|-20.34|57.57
+Moka|6|-20.22|57.51
+Montagne Blanche||-20.29|57.66
+Morcellement Saint André|7|-20.07|57.57
+New Grove|5|-20.41|57.61
+Notre Dame|7|-20.14|57.56
+Nouvelle France|5|-20.37|57.56
+Olivia|4|-20.29|57.73
+Pailles|6|-20.19|57.49
+Pamplemousses|7|-20.10|57.57
+Péreybère|10|-20.00|57.59
+Petite Case Noyale|2|-20.40|57.37
+Petite Rivière|2|-20.20|57.45
+Petit Raffray|10|-20.02|57.62
+Piton|10|-20.09|57.63
+Plaine des Papayes|7|-20.07|57.57
+Plaine Magnien|5|-20.43|57.67
+Plaines des Roches|10|-20.12|57.70
+Pointe aux Piments|7|-20.06|57.52
+Port Louis|9|-20.16|57.50
+Port Mathurin|11|-19.68|63.42
+Poste de Flacq|4|-20.16|57.73
+Poudre d’Or|10|-20.06|57.68
+Providence|6|-20.24|57.61
+Quartier Militaire|6|-20.25|57.60
+Quatre Bornes|8|-20.26|57.48
+Quatre Cocos|4|-20.20|57.77
+Quatre Soeurs|4|-20.30|57.77
+Queen Victoria|4|-20.22|57.71
+Richelieu|2|-20.19|57.46
+Rivière des Anguilles|12|-20.49|57.56
+Rivière du Poste|12|-20.42|57.57
+Rivière du Rempart|10|-20.10|57.68
+Roches Noire|10|-20.11|57.71
+Roche Terre|10|-20.02|57.64
+Rose Belle|5|-20.40|57.60
+Rouge Terre|7|-20.04|57.57
+Saint Aubin|12|-20.50|57.55
+Saint Hubert|5|-20.36|57.64
+Saint Julien|4|-20.21|57.68
+Saint Pierre|6|-20.22|57.53
+Sebastopol|4|-20.29|57.69
+Souillac|12|-20.52|57.52
+Surinam|12|-20.51|57.51
+Tamarin|2|-20.33|57.37
+Terre Rouge|7|-20.13|57.53
+The Vale|10|-20.03|57.60
+Triolet|7|-20.06|57.55
+Trou aux Biches|7|-20.03|57.55
+Vacoas|8|-20.30|57.48
+Verdun|6|-20.23|57.55
+Vingt Cinq|1|-10.39|56.62

@@ -1,0 +1,1769 @@
+America/Lima|America/La_Paz|America/Eirunepe|America/Bogota|America/Guayaquil|America/Rio_Branco
+Amazonas|Ancash|Apurímac Department|Arequipa|Ayacucho|Cajamarca Department|Callao|Cuzco Department|Huancavelica|Huánuco Department|Ica|Junin|La Libertad|Lambayeque|Lima Province|Lima region|Loreto|Madre de Dios|Moquegua Department|Pasco|Piura|Puno|San Martín Department|Tacna|Tumbes|Ucayali
+Abancay|2|-13.63|-72.88
+Acarí|3|-15.42|-74.61
+Acas|1|-10.46|-77.33
+Accha|7|-13.97|-71.83
+Accocunca|7|-14.78|-71.25
+Accomarca|4|-13.80|-73.90
+Achanizo|3|-15.81|-73.97
+Achaya|21|-15.29|-70.16
+Achoma|3|-15.66|-71.70
+Aco (Ocros)|1|-10.50|-77.24
+Aco (Provincia de Carhuaz)|1|-9.37|-77.56
+Aco (Provincia de Corongo)|1|-8.52|-77.88
+Aco|11|-11.96|-75.37
+Acobamba|1|-8.33|-77.58
+Acobamba|8|-12.87|-74.57
+Acobamba|11|-11.35|-75.66
+Acobambilla|8|-12.66|-75.32
+Acochaca|1|-9.11|-77.37
+Acocro|4|-13.22|-74.04
+Acolla|11|-11.73|-75.55
+Acomayo|7|-13.92|-71.68
+Acomayo|9|-9.80|-76.07
+Acopampa|1|-9.29|-77.63
+Acopía|7|-14.06|-71.49
+Acora|21|-15.97|-69.80
+Acoria|8|-12.64|-74.86
+Acos|7|-13.95|-71.74
+Acos|15|-11.27|-76.82
+Acostambo|8|-12.37|-75.05
+Acosvinchos|4|-13.11|-74.10
+Acraquia|8|-12.41|-74.90
+Aczo|1|-9.15|-76.99
+Agallpampa|12|-7.99|-78.55
+Agua Blanca|5|-7.05|-79.06
+Agua Blanca|22|-6.72|-76.70
+Aguas Verdes|24|-3.48|-80.25
+Aguaytía|25|-9.04|-75.51
+Ahuac|11|-12.09|-75.32
+Ahuaycha|8|-12.41|-74.89
+Aija|1|-9.78|-77.61
+Ajoyani|21|-14.23|-70.22
+Alca|3|-15.13|-72.76
+Alcamenca|4|-13.66|-74.15
+Alexander von Humboldt|25|-8.83|-75.05
+Alianza Cristiana|16|-3.48|-76.43
+Alis|15|-12.28|-75.79
+Alto Larán|10|-13.44|-76.09
+Alto Salaverry|12|-8.19|-78.99
+Amantaní|21|-15.66|-69.72
+Amashca|1|-9.24|-77.65
+Amaybamba|7|-13.29|-73.27
+Ambar|15|-10.73|-77.27
+Ambo|9|-10.13|-76.20
+Amotape|20|-4.88|-81.02
+Ananea|21|-14.68|-69.54
+Anapia|21|-16.31|-68.85|1
+Ancahuasi|7|-13.46|-72.30
+Anchihuay|4|-12.86|-73.58
+Anchonga|8|-12.91|-74.69
+Andabamba|5|-6.66|-78.82
+Andahua|3|-15.50|-72.36
+Andahuaylas|2|-13.66|-73.39
+Andahuaylillas|7|-13.67|-71.68
+Andajes|15|-10.79|-76.91
+Andamarca|4|-14.39|-73.96
+Andamarca|11|-11.73|-74.80
+Andarapa|2|-13.53|-73.37
+Andaray|3|-15.80|-72.86
+Andaymarca|8|-12.32|-74.64
+Angasmarca|12|-8.13|-78.07
+Anguía|5|-6.34|-78.61
+Aniso|4|-14.81|-73.28
+Anra|1|-9.23|-76.93
+Anta|1|-9.36|-77.60
+Anta|7|-13.47|-72.15
+Anta|8|-12.81|-74.64
+Antabamba|2|-14.36|-72.88
+Antaparco|8|-13.08|-74.41
+Antauta|21|-14.30|-70.29
+Apata|11|-11.85|-75.35
+Aplao|3|-16.08|-72.49
+Apongo|4|-14.01|-73.93
+Aquia|1|-10.07|-77.14
+Arahuay|15|-11.62|-76.67
+Aramango||-5.42|-78.44
+Arancay|9|-9.17|-76.75
+Arapa|21|-15.14|-70.11
+Arenal|20|-4.88|-81.03
+Arequipa|3|-16.40|-71.54
+Aricapampa|12|-7.81|-77.72
+Arma|8|-13.13|-75.54
+Ascencion|8|-12.78|-74.98
+Ascope|12|-7.71|-79.11
+Asentamiento Humano Nicolas de Pierola|15|-11.94|-76.71
+Asia|15|-12.78|-76.56
+Asillo|21|-14.79|-70.35
+Asquipata|4|-14.05|-73.91
+Asunción|5|-7.32|-78.52
+Atalaya|25|-10.73|-73.76
+Ataura|11|-11.80|-75.44
+Atico|3|-16.21|-73.62
+Atiquipa|3|-15.80|-74.36
+Atuncolla|21|-15.69|-70.14
+Aucallama|15|-11.56|-77.18
+Aucara|4|-14.28|-73.98
+Aucayacu|9|-8.93|-76.11
+Aurahuá|8|-13.03|-75.57
+Ayabaca|20|-4.64|-79.71
+Ayacucho|4|-13.16|-74.22
+Ayahuay|2|-14.21|-73.06
+Ayapata|21|-13.78|-70.32
+Ayauca|15|-12.59|-76.04
+Ayavarí|15|-12.38|-76.14
+Ayaviri|8|-13.70|-75.35
+Ayaviri|21|-14.89|-70.59
+Ayna|4|-12.65|-73.92
+Ayo|3|-15.68|-72.27
+Ayrampuni|21|-15.06|-69.88
+Ayrihuanca|2|-14.12|-72.61
+Azángaro|15|-13.00|-75.84
+Azángaro|21|-14.91|-70.20
+Bagua||-5.63|-78.53
+Bagua Grande||-5.76|-78.44
+Bajo Naranjillo|22|-5.82|-77.38
+Bajo Pichanaqui|11|-10.93|-74.87
+Balsapuerto|16|-5.83|-76.56
+Balsas||-6.83|-78.02
+Bambamarca|5|-6.68|-78.53
+Bambas|1|-8.60|-78.00
+Baños|9|-10.08|-76.74
+Barranca|15|-10.75|-77.77
+Barranca|16|-4.83|-76.68
+Barranco|15|-12.14|-77.02
+Barranquita|22|-6.27|-76.02
+Belén|4|-13.81|-73.76
+Belen|16|-3.76|-73.25
+Bella Unión|3|-15.45|-74.66
+Bellavista|5|-5.67|-78.68
+Bellavista|20|-4.89|-80.68
+Bellavista|22|-7.06|-76.59
+Bernal|20|-5.45|-80.75
+Bolívar|5|-6.98|-79.18
+Bolívar|12|-7.15|-77.70
+Bolognesi|1|-8.35|-78.05
+Bolognesi|25|-10.06|-74.00
+Boquerón|25|-9.06|-75.64
+Breña|15|-12.06|-77.05
+Bretaña|16|-5.27|-74.28
+Breu|25|-9.48|-72.72
+Buena Vista Alta|1|-9.43|-78.21
+Buenos Aires|1|-9.12|-78.50
+Buenos Aires|12|-8.14|-79.04
+Buenos Aires|20|-5.27|-79.97
+Buenos Aires|22|-6.79|-76.33
+Caballococha|16|-3.91|-70.52|2
+Cabana|1|-8.40|-78.03
+Cabana|4|-14.29|-73.97
+Cabana|21|-15.65|-70.32
+Cabanaconde|3|-15.62|-71.98
+Cabanilla|21|-15.62|-70.35
+Cacatachi|22|-6.46|-76.45
+Cachachi|5|-7.45|-78.27
+Cachimayo|7|-13.48|-72.07
+Cachora|2|-13.51|-72.81
+Cacra|15|-12.81|-75.78
+Cahuac|9|-9.85|-76.63
+Cahuacho|3|-15.51|-73.48
+Cahuanuyo|7|-14.34|-71.46
+Caicay|7|-13.60|-71.70
+Cairani|23|-17.29|-70.36
+Caja|8|-12.92|-74.47
+Cajabamba|5|-7.62|-78.05
+Cajacay|1|-10.16|-77.44
+Cajamarca|5|-7.16|-78.50
+Cajamarquilla (Ocros)|1|-10.35|-77.20
+Cajamarquilla (Provincia de Huaraz)|1|-9.63|-77.74
+Cajaruro||-5.74|-78.43
+Cajay|1|-9.33|-77.16
+Calacoa|18|-16.75|-70.70
+Calamarca|12|-8.17|-78.41
+Calana|23|-17.94|-70.19
+Calango|15|-12.53|-76.54
+Calapuja|21|-15.31|-70.22
+Calca|7|-13.33|-71.95
+Caleta Cruz|24|-3.64|-80.59
+Caleta de Carquín|15|-11.09|-77.63
+Callahuanca|15|-11.83|-76.62
+Callalli|3|-15.51|-71.45
+Callanca|7|-14.18|-71.14
+Callanmarca|8|-12.87|-74.62
+Callao|6|-12.05|-77.13
+Callayuc|5|-6.18|-78.91
+Calquis|5|-6.98|-78.85
+Calzada|22|-6.03|-77.07
+Camaná|3|-16.62|-72.71
+Camilaca|23|-17.27|-70.38
+Caminaca|21|-15.32|-70.07
+Camisea|7|-11.72|-72.95
+Campanilla|22|-7.48|-76.65
+Campo Verde|25|-8.48|-74.81
+Canaria|4|-13.92|-73.91
+Cañaris|13|-6.04|-79.26
+Cañaveral|24|-3.94|-80.65
+Canayre|4|-12.28|-74.03
+Cancas|24|-3.95|-80.94
+Canchabamba|9|-8.88|-77.12
+Canchaque|20|-5.38|-79.61
+Canchayllo|11|-11.80|-75.72
+Candarave|23|-17.27|-70.25
+Cangallo|4|-13.63|-74.14
+Canis|1|-10.34|-77.17
+Canta|15|-11.47|-76.62
+Capachica|21|-15.64|-69.83
+Capacmarca|7|-14.01|-72.00
+Capaso|21|-17.18|-69.74
+Capaya|2|-14.12|-73.32
+Capillas|8|-13.29|-75.54
+Carabamba|12|-8.12|-78.62
+Carabayllo|15|-11.85|-77.04
+Carac|15|-11.19|-76.78
+Caracoto|21|-15.57|-70.10
+Carampoma|15|-11.66|-76.51
+Carania|15|-12.34|-75.87
+Carapo|4|-13.84|-74.32
+Caraybamba|2|-14.38|-73.16
+Caraz|1|-9.05|-77.81
+Carhuac|1|-9.26|-77.69
+Carhuacallanga|11|-12.35|-75.20
+Carhuamayo|11|-10.92|-76.03
+Carhuanca|4|-13.74|-73.79
+Carhuaz|1|-9.28|-77.64
+Carmen Alto|4|-13.18|-74.22
+Carmen De La Legua Reynoso|6|-12.05|-77.10
+Carumas|18|-16.81|-70.69
+Casa Grande|12|-7.74|-79.19
+Casca|1|-8.86|-77.40
+Cascapara|1|-9.23|-77.72
+Cascas|12|-7.48|-78.82
+Cashapampa|1|-8.56|-77.65
+Casma|1|-9.47|-78.30
+Caspisapa|22|-6.96|-76.42
+Castillo Grande|9|-9.28|-76.01
+Castrovirreyna|8|-13.27|-75.32
+Catac|1|-9.80|-77.43
+Catacaos|20|-5.27|-80.68
+Catache|5|-6.67|-79.03
+Catahuasi|15|-12.80|-75.89
+Catán|5|-7.30|-78.93
+Catilluc|5|-6.80|-78.78
+Cauday|5|-7.57|-78.07
+Caujul|15|-10.81|-76.98
+Cauri|9|-10.14|-76.62
+Cayara|4|-13.80|-73.99
+Cayarani|3|-14.67|-72.02
+Cayhuayna|9|-9.96|-76.25
+Caylloma|3|-15.19|-71.77
+Cayma|3|-16.38|-71.55
+Cayna|9|-10.27|-76.39
+Cayrán|9|-9.98|-76.28
+Ccapi|7|-13.85|-72.08
+Ccaquiracunca|7|-14.28|-71.45
+Ccarhuayo|7|-13.60|-71.40
+Ccatca|7|-13.61|-71.56
+Ccochaccasa|8|-12.93|-74.77
+Ccolo|3|-15.51|-71.49
+Ccorca|7|-13.59|-72.06
+Ccuntuma|7|-14.13|-71.41
+Celendín|5|-6.87|-78.15
+Centenario|1|-9.52|-77.53
+Cerro de Pasco|19|-10.67|-76.25
+Cerro Verde|3|-16.45|-71.62
+Chaca|4|-12.78|-74.21
+Chacabamba|9|-9.90|-76.61
+Chacapalpa|11|-11.73|-75.76
+Chacapampa|11|-12.34|-75.25
+Chacas|1|-9.16|-77.37
+Chaccho|1|-9.06|-77.06
+Chaccrampa|2|-13.96|-73.61
+Chachapoyas||-6.23|-77.87
+Chachas|3|-15.50|-72.27
+Chaclacayo|15|-11.98|-76.77
+Chaclla|15|-11.74|-76.65
+Chacoche|2|-13.94|-72.99
+Chadín|5|-6.47|-78.42
+Chaglla|9|-9.84|-75.90
+Chala|3|-15.87|-74.25
+Chalaco|20|-5.04|-79.80
+Chalamarca|5|-6.50|-78.48
+Chalán|5|-6.65|-78.23
+Chalcos|4|-13.85|-73.75
+Chalhuanca|2|-14.30|-73.23
+Challabamba|7|-13.21|-71.65
+Challas|12|-8.44|-77.32
+Challhuahuacho|2|-14.12|-72.25
+Chamaca|7|-14.30|-71.85
+Chambara|11|-12.03|-75.37
+Chaná|1|-9.40|-77.01
+Chancay|5|-7.39|-78.12
+Chancay|15|-11.57|-77.27
+Changuillo|10|-14.66|-75.22
+Chao|12|-8.54|-78.68
+Chapimarca|2|-13.97|-73.06
+Characato|3|-16.47|-71.48
+Charat|12|-7.83|-78.45
+Charcana|3|-15.24|-73.07
+Chasquitambo|1|-10.31|-77.62
+Chaulán|9|-10.06|-76.49
+Chaupimarca|19|-10.41|-76.46
+Chavín|10|-13.08|-75.91
+Chaviña|4|-14.98|-73.83
+Chavin de Pariarca|9|-9.42|-76.77
+Chavinillo|9|-9.86|-76.61
+Chazuta|22|-6.57|-76.14
+Checacupe|7|-14.03|-71.45
+Checca|7|-14.47|-71.39
+Chepén|12|-7.22|-79.42
+Chetilla|5|-7.15|-78.67
+Cheto||-6.26|-77.70
+Chiara|2|-13.87|-73.67
+Chiara|4|-13.27|-74.21
+Chicama|12|-7.84|-79.15
+Chicche|11|-12.30|-75.30
+Chichas|3|-15.55|-72.92
+Chicla|15|-11.71|-76.27
+Chiclayo|13|-6.77|-79.85
+Chignayhua|7|-14.25|-71.44
+Chiguata|3|-16.40|-71.39
+Chiguirip|5|-6.43|-78.72
+Chilca|11|-12.09|-75.21
+Chilca|15|-12.52|-76.74
+Chilcas|4|-13.17|-73.91
+Chilcaymarca|3|-15.29|-72.38
+Chílcayoc|4|-13.88|-73.73
+Chilete|5|-7.22|-78.84
+Chillia|12|-8.12|-77.51
+Chimbán|5|-6.25|-78.48
+Chimbote|1|-9.08|-78.59
+Chimuch|5|-6.51|-78.33
+Chincha Alta|10|-13.41|-76.13
+Chincha Baja|10|-13.46|-76.16
+Chinchaypujio|7|-13.63|-72.23
+Chinchero|7|-13.39|-72.05
+Chincheros|2|-13.52|-73.72
+Chinchihuasi|8|-12.52|-74.55
+Chincho|8|-12.97|-74.37
+Chingalpa|1|-8.34|-77.60
+Chingas|1|-9.12|-76.99
+Chipao|4|-14.37|-73.88
+Chipispaya|23|-17.50|-70.22
+Chiquintirca|4|-13.06|-73.71
+Chiriaco||-5.16|-78.29
+Chirinos|5|-5.30|-78.90
+Chisquilla||-5.88|-77.73
+Chivay|3|-15.64|-71.60
+Choco|3|-15.58|-72.13
+Chocope|12|-7.79|-79.22
+Chocos|15|-12.91|-75.86
+Chojata|18|-16.39|-70.73
+Chongos Alto|11|-12.31|-75.29
+Chongos Bajo|11|-12.13|-75.27
+Chongoyape|13|-6.64|-79.39
+Chontabamba|19|-10.58|-75.48
+Chontalí|5|-5.65|-79.09
+Choras|9|-9.91|-76.61
+Choropampa|5|-6.37|-78.41
+Choros|5|-5.90|-78.69
+Chosica|15|-11.94|-76.71
+Chota|5|-6.55|-78.65
+Chucatamani|23|-17.48|-70.12
+Chucuito|21|-15.89|-69.89
+Chugay|12|-7.78|-77.87
+Chugur|5|-6.67|-78.74
+Chullin|1|-8.65|-77.58
+Chulucanas|20|-5.09|-80.16
+Chumpi|4|-15.09|-73.75
+Chumuch|5|-6.60|-78.20
+Chungui|4|-13.22|-73.62
+Chupa|21|-15.11|-69.99
+Chupaca|11|-12.07|-75.28
+Chupamarca|8|-13.04|-75.61
+Chupán|9|-9.75|-76.65
+Chupuro|11|-12.16|-75.25
+Chuquibamba||-6.93|-77.85
+Chuquibamba|3|-15.84|-72.65
+Chuquibambilla|2|-14.10|-72.71
+Chuquis|9|-9.68|-76.71
+Chuquitira|23|-17.29|-70.04
+Churcampa|8|-12.70|-74.40
+Churubamba|9|-9.83|-76.13
+Churuja||-6.01|-77.95
+Chuschi|4|-13.59|-74.35
+Cieneguilla|15|-12.13|-76.82
+Circa|2|-13.87|-72.87
+Ciudad Satelite|3|-16.43|-71.53
+Coalaque|18|-16.65|-71.02
+Coasa|21|-13.99|-70.02
+Coata|21|-15.57|-69.95
+Coayllo|15|-12.73|-76.47
+Cocabamba||-6.60|-78.02
+Cocachacra|3|-17.09|-71.76
+Cocachacra|15|-11.91|-76.54
+Cocas|8|-13.28|-75.37
+Cochabamba|1|-9.49|-77.86
+Cochabamba|5|-6.47|-78.89
+Cochabamba|9|-9.09|-76.84
+Cochamal||-6.41|-77.58
+Cochamarca|15|-10.86|-77.13
+Cochapetí|1|-9.99|-77.65
+Cocharcas|2|-13.61|-73.74
+Cochas|11|-11.66|-75.10
+Cochas|15|-12.30|-76.16
+Coishco|1|-9.02|-78.62
+Cojata|21|-15.02|-69.37|1
+Colasay|5|-5.98|-79.07
+Colca|4|-13.71|-74.03
+Colca|11|-12.32|-75.22
+Colcabamba|1|-9.59|-77.81
+Colcabamba|2|-14.01|-73.25
+Colcabamba|8|-12.41|-74.68
+Colcamar||-6.30|-77.97
+Colcha|7|-13.85|-71.80
+Collonce||-6.28|-78.21
+Colonia|15|-12.63|-75.89
+Colpas|9|-10.27|-76.41
+Colquemarca|7|-14.28|-72.04
+Colquepata|7|-13.36|-71.67
+Colta|4|-15.16|-73.29
+Comas|11|-11.72|-75.08
+Combapata|7|-14.10|-71.43
+Conayca|8|-12.52|-75.01
+Concepción|4|-13.53|-73.87
+Concepción|11|-11.92|-75.31
+Conchamarca|9|-10.04|-76.22
+Conchán|5|-6.44|-78.66
+Concho|11|-11.73|-75.57
+Conchopata|7|-14.47|-71.20
+Conchucos|1|-8.27|-77.85
+Concordia|16|-4.57|-74.78
+Condoroma|7|-15.30|-71.14
+Conduriri|21|-16.62|-69.71
+Congalla|8|-12.96|-74.49
+Congas|1|-10.34|-77.44
+Conima|21|-15.46|-69.44
+Cono Norte (Provincia de Arequipa)|3|-16.32|-71.58
+Contamana|16|-7.33|-75.02
+Contumazá|5|-7.37|-78.81
+Copa|1|-10.37|-77.49
+Copa|15|-10.39|-77.08
+Copani|21|-16.40|-69.04|1
+Coporaque|3|-15.63|-71.65
+Coporaque|7|-14.80|-71.53
+Coracora|4|-15.03|-73.78
+Corani|21|-13.87|-70.60
+Corculla|4|-15.26|-73.20
+Córdova|8|-14.04|-75.18
+Corire|3|-16.22|-72.47
+Coris|1|-9.83|-77.75
+Corongo|1|-8.58|-77.92
+Corpanqui|1|-10.29|-77.20
+Cospán|5|-7.43|-78.54
+Cotabambas|2|-13.75|-72.36
+Cotahuasi|3|-15.21|-72.89
+Cotaparaco|1|-9.99|-77.59
+Cotaruse|2|-14.42|-73.21
+Coviriali|11|-11.29|-74.63
+Coya|7|-13.39|-71.90
+Coyllurqui|2|-13.84|-72.43
+Crucero|21|-14.36|-70.02
+Cruz Blanca|15|-11.10|-77.59
+Cuchumbaya|18|-16.75|-70.69
+Cuenca|8|-12.43|-75.04
+Cuispes||-5.92|-77.93
+Cujillo|5|-6.12|-78.53
+Cullcuyre|7|-14.09|-71.33
+Cullhuas|11|-12.22|-75.17
+Cumba||-5.93|-78.66
+Cuñumbuqui|22|-6.51|-76.48
+Cupi|21|-14.91|-70.87
+Curahuasi|2|-13.55|-72.70
+Curasco|2|-14.06|-72.57
+Curgos|12|-7.86|-77.94
+Curibaya|23|-17.38|-70.33
+Curimaná|25|-8.43|-75.15
+Curpahuasi|2|-14.06|-72.67
+Cusca|1|-8.51|-77.86
+Cusco|7|-13.53|-71.97
+Cusco|22|-7.26|-76.48
+Cusipata|7|-13.91|-71.50
+Cutervo|5|-6.37|-78.85
+Cuyocuyo|21|-14.47|-69.54
+Daguas||-6.23|-77.74
+Desaguadero|21|-16.57|-69.04|1
+Deustua|21|-15.64|-70.35
+Dos Pueblos|20|-5.45|-80.77
+Duraznopampa||-6.59|-77.81
+Echarate|7|-12.74|-72.62
+El Algarrobal|18|-17.62|-71.27
+El Alto|20|-4.27|-81.22
+El Cardo|3|-16.60|-72.73
+El Carmen|10|-13.50|-76.06
+El Descanso|7|-14.53|-71.31
+El Ingenio|10|-14.65|-75.06
+El Mantaro|11|-11.82|-75.39
+El Parco District||-5.62|-78.48
+El Pedregal|3|-16.36|-72.19
+El Porvenir|12|-8.08|-79.00
+El Prado|5|-7.03|-79.01
+El Rosario|11|-11.79|-75.67
+El Tambo|11|-12.07|-75.22
+El Triunfo ( El Cruce)|3|-16.49|-71.85
+Encañada|5|-7.08|-78.34
+Estación de Pucará|21|-15.03|-70.34
+Estique|23|-17.54|-70.02
+Estique Pampa|23|-17.54|-70.03
+Eten|13|-6.91|-79.86
+Ferreñafe|13|-6.64|-79.79
+Florida ( Pomacochas)||-5.83|-77.97
+Fonavi|10|-14.03|-75.74
+Frias|20|-4.93|-79.95
+Genaro Herrera|16|-4.91|-73.67
+Gorgor|15|-10.58|-77.03
+Gorgorillo|1|-10.34|-77.13
+Goyllarisquizga|19|-10.47|-76.41
+Granada||-6.10|-77.63
+Guadalupe|10|-13.99|-75.77
+Guadalupe|12|-7.25|-79.48
+Guadalupito|12|-8.95|-78.62
+Guzmango|5|-7.38|-78.90
+Habana|22|-6.08|-77.09
+Hacienda Huancane|21|-15.82|-70.89
+Hacienda Pucala|13|-6.78|-79.60
+Haquira|2|-14.21|-72.19
+Hongos|15|-12.81|-75.77
+Honoria|9|-8.77|-74.71
+Horacio Zeballos Gamez|3|-16.49|-71.51
+Huabal|5|-5.61|-78.90
+Huacachi|1|-9.32|-76.94
+Huacaña|4|-14.17|-73.89
+Huacapampa|5|-6.93|-78.13
+Huacar|9|-10.16|-76.24
+Huacaschuque|1|-8.31|-78.00
+Huacaybamba|9|-9.04|-76.95
+Huaccana|2|-13.39|-73.69
+Huacchis|1|-9.20|-76.79
+Huachac|11|-12.02|-75.34
+Huachis|1|-9.41|-77.10
+Huacho|15|-11.12|-77.61
+Huachocolpa (Provincia de Huancavelica)|8|-13.03|-74.95
+Huachocolpa (Provincia de Tayacaja)|8|-12.05|-74.59
+Huachón|19|-10.64|-75.95
+Huachos|8|-13.22|-75.53
+Huac Huas|4|-14.13|-74.94
+Huacllán|1|-9.80|-77.68
+Huacrachuco|9|-8.65|-77.08
+Huacrapuquio|11|-12.17|-75.22
+Hualgayoc|5|-6.76|-78.61
+Hualhuas|11|-11.97|-75.25
+Huallanca (Provincia de Bolognesi)|1|-9.90|-76.94
+Huallanca (Provincia de Huaylas)|1|-8.82|-77.86
+Huallhua|4|-12.42|-74.49
+Hualmay|15|-11.10|-77.61
+Huamachuco|12|-7.80|-78.07
+Huamali|11|-11.81|-75.42
+Huamancaca Chico|11|-12.08|-75.25
+Huamanguilla|4|-13.01|-74.17
+Huamanquiquia|4|-13.73|-74.27
+Huamantanga|15|-11.50|-76.75
+Huamatambo|8|-13.09|-75.68
+Huambalpa|4|-13.75|-73.93
+Huambo||-6.43|-77.54
+Huambo|3|-15.73|-72.11
+Huambos|5|-6.45|-78.96
+Huampara|15|-12.35|-76.18
+Huanca|3|-16.03|-71.88
+Huancabamba|2|-13.73|-73.35
+Huancabamba|19|-10.35|-75.53
+Huancabamba|20|-5.24|-79.45
+Huancán|11|-12.11|-75.22
+Huancané|21|-15.20|-69.76
+Huancaní|11|-11.86|-75.41
+Huancano|10|-13.60|-75.62
+Huancapallac|9|-9.89|-76.41
+Huancapi|4|-13.76|-74.07
+Huancarama|2|-13.65|-73.09
+Huancarane|7|-13.50|-71.65
+Huancaray|2|-13.76|-73.53
+Huancaraylla|4|-13.72|-74.10
+Huancarqui|3|-16.10|-72.47
+Huancas||-6.17|-77.86
+Huancaspata|12|-8.46|-77.30
+Huancavelica|8|-12.79|-74.97
+Huancaya|15|-12.20|-75.80
+Huancayo|11|-12.07|-75.21
+Huanchaco|12|-8.08|-79.12
+Huanchaquito Alto|12|-8.09|-79.10
+Huanchay (Ocros)|1|-10.53|-77.42
+Huanchay (Provincia de Huaraz)|1|-9.73|-77.83
+Huancullani|21|-16.63|-69.32|1
+Huando|8|-12.56|-74.95
+Huandoval|1|-8.33|-77.97
+Huangala|20|-4.84|-80.60
+Huangascar|15|-12.90|-75.83
+Huanipaca|2|-13.49|-72.93
+Huanoquite|7|-13.68|-72.02
+Huanta|4|-12.93|-74.25
+Huantán|15|-12.46|-75.81
+Huántar|1|-9.45|-77.18
+Huanuara|23|-17.31|-70.32
+Huánuco|9|-9.93|-76.24
+Huanza|15|-11.66|-76.50
+Huaquirca|2|-14.34|-72.89
+Huaral|15|-11.49|-77.21
+Huarancante|3|-15.77|-71.46
+Huaranchal|12|-7.68|-78.45
+Huarango|5|-5.27|-78.78
+Huaraz|1|-9.53|-77.53
+Huari|1|-9.35|-77.17
+Huariaca|19|-10.44|-76.19
+Huaribamba|8|-12.28|-74.94
+Huarichancara|3|-15.64|-71.06
+Huaricolca|11|-11.51|-75.65
+Huaripampa|1|-8.95|-77.81
+Huaripampa|11|-11.81|-75.47
+Huarmaca|20|-5.57|-79.52
+Huarmey|1|-10.07|-78.15
+Huaro|7|-13.69|-71.64
+Huarocondo|7|-13.41|-72.21
+Huaros|15|-11.41|-76.58
+Huasahuasi|11|-11.27|-75.65
+Huasicancha|11|-12.33|-75.28
+Huasmín|5|-6.84|-78.25
+Huaso|12|-8.22|-78.41
+Huasta|1|-10.12|-77.15
+Huata|1|-9.02|-77.86
+Huata|21|-15.62|-69.97
+Huatasani|21|-15.06|-69.80
+Huaura|15|-11.07|-77.60
+Huayacundo Arma|8|-13.53|-75.31
+Huayán|1|-9.88|-77.71
+Huayana|2|-14.05|-73.61
+Huayhuay|11|-11.72|-75.91
+Huaylas|1|-8.87|-77.89
+Huaylillas|12|-8.19|-77.34
+Huayllabamba|1|-8.54|-77.57
+Huayllabamba|7|-13.34|-72.07
+Huayllacayán|1|-10.24|-77.44
+Huayllahuara|8|-12.41|-75.18
+Huayllán|1|-8.86|-77.44
+Huayllapampa|1|-10.06|-77.54
+Huayllati|2|-13.93|-72.48
+Huayllay|19|-11.00|-76.36
+Huayllay Grande|8|-12.94|-74.70
+Huayllo|2|-14.13|-73.27
+Huayna Alcalde|7|-14.27|-71.10
+Huayrapata|21|-15.32|-69.34|1
+Huayucachi|11|-12.14|-75.22
+Huepetuhe|17|-12.99|-70.53
+Huertas|11|-11.76|-75.47
+Huicungo|22|-7.32|-76.78
+Huipoca|25|-8.98|-75.45
+Humay|10|-13.72|-75.89
+Huyro|7|-13.01|-72.55
+Iberia|16|-5.67|-74.15
+Iberia|17|-11.41|-69.49
+Ica|10|-14.08|-75.73
+Ichocán|5|-7.37|-78.13
+Ichuña|18|-16.14|-70.54
+Ichupampa|3|-15.65|-71.69
+Ihuari|15|-11.19|-76.95
+Ilabaya|23|-17.42|-70.51
+Ilave|21|-16.08|-69.67
+Ilo|18|-17.63|-71.34
+Imperial|15|-13.06|-76.35
+Inahuaya|16|-7.15|-75.28
+Iñapari|17|-10.95|-69.58|5
+Incahuasi|13|-6.24|-79.32
+Inchupalla|21|-15.01|-69.68
+Incuyo|4|-15.25|-73.57
+Independencia|10|-13.70|-76.03
+Independencia|15|-11.99|-77.05
+Indiana|16|-3.50|-73.05
+Ingenio|11|-11.89|-75.27
+Inguilpata||-6.24|-77.96
+Iparia|25|-9.31|-74.44
+Iquipi|3|-15.94|-73.13
+Iquitos|16|-3.75|-73.25
+Iray|3|-15.85|-72.63
+Iscos|11|-12.10|-75.29
+Iscozacín|19|-10.19|-75.15
+Islandia|16|-4.35|-70.04|2
+Islay (Matarani)|3|-17.00|-72.10
+Izcuchaca|8|-12.50|-75.00
+Jacas Grande|9|-9.54|-76.74
+Jacobo Hunter|3|-16.44|-71.55
+Jaén|5|-5.71|-78.81
+Jamalca||-5.87|-78.26
+Jangas|1|-9.40|-77.58
+Janjaillo|11|-11.76|-75.61
+Jaquí|3|-15.48|-74.44
+Jardin|4|-13.16|-74.21
+Jarpa|11|-12.13|-75.44
+Jatun Orcochiri|3|-15.75|-71.35
+Jauja|11|-11.78|-75.50
+Jayanca|13|-6.39|-79.82
+Jayobamba|7|-14.09|-71.34
+Jayune|3|-15.56|-71.30
+Jeberos|16|-5.28|-76.28
+Jepelacio|22|-6.12|-76.95
+Jesús|5|-7.25|-78.38
+Jesus Maria|15|-12.07|-77.04
+Jilili|20|-4.58|-79.80
+Jimbe|1|-9.01|-78.14
+Jircan|9|-9.25|-76.72
+Jivia|9|-10.02|-76.68
+José Leonardo Ortiz|13|-6.74|-79.85
+Juan Guerra|22|-6.58|-76.33
+Juanjuí|22|-7.18|-76.73
+Jucul|15|-10.95|-76.75
+Julcamarca|8|-13.01|-74.44
+Julcan|11|-11.76|-75.44
+Juli|21|-16.22|-69.45
+Juliaca|21|-15.50|-70.13
+Junín|11|-11.16|-75.99
+Kelluyo|21|-16.73|-69.25|1
+Kimbiri|4|-12.62|-73.79
+Kishuara|2|-13.69|-73.12
+La Arena|20|-5.35|-80.71
+La Banda|22|-6.49|-76.34
+La Breita|20|-4.26|-80.89
+Lacabamba|1|-8.26|-77.90
+La Caleta Culebras|1|-9.95|-78.23
+La Capilla|18|-16.76|-71.18
+Lachaqui|15|-11.55|-76.63
+La Coipa|5|-5.39|-78.91
+La Cuesta|12|-7.92|-78.70
+La Curva|3|-17.14|-71.82
+La Esmeralda|8|-12.68|-74.59
+La Esperanza|5|-6.59|-78.90
+La Esperanza|12|-8.08|-79.04
+La Esperanza|23|-17.99|-70.25
+La Florida|5|-6.87|-79.12
+La Grama|5|-7.46|-78.13
+Lagunas|16|-5.23|-75.68
+Lagunas|20|-4.79|-79.84
+La Huaca|20|-4.91|-80.96
+Lahuaytambo|15|-12.10|-76.40
+La Jalca||-6.49|-77.82
+Lajas|5|-6.56|-78.73
+La Joya|3|-16.42|-71.82
+La Legua - San Jacinto|20|-5.24|-80.66
+La Libertad|3|-16.38|-71.57
+La Libertad de Pallán|5|-6.72|-78.28
+Lamas|22|-6.42|-76.53
+La Matanza|20|-5.21|-80.09
+Lamay|7|-13.36|-71.92
+Lambayeque|13|-6.70|-79.91
+Lambrama|2|-13.87|-72.77
+La Merced|1|-9.74|-77.62
+La Merced|8|-12.79|-74.36
+La Merced|11|-11.06|-75.34
+La Molina|15|-12.08|-76.95
+La Morada|9|-8.79|-76.25
+Lampa|4|-15.18|-73.35
+Lampa|21|-15.35|-70.37
+Lampian|15|-11.24|-76.84
+Lamud||-6.14|-77.95
+Langa|15|-12.13|-76.42
+Langui|7|-14.43|-71.27
+Lanlacuni Bajo|21|-13.44|-70.40
+La Oroya|11|-11.52|-75.90
+La Pampa|1|-8.66|-77.90
+La Pampa|3|-16.61|-72.70
+La Peca||-5.61|-78.44
+La Pradera|13|-6.78|-79.89
+La Ramada|5|-6.25|-78.58
+Laramarca|8|-13.95|-75.04
+Laramate|4|-14.29|-74.84
+Laraos (Provincia de Huarochirí)|15|-11.66|-76.54
+Laraos (Provincia de Yauyos)|15|-12.35|-75.79
+Laraqueri|21|-16.13|-70.05
+Laredo|12|-8.09|-78.96
+Lares|7|-13.10|-72.04
+Lari|3|-15.62|-71.77
+Laria|8|-12.56|-75.04
+La Rinconada|21|-14.63|-69.45
+La Rinconada Ana Maria (La Rinconada)|21|-14.63|-69.45
+La Sacilia|5|-6.01|-78.70
+Las Lomas|20|-4.65|-80.25
+Las Nazarenas|4|-13.15|-74.22
+Las Palmas|9|-9.38|-76.01
+Las Pirias|5|-5.63|-78.85
+Las Yaras|23|-17.86|-70.56
+La Tinguiña|10|-14.04|-75.70
+La Unión|9|-9.83|-76.80
+La Unión|20|-5.40|-80.74
+Laylla|11|-11.38|-74.59
+Layo|7|-14.49|-71.16
+Ledoy|22|-7.13|-76.65
+Leticia|11|-11.38|-75.75
+Levanto||-6.31|-77.90
+Licupis|5|-6.42|-79.24
+Lima|14|-12.04|-77.03
+Lima Pampa|7|-14.09|-71.34
+Limatambo|7|-13.48|-72.44
+Limbani|21|-14.15|-69.69
+Limoncarro|12|-7.30|-79.42
+Lincha|15|-12.80|-75.67
+Lircay|8|-13.00|-74.72
+Livitaca|7|-14.31|-71.69
+Llacanora|5|-7.19|-78.43
+Llaclla|1|-10.30|-77.15
+Llacllin|1|-10.07|-77.62
+Llalli|21|-14.93|-70.88
+Llama|1|-8.92|-77.30
+Llama|5|-6.51|-79.12
+Llapa|5|-6.98|-78.81
+Llapo|1|-8.51|-78.04
+Llata (Provincia de Huamalíes)|9|-9.42|-76.78
+Llauta|4|-14.24|-74.92
+Llipa|1|-10.38|-77.21
+Llipata|10|-14.56|-75.21
+Llochegua|4|-12.41|-73.91
+Llocllapampa|11|-11.82|-75.62
+Llongasora|3|-15.64|-71.30
+Lloque|18|-16.33|-70.73
+Lluchubamba|5|-7.52|-77.97
+Llusco|7|-14.34|-72.11
+Lluta|3|-16.01|-72.01
+Lobitos|20|-4.46|-81.28
+Locroja|8|-12.74|-74.44
+Locumba|23|-17.61|-70.76
+Longar||-6.39|-77.55
+Longotea|12|-7.07|-77.92
+Longuita||-6.41|-77.97
+Lonya Chico||-6.23|-77.96
+Lonya Grande||-6.09|-78.42
+Los Aquijes|10|-14.10|-75.69
+Los Baños del Inca|5|-7.16|-78.46
+Los Organos|20|-4.18|-81.12
+Los Palos|23|-18.29|-70.44
+Lucanas|4|-14.62|-74.23
+Lucma|1|-8.92|-77.41
+Lucma|7|-13.05|-72.94
+Lucma|12|-7.64|-78.55
+Lucmapampa|5|-6.94|-78.09
+Lucre|2|-13.95|-73.23
+Lucre|7|-13.64|-71.74
+Luricocha|4|-12.90|-74.27
+Luya||-6.16|-77.95
+Maca|3|-15.64|-71.77
+Macachacra|4|-12.98|-74.20
+Macari|21|-14.77|-70.90
+Macate|1|-8.76|-78.06
+Machaguay|3|-15.65|-72.51
+Mache|12|-8.03|-78.54
+Machupicchu|7|-13.16|-72.52
+Macusani|21|-14.08|-70.43
+Madean|15|-12.94|-75.78
+Madrigal|3|-15.61|-71.81
+Magdalena||-6.37|-77.90
+Magdalena|5|-7.25|-78.66
+Maino||-6.34|-77.88
+Mala|15|-12.66|-76.63
+Malvas|1|-9.93|-77.66
+Mamara|2|-14.23|-72.59
+Mañazo|21|-15.80|-70.33
+Máncora|20|-4.11|-81.05
+Mancos|1|-9.19|-77.71
+Mangas|1|-10.37|-77.10
+Manta|8|-12.62|-75.21
+Manuel Antonio Mesones Muro|13|-6.64|-79.74
+Mara|2|-14.09|-72.10
+Maranganí|7|-14.36|-71.17
+Maranura|7|-12.96|-72.66
+Maras|7|-13.34|-72.16
+Maray|15|-10.94|-76.83
+Marca|1|-10.09|-77.47
+Marcabal|12|-7.70|-78.03
+Marcabamba|4|-15.15|-73.34
+Marcaja|21|-16.23|-68.97|1
+Marcapata|7|-13.59|-70.97
+Marcapomacocha|11|-11.41|-76.34
+Marcará|1|-9.32|-77.60
+Marcas|8|-12.89|-74.40
+Marcavelica|20|-4.88|-80.71
+Marco|11|-11.74|-75.56
+Margos|9|-10.01|-76.52
+Mariano Melgar|3|-16.40|-71.50
+Marias|9|-9.61|-76.71
+Mariatana|15|-12.25|-76.33
+Mariposa|11|-11.41|-74.75
+Mariscal Cáceres (Provincia de Huancavelica)|8|-12.53|-74.93
+Mariscal Cáceres (Provincia de Tayacaja)|8|-12.39|-74.86
+Masin|1|-9.37|-77.10
+Masisea|25|-8.61|-74.30
+Masma|11|-11.79|-75.43
+Masma Chicche|11|-11.79|-75.38
+Massiapo|21|-14.09|-69.24|1
+Matacoto|1|-9.18|-77.75
+Matahuasi|11|-11.89|-75.34
+Matalaque|18|-16.48|-70.83
+Matapalo|24|-3.68|-80.20
+Matará|5|-7.25|-78.26
+Matucana|15|-11.85|-76.40
+Mayocc|8|-12.81|-74.39
+Mazamari|11|-11.33|-74.53
+Mazo Cruz|21|-16.74|-69.72
+Mazuko|17|-13.10|-70.37
+Mejía|3|-17.10|-71.91
+Mendoza||-6.39|-77.48
+Milpuc||-6.49|-77.44
+Minas de Marcona|10|-15.21|-75.11
+Miracosta|5|-6.40|-79.28
+Miraflores|3|-16.40|-71.52
+Miraflores|9|-9.49|-76.82
+Miraflores (Lima)|15|-12.11|-77.03
+Miraflores (Provincia de Yauyos)|15|-12.27|-75.85
+Miramar|12|-8.18|-78.99
+Mirgas|1|-9.08|-77.09
+Moche|12|-8.17|-79.01
+Mochumí|13|-6.54|-79.86
+Mocupe|13|-6.99|-79.62
+Moho|21|-15.35|-69.50
+Molino|9|-9.91|-76.02
+Molinos|11|-11.74|-75.45
+Mollebamba|2|-14.43|-72.91
+Mollebaya|3|-16.49|-71.47
+Mollendo|3|-17.02|-72.01
+Mollepampa|8|-13.30|-75.40
+Mollepata|7|-13.51|-72.53
+Mollepata|12|-8.19|-77.96
+Monobamba|11|-11.36|-75.33
+Monsefú|13|-6.87|-79.87
+Monte Israel|16|-3.88|-71.44
+Montero|20|-4.63|-79.83
+Montevideo||-6.62|-77.82
+Moquegua|18|-17.20|-70.94
+Morales|22|-6.48|-76.38
+Morcolla|4|-14.11|-73.87
+Moro|1|-9.14|-78.18
+Morococha|11|-11.59|-76.06
+Mórrope|13|-6.54|-80.01
+Morropón|20|-5.19|-79.97
+Mosca|9|-10.34|-76.29
+Mosoc Cancha|7|-14.29|-71.09
+Mosoc Llacta|7|-14.12|-71.47
+Motupe|13|-6.15|-79.71
+Moya|8|-12.42|-75.15
+Moyobamba|22|-6.03|-76.97
+Mucllo|11|-11.62|-75.09
+Muñani|21|-14.77|-69.95
+Mungui|3|-15.18|-72.91
+Muqui|11|-11.83|-75.43
+Muquiyauyo|11|-11.81|-75.45
+Musga|1|-8.91|-77.34
+Ñahuimpuquio|8|-12.33|-75.07
+Namballe|5|-5.00|-79.09
+Namora|5|-7.20|-78.33
+Nanchoc|5|-6.96|-79.24
+Naranjillo|9|-9.25|-75.99
+Naranjos|22|-5.74|-77.50
+Nauta|16|-4.51|-73.58
+Naván|15|-10.84|-77.01
+Navarro|22|-6.33|-75.75
+Nazca|10|-14.83|-74.94
+Negritos|20|-4.65|-81.30
+Nepeña|1|-9.17|-78.36
+Nicasio|21|-15.24|-70.26
+Niepos|5|-6.93|-79.13
+Ninabamba|5|-6.65|-78.79
+Ninacaca|19|-10.85|-76.12
+Nueva Arica|13|-6.87|-79.34
+Nueva Cajamarca|22|-5.94|-77.31
+Nueva Requena|25|-8.31|-74.86
+Nuevo Imperial|15|-13.08|-76.32
+Nuevo Lima|22|-7.10|-76.47
+Nuevo Occoro|8|-12.59|-75.02
+Nuevo Progreso|9|-8.45|-76.32
+Nuevo Sullana|20|-4.92|-80.73
+Nuñoa|21|-14.48|-70.64
+Obas|9|-9.80|-76.67
+Ocaña|4|-14.40|-74.82
+Ocobamba|2|-13.48|-73.56
+Ocobamba|7|-12.87|-72.45
+Ocoña|3|-16.43|-73.11
+Ocongate|7|-13.63|-71.39
+Ocoruro|7|-15.05|-71.13
+Ocoyo|8|-14.01|-75.02
+Ocros|1|-10.40|-77.40
+Ocros|4|-13.39|-73.92
+Ocucaje|10|-14.35|-75.67
+Ocuviri|21|-15.11|-70.91
+Ollachea|21|-13.79|-70.47
+Ollantaytambo|7|-13.26|-72.26
+Olleros||-6.05|-77.65
+Olleros|1|-9.67|-77.47
+Olmos|13|-5.98|-79.75
+Olto||-6.10|-77.96
+Omacha|7|-14.07|-71.74
+Omas|15|-12.52|-76.28
+Omate|18|-16.68|-70.98
+Omia||-6.47|-77.40
+Ondores|11|-11.08|-76.15
+Ongoy|2|-13.40|-73.67
+Orcopampa|3|-15.27|-72.34
+Orcotuna|11|-11.97|-75.31
+Orellana|16|-6.90|-75.17
+Oronccoy|4|-13.38|-73.44
+Oropesa|2|-14.26|-72.56
+Oropesa|7|-13.59|-71.76
+Orurillo|21|-14.73|-70.51
+Otoca|4|-14.49|-74.69
+Otuzco|12|-7.90|-78.58
+Oxamarca|5|-7.04|-78.07
+Oxapampa|19|-10.58|-75.40
+Oyolo|4|-15.18|-73.19
+Oyón|15|-10.67|-76.77
+Oyotún|13|-6.84|-79.30
+Paca|11|-11.71|-75.52
+Pacaipampa|20|-5.00|-79.67
+Pacanga|12|-7.17|-79.50
+Pacapausa|4|-14.95|-73.37
+Pacaraos|15|-11.19|-76.65
+Pacasmayo|12|-7.40|-79.57
+Pacaycasa|4|-13.06|-74.21
+Paccaritambo|7|-13.76|-71.96
+Paccha|5|-6.50|-78.42
+Paccha (Provincia de Jauja)|11|-11.85|-75.51
+Paccha (Provincia de Yauli)|11|-11.47|-75.96
+Paccha Huallhua|4|-13.85|-73.88
+Paccho|15|-10.96|-76.93
+Pachaconas|2|-14.22|-73.02
+Pachamarca|8|-12.52|-74.53
+Pachas|9|-9.71|-76.77
+Pachía|23|-17.90|-70.15
+Pachiza|22|-7.30|-76.77
+Paclas||-6.06|-77.98
+Pacobamba|2|-13.62|-73.09
+Pacocha|18|-17.65|-71.34
+Pacora|13|-6.43|-79.84
+Pacucha|2|-13.61|-73.34
+Paico|4|-14.04|-73.64
+Paiján|12|-7.73|-79.30
+Paimas|20|-4.63|-79.94
+Paita|20|-5.09|-81.11
+Pajarillo|22|-7.18|-76.69
+Palca|11|-11.35|-75.57
+Palca|21|-15.24|-70.60
+Palca|23|-17.78|-69.96
+Palcamayo|11|-11.29|-75.77
+Palco|4|-14.41|-74.65
+Palianñuñas|11|-12.04|-75.19
+Pallanchacra|19|-10.42|-76.24
+Pallasca|1|-8.25|-78.00
+Pallca|8|-12.66|-74.98
+Palmapampa|4|-12.77|-73.66
+Palpa|10|-14.53|-75.19
+Palpacachi|2|-13.87|-72.51
+Paltashaco|20|-5.10|-79.89
+Pampa Cangallo|4|-13.56|-74.20
+Pampachacra|1|-8.90|-77.25
+Pampachiri|2|-14.19|-73.54
+Pampacolca|3|-15.71|-72.57
+Pampa de Tate|10|-14.15|-75.69
+Pampa Hermosa|16|-7.20|-75.30
+Pampahuasi|10|-14.10|-75.48
+Pampamarca|7|-14.15|-71.46
+Pampamarca|9|-9.71|-76.70
+Pamparomas|1|-9.07|-77.98
+Pampas (Provincia de Huaraz)|1|-9.67|-77.83
+Pampas (Provincia de Pallasca)|1|-8.20|-77.90
+Pampas|4|-13.23|-73.89
+Pampas|8|-12.40|-74.87
+Pampas Chico|1|-10.12|-77.40
+Pampas Grande|1|-9.66|-77.83
+Panao|9|-9.90|-75.99
+Pancan|11|-11.75|-75.49
+Pangoa|7|-12.12|-73.00
+Pantoja|16|-0.96|-75.18|4
+Papaplaya|22|-6.21|-75.78
+Papayal (Provincia de Contralmirante Villar)|24|-4.08|-80.74
+Papayal (Provincia de Zarumilla)|24|-3.57|-80.23
+Paracas|10|-13.87|-76.27
+Paragsha- San Andres - Jose Carlos Mariategui|19|-10.67|-76.27
+Paramonga|15|-10.67|-77.83
+Pararca|4|-15.22|-73.46
+Pararín|1|-10.05|-77.65
+Paras|4|-13.55|-74.63
+Paratia|21|-15.45|-70.60
+Parco|11|-11.80|-75.54
+Parcona|10|-14.04|-75.70
+Parcoy|12|-8.04|-77.48
+Pariacoto|1|-9.56|-77.89
+Parinari|16|-4.57|-74.43
+Parobamba|1|-8.70|-77.43
+Paruro|7|-13.76|-71.85
+Pasaraya|22|-6.77|-76.81
+Patambuco|21|-14.36|-69.62
+Pátapo|13|-6.73|-79.64
+Pataypampa|2|-14.18|-72.67
+Pativilca|15|-10.70|-77.78
+Paucamarca|5|-7.27|-78.16
+Paucar|19|-10.37|-76.45
+Paucarbamba|8|-12.55|-74.53
+Paucarbamba|9|-9.94|-76.22
+Paucarbambilla|8|-12.73|-74.48
+Paucarcolla|21|-15.74|-70.06
+Paucarpata|3|-16.43|-71.50
+Paucartambo|7|-13.32|-71.59
+Paucartambo|19|-10.77|-75.81
+Paucas|1|-9.15|-76.90
+Pausa|4|-15.28|-73.35
+Pazos|8|-12.26|-75.07
+Pebas|16|-3.33|-71.86
+Pedro Ruiz Gallo||-5.95|-77.98
+Pelejo|22|-6.22|-75.82
+Perené|11|-10.95|-75.23
+Phara|21|-14.15|-69.67
+Pías|12|-7.87|-77.55
+Pichari|7|-12.50|-73.82
+Pichigua|7|-14.68|-71.42
+Pichihua|2|-14.15|-73.17
+Pichirhua|2|-13.86|-73.07
+Pichos|8|-12.24|-74.94
+Picota|22|-6.92|-76.33
+Picsi|13|-6.72|-79.77
+Pilchaca|8|-12.40|-75.08
+Pilcomayo|1|-9.05|-77.81
+Pilcomayo|11|-12.05|-75.25
+Pilcuyo|21|-16.11|-69.55
+Pillcopata|7|-13.07|-71.17
+Pillpinto|7|-13.95|-71.76
+Pilluana|22|-6.78|-76.29
+Pilpichaca|8|-13.33|-74.98
+Pimentel|13|-6.84|-79.93
+Pimpingos|5|-6.06|-78.76
+Pinra|9|-8.92|-77.02
+Pinto Recodo|22|-6.38|-76.60
+Pión|5|-6.16|-78.48
+Pira|1|-9.58|-77.71
+Pirca|15|-11.23|-76.66
+Pisac|7|-13.42|-71.85
+Pisco|10|-13.71|-76.21
+Piscoyacu|22|-6.98|-76.77
+Pitumarca|7|-13.98|-71.42
+Piura|20|-5.18|-80.66
+Pizacoma|21|-16.91|-69.37|1
+Platería|21|-15.95|-69.83
+Pocohuanca|2|-14.22|-73.09
+Pocollay|23|-18.00|-70.22
+Pocsi|3|-16.52|-71.39
+Polobaya|3|-16.57|-71.37
+Pólvora|22|-7.91|-76.67
+Pomabamba|1|-8.83|-77.47
+Pomabamba|4|-13.60|-74.24
+Pomacancha|11|-11.74|-75.62
+Pomacanchi|7|-14.03|-71.57
+Pomacocha|2|-14.08|-73.59
+Pomacocha|8|-12.87|-74.53
+Pomahuaca|5|-5.93|-79.23
+Pomalca|13|-6.77|-79.78
+Pomata|21|-16.27|-69.29|1
+Pongo de Caynarachi|22|-6.33|-76.28
+Ponto|1|-9.33|-77.00
+Poroto|12|-8.01|-78.77
+Poroy|7|-13.50|-72.04
+Posic|22|-6.01|-77.16
+Potoni|21|-14.39|-70.11
+Pozuzo|19|-10.07|-75.53
+Progreso|2|-14.07|-72.48
+Providencia||-6.30|-78.24
+Pucacaca|22|-6.85|-76.34
+Pucallpa|25|-8.38|-74.55
+Pucara|3|-15.98|-71.46
+Pucará|5|-6.04|-79.13
+Pucará|11|-12.17|-75.15
+Pucará|21|-15.04|-70.37
+Pucayacu|9|-8.75|-76.12
+Pucusana|15|-12.48|-76.80
+Pucyura|7|-13.48|-72.11
+Pueblo Libre|1|-9.11|-77.80
+Pueblo Nuevo|9|-9.08|-76.06
+Pueblo Nuevo|10|-14.13|-75.71
+Pueblo Nuevo|12|-7.19|-79.52
+Pueblo Nuevo|13|-5.72|-79.88
+Pueblo Nuevo|18|-17.61|-71.34
+Puente Viru|12|-8.43|-78.78
+Puerto Callao|25|-8.36|-74.57
+Puerto Casma|1|-9.46|-78.38
+Puerto de Lomas|3|-15.57|-74.85
+Puerto Galilea||-4.02|-77.76
+Puerto Inca|9|-9.38|-74.97
+Puerto Maldonado|17|-12.59|-69.20|1
+Puerto Ocopa|11|-11.14|-74.31
+Puerto Rico|22|-6.99|-76.42
+Puerto Rosario de Laberinto|17|-12.72|-69.59
+Puerto San Antonio|8|-12.22|-74.49
+Puerto Santa|1|-8.99|-78.65
+Pujocucho|23|-17.15|-70.36
+Pullo|4|-15.21|-73.83
+Pumahuasi|9|-9.18|-75.95
+Punchao|9|-9.46|-76.82
+Puno|21|-15.84|-70.02
+Puños|9|-9.50|-76.88
+Punta de Bombón|3|-17.17|-71.79
+Punta Hermosa|15|-12.33|-76.82
+Puquina|18|-16.62|-71.18
+Puquio|4|-14.70|-74.13
+Pusi|21|-15.44|-69.93
+Putina (Moho)|21|-15.48|-69.43
+Putina (San Antonio De Putina)|21|-14.92|-69.87
+Putina Punco|21|-14.11|-69.05|1
+Puyca|3|-15.06|-72.69
+Qquea|7|-14.18|-71.36
+Quebrada Honda|7|-12.68|-72.28
+Quehue|7|-14.38|-71.45
+Quellouno|7|-12.64|-72.56
+Quequeña|3|-16.56|-71.45
+Querco|8|-13.98|-74.98
+Querecotillo|20|-4.84|-80.65
+Querobamba|4|-14.01|-73.84
+Querocotillo|5|-6.27|-79.04
+Querocoto|5|-6.36|-79.03
+Queromarca|7|-14.18|-71.38
+Queropalca|9|-10.18|-76.80
+Quiaca|21|-14.42|-69.34|1
+Quicacha|3|-15.63|-73.80
+Quiches|1|-8.40|-77.49
+Quichuas|8|-12.47|-74.77
+Quichuay|11|-11.89|-75.29
+Quilahuani|23|-17.32|-70.26
+Quilca|3|-16.72|-72.43
+Quilcapuncu|21|-14.89|-69.73
+Quilcas|11|-11.94|-75.26
+Quilcata|4|-15.25|-73.45
+Quillabamba|7|-12.86|-72.69
+Quillo|1|-9.33|-78.04
+Quilmaná|15|-12.95|-76.38
+Quince Mil|7|-13.23|-70.75
+Quinistaquillas|18|-16.75|-70.88
+Quinjalca||-6.09|-77.68
+Quinocay|15|-12.37|-76.23
+Quiñota|7|-14.31|-72.14
+Quinua|4|-13.05|-74.14
+Quinuabamba|1|-8.70|-77.40
+Quiquijana|7|-13.82|-71.54
+Quiruvilca|12|-7.97|-78.20
+Quishuar|8|-12.24|-74.78
+Quito-Arma|8|-13.53|-75.33
+Quivilla|9|-9.60|-76.72
+Ragash|1|-8.53|-77.67
+Rahuapampa|1|-9.36|-77.08
+Raján|1|-10.39|-77.22
+Ramón Castilla|16|-4.26|-69.96|2
+Ranracancha|2|-13.53|-73.61
+Ranrahirca|1|-9.17|-77.72
+Rapayan|1|-9.21|-76.76
+Raquía|1|-10.16|-77.47
+Recuay|1|-9.72|-77.46
+Remanso|16|-2.41|-71.18|3
+Reque|13|-6.87|-79.82
+Requena|16|-5.06|-73.85
+Ricardo Palma|15|-11.92|-76.66
+Ricrán|11|-11.54|-75.52
+Río Blanco|2|-13.43|-73.82
+Río Grande|10|-14.52|-75.20
+Rioja|22|-6.06|-77.17
+Río Negro|11|-11.21|-74.66
+Rocchacc|2|-13.44|-73.60
+Rondocán|7|-13.78|-71.78
+Rondos|9|-9.98|-76.69
+Roque|22|-6.40|-76.80
+Rosario|8|-12.72|-74.58
+Rosaspata|21|-15.23|-69.53
+Rumisapa|22|-6.45|-76.47
+Sabaino|2|-14.31|-72.95
+Sabandia|3|-16.47|-71.50
+Sacanche|22|-7.07|-76.71
+Sachaca|3|-16.43|-71.57
+Sacsamarca|4|-13.94|-74.31
+Salamanca|3|-15.50|-72.83
+Salas|13|-6.27|-79.60
+Salaverry|12|-8.22|-78.98
+Salcabamba|8|-12.20|-74.78
+Salcahuasi|8|-12.10|-74.75
+Salinera Colán|20|-5.03|-81.07
+Salitral|20|-4.86|-80.68
+Sallique|5|-5.66|-79.32
+Salpo|12|-8.01|-78.61
+Salvación|17|-12.84|-71.36
+Sama Grande|23|-17.79|-70.50
+Samán|21|-15.29|-70.02
+Samanco|1|-9.26|-78.50
+Samegua|18|-17.18|-70.90
+Saña|13|-6.92|-79.58
+Sanachgan|1|-8.81|-77.28
+San Agustin|11|-11.99|-75.24
+San Agustin de Huayopampa|15|-11.35|-76.82
+San Alejandro|25|-8.83|-75.21
+San Andrés|10|-13.73|-76.22
+San Andrés de Cutervo|5|-6.24|-78.71
+San Antonio|2|-14.17|-72.62
+San Antonio|18|-17.22|-70.93
+San Antonio|22|-6.37|-76.35
+San Antonio de Cusicancha|8|-13.50|-75.29
+San Antonio de Esquilache|21|-16.10|-70.29
+San Antonio del Estrecho|16|-2.45|-72.67
+San Antonio de Ocopa|11|-11.84|-75.29
+San Antonio de Rancas|19|-10.69|-76.25
+Sañayca|2|-14.20|-73.35
+San Bartolo|15|-12.38|-76.78
+San Benito|5|-7.42|-78.93
+San Bernardino|5|-7.17|-78.83
+San Buenaventura|9|-8.77|-77.19
+San Buenaventura|15|-11.49|-76.66
+San Carlos||-5.97|-77.93
+San Clemente|10|-13.67|-76.15
+Sancos|4|-15.06|-73.95
+San Cristóbal|4|-14.74|-74.22
+San Cristobal de Jacas Chico|9|-9.89|-76.50
+Sandia|21|-14.32|-69.47
+San Felipe|5|-5.77|-79.31
+San Fernando|25|-8.40|-74.54
+San Fernano|22|-5.90|-77.27
+San Francisco|4|-12.62|-73.79
+San Francisco|25|-8.28|-74.64
+San Francisco De Borja|15|-12.09|-77.00
+San Francisco de Ravacayco|4|-15.00|-73.35
+San Francisco de Sangayaico|8|-13.80|-75.25
+Sangallaya|15|-12.17|-76.27
+Sangarará|7|-13.95|-71.60
+San Gregorio|3|-16.57|-72.72
+San Gregorio|5|-7.06|-79.10
+San Ignacio|5|-5.15|-79.00
+San Isidro|15|-12.10|-77.04
+San Jacinto|20|-4.84|-80.88
+San Jacinto|24|-3.64|-80.45
+San Javier de Alpabamba|4|-15.06|-73.32
+San Jerónimo|2|-13.65|-73.36
+San Jeronimo De Tunan|11|-11.96|-75.28
+San Joaquín|15|-12.28|-76.15
+San José|3|-16.62|-72.74
+San José|13|-6.74|-79.83
+San José|21|-14.68|-70.16
+San José|25|-8.34|-74.60
+San José del Alto|5|-5.47|-79.02
+San José de Lourdes|5|-5.11|-78.91
+San José de Quero|11|-12.09|-75.54
+San José de Secce|4|-12.77|-74.25
+San Jose De Sisa|22|-6.61|-76.69
+San José de Ushua|4|-15.22|-73.23
+San Juan|4|-14.66|-74.20
+San Juan|5|-7.29|-78.50
+San Juan|8|-13.20|-75.63
+San Juan|10|-15.37|-75.16
+San Juan (Provincia de Maynas)|16|-3.78|-73.28
+San Juan|25|-8.32|-74.60
+San Juan Bautista|4|-13.16|-74.22
+San Juan Bautista|10|-14.01|-75.74
+San Juan de Chacña|2|-13.92|-73.18
+San Juan de Cutervo|5|-6.16|-78.60
+San Juan de Cuturapi|21|-16.27|-69.18|1
+San Juan de Huirpacancha|8|-13.96|-75.24
+San Juan de Iris|15|-11.68|-76.52
+San Juan de Lanca|15|-11.88|-76.54
+San Juan de la Virgen|24|-3.63|-80.43
+San Juan del Oro|21|-14.22|-69.15|1
+San Juan de Rontoy|1|-9.18|-77.00
+San Juan de Salinas|21|-14.99|-70.11
+San Juan de Tantaranche|15|-12.11|-76.18
+San Juan de Virundo|2|-14.25|-72.68
+San Lorenzo|11|-11.85|-75.38
+San Lorenzo|16|-4.82|-76.60
+San Lorenzo|17|-11.45|-69.32|1
+San Lorenzo de Huachupama|15|-11.72|-76.59
+San Lorenzo de Quinti|15|-12.15|-76.21
+San Lucas ( Pueblo Nuevo de Colan)|20|-4.91|-81.06
+San Luis|1|-9.08|-77.35
+San Luis|15|-12.08|-76.99
+San Luis de Lucma|5|-6.29|-78.60
+San Luis de Shuaro|11|-10.89|-75.29
+San Luis Grande|5|-7.16|-78.87
+San Marcos|1|-9.52|-77.16
+San Marcos|5|-7.33|-78.18
+San Marcos de Rocchac|8|-12.09|-74.86
+San Martin|20|-5.19|-80.67
+San Martín|22|-6.51|-76.74
+San Martín de Pangoa|11|-11.43|-74.49
+San Mateo|15|-11.76|-76.30
+San Miguel|4|-13.01|-73.98
+San Miguel|11|-12.02|-75.35
+San Miguel|21|-15.48|-70.12
+San Miguel de Cauri|9|-10.14|-76.62
+San Miguel de Ollaraya|21|-16.22|-68.99|1
+San Miguel de Pallaques|5|-7.00|-78.85
+San Nicolás|1|-8.98|-77.19
+Saño|11|-11.96|-75.26
+San Pablo|5|-7.12|-78.83
+San Pablo|7|-14.20|-71.32
+San Pablo|22|-6.81|-76.57
+San Pablo de Pillao|9|-9.79|-76.00
+San Pedro|4|-14.77|-74.10
+San Pedro|7|-14.19|-71.34
+San Pedro (Provincia de Chincha)|10|-13.40|-76.16
+San Pedro|15|-12.13|-76.22
+San Pedro de Cachi|4|-13.09|-74.39
+San Pedro De Cachora|2|-13.63|-72.88
+San Pedro de Cajas|11|-11.25|-75.86
+San Pedro de Chonta|9|-8.66|-76.88
+San Pedro de Chunan|11|-11.73|-75.49
+San Pedro de Coris|8|-12.58|-74.41
+San Pedro de Larcay|4|-14.17|-73.57
+San Pedro de Lloc|12|-7.43|-79.50
+San Pedro de Pillao|19|-10.44|-76.50
+San Pedro Huamburque|2|-13.40|-73.59
+San Rafael|9|-10.34|-76.18
+San Rafael|22|-7.03|-76.47
+San Ramón|11|-11.12|-75.36
+San Salvador|7|-13.49|-71.78
+San Salvador de Quije|4|-13.97|-73.73
+San Sebastián|7|-13.53|-71.93
+San Silvestre de Cochán|5|-6.98|-78.77
+Santa|1|-8.99|-78.61
+Santa Ana|7|-12.87|-72.72
+Santa Ana|8|-13.07|-75.14
+Santa Ana de Huaycahuacho|4|-14.23|-73.96
+Santa Ana de Tusi|19|-10.47|-76.36
+Santa Anita - Los Ficus|15|-12.05|-76.97
+Santa Barbara de Carhuacayan|11|-11.20|-76.29
+Santa Catalina||-6.11|-78.06
+Santa Catalina de Pulán|5|-6.74|-78.92
+Santa Clara de Cosme|8|-12.57|-74.66
+Santa Cruz|5|-6.10|-78.85
+Santa Cruz|10|-14.48|-75.25
+Santa Cruz|15|-11.06|-76.93
+Santa Cruz|16|-5.55|-75.80
+Santa Cruz de Andamarca|15|-11.19|-76.63
+Santa Cruz De Succhabamba|5|-6.63|-78.95
+Santa Elena|16|-6.03|-74.09
+Santa Eulalia|15|-11.90|-76.66
+Santa Isabel|16|-5.77|-74.52
+Santa Isabel de Sihuas|3|-16.32|-72.10
+Santa Lucía|4|-14.98|-74.52
+Santa Lucía|21|-15.70|-70.61
+Santa María|15|-12.01|-76.89
+Santa Maria de Chicmo|2|-13.66|-73.49
+Santa María del Valle|9|-9.86|-76.17
+Santa Mercedes|16|-1.79|-73.41|3
+Santa Rita de Siguas|3|-16.50|-72.09
+Santa Rosa||-6.45|-77.45
+Santa Rosa|1|-8.53|-78.07
+Santa Rosa|2|-14.14|-72.66
+Santa Rosa|4|-12.69|-73.74
+Santa Rosa|5|-5.43|-78.57
+Santa Rosa|11|-10.92|-74.88
+Santa Rosa (Provincia de Chiclayo)|13|-6.88|-79.92
+Santa Rosa|15|-11.80|-77.17
+Santa Rosa|21|-14.61|-70.79
+Santa Rosa|22|-6.68|-76.62
+Santa Rosa de Alto Yanajanca|9|-8.65|-76.32
+Santa Rosa de Ocopa|11|-11.88|-75.30
+Santa Rosa de Sacco|11|-11.55|-75.94
+Santa Rosa de Tambo|8|-13.69|-75.28
+Santa Teresa|7|-13.13|-72.59
+Santiago|7|-13.53|-71.98
+Santiago|10|-14.18|-75.71
+Santiago|15|-12.10|-76.23
+Santiago de Cao|12|-7.96|-79.24
+Santiago de Chilcas|1|-10.44|-77.37
+Santiago de Chocorvos|8|-13.83|-75.26
+Santiago de Chuco|12|-8.14|-78.17
+Santiago de Paucaray|4|-14.05|-73.64
+Santiago de Pupuja|21|-15.05|-70.28
+Santiago de Quirehuara|8|-14.06|-74.98
+Santiago de Surco|15|-12.14|-77.01
+Santiago de Tucuma|8|-12.31|-74.89
+Santiago de Tuna|15|-11.98|-76.53
+Santo Domingo|20|-5.03|-79.88
+Santo Domingo de Capilla|5|-6.24|-78.86
+Santo Domingo de Capillas|8|-13.74|-75.24
+Santo Domingo de Los Olleros|15|-12.21|-76.51
+Santo Domingo del Prado|11|-11.90|-75.32
+Santo Tomás|5|-6.15|-78.68
+Santo Tomas|7|-14.45|-72.08
+Santo Tomás de Pata|8|-13.11|-74.42
+Santo Toribio|1|-8.86|-77.91
+San Vicente de Cañete|15|-13.08|-76.39
+Sapalache|20|-5.15|-79.43
+Sapallanga|11|-12.14|-75.16
+Sapillica|20|-4.78|-79.98
+Saposoa|22|-6.93|-76.77
+Saquena|16|-4.67|-73.52
+Saramiriza|16|-4.57|-77.42
+Sarhua|4|-13.67|-74.32
+Sartimbamba|12|-7.70|-77.74
+Satipo|11|-11.25|-74.64
+Sauce|22|-6.69|-76.21
+Saucepampa|5|-6.69|-78.92
+Saurama|4|-13.70|-73.76
+Sausa|11|-11.79|-75.48
+Sayán|15|-11.13|-77.19
+Sayapullo|12|-7.60|-78.47
+Sayla|3|-15.32|-73.22
+Saylla|7|-13.57|-71.83
+Saysa|4|-14.94|-74.42
+Sechura|20|-5.56|-80.82
+Segunda Jerusalén - Azunguillo|22|-5.99|-77.28
+Selva Alegre|3|-16.37|-71.53
+Sepahua|25|-11.15|-73.04
+Sexi|5|-6.56|-79.05
+Shamboyacu|22|-7.02|-76.13
+Shanao|22|-6.41|-76.59
+Shapaja|22|-6.58|-76.26
+Shatoja|22|-6.53|-76.72
+Shilla|1|-9.23|-77.63
+Shirac|5|-7.35|-78.05
+Shucushuyacu|16|-6.02|-75.85
+Shunqui|9|-9.73|-76.78
+Shupluy|1|-9.22|-77.69
+Sibayo|3|-15.49|-71.46
+Sicaya|11|-12.02|-75.28
+Sicuani|7|-14.27|-71.23
+Sihuas|1|-8.57|-77.62
+Sillapata|9|-9.76|-76.77
+Simbal|12|-7.98|-78.81
+Sina|21|-14.50|-69.28|1
+Sinchao|20|-5.42|-80.67
+Sincos|11|-11.89|-75.39
+Singa|9|-9.39|-76.81
+Sinsicap|12|-7.85|-78.76
+Sisa|22|-6.61|-76.69
+Sitabamba|12|-8.02|-77.73
+Sitajara|23|-17.38|-70.13
+Sivia|4|-12.51|-73.86
+Socabaya|3|-16.47|-71.53
+Socos|4|-13.21|-74.29
+Socota|5|-6.32|-78.70
+Sojo|20|-4.90|-80.82
+Soloco||-6.26|-77.74
+Sondor|20|-5.32|-79.41
+Sondorillo|20|-5.34|-79.43
+Soplín Vargas|16|-0.37|-74.68|3
+Soras|4|-14.12|-73.60
+Soraya|2|-14.16|-73.31
+Soritor|22|-6.14|-77.10
+Sorochuco|5|-6.91|-78.26
+Subtanjalla|10|-14.02|-75.76
+Succha|1|-9.82|-77.65
+Sucre|1|-8.96|-77.84
+Sucre|5|-6.94|-78.14
+Suitucancha|11|-11.79|-75.94
+Sullana|20|-4.90|-80.69
+Sumbilca|15|-11.41|-76.82
+Sunampe|10|-13.43|-76.16
+Supe|15|-10.80|-77.71
+Supe Puerto|15|-10.80|-77.74
+Surco|15|-11.88|-76.44
+Surcubamba|8|-12.12|-74.63
+Susapaya|23|-17.35|-70.13
+Suyo|20|-4.51|-80.00
+Tabaconas|5|-5.31|-79.28
+Tabaloslos|22|-6.39|-76.63
+Tabalosos|22|-6.35|-76.68
+Tablazo Norte|20|-5.38|-80.76
+Tacabamba|5|-6.39|-78.61
+Tacna|23|-18.01|-70.25
+Talara|20|-4.58|-81.27
+Talavera|2|-13.65|-73.43
+Tamanco|16|-5.85|-74.32
+Tamarindo|20|-4.88|-80.97
+Tambillo|4|-13.19|-74.11
+Tambillo|9|-9.87|-76.04
+Tambo (Provincia de La Mar)|4|-12.95|-74.02
+Tambo (Provincia de Lucanas)|4|-14.80|-73.92
+Tambobamba|2|-13.95|-72.17
+Tambo Grande|20|-4.93|-80.34
+Tambopata|17|-12.67|-69.36|1
+Tambo Quemado|4|-14.73|-74.67
+Tamburco|2|-13.62|-72.87
+Tanta|15|-12.12|-76.01
+Tantamayo|9|-9.39|-76.72
+Tantara|8|-13.07|-75.64
+Tapacocha|1|-10.01|-77.57
+Tapairihua|2|-14.14|-73.14
+Tapay|3|-15.58|-71.94
+Tapo|11|-11.39|-75.56
+Tápuc|19|-10.45|-76.46
+Taquile|21|-15.77|-69.68
+Taraco|21|-15.30|-69.98
+Tarapoto|22|-6.50|-76.37
+Tarata|23|-17.47|-70.03
+Taray|7|-13.43|-71.87
+Tarica|1|-9.39|-77.57
+Tarma|11|-11.42|-75.69
+Tarucachi|23|-17.53|-70.03
+Tarucani|3|-16.18|-71.06
+Tate de La Capilla|10|-14.15|-75.72
+Tauca|1|-8.47|-78.04
+Tauria|3|-15.35|-73.23
+Taurija|12|-8.31|-77.42
+Tauripampa|15|-12.58|-76.12
+Taurisma|3|-15.18|-72.85
+Tayabamba|12|-8.28|-77.30
+Tembladera|5|-7.25|-79.13
+Tiabaya|3|-16.45|-71.59
+Tibillo|10|-14.09|-75.17
+Ticaco|23|-17.45|-70.05
+Ticapampa|1|-9.76|-77.45
+Ticlacayán|19|-10.53|-76.16
+Ticllas|4|-13.13|-74.33
+Ticllos|1|-10.25|-77.19
+Ticrapo|8|-13.38|-75.43
+Tinco|1|-9.27|-77.68
+Tingo||-6.37|-77.91
+Tingo de Ponasa|22|-6.93|-76.25
+Tingo de Saposoa|22|-7.09|-76.64
+Tingo María|9|-9.30|-76.00
+Tinicachi|21|-16.20|-68.96|1
+Tinta|7|-14.14|-71.41
+Tintay|2|-13.96|-73.19
+Tintay|8|-12.15|-74.54
+Tinyahuarco|19|-10.77|-76.28
+Tipán|3|-15.72|-72.50
+Tiquillaca|21|-15.80|-70.19
+Tirapata|21|-14.95|-70.40
+Tisco|3|-15.35|-71.45
+Titili|21|-15.51|-69.35|1
+Tocache|22|-8.19|-76.52
+Tocmoche|5|-6.41|-79.36
+Tocota|3|-15.66|-74.09
+Tomas|15|-12.24|-75.75
+Tomay Kichwa|9|-10.08|-76.21
+Tomepampa|3|-15.17|-72.83
+Tongod|5|-6.76|-78.82
+Torata|18|-17.08|-70.84
+Toraya|2|-14.05|-73.29
+Toro|3|-15.26|-72.93
+Totora||-6.49|-77.47
+Totorales|23|-17.41|-70.37
+Totos|4|-13.57|-74.52
+Tournavista|9|-8.93|-74.71
+Tres de Diciembre|11|-12.11|-75.25
+Tres Unidos|22|-6.81|-76.23
+Trinidad|5|-7.35|-79.03
+Trompeteros|16|-3.81|-75.06
+Trujillo|12|-8.12|-79.03
+Túcume|13|-6.51|-79.86
+Tumbadén|5|-7.02|-78.74
+Tumbes|24|-3.56|-80.44
+Tunal|20|-5.21|-79.68
+Tungasuca|7|-14.16|-71.48
+Tupac Amaru|10|-13.71|-76.15
+Tupe|15|-12.74|-75.81
+Tupicocha|15|-12.00|-76.47
+Turpay|2|-14.23|-72.62
+Turpo|2|-13.79|-73.47
+Tuti|3|-15.53|-71.55
+Ubinas|18|-16.40|-70.87
+Uchiza|22|-8.46|-76.46
+Uchumarca|12|-7.05|-77.81
+Uchumayo|3|-16.43|-71.67
+Uco|1|-9.19|-76.93
+Ucuncha|12|-7.13|-77.88
+Ulcumayo|11|-10.97|-75.88
+Ullpayacu|16|-4.65|-76.59
+Ullulluco|1|-8.46|-77.43
+Umachiri|21|-14.85|-70.75
+Umamarca|2|-14.05|-73.57
+Umbe|1|-8.62|-77.54
+Uñón|3|-15.73|-72.43
+Upahuacho|4|-14.91|-73.40
+Uranmarca|2|-13.67|-73.67
+Urasqui|3|-16.03|-73.17
+Urb. Santo Domingo|15|-11.88|-77.03
+Urcos|7|-13.69|-71.62
+Uripa|2|-13.53|-73.68
+Urpay|12|-8.35|-77.39
+Urubamba|7|-13.30|-72.12
+Usicayos|21|-14.12|-69.97
+Usquil|12|-7.82|-78.42
+Utco|5|-6.90|-78.06
+Utcurarca|22|-6.66|-76.29
+Uticyacu|5|-6.61|-78.79
+Végueta|15|-11.02|-77.64
+Velille|7|-14.51|-71.89
+Velinga|3|-15.27|-73.02
+Venecia|5|-7.25|-78.04
+Ventanilla|6|-11.88|-77.12
+Vicco|19|-10.84|-76.24
+Vice|20|-5.42|-80.78
+Victor Raul|12|-8.40|-78.82
+Vilavila|21|-15.19|-70.66
+Vilca|8|-12.48|-75.18
+Vilcabamba|2|-14.08|-72.63
+Vilcabamba|19|-10.48|-76.45
+Vilcanchos|4|-13.61|-74.53
+Villa Alto Camilaca|23|-17.24|-70.39
+Villa Kintiarina|7|-12.92|-73.53
+Villa Poeta José Gálvez Barrenechea|15|-12.21|-76.91
+Villa Rica|19|-10.74|-75.27
+Villa Virgen|7|-13.00|-73.51
+Vilque|21|-15.77|-70.26
+Vilque Chico|21|-15.21|-69.69
+Viñac|15|-12.93|-75.78
+Vinchos|4|-13.24|-74.35
+Viques|11|-12.16|-75.23
+Viraco|3|-15.66|-72.53
+Viracochan|4|-12.59|-74.33
+Virginniyoc|7|-15.01|-71.64
+Virú|12|-8.42|-78.75
+Vischongo|4|-13.59|-74.00
+Vista Alegre||-6.15|-77.30
+Vitarte|15|-12.03|-76.93
+Vitis|15|-12.22|-75.81
+Vítor|3|-16.47|-71.94
+Vizcachane|3|-15.81|-71.20
+Wanchaq|7|-13.52|-71.97
+Yacus|9|-9.98|-76.51
+Yamango|20|-5.18|-79.75
+Yambrasbamba||-5.74|-77.92
+Yanac|1|-8.62|-77.86
+Yanac|10|-13.21|-75.78
+Yanaca|2|-14.23|-73.16
+Yanacancha|9|-10.24|-76.65
+Yanacancha|11|-12.20|-75.39
+Yanacancha|19|-10.67|-76.26
+Yanahuanca (Daniel Alcides Carrión)|19|-10.52|-76.50
+Yanahuara|3|-16.39|-71.54
+Yanahuaya|21|-14.26|-69.17|1
+Yanama|1|-9.02|-77.47
+Yanaoca|7|-14.22|-71.43
+Yanaquihua|3|-15.78|-72.88
+Yanas|9|-9.71|-76.75
+Yangas|15|-11.70|-76.85
+Yanque|3|-15.65|-71.66
+Yantaló|22|-5.97|-77.02
+Yarabamba|3|-16.55|-71.48
+Yarumayo|9|-10.00|-76.47
+Yarusyacán|19|-10.49|-76.20
+Yauca|3|-15.66|-74.53
+Yauli|8|-12.77|-74.85
+Yauli (Provincia de Jauja)|11|-11.71|-75.47
+Yauli (Provincia de Yauli)|11|-11.67|-76.09
+Yauri|7|-14.79|-71.41
+Yaurisque|7|-13.66|-71.92
+Yaután|1|-9.51|-78.00
+Yauya|1|-8.99|-77.29
+Yauyos|11|-11.78|-75.50
+Yauyos|15|-12.46|-75.92
+Yauyucán|5|-6.68|-78.82
+Yorongos|22|-6.14|-77.14
+Yucay|7|-13.32|-72.08
+Yunga|18|-16.20|-70.68
+Yungar|1|-9.38|-77.59
+Yungay|1|-9.14|-77.74
+Yunguyo|21|-16.25|-69.08|1
+Yupán|1|-8.61|-77.97
+Yura|3|-16.25|-71.68
+Yuracmarca|1|-8.74|-77.90
+Yuracyacu|22|-5.93|-77.23
+Yurimaguas|16|-5.90|-76.12
+Yuyapichis|9|-9.63|-74.97
+Zapatero|22|-6.53|-76.49
+Zarumilla|24|-3.50|-80.27
+Zepita|21|-16.50|-69.10|1
+Zorritos|24|-3.68|-80.68|4
+Zurite|7|-13.45|-72.26

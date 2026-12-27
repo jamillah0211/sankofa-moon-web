@@ -1,0 +1,3873 @@
+Europe/Kyiv|Europe/Simferopol|Europe/Bucharest|Europe/Moscow|Europe/Chisinau|Europe/Minsk|Europe/Bratislava|Europe/Warsaw|Europe/Budapest
+Cherkasy|Chernihiv Oblast|Chernivtsi|Crimea|Dnipropetrovsk|Donetsk|Ivano-Frankivsk|Kharkiv|Kherson|Khmelnytskyi|Kirovohrad|Kyiv City|Kyiv Oblast|Luhansk|Lviv|Mykolaiv|Odesa|Poltava|Rivne Oblast|Sevastopol City|Sumy|Ternopil|Vinnytsia|Volyn|Zakarpattia|Zaporizhzhia|Zhytomyr Oblast
+287-y Kvartal|17|49.13|33.44
+Abakumova|5|48.00|37.60
+Abazivka|17|49.60|34.35
+Abissinka|3|45.38|36.47|1
+Abrikosovo|3|45.69|34.10|1
+Abrykosivka|3|45.11|35.10|1
+Adamivka|4|48.32|34.21
+Adzhamka|10|48.54|32.54
+Aerodrom|5|47.13|37.56
+Aeroflotskyi|3|45.02|34.00|1
+Afiny|5|47.30|37.61
+Ahaymany|8|46.67|34.24
+Ahrarne|3|45.02|34.06|1
+Ahronomichne|22|49.19|28.37
+Ahronomiya|15|47.77|31.31
+Aidar-Mykolaivka|13|48.97|38.97
+Akademmistechko|11|50.47|30.36
+Akimovka|3|45.52|34.82|1
+Albat|3|44.63|33.87|1
+Alchevsk|13|48.47|38.80
+Aleksandrovka|3|45.58|34.10|1
+Alekseyevka|3|45.58|33.63|1
+Almazna|13|48.52|38.58
+Alupka|3|44.42|34.04|1
+Alushta|3|44.68|34.41|1
+Amurskoye|3|45.28|34.13|1
+Amvrosiyivka|5|47.79|38.48
+Ananyiv|16|47.72|29.96
+Andriiashivka|20|50.57|33.36
+Andriivka|16|46.22|30.08
+Andrivka|25|46.90|36.61
+Andriyevo-Ivanivka|16|47.50|30.46
+Andriyivka (Kramatorskyi Raion)|5|48.62|37.29
+Andriyivka (Volnovakha Raion)|5|47.46|37.66
+Andriyivka|7|49.54|36.63
+Andriyivka|19|44.82|33.56|1
+Andriyivka|25|47.09|36.59
+Andrushivka|26|50.02|29.02
+Andrushky|26|49.88|29.34
+Antalovtsi|24|48.63|22.52
+Antoniny|9|49.81|26.87
+Antonivka (Khersonskyi Raion)|8|46.68|32.73
+Antonivka (Skadovsk Raion)|8|46.14|32.95
+Antonivka|18|51.31|26.30
+Antratsyt|13|48.12|39.09
+Antyfiyivka|11|50.49|30.47
+Apostolove|4|47.66|33.72
+Arbuzynka|15|47.91|31.32
+Ardanovo|24|48.33|22.95
+Arkhanhelska Sloboda|8|46.64|33.70
+Arkhanhelske|8|47.43|33.41
+Armyansk|3|46.11|33.69|1
+Aromatne (Bakhchysarai Raion)|3|44.80|33.87|1
+Aromatne (Bilohirsk Raion)|3|45.04|34.40|1
+Arshyntseve|3|45.30|36.43|1
+Artek|3|44.55|34.30|1
+Artemivka|7|49.93|37.08
+Artemivske|5|48.70|37.58
+Artsyz|16|45.99|29.43
+Askaniya-Nova|8|46.45|33.87
+Astrakhanka|25|46.95|35.65
+Auly|4|48.55|34.46
+Avanhard|16|46.47|30.62
+Avdiyivka|1|51.78|32.80
+Avdiyivka|5|48.14|37.75
+Avdiyivske|5|48.10|37.60
+Avdotyine|5|47.92|37.85
+Avhustivka|16|46.64|30.65
+Avhustynivka|25|48.04|35.03
+Aviamistechko|11|50.46|30.38
+Aviator|7|49.85|36.67
+Aviatorske|4|48.37|35.08
+Aydar|13|49.53|39.12
+Azovske|3|45.59|34.57|1
+Azovske|8|46.26|34.86
+Azovs'ke|25|46.80|36.68
+Babanka||48.71|30.44
+Babayi|7|49.90|36.19
+Babchyntsi|22|48.42|28.16
+Babyn|2|48.52|26.86
+Babyn|18|50.60|26.53
+Badalovo|24|48.11|22.64
+Bahacheve||49.01|31.05
+Bahate|16|45.41|28.94
+Bahatyr|5|48.00|36.94
+Baherove|3|45.37|36.30|1
+Bahna|2|48.22|25.23
+Bahrynivka|2|47.98|25.95|2
+Baikivtsi|21|49.56|25.67
+Bairachky|13|48.39|38.60
+Bakhchysaray|3|44.76|33.86|1
+Bakhmach|1|51.18|32.83
+Bakhmut|5|48.59|38.00
+Baksha|16|48.01|29.98
+Balabyne|25|47.74|35.21
+Balaklava|19|44.51|33.60|1
+Balakliya|7|49.46|36.84
+Balamutivka|2|48.53|26.06
+Balkivtsi|2|48.35|26.57
+Balky|25|47.39|34.93
+Balovne|15|47.05|31.89
+Balta|16|47.94|29.62
+Baltazarivka|8|46.42|33.41
+Banivka|25|46.75|36.38
+Bannivka|16|45.69|28.92
+Banyliv|2|48.37|25.35
+Banyliv-Pidhirnyi|2|48.08|25.48
+Bar|22|49.07|27.67
+Baraboi|16|46.29|30.51
+Baranivka|26|50.30|27.66
+Baranyntsi|24|48.58|22.33
+Barashi|26|50.72|28.03
+Barativka|15|46.95|32.78
+Barkasovo|24|48.36|22.49
+Barmaky|18|50.64|26.30
+Barteniyivka|19|44.64|33.55|1
+Barvinkove|7|48.91|37.02
+Baryshivka|12|50.36|31.32
+Bashtanka|15|47.41|32.43
+Bashtankiv|16|48.11|29.00
+Bashtechky||49.24|30.32
+Basivka|14|49.78|23.92
+Basy|20|50.88|34.83
+Batal’noye|3|45.19|35.62|1
+Batiovo|24|48.36|22.40
+Batrad|24|48.32|22.41
+Baturyn|1|51.34|32.88
+Batyieva Hora|11|50.43|30.50
+Baybuzivka|16|48.11|29.90
+Bayraky|2|48.12|26.13
+Bazaliya|9|49.71|26.47
+Bazaryanka|16|45.89|30.15
+Bedevlya|24|48.01|23.66|2
+Bekhtery|8|46.25|32.29
+Belaya|21|49.03|25.77
+Belinskoye|3|45.37|36.08|1
+Beloglinka|3|44.99|34.04|1
+Belz|14|50.38|24.01
+Bendzary|16|47.93|29.68
+Bene|24|48.17|22.76
+Berdyansk|25|46.76|36.79
+Berdychiv|26|49.89|28.58
+Berehomet|2|48.17|25.33
+Berehove|3|45.10|35.44|1
+Berehove|24|48.21|22.64
+Berehuifalu|24|48.28|22.82
+Berestechko|23|50.36|25.11
+Berestove|5|48.76|38.25
+Berestove|25|47.14|36.80
+Berestovskyi|5|48.04|37.88
+Berestya|18|51.53|26.55
+Berestyn|7|49.38|35.44
+Bereza|20|51.74|33.87|3
+Berezan|12|50.31|31.47
+Berezan|16|46.57|30.43
+Berezanka|15|46.85|31.39
+Berezdiv|9|50.46|27.12
+Berezhany|21|49.45|24.94
+Berezivka (Berestynskyi Raion)|7|49.44|35.70
+Berezivka (Kharkiv Raion)|7|49.91|36.07
+Berezivka|16|47.20|30.91
+Berezivka|26|50.32|28.44
+Berezivske|7|50.01|35.96
+Berezna|1|51.58|31.79
+Berezne|18|51.00|26.75
+Bereznehuvate|15|47.31|32.85
+Berezniaky|11|50.43|30.60
+Bereznyky|24|48.51|23.22
+Berezotocha|17|50.07|33.14
+Berezova Luka|17|50.27|33.73
+Berezova Rudka|17|50.32|32.23
+Berezove|18|51.58|27.35|5
+Berezovka|3|45.57|33.34|1
+Berezovo|24|48.30|23.48
+Berizky|15|47.90|30.55
+Berkovets|11|50.49|30.37
+Berlohy|6|48.96|24.25
+Berlyn|14|50.12|25.08
+Bernove|2|48.50|26.64
+Bershad|22|48.36|29.51
+Beryslav|8|46.84|33.43
+Bessarabske|16|46.19|29.15
+Bezborodky||49.89|31.98
+Bezdryk|20|50.87|34.95
+Bezimenne|5|47.11|37.94
+Bezliudivka|7|49.87|36.28
+Bezruky|7|50.17|36.12
+Bibrka|14|49.64|24.29
+Bila|21|49.59|25.58
+Bila Krynytsia|18|50.60|26.39
+Bila Krynytsia|26|50.64|29.47
+Bila Krynytsya|8|47.35|33.20
+Bila Tserkva|12|49.80|30.12
+Bila Tserkva|24|47.95|23.90
+Bilche-Zolote|21|48.78|25.88
+Bile|13|48.50|39.05
+Bilenke|5|48.77|37.63
+Bilenke|16|46.05|30.38
+Bilenke|25|47.63|35.04
+Biletskivka|17|48.99|33.35
+Bilhorod-Dnistrovskyi|16|46.19|30.35
+Bili Oslavy|6|48.48|24.70
+Bilivtsi|2|48.35|26.48
+Bilky|24|48.31|23.13
+Bilmak|25|47.36|36.65
+Biloberizka|6|48.15|25.06
+Bilobozhnytsia|21|49.05|25.68
+Bilohirsk|3|45.06|34.60|1
+Bilohirya|9|50.00|26.41
+Bilohorivka|13|48.93|38.25
+Bilohorodka|9|50.00|26.64
+Bilohorodka|12|50.39|30.23
+Biloiarivka|5|47.80|38.60
+Bilokorovychi|26|51.11|28.02
+Bilokurakyne|13|49.53|38.73
+Bilolissya|16|45.89|29.70
+Bilolutsk|13|49.70|39.02|3
+Bilopillia|20|51.15|34.31
+Bilorichenskyi|13|48.45|39.10
+Bilotserkivka|17|49.67|33.79
+Bilousivka||49.94|32.38
+Bilousivka|2|48.54|27.34
+Bilousivka|15|47.42|31.53
+Bilovod|20|50.67|33.46
+Bilovods'k|13|49.21|39.59
+Bilozerka|8|46.63|32.44
+Bilozerske|5|48.53|37.06
+Bilozirka|15|47.09|32.45
+Bilozirya||49.30|31.89
+Bilshivtsi|6|49.18|24.74
+Bilska Volya|18|51.46|25.81
+Bilyayivka|7|49.27|36.31
+Bilyayivka|16|46.48|30.21
+Bilyche Pole|11|50.49|30.44
+Bilychi|11|50.47|30.35
+Bilyi Kolodiaz|7|50.20|37.11
+Bilyky|17|49.25|34.27
+Bilyn|24|48.11|24.26
+Bilyne|16|47.87|29.63
+Bilytske|5|48.41|37.18
+Birky|7|49.72|36.06
+Birky|14|49.92|23.92
+Birky|17|50.12|34.17
+Birky|23|51.81|25.20
+Biyuk-Onlar|3|45.29|34.14|1
+Blahodatne||49.56|32.10
+Blahodatne (Donetsk Raion)|5|47.88|38.48
+Blahodatne (Volnovakha Raion)|5|47.70|37.42
+Blahodatne|8|46.24|33.15
+Blahodatne|15|47.99|31.14
+Blahodatne|23|50.66|24.25
+Blahovishchenka|25|47.46|34.83
+Blahovishchenske|10|48.33|30.24
+Blizhnye|3|45.06|35.33|1
+Blyzniuky|7|48.86|36.55
+Bobivtsi|2|48.26|25.69
+Bobovo|24|48.07|22.90
+Bobovyshche|24|48.53|22.67
+Bobrivnyk|17|50.24|34.31
+Bobrovytsia|1|50.75|31.38
+Bobryk Pershyy|16|47.92|30.18
+Bobrynets|10|48.06|32.17
+Bobrytsia||49.80|31.41
+Bochechky|20|51.30|33.41
+Bochkivtsi|2|48.43|26.17
+Bogatoye|3|45.03|34.77|1
+Bohdan|24|48.04|24.34
+Bohdanivka|4|48.50|36.12
+Bohdanivka|12|50.63|30.91
+Bohdanivka|15|47.82|31.13
+Bohodukhiv|7|50.16|35.52
+Bohodukhivka||49.75|32.36
+Bohodukhivskyi|5|47.97|37.86
+Bohorodchany|6|48.81|24.54
+Bohuniya|26|50.28|28.61
+Bohuslav|12|49.55|30.87
+Bohuslavka|7|49.47|37.68
+Bohynivka|4|48.49|36.35
+Boianchuk|2|48.49|25.95
+Boiany|2|48.27|26.13
+Boikivshchyna||49.91|32.25
+Bokiima|18|50.48|25.47
+Bokovo-Khrustalne|13|48.15|38.78
+Bolekhiv|6|49.06|23.86
+Bolhan|22|48.14|28.73
+Bolhrad|16|45.68|28.62
+Boratyn|23|50.70|25.36
+Boremel|18|50.47|25.19
+Borivske|13|48.87|38.57
+Borivtsi|2|48.59|25.64
+Borodianka|12|50.64|29.92
+Boromlia|20|50.62|34.97
+Boroniava|24|48.16|23.39
+Borova|7|49.38|37.62
+Borova|12|50.18|30.10
+Borove|18|51.12|27.30
+Borozenske|8|47.18|33.42
+Borshchahivka|11|50.43|30.39
+Borshchi|16|47.87|29.49
+Borshchiv|21|48.80|26.03
+Borshchivka|7|49.50|36.97
+Borsuky|21|49.89|25.98
+Bortnychi|11|50.38|30.70
+Borynia|14|49.07|23.01
+Borysivka|16|45.79|29.64
+Boryslav|14|49.29|23.43
+Boryspil|12|50.35|30.95
+Borzhava|24|48.16|22.72
+Borzhavske|24|48.26|23.03
+Borzna|1|51.25|32.43
+Bosse|5|47.96|37.80
+Botanicheskoye|3|45.79|33.55|1
+Botiieve|25|46.68|35.84
+Bouzke|15|47.60|31.21
+Boyarka|12|50.32|30.30
+Boykivske|5|47.41|38.02
+Bozhedarivka|4|48.36|34.11
+Bozhkivske|17|49.67|34.76
+Bratske|15|46.36|32.17
+Bratske (Voznesensk Raion)|15|47.87|31.58
+Bratskoye|3|45.83|33.92|1
+Bratslav|22|48.82|28.94
+Brayiliv|22|49.11|28.16
+Brid|24|48.35|23.00
+Brodetske|22|49.76|28.62
+Brody|14|50.09|25.15
+Bronka|24|48.41|23.27
+Bronnytsia|22|48.40|27.89
+Bronytsia|23|51.65|25.16
+Broshniv-Osada|6|49.00|24.19
+Broska|16|45.37|28.79
+Brovarky|17|49.37|32.97
+Brovary|12|50.51|30.79
+Brusenky|2|48.26|25.53
+Brusnytsia|2|48.36|25.61
+Brusyliv|26|50.28|29.52
+Bryanka|13|48.51|38.67
+Brylivka|8|46.42|33.14
+Brytivka|16|46.17|30.28
+Bryukhovychi|14|49.90|23.96
+Bubnivska Slobidka||49.70|31.71
+Bucha|12|50.55|30.21
+Buchach|21|49.06|25.39
+Buda|2|48.31|26.03
+Budenets|2|48.08|25.65
+Budey|16|48.05|29.28
+Budy|7|49.89|36.02
+Budyshche||49.52|31.80
+Budzhak|16|46.30|29.24
+Buhas|5|47.64|37.56
+Buhayivka|13|48.42|38.86
+Buhayivka|17|49.43|32.94
+Buhryn|18|50.54|26.53
+Buialyk|16|46.91|30.72
+Bukachivtsi|6|49.25|24.50
+Bukove|24|48.19|23.09
+Buky||49.09|30.41
+Bunhe|5|48.22|38.28
+Buran|13|48.30|39.62
+Burchak|25|47.38|35.31
+Burlacha Balka|16|46.34|30.66
+Burshtyn|6|49.25|24.63
+Burylove|15|48.02|30.38
+Buryn|20|51.20|33.83
+Bushtyno|24|48.05|23.49
+Busk|14|49.97|24.61
+Butenky|17|49.23|34.11
+Buzaky|23|51.64|24.82
+Buzhanka||49.24|30.74
+Buzinove|16|46.99|30.49
+Buzke|15|47.43|32.00
+Buzovytsya|2|48.50|26.93
+Bykhiv|23|51.75|25.28
+Bykivka|26|50.29|27.98
+Bykivnia|11|50.47|30.67
+Bylbasivka|5|48.84|37.50
+Byrlivka||50.08|32.08
+Byshiv|12|50.27|29.88
+Bystrytsia|6|48.46|24.25
+Bystrytsia|24|48.47|22.83
+Bytkiv|6|48.63|24.47
+Chabany|12|50.34|30.43
+Chahor|2|48.24|25.99
+Chaiky|12|50.43|30.28
+Chapayevka|3|45.28|34.89|1
+Chapli|4|48.42|35.16
+Chaplyne|4|48.13|36.23
+Chaplynka|8|46.36|33.54
+Chasiv Yar|5|48.59|37.83
+Chaykino|3|45.81|34.60|1
+Chaykyne|3|45.08|34.09|1
+Checheleve|17|49.02|33.39
+Chechelnyk|22|48.22|29.36
+Chechnya|5|48.75|37.62
+Chekhohrad|25|46.83|35.12
+Chelyadinovo|3|45.21|36.38|1
+Chemerivtsi|9|49.01|26.34
+Chepa|24|48.07|23.02
+Cheponosy|2|48.48|26.35
+Cherche|23|51.74|24.88
+Cherednyky|17|49.09|33.45
+Cheremushky|16|46.43|30.71
+Cherepanova Hora|11|50.43|30.52
+Cherepkivtsi|2|48.02|25.96|2
+Cheresh|2|48.10|25.62
+Chereshenka|2|48.22|25.27
+Cherkaska Lozova|7|50.11|36.22
+Cherkaske|4|48.71|35.38
+Cherkaske|5|48.83|37.39
+Cherkasy||49.44|32.06
+Cherlenivka|2|48.29|26.40
+Chermalyk|5|47.31|37.81
+Cherna|24|48.14|23.19
+Chernechchyna|4|49.12|34.77
+Chernechchyna|20|50.30|34.81
+Cherneche|16|48.07|29.59
+Chernelytsia|6|48.81|25.43
+Cherniakhiv|26|50.45|28.67
+Cherniatyn|6|48.66|25.45
+Chernihiv|1|51.51|31.29
+Chernihivka|25|47.19|36.22
+Chernihiv Quarter|12|51.52|30.77
+Cherniiv|6|48.86|24.72
+Chernivtsi|2|48.29|25.93
+Chernivtsi|22|48.54|28.12
+Chernopolye|3|45.04|34.64|1
+Chernovo|3|45.51|33.93|1
+Chernozemnoye|3|45.41|34.82|1
+Chernyakhivka|12|50.22|31.93
+Chernyshevo|3|45.78|33.43|1
+Chertizh|24|48.19|23.24
+Chervenovo|24|48.47|22.53
+Chervona Kamianka|10|48.65|33.45
+Chervone|26|49.96|28.87
+Chervonohryhorivka|4|47.62|34.54
+Chervonoye|3|45.12|33.69|1
+Chervonyi Khutir|11|50.41|30.68
+Chetvertynivka|22|48.59|29.29
+Chisten’koye|3|44.88|34.05|1
+Chistopolye|3|45.37|36.18|1
+Chkalovo|3|45.60|34.83|1
+Chmyrivka|13|49.29|38.94
+Chokolivka|11|50.42|30.45
+Chomonyn|24|48.40|22.46
+Chonhar|8|46.03|34.55
+Chop|24|48.43|22.20
+Chopovychi|26|50.83|28.95
+Chorna|16|47.62|29.34
+Chorna Hora|11|50.41|30.55
+Chorna Tysa|24|48.31|24.33
+Chornianka|8|46.65|33.36
+Chornivka|2|48.42|26.01
+Chornobaivka|8|46.70|32.55
+Chornobay||49.67|32.32
+Chornobyl|12|51.27|30.22
+Chornoholova|24|48.85|22.60
+Chornohuzy|2|48.27|25.23
+Chornoliztsi|6|48.83|24.90
+Chornomorka|15|46.64|31.50
+Chornomors’k|16|46.30|30.66
+Chornomorske|3|45.51|32.70|1
+Chornomorske|16|46.58|30.93
+Chornorudka|26|49.84|29.06
+Chornotysiv|24|48.08|23.05
+Chornukhy|17|50.27|32.94
+Chornukhyne|13|48.32|38.52
+Chornyi Potik (Berehove Raion)|24|48.18|22.90
+Chornyi Potik (Khust Raion)|24|48.40|23.00
+Chortkiv|21|49.02|25.80
+Chortomlyk|4|47.62|34.14
+Chudei|2|48.05|25.62
+Chudniv|26|50.05|28.12
+Chuhuyiv|7|49.84|36.69
+Chuhynka|13|48.92|39.67
+Chulakivka|8|46.36|32.35
+Chumakivskyi|5|47.96|37.94
+Chumaky|4|48.66|34.87
+Chumalovo|24|48.19|23.55
+Chunkiv|2|48.59|25.82
+Chupakhivka|20|50.38|34.58
+Chutivka|17|49.70|32.69
+Chutove|17|49.71|35.16
+Chyhyryn||49.08|32.66
+Chynadiyovo|24|48.49|22.83
+Chyshky|14|49.99|24.95
+Chystyakove|5|48.04|38.60
+Chystyliv|21|49.61|25.57
+Chyzhivka|26|50.67|27.62
+Dachne|3|44.88|34.98|1
+Dachne|16|46.58|30.55
+Dalekoye|3|45.66|33.08|1
+Dalnyk|16|46.23|30.53
+Damanskyi|4|48.15|33.59
+Danylivka|12|50.25|30.22
+Danylovo|24|48.15|23.46
+Darivka|8|46.75|32.79
+Darnytskyi Masyv|11|50.44|30.63
+Darnytsya|11|50.42|30.70
+Darnytsya Car Repair Plant Microdistrict|11|50.45|30.68
+Dashava|14|49.26|24.02
+Dashiv|22|49.00|29.44
+Davydiv|14|49.75|24.14
+Davydiv Brid|8|47.24|33.19
+Davydivka|2|48.14|25.55
+Davydivtsi|2|48.49|25.71
+Debaltseve|5|48.34|38.40
+Dekhtyari|11|50.46|30.42
+Delen|16|45.92|29.20
+Delyatyn|6|48.52|24.63
+Delzhyler|16|45.84|29.49
+Demiyivka|11|50.40|30.52
+Demnya|14|49.57|23.95
+Demydivka|18|50.43|25.34
+Demydove|16|47.26|30.67
+Denhy||49.60|32.16
+Denyshi|26|50.21|28.40
+Derazhne|18|50.86|26.05
+Derazhnya|9|49.27|27.43
+Derhachi|7|50.11|36.12
+Dertsen|24|48.34|22.68
+Desantne|16|45.57|29.54
+Desna|1|50.93|30.77
+Desna|11|50.52|30.68
+Desna|22|49.28|28.54
+Desna Quarter|12|51.52|30.76
+Desnyanskyi|1|51.51|31.32
+Devladove|4|48.10|33.75
+Dibrivsk|18|51.69|26.15
+Dihtiari|1|50.58|32.77
+Dilove|24|47.94|24.17
+Diula|24|48.03|23.08
+Divychky|12|50.08|31.28
+Dmitrovka|3|45.48|35.06|1
+Dmytrivka||49.67|31.85
+Dmytrivka|1|50.94|32.95
+Dmytrivka|5|47.94|38.94
+Dmytrivka|10|48.79|32.72
+Dmytrivka|12|50.46|30.17
+Dmytrivka|15|46.63|31.74
+Dmytrivka (Bolhrad Raion)|16|45.97|28.99|4
+Dmytrivka (Izmail Raion)|16|45.64|29.37
+Dmytrivka|17|49.11|33.61
+Dmytrushky||48.80|30.29
+Dnipro|4|48.47|35.04
+Dnipro Quarter|12|51.53|30.76
+Dniprorudne|25|47.39|35.00
+Dniprovka|3|45.71|34.36|1
+Dniprovka|25|47.43|34.62
+Dniprovske|4|48.59|34.41
+Dniprovskyi|11|50.45|30.60
+Dnipryany|8|46.75|33.27
+Dnistrivka|2|48.54|26.93
+Dobre|15|47.31|32.45
+Dobre|23|51.69|24.78
+Dobrianka|1|52.06|31.18|5
+Dobrianske|24|48.07|23.71
+Dobrik|24|48.01|23.90
+Dobrivliany|14|49.44|23.57
+Dobromyl|14|49.57|22.79
+Dobrooleksandrivka|16|46.34|30.49
+Dobropillia|5|48.42|37.05
+Dobropillia|8|46.23|32.58
+Dobropillya|5|48.47|37.09
+Dobroslav|16|46.82|30.95
+Dobrosyn|14|50.13|23.84
+Dobrotvir|14|50.21|24.38
+Dobrovelychkivka|10|48.39|31.18
+Dobroye|3|44.87|34.23|1
+Dobrushino|3|45.37|33.37|1
+Dobryi Shlyakh|11|50.39|30.52
+Dobrynin Quarter|12|51.52|30.77
+Dobrynivtsi|2|48.48|26.02
+Dokuchayeve|10|47.83|32.63
+Dokuchayevsk|5|47.75|37.68
+Dokuchayevske|7|49.89|36.45
+Dolinnoye|3|44.75|33.78|1
+Dolishniy Shepit|2|48.00|25.28
+Dolmativka|8|46.21|32.47
+Dolyna|6|48.97|23.97
+Dolynivka|10|48.38|29.92
+Dolynska|10|48.12|32.78
+Dolyns’ke|16|45.47|28.33
+Dolynske|16|47.53|29.93
+Dolynske|25|47.79|34.94
+Dolynyany|2|48.41|26.43
+Domanivka|15|47.63|30.99
+Domantove||49.67|31.91
+Donets|7|49.51|36.57
+Donetsk|5|48.02|37.80
+Donetskyi|13|48.70|38.68
+Donske|3|45.05|34.21|1
+Donske|5|47.51|37.54
+Dorobratovo|24|48.35|22.90
+Doroshivka|15|47.48|31.46
+Doroshivtsi|2|48.59|25.89
+Dorosyni|23|50.95|25.01
+Doslidne|4|48.39|35.03
+Dovbysh|26|50.37|27.99
+Dovhe|24|48.37|23.28
+Dovhopillya|2|48.07|24.98
+Dovzhansk|13|48.08|39.65
+Dovzhok|2|48.34|26.33
+Drabiv||49.96|32.15
+Drabove-Bariatynske||49.94|32.29
+Drabynivka|17|49.27|34.60
+Drachyntsi|2|48.32|25.70
+Drahovo|24|48.24|23.55
+Dranytsya|2|48.23|26.53|2
+Drobysheve|5|49.04|37.73
+Drofino|3|45.29|34.62|1
+Drohobych|14|49.35|23.51
+Drotyntsi|24|48.11|22.99
+Druhyi Zanasyp|17|49.07|33.44
+Druzhba|21|49.37|25.64
+Druzhkivka|5|48.62|37.53
+Duba|6|48.85|24.16
+Dubechne|23|51.56|24.38
+Dubivtsi|2|48.35|25.71
+Dubivtsi|6|49.08|24.78
+Dubky|3|44.94|34.02|1
+Dubliany (Lvivskyi Raion)|14|49.90|24.09
+Dubliany (Sambirs’ka Mis’krada)|14|49.50|23.40
+Dublyanshchyna|17|49.60|34.61
+Dubno|18|50.41|25.76
+Dubove|23|51.26|24.68
+Dubove|24|48.17|23.89
+Duboviazivka|20|51.14|33.37
+Dubovyky|4|48.24|36.22
+Dubrivka|24|48.30|23.09
+Dubrivka|26|50.34|27.41
+Dubrovytsya|18|51.57|26.56
+Dubrynychi|24|48.80|22.49|6
+Dubynove|16|48.13|30.29
+Dudarkiv|12|50.45|30.95
+Dudchany|8|47.19|33.76
+Duliby|14|49.23|23.82
+Dulovo|24|48.14|23.59
+Dumeny|2|48.22|26.50|2
+Dunayivtsi (Kamyanets-Podilskyy Raion)|9|49.02|26.84
+Dusyno|24|48.51|23.10
+Dvorichna|7|49.85|37.68
+Dyadkovychi|18|50.61|26.05
+Dyakivtsi|2|48.10|26.25
+Dyida|24|48.22|22.57
+Dykanka|17|49.83|34.52
+Dykhtynets|2|48.06|25.04
+Dykivka|10|48.78|32.85
+Dymer|12|50.79|30.30
+Dymka|2|48.09|25.97
+Dynivtsy|2|48.32|26.29
+Dyviziya|16|45.94|29.97
+Dzendzelivka||48.96|30.25
+Dzhankoy|3|45.71|34.39|1
+Dzhulynka|22|48.44|29.75
+Dzhuryn|22|48.68|28.28
+Dzvyniach|6|48.74|24.42
+Elitne|7|50.01|36.58
+Enerhetykiv|13|48.74|39.23
+Enerhodar|25|47.49|34.66
+Esen|24|48.39|22.27
+Eskhar|7|49.80|36.59
+Esman|20|51.77|34.07|3
+Fabrychne|13|48.48|39.32
+Fanchykovo|24|48.11|22.94
+Faraonivka|16|46.32|29.62
+Fashchivka|13|48.27|38.62
+Fastiv|12|50.08|29.92
+Fastivets|12|50.06|30.04
+Fedorivka|17|49.39|35.12
+Fedorivka|25|47.55|36.55
+Fenevychi|12|50.85|30.07
+Feodosiya|3|45.03|35.38|1
+Feofaniya|11|50.35|30.48
+Fertesholmash|24|47.98|22.93
+Filatovka|3|46.08|33.79|1
+Fontanka|16|46.57|30.86
+Fontany|3|44.90|34.07|1
+Fornosh|24|48.36|22.74
+Foros|3|44.39|33.79|1
+Fortechnyi|10|48.50|32.25
+Frontovoye|19|44.67|33.74|1
+Fruktove|25|46.73|35.20
+Frunze|3|45.03|33.63|1
+Furmanivka|16|45.64|29.23
+Fursy|12|49.80|30.00
+Galagany|11|50.46|30.40
+Glazovka|3|45.39|36.58|3
+Golubinka|3|44.59|33.92|1
+Gornostayevka|3|45.28|36.19|1
+Grishino|3|45.64|33.83|1
+Hadyach|17|50.37|34.00
+Halych|6|49.12|24.73
+Halytske|14|49.81|24.77
+Halytsynove|15|46.80|31.95
+Handrabury|16|47.72|29.87
+Hannivka (Novoukrayinka Raion)|10|48.20|31.90
+Hannivka (Oleksandriya Raion)|10|48.24|33.46
+Hannopil|9|50.45|26.90
+Hanychi|24|48.13|23.82
+Harkushyntsi|17|49.93|33.57
+Haspra|3|44.44|34.11|1
+Hat|24|48.32|22.64
+Hatne (Fastiv Raion)|12|50.36|30.41
+Havrylivka|25|47.07|34.71
+Haysyn|22|48.81|29.38
+Hayvoron|10|48.34|29.87
+Hecha|24|48.14|22.66
+Helmiaziv||49.82|31.84
+Henichesk|8|46.17|34.81
+Heorhiivka|13|48.42|39.25
+Hermanivka|12|49.99|30.56
+Heroyiv Mariupolya|17|49.09|33.42
+Heroyske|3|45.14|33.75|1
+Hertsa|2|48.15|26.26|2
+Hirka Polonka|23|50.68|25.27
+Hirne|5|48.06|38.20
+Hirnyk|5|48.06|37.37
+Hirnyk|14|50.33|24.20
+Hirnytske|5|48.01|38.83
+Hirnytskyi|5|48.02|37.97
+Hirsivka|25|46.64|35.39
+Hirske|13|48.74|38.50
+Hladkivka|5|48.04|37.81
+Hladkivka|8|46.41|32.64
+Hladkivshchyna||49.77|31.74
+Hladkovychi|26|51.34|28.89
+Hlavani|16|45.84|29.19
+Hleiuvatka|4|48.05|33.43
+Hlevakha|12|50.27|30.33
+Hlobyne|17|49.38|33.28
+Hlodosy|10|48.46|31.32
+Hlukhiv|20|51.68|33.92|3
+Hlukhivtsi|22|49.77|28.73
+Hlybochok||48.87|30.80
+Hlybochytsya|26|50.28|28.78
+Hlyboka|2|48.09|25.93
+Hlyboke|16|45.73|29.61
+Hlybokyi Potik|24|48.06|23.90
+Hlynne|18|51.53|27.41
+Hlynsk|10|48.95|32.90
+Hlyns'k|14|50.06|23.90
+Hlynyany|14|49.82|24.51
+Hlynytsya|2|48.33|25.71
+Hnidyn|12|50.33|30.71
+Hnivan|22|49.09|28.34
+Hnizdychiv|14|49.34|24.11
+Hnizdychne|21|49.81|25.65
+Hodyliv|2|48.25|25.93
+Hodynivka|2|48.18|26.13
+Hoholeve|17|49.92|33.82
+Hoholiv|12|50.52|31.02
+Hola Prystan|8|46.53|32.52
+Holiatyn|24|48.64|23.43
+Holma|16|47.93|29.85
+Holmivskyi|5|48.40|38.08
+Holoby|23|51.09|25.01
+Holosiyiv|11|50.34|30.55
+Holovanivsk|10|48.39|30.46
+Holovkivka|10|48.58|33.07
+Holovne|23|51.34|24.08
+Holovyn|18|50.89|26.29
+Holovyne|26|50.47|28.83
+Holubivka (Alchevskyi Raion)|13|48.39|38.52
+Holubyne|24|48.57|22.97
+Holytsya|16|45.75|28.99
+Honcharivske|1|51.30|30.92
+Hora|12|50.37|30.86
+Horb|24|48.45|23.70
+Horbova|2|48.20|26.17
+Horenka|12|50.56|30.33
+Horinchovo|24|48.27|23.43
+Horishni Plavni|17|49.01|33.63
+Horishni Sherivtsi|2|48.40|25.95
+Horlivka|5|48.30|38.02
+Hornostayivka|8|47.01|33.73
+Hornostaypil|12|51.07|30.25
+Horodenka|6|48.67|25.50
+Horodkivka|22|48.38|28.69
+Horodnia|1|51.89|31.60
+Horodnye|16|45.89|28.85
+Horodnytsia|26|50.81|27.31
+Horodok|9|49.17|26.56
+Horodok|14|49.78|23.65
+Horodok|18|50.69|26.17
+Horodok|23|51.37|25.47
+Horodok|26|50.59|29.46
+Horodyshche||49.29|31.44
+Horodyshche (Alchevskyi Raion)|13|48.32|38.64
+Horodyshche (Starobilskyi Raion)|13|49.06|39.65
+Horodyshche|18|50.64|26.37
+Horodyshche|23|50.58|25.08
+Horokhiv|23|50.50|24.76
+Horokhivske|15|46.96|32.70
+Horonda|24|48.38|22.57
+Horoshivtsi|2|48.48|25.98
+Horoshova|21|48.55|26.10
+Horshchyk|26|50.90|28.30
+Hoshcha|18|50.60|26.68
+Hostomel|12|50.57|30.27
+Hostyntseve|14|49.80|23.20
+Hozhuly|17|49.61|34.45
+Hrabove|16|48.02|29.04
+Hradenytsi|16|46.60|30.00
+Hradyzk|17|49.24|33.14
+Hraniv|22|48.87|29.56
+Hrebenyky|16|46.89|29.81
+Hrebinka|17|50.12|32.43
+Hrebinky|12|49.95|30.18
+Hreblia|24|48.28|23.05
+Hrechane|4|48.74|34.51
+Hrechani Pody|4|47.79|33.46
+Hremiach|1|52.34|33.28
+Hresivskyi|3|45.01|34.03|1
+Hreyhove|15|47.11|32.30
+Hrodivka|5|48.26|37.38
+Hromivka|8|46.31|34.10
+Hromy||48.66|30.19
+Hrozyntsi|2|48.43|26.15
+Hrubna|2|48.46|27.07
+Hrudky|23|51.68|24.94
+Hrun|20|50.24|34.61
+Hrunyky|24|48.14|23.66
+Hrushivka|2|48.18|25.97
+Hrushivka|3|45.02|34.97|1
+Hrushivka|4|47.58|34.02
+Hrushivka|15|48.02|30.93
+Hrushky|11|50.45|30.43
+Hrushovo|24|48.01|23.77|2
+Hruzko-Zorianske|5|47.94|38.09
+Hruzkyi|5|48.07|37.94
+Hryhorivka|8|46.29|33.73
+Hryhorivka (Polohy Raion)|25|47.33|36.28
+Hryhorivka (Zaporizhzhya Raion)|25|47.69|35.36
+Hrymailiv|21|49.33|26.01
+Hryshkivtsi|26|49.93|28.61
+Hryshyne|5|48.33|37.08
+Hrytsiv|9|49.97|27.22
+Hubynykha|4|48.81|35.26
+Huhlyne|5|47.16|37.58
+Hukiv|9|48.85|26.24
+Huklyvyi|24|48.71|23.25
+Hulyaypole|4|48.12|34.15
+Hulyaypole|25|47.67|36.26
+Humentsi|9|48.76|26.63
+Hupalivka|4|49.11|34.74
+Hurivka|10|48.10|33.10
+Huryivka|15|47.12|31.86
+Hurzuf|3|44.55|34.29|1
+Husarivka|7|49.36|36.82
+Husarka|25|47.36|36.52
+Husiatyn|21|49.07|26.22
+Husiatyn (Chortkiv Raion)|21|49.07|26.20
+Hut|24|48.31|22.59
+Huta|6|48.65|24.22
+Huta|23|51.63|24.13|5
+Huty|7|50.13|35.34
+Huziyivka|13|49.13|38.61
+Hvardiiske|3|45.59|33.98|1
+Hvardiiske|9|49.34|26.70
+Hvardiyske|3|45.12|34.02|1
+Hvizd|6|48.68|24.55
+Hvizdets|6|48.58|25.28
+Hvizdivtsi|2|48.44|27.30
+Hvozdavka Druha|16|47.89|30.09
+Hyriavi Iskivtsi|17|50.43|33.31
+Ichki|3|45.34|34.92|1
+Ichnia|1|50.86|32.39
+Ihren|4|48.48|35.16
+Ilichanka|16|46.61|30.81
+Illinivka|5|48.49|37.66
+Illinka|3|45.82|33.79|1
+Illinka|16|46.68|30.64
+Illintsi|22|49.11|29.21
+Ilnytsia|24|48.36|23.08
+Ilovays’k|5|47.92|38.20
+Ilychyovo|3|45.28|35.74|1
+Ilyichevo|3|45.25|35.07|1
+Imeni Stepana Bandery|5|48.05|38.01
+Imstychovo|24|48.30|23.19
+Industrialnyi|7|49.95|36.37
+Inhulets|4|47.73|33.25
+Inhulka|15|47.20|32.23
+Inkerman|19|44.61|33.61|1
+Irkliiv||49.52|32.33
+Irmino|13|48.60|38.59
+Irpin|12|50.52|30.24
+Irshansk|26|50.75|28.72
+Irshava|24|48.31|23.04
+Isayeve|16|47.48|30.50
+Ishun’|3|45.92|33.82|1
+Iskrivka|10|48.19|33.38
+Islyam-Terek|3|45.23|35.20|1
+Ispas|2|48.30|25.27
+Ivane-Puste|21|48.64|26.19
+Ivaniv|22|49.49|28.34
+Ivanivka|1|51.38|31.29
+Ivanivka|4|48.72|34.58
+Ivanivka|5|48.70|37.52
+Ivanivka|8|46.71|34.55
+Ivanivka|13|48.24|38.95
+Ivanivka|15|46.65|31.66
+Ivanivka|16|46.97|30.47
+Ivanivka|17|49.14|34.37
+Ivanivka|21|49.28|25.82
+Ivanivka|25|47.48|34.76
+Ivanivs'ke|5|48.57|37.92
+Ivanivske|13|48.53|38.92
+Ivanivtsi|2|48.49|27.03
+Ivanivtsi|24|48.47|22.65
+Ivankiv|12|50.94|29.90
+Ivankivtsi|2|48.45|25.67
+Ivanky||48.99|30.45
+Ivano-Frankivsk|6|48.92|24.71
+Ivano-Frankove|14|49.92|23.72
+Ivanopil (Berdychivskyy Rayon)|26|49.86|28.22
+Ivanopil (Korosten' Raion)|26|50.92|28.21
+Ivanopillya|5|48.47|37.76
+Ivanove|16|46.68|30.88
+Ivanovka (Bilohirsk Raion)|3|45.37|34.72|1
+Ivanovka (Yevpatoriya Raion)|3|45.07|33.66|1
+Ivanychi|23|50.64|24.36
+Ivashkiv|16|48.13|29.20
+Iverske|5|48.64|36.96
+Iza|24|48.22|23.33
+Iziaslav|9|50.12|26.82
+Izky|24|48.65|23.36
+Izmayil|16|45.35|28.84
+Izobilne (Bilohirsk Raion)|3|45.57|34.94|1
+Izobilne (Yalta Raion)|3|44.70|34.35|1
+Izumrudne|3|45.74|34.41|1
+Izvaryne|13|48.29|39.90
+Izyum|7|49.21|37.28
+Izyumovka|3|45.04|35.14|1
+Kacha|19|44.78|33.54|1
+Kadetskyi Hay|11|50.44|30.45
+Kadiyivka|13|48.57|38.64
+Kadubivtsi|2|48.58|25.77
+Kaharlyk|12|49.86|30.82
+Kaharlyk|16|46.60|30.20
+Kaidanovo|24|48.47|22.57
+Kairy|8|46.95|33.71
+Kakhovka|8|46.82|33.48
+Kalahliia|16|46.29|30.37
+Kalaidyntsi|17|50.10|32.96
+Kalanchak|8|46.25|33.29
+Kalanchak|16|45.54|28.79
+Kalcheva|16|45.74|28.81
+Kalchyk|5|47.31|37.60
+Kalinino (Kurman Raion)|3|45.74|33.78|1
+Kalinovka|3|45.32|35.75|1
+Kal'mius'ke|5|47.66|38.08
+Kalmiuskyi (Donetsk Raion)|5|48.00|37.81
+Kalmiuskyi (Mariupolskyi Raion)|5|47.11|37.54
+Kalnybolota|10|48.75|30.99
+Kalush|6|49.02|24.37
+Kalynivka (Brovary Raion)|12|50.56|30.82
+Kalynivka (Fastiv Raion)|12|50.23|30.23
+Kalynivka (Mykolayiv urban raion)|15|47.05|32.18
+Kalynivka|22|49.46|28.52
+Kalynivske|8|47.12|32.98
+Kalynivskyi|5|48.01|37.85
+Kalynove|12|49.38|30.44
+Kalynove|13|48.57|38.52
+Kalyny|24|48.14|23.87
+Kalyta|12|50.75|31.02
+Kamenolomnia|3|45.25|33.42|1
+Kamiani Potoky|17|48.98|33.53
+Kamianytsia|24|48.69|22.40
+Kamin-Kashyrskyi|23|51.63|24.96
+Kamyana|2|48.23|25.85
+Kamyane|13|48.17|39.17
+Kamyane|16|48.19|29.93
+Kamyane|25|47.88|35.40
+Kamyanets|10|48.36|32.65
+Kamyanets-Podilskyi|9|48.68|26.59
+Kamyanka||49.04|32.10
+Kamyanka|2|48.03|25.90|2
+Kamyanka|3|44.99|34.17|1
+Kamyanka|15|46.82|31.67
+Kam'yanka|16|45.56|28.88
+Kamyanka|16|46.64|30.24
+Kamyanka-Buzka|14|50.11|24.34
+Kamyanka-Dniprovska|25|47.50|34.41
+Kamyanobridskyi|13|48.59|39.28
+Kamyanske (Kamianskyi Raion)|4|48.52|34.61
+Kamyanske (Nikopol Raion)|4|47.62|34.43
+Kamyanske|16|45.82|29.26
+Kamyanske|24|48.28|22.94
+Kamyanske|25|47.54|35.37
+Kamyanyi Brid||49.26|30.68
+Kamyanyi Brid|26|50.42|27.84
+Kamyanyy Mist (Pervomaysk Raion)|15|47.91|30.79
+Kaniv||49.75|31.47
+Kanizh|10|48.72|31.93
+Kanonychi|18|51.44|26.23
+Kapitanivka|10|48.92|31.72
+Kaplivka|2|48.45|26.51
+Kapytolivka|7|49.19|37.35
+Karakurt|16|45.64|28.71
+Karapchiv (Chernivetskyi Raion)|2|48.08|25.84
+Karapchiv (Vyzhnytsya Raion)|2|48.32|25.45
+Karapyshi|12|49.64|30.80
+Karavayevi Dachi|11|50.43|30.44
+Kardashynka|8|46.55|32.62
+Karlivka|17|49.46|35.13
+Karnaukhivka|4|48.48|34.74
+Karolino-Buhaz|16|46.14|30.53
+Karpivka|4|47.67|33.12
+Kashperivka|12|49.43|29.68
+Kashtanove|3|44.83|34.06|1
+Kashtany|3|44.87|33.79|1
+Katerynivka|13|48.56|39.18
+Katerynopil||48.95|30.97
+Katiuzhanka|12|50.81|30.14
+Katlabuh|16|45.58|28.98
+Kayhador|3|44.96|35.36|1
+Kazanka|15|47.83|32.83
+Kehychivka|7|49.29|35.76
+Kelmentsi|2|48.47|26.83
+Kerch|3|45.36|36.48|1
+Keretsky|24|48.48|23.22
+Kermenchyk|5|47.71|36.94
+Kerstentsi|2|48.37|26.35
+Ketrysanivka|10|47.91|32.17
+Khaliavyn|1|51.60|31.30
+Khanzhonkivskyi|5|48.10|38.04
+Khanzhonkove|5|48.09|38.08
+Kharkiv|7|49.98|36.25
+Kharkivskyi Masyv|11|50.41|30.66
+Khartsyzk|5|48.04|38.14
+Kharytonivka|26|50.28|29.02
+Kherson|8|46.64|32.61
+Khlibodarivka|5|47.48|37.40
+Khlibodarske|16|46.48|30.59
+Khmeliv|20|50.89|33.48
+Khmelnytskyi|9|49.42|26.98
+Khmilnyk|22|49.56|27.96
+Khodoriv|14|49.41|24.31
+Khodosivka|12|50.27|30.52
+Kholmok|24|48.57|22.27
+Kholmovka|3|44.66|33.75|1
+Kholmske|16|45.76|29.23
+Kholmy|1|51.87|32.60
+Kholodna Balka|16|46.61|30.58
+Kholodna Hora|7|50.00|36.18
+Kholodne|5|48.03|38.06
+Khomutets|17|50.06|33.72
+Khorol|17|49.78|33.27
+Khoroshe|4|48.55|36.47
+Khoroshe|13|48.62|38.85
+Khoroshe Ozero|1|51.10|32.24
+Khorosheve|7|49.85|36.23
+Khoroshiv|26|50.59|28.44
+Khorostkiv|21|49.21|25.92
+Khoteshiv|23|51.72|24.80
+Khotin|20|51.08|34.77
+Khotiv|12|50.33|30.47
+Khotyn|2|48.51|26.49
+Khreshchatyi Yar|11|50.45|30.53
+Khreshchatytske|5|47.23|37.93
+Khrestivka|5|48.15|38.36
+Khrestivka|8|46.40|33.72
+Khrestyteleve||49.73|32.52
+Khriashchuvate|13|48.52|39.43
+Khriatska|2|48.17|26.19
+Khromove|5|48.60|37.95
+Khrustalnyi|13|48.14|38.92
+Khrystoforivka|4|47.98|33.09
+Khrystoforivka|15|47.27|32.26
+Khrystynivka||48.81|29.97
+Khudlovo|24|48.59|22.48
+Khust|24|48.17|23.30
+Khutir|10|48.79|31.66
+Khutir-Mykhaylivskyi|20|52.05|33.95|3
+Khymchyn|6|48.38|25.15
+Khyriv|14|49.53|22.85
+Khyzha|24|48.11|23.21
+Kiliya|16|45.44|29.26
+Kindrashivka|7|49.77|37.58
+Kindrativskyi|5|48.30|38.05
+Kinetspil|15|48.00|30.79
+Kinski Rozdory|25|47.41|36.42
+Kipti|1|51.06|31.15
+Kireshi|24|48.18|23.34
+Kirove|5|48.09|38.03
+Kirove|12|50.37|31.12
+Kirovo|3|45.22|35.84|1
+Kitsman|2|48.44|25.76
+Kivertsi|23|50.84|25.46
+Kivsharivka|7|49.63|37.68
+Kizomys|8|46.56|32.35
+Klavdiievo-Tarasove|12|50.58|30.01
+Klembivka|22|48.39|28.41
+Klenovets’|24|48.51|22.76
+Klenovyi|13|48.12|39.46
+Klepinino|3|45.53|34.18|1
+Klesiv|18|51.31|26.89
+Klevan|18|50.75|26.01
+Kliachanovo|24|48.47|22.67
+Klishkivtsi|2|48.42|26.25
+Kliucharky|24|48.42|22.64
+Klivodyn|2|48.48|25.75
+Klov|11|50.43|30.54
+Klyachanovo|24|48.48|22.50
+Kniazhychi|12|50.33|30.14
+Knyahynyn|6|48.94|24.71
+Knyazhdvir|6|48.56|24.92
+Knyazhichi|12|50.46|30.78
+Kobelyaky|17|49.15|34.20
+Kobleve|15|46.66|31.21
+Kobolchyn|2|48.50|27.37
+Kobyletska Polyana|24|48.06|24.07
+Kobyzhcha|1|50.83|31.50
+Kobzartsi|15|47.14|32.77
+Kochetok|7|49.88|36.74
+Kochubeivka|8|47.50|33.21
+Kodaky|12|50.10|30.27
+Kodra|12|50.59|29.56
+Kodyma|16|48.10|29.13
+Koktebel|3|44.96|35.25|1
+Kol’chugino|3|44.94|33.79|1
+Kolchyno|24|48.47|22.76
+Kolinkivtsy|2|48.41|26.12
+Kolky|23|51.10|25.67
+Kolochava|24|48.43|23.70
+Kolodenka|18|50.59|26.32
+Kolodeznoye|3|45.23|34.34|1
+Kolodiazhne|23|51.18|24.80
+Kolodne|24|48.16|23.60
+Kolomak|7|49.84|35.30
+Kolomatske|17|49.61|34.77
+Kolomyia|6|48.52|25.04
+Kolomyichykha|13|49.45|37.97
+Koloniya|25|46.75|36.81
+Koloniya Zastav’ye|18|50.82|27.03
+Kolontayiv|7|49.98|34.96
+Kolosky|3|45.27|33.30|1
+Kol’tsovo|3|45.33|33.45|1
+Kolychivka|1|51.42|31.30
+Kolyndiany|21|48.96|25.95
+Komar|5|47.98|36.75
+Komariv|2|48.56|26.99
+Komarivka|1|51.24|32.14
+Komarivtsi|2|48.20|25.58
+Komarno|14|49.63|23.70
+Kompaniyivka|10|48.25|32.20
+Komsomol’skoye|3|45.02|34.03|1
+Komyshany|8|46.64|32.50
+Komyshi|20|50.31|34.48
+Komyshivka|16|45.52|29.12
+Komyshnya|17|50.19|33.68
+Komyshova Bukhta|19|44.58|33.44|1
+Komyshuvakha|25|47.71|35.52
+Komysh-Zorya|25|47.33|36.70
+Koncha-Zaspa|11|50.30|30.57
+Kondratyevo|3|45.63|34.47|1
+Kondytsioner|5|48.72|37.51
+Konoplyane|16|47.05|30.48
+Konotop|20|51.23|33.20
+Konstantinovka|3|44.86|34.12|1
+Kontsovo|24|48.57|22.25
+Kopachivka|23|50.88|25.22
+Kopaihorod|22|48.85|27.80
+Kopani|5|47.76|38.34
+Kopashnovo|24|48.22|23.48
+Kopychyntsi|21|49.10|25.91
+Korabelna Storona|19|44.61|33.54|1
+Korchivtsi|2|48.01|25.77
+Korchuvate|11|50.36|30.56
+Korets|18|50.62|27.16
+Koreyiz|3|44.43|34.08|1
+Kormovoye|3|45.50|33.61|1
+Korniyivka|12|50.42|31.46
+Kornyn|18|50.56|26.29
+Kornyn|26|50.10|29.54
+Korobchyne|10|48.77|31.49
+Korobivka||49.62|31.96
+Korolevo|24|48.16|23.14
+Korolyov|26|50.24|28.70
+Korop|1|51.57|32.95
+Koropets|21|48.93|25.18
+Korosten|26|50.95|28.64
+Korostyshiv|26|50.32|29.06
+Korotych|7|49.95|36.04
+Koroviia|2|48.22|25.97
+Korovyntsi|20|50.81|33.75
+Korshiv|6|48.66|25.02
+Korsun|5|48.20|38.08
+Korsun-Shevchenkivskyi||49.42|31.25
+Korsuntsi|16|46.59|30.76
+Koryst|18|50.60|27.00
+Korytne|2|48.33|25.39
+Korytniany|24|48.55|22.30
+Koryukivka|1|51.77|32.25
+Koshelovo|24|48.24|23.33
+Koshmanivka|17|49.53|34.98
+Koshulyany|2|48.25|26.56|2
+Kosiv|6|48.32|25.09
+Kosivka|10|48.81|33.03
+Kosivska Poliana|24|48.00|24.11
+Kosmach (Ivano-Frankivskyi Raion)|6|48.75|24.37
+Kosmach (Kosiv Raion)|6|48.33|24.81
+Kosmichnyi|25|47.78|35.22
+Koson|24|48.25|22.46|8
+Kostochkovka|3|45.32|34.67|1
+Kostohryzove|8|46.50|32.86
+Kostopil|18|50.88|26.45
+Kostroma|17|49.04|33.44
+Kostryzhivka|2|48.65|25.71
+Kostyantynivka|5|48.53|37.71
+Kostyantynivka|8|46.83|33.87
+Kostyantynivka|15|47.83|31.15
+Kostyantynivka|25|46.82|35.42
+Kostychany|2|48.23|26.52|2
+Kostylivka|24|47.99|24.20
+Kostyntsi|2|48.28|25.64
+Kosy|16|47.68|29.50
+Kosyno|24|48.51|22.79
+Koteleve|2|48.28|26.36
+Kotel’nikovo|3|45.37|34.03|1
+Kotelva|17|50.07|34.75
+Kotlovyna|16|45.51|28.57|4
+Kotlyareve|15|46.89|32.22
+Kotsyubynske|12|50.49|30.33
+Koty|1|51.53|31.27
+Kovalivka|12|49.98|30.01
+Kovalivka|15|47.27|31.74
+Kovalivka|17|49.61|34.71
+Kovel|23|51.22|24.70
+Kovpakivskyi|20|50.93|34.79
+Kovyl’noye|3|45.69|33.53|1
+Kozacha Lopan|7|50.33|36.20
+Kozachi Laheri|8|46.71|32.98
+Kozatska Sloboda|8|47.12|33.86
+Kozatske||49.10|31.14
+Kozatske|8|46.79|33.35
+Kozatske|10|48.34|33.46
+Kozatske|16|46.35|30.05
+Kozelets|1|50.91|31.12
+Kozelshchyna|17|49.22|33.85
+Kozhanka|12|49.97|29.76
+Koziyivka|7|50.15|35.22
+Kozliv|21|49.55|25.35
+Kozova|21|49.43|25.15
+Kozyatyn|22|49.72|28.84
+Kozyn|12|50.22|30.65
+Kozyn|18|50.27|25.46
+Kozyrka|15|46.81|31.88
+Kozyryany|2|48.37|26.65
+Krainykovo|24|48.12|23.45
+Krakovets|14|49.96|23.16
+Kramatorsk|5|48.73|37.57
+Krasenivka||49.82|32.40
+Krasiatychi|12|51.08|29.64
+Krasna|6|48.57|24.70
+Krasna|24|48.23|23.94
+Krasna Kosa|16|46.33|30.10
+Krasna Luka|17|50.44|33.98
+Krasna Talivka|13|48.86|39.85|3
+Krasnaya Polyana|3|45.48|32.94|1
+Krasna Zor'ka|3|45.13|34.04|1
+Krasne|3|45.14|34.09|1
+Krasne|8|46.13|32.77
+Krasne|14|49.91|24.61
+Krasne|15|46.82|31.40
+Krasne|16|46.12|29.25
+Krasnen’koye|15|48.13|30.33
+Krasnoarmeyskoye|3|45.99|34.03|1
+Krasnoflotskoye|3|45.32|34.95|1
+Krasnogorka|3|45.25|35.81|1
+Krasnogvardeyskoye|3|45.18|34.95|1
+Krasnohirka|5|48.71|37.56
+Krasnohorivka|5|48.00|37.51
+Krasnokamyanka (Feodosiya Raion)|3|44.92|35.08|1
+Krasnokamyanka (Yalta Raion)|3|44.56|34.29|1
+Krasnokutsk|7|50.07|35.16
+Krasnolissya|3|44.83|34.23|1
+Krasnopavlivka|7|49.14|36.32
+Krasnopil|26|49.83|28.05
+Krasnopilka|22|48.80|29.72
+Krasnopillya|15|46.86|31.25
+Krasnopillya|20|50.77|35.26
+Krasnorichenske|13|49.22|38.21
+Krasnosilka|16|46.62|30.77
+Krasnotorka|5|48.69|37.53
+Krasnoyarskoye|3|45.51|33.27|1
+Krasnoyilsk|2|48.02|25.56
+Krasnoznamenka|3|45.29|34.00|1
+Krasnyi Kut|13|48.20|38.80
+Krasnyi Mak|3|44.64|33.78|1
+Krasnyi Yar|13|48.65|39.40
+Krasyliv|9|49.65|26.97
+Krayneye|3|45.23|33.83|1
+Kremenchuk|17|49.06|33.40
+Kremenchuky|9|49.81|26.98
+Kremenets|21|50.10|25.73
+Kremenivka|5|47.33|37.48
+Kremidivka|16|46.73|30.78
+Kreminna|13|49.05|38.22
+Krest’yanovka|3|45.72|33.94|1
+Krinichnoye|3|45.02|34.61|1
+Kripenskyi|13|48.08|39.06
+Krivaya Ruda|17|49.20|33.72
+Krolevets|20|51.55|33.38
+Kropyvna||49.64|32.16
+Kropyvnytskyi|10|48.51|32.27
+Krotoshyn|14|49.75|24.08
+Kruhliakivka|7|49.53|37.71
+Kruhloozerka|8|46.13|32.39
+Kruhlyk|2|48.37|26.45
+Krupets|9|50.34|26.81
+Krupets|18|50.16|25.31
+Krupoderyntsi|17|49.92|32.50
+Krupske|14|49.46|24.03
+Krutenky|2|48.37|26.55
+Krutky||49.56|32.22
+Krutoiarivka|16|46.36|29.82
+Kruty|1|51.06|32.11
+Krutyi Bereh|17|49.62|34.60
+Krychovo|24|48.19|23.57
+Krymka|3|45.70|34.19|1
+Krymka|15|47.94|30.76
+Krymne|23|51.51|24.28
+Krymskaya Roza|3|45.06|34.36|1
+Krymske|13|48.75|38.79
+Krymskoye|3|45.19|33.80|1
+Krymskyi|3|45.05|35.37|1
+Krynychanske|13|48.59|38.75
+Krynychky|4|48.37|34.46
+Krynychky|15|47.07|31.73
+Krynychna|5|48.13|38.03
+Krynychne|13|47.96|39.74
+Krynychne|16|45.54|28.67
+Kryukiv|17|49.03|33.44
+Kryukivschina|12|50.37|30.37
+Kryva (Khust Raion)|24|48.17|23.24
+Kryva (Tyachiv Raion)|24|48.03|23.71|2
+Kryva Balka|15|46.96|31.81
+Kryva Balka|16|46.19|29.89
+Kryva Ruda|17|49.51|32.98
+Kryve Ozero|15|47.95|30.35
+Kryve Ozero Druhe|15|47.93|30.35
+Kryvorizhzhya|5|48.44|36.91
+Kryvushi|17|49.09|33.35
+Kryvyy Rih|4|47.91|33.39
+Kryzhanivka|16|46.56|30.79
+Kryzhopil|22|48.38|28.87
+Kubey|16|45.79|28.74
+Kuchmyn Yar|11|50.43|30.48
+Kuchurhan|16|46.72|29.98
+Kudashivka|4|48.27|34.04
+Kukushkino|3|45.72|33.39|1
+Kulbakyne|15|46.91|32.08
+Kulevcha|16|46.03|29.94
+Kulishivka|2|48.55|27.20
+Kulykiv (Lvivskyi Raion)|14|49.99|24.04
+Kulykiv (Sheptytskyi Raion)|14|50.31|24.82
+Kulykivka|1|51.37|31.65
+Kulykivske|5|48.11|38.54
+Kulykove|11|50.49|30.62
+Kulynychi|7|49.98|36.38
+Kumari|15|47.94|30.67
+Kumy|17|49.34|35.25
+Kunie|7|49.39|37.25
+Kunka|22|48.82|29.27
+Kupchyntsi|21|49.45|25.36
+Kupka|2|48.05|25.78
+Kupyansk|7|49.71|37.62
+Kupyansk-Vuzlovyi|7|49.67|37.64
+Kurakhivka|5|48.03|37.37
+Kurakhove|5|47.98|37.28
+Kurenivka|11|50.49|30.47
+Kuriachi Lozy|15|48.08|30.35
+Kurisove|16|46.97|30.96
+Kurman|3|45.50|34.30|1
+Kurne|26|50.45|28.09
+Kurskoye|3|45.03|34.94|1
+Kurylivka|4|48.58|34.61
+Kurylivka|7|49.66|37.70
+Kushnytsia|24|48.45|23.26
+Kushuhum|25|47.71|35.22
+Kustolovo-Sukhodilka|17|49.38|34.73
+Kutkivtsi|9|49.13|26.37
+Kutsevolivka|10|48.87|33.82
+Kutsurub|15|46.65|31.62
+Kuty|6|48.26|25.18
+Kuyalnyk|16|47.73|29.56
+Kuzemyn|20|50.14|34.65
+Kvartaly slovatskykh panelok|24|48.60|22.27
+Kvartsytne|26|51.39|28.87
+Kvasy|24|48.16|24.28
+Kvasyliv|18|50.56|26.26
+Kvitneve|26|49.99|29.52
+Kybalchych|11|50.49|30.60
+Kybyntsi|17|49.96|33.46
+Kyinka|1|51.45|31.19
+Kyiv|11|50.45|30.52
+Kyiv Quarter|12|51.52|30.75
+Kyivskyi|5|48.05|37.78
+Kyivskyi|7|50.04|36.29
+Kyivskyi|17|49.61|34.53
+Kypuche|13|48.44|38.73
+Kyrnasivka|22|48.59|28.98
+Kyrnychky|16|45.71|29.07
+Kyryakivka|15|47.06|31.85
+Kyrykivka|20|50.36|35.11
+Kyrylivka|25|46.37|35.37
+Kyseliv|2|48.58|25.66
+Kyselivka|1|51.54|31.45
+Kyselivka|15|47.00|32.47
+Kyslychuvata|4|47.85|34.73
+Kyslytsya|16|45.41|29.04
+Kytayhorod|4|48.90|34.45
+Kytayiv|11|50.37|30.54
+Labushne|16|48.02|29.14
+Ladan|1|50.52|32.58
+Ladyzhyn|22|48.68|29.24
+Ladyzhynka||48.54|30.24
+Lalovo|24|48.40|22.81
+Lanchyn|6|48.55|24.75
+Lanivtsi|21|49.86|26.09
+Lanna|17|49.35|35.26
+Lantrativka|13|49.94|38.26
+Laryne|5|47.89|37.93
+Larzhanka|16|45.35|28.71
+Lashkivka|2|48.42|25.78
+Lashky|17|49.11|33.47
+Lativka|16|46.57|30.72
+Lavky|24|48.48|22.70
+Lavochne|14|48.81|23.34
+Lazeshchyna|24|48.27|24.42
+Lazirky|17|50.09|32.65
+Lazurne|8|46.08|32.53
+Lazurnyi (Kramatorskyi Raion)|5|48.75|37.62
+Lazurnyi (Pokrovsk Raion)|5|48.26|37.18
+Lazy (Rakhiv Raion)|24|48.06|23.65
+Lazy (Tyachiv Raion)|24|48.06|23.62
+Lebedyn||48.96|31.53
+Lebedyn|20|50.58|34.48
+Lebiazhe|7|49.80|36.90
+Leliukhivka|17|49.35|34.30
+Leninskoye (Kerch Raion)|3|45.25|35.92|1
+Leninskoye (Kurman Raion)|3|45.27|34.05|1
+Lenkivtsi|2|48.51|26.76
+Lenkivtsi|9|50.01|27.06
+Lepetykha|15|47.33|33.05
+Lesky||49.33|32.22
+Lesnovka|3|45.15|33.62|1
+Letychiv|9|49.38|27.62
+Levada|17|49.57|34.58
+Levadki|3|44.87|34.04|1
+L’govskoye|3|45.10|34.96|1
+Liashkivka|4|49.00|34.39
+Lidiyivka|5|47.99|37.68
+Likarstvenne|3|44.94|33.82|1
+Limna|14|49.26|22.83
+Lipliave||49.79|31.55
+Lisky|16|45.46|29.49|2
+Lisky|25|46.76|36.77
+Lisne|16|46.47|29.35|4
+Lisnyky|12|50.30|30.52
+Lisok|17|49.59|34.60
+Lisove|10|48.84|32.33
+Lisovi Hrynivtsi|9|49.48|27.02
+Lisovyi Masyv|11|50.47|30.63
+Listvennoye|3|45.48|34.81|1
+Litky|12|50.71|30.75
+Lityn|22|49.33|28.09
+Liubar|26|49.92|27.75
+Liubech|1|51.70|30.66
+Liubeshiv|23|51.77|25.51
+Liubiaz|23|51.84|25.47
+Liublynets|23|51.18|24.62
+Liubomyrka|16|47.76|29.48
+Liubotyn|7|49.95|35.93
+Liubymivka|4|48.37|35.17
+Liuta|24|48.90|22.77
+Liutenka|17|50.21|34.03
+Liutenski Budyshcha|17|50.18|34.24
+Liutizh|12|50.68|30.39
+Livadiya|3|44.47|34.14|1
+Livoberezhnyi|5|47.11|37.64
+Livoberezhnyi Masyv|11|50.46|30.59
+Livyi Bereh|4|48.59|34.56
+Livyntsi|2|48.41|26.61
+Lobanovo|3|45.78|34.24|1
+Lokachi|23|50.74|24.65
+Lokhovo|24|48.51|22.68
+Lokhvytsya|17|50.36|33.27
+Loknytsia|18|51.81|25.84
+Lomachyntsi|2|48.58|27.38
+Lopatyn|14|50.22|24.85
+Lopukhiv|24|48.37|23.97
+Lopushne|21|49.92|25.47
+Loshchynivka|16|45.47|28.82
+Losynivka|1|50.84|31.92
+Lotskyne|15|47.21|32.39
+Loza|24|48.29|23.04
+Lozianskyi|24|48.55|23.47
+Lozivskyi|5|48.02|37.72
+Lozivskyi|13|48.56|38.88
+Lozno-Oleksandrivka|13|49.84|38.74
+Lozova|7|48.89|36.31
+Lozove|3|44.90|34.16|1
+Lozove|9|49.29|27.30
+Lozuvatka (Kamianskyi Raion)|4|48.47|33.88
+Lozuvatka (Kryvyy Rih Raion)|4|48.06|33.28
+Lubny|17|50.01|33.00
+Lubyanka|12|50.65|30.17
+Luchyste|3|44.74|34.40|1
+Lugovoye|3|45.23|35.72|1
+Luh|24|47.96|24.06
+Luhanka|10|48.19|33.29
+Luhansk|13|48.57|39.31
+Luhanske|3|45.80|34.24|1
+Luhanske|5|48.44|38.26
+Luhy|24|48.06|24.44
+Luhyny|26|51.08|28.40
+Luka|17|50.46|33.29
+Luka-Meleshkivska|22|49.18|28.49
+Lukanivka|15|47.91|30.47
+Lukavtsi|2|48.20|25.41
+Lukiantsi|7|50.25|36.51
+Lukiv (Kovel’s’ka Mis’krada)|23|51.23|24.34
+Lukiv (Lutsk Raion)|23|51.05|25.40
+Lukovo|24|48.32|23.21
+Lukovytsya|2|48.20|26.08
+Lukyanivka|11|50.47|30.48
+Lupareve|15|46.69|31.98
+Lutovynivka|17|49.24|33.90
+Lutsk|23|50.76|25.35
+Lutuhyne|13|48.40|39.21
+Luzanivka|16|46.56|30.77
+Luzhany|2|48.36|25.78
+Lviv|14|49.84|24.02
+Lvove|8|46.79|33.15
+Lyashchivka||49.54|32.68
+Lychkove|4|49.09|35.21
+Lykhivka|4|48.68|33.93
+Lyman|5|48.99|37.81
+Lyman|7|49.59|36.47
+Lyman|16|45.67|29.74
+Lymanivka|7|48.94|36.28
+Lymanka|16|46.39|30.68
+Lymans’ke|16|45.43|28.41
+Lymanske|16|46.68|29.97
+Lymany|15|46.73|31.97
+Lynovytsia|1|50.47|32.39
+Lypcha|24|48.26|23.38
+Lypetska Poliana|24|48.33|23.36
+Lypetske|16|47.74|29.72
+Lypky|11|50.44|30.53
+Lypnyazhka|10|48.45|31.08
+Lypova Dolyna|20|50.56|33.79
+Lypovets|22|49.23|29.06
+Lypovets|24|48.28|23.30
+Lyptsi|7|50.21|36.42
+Lypyny|23|50.76|25.41
+Lysa Hora|15|48.17|31.11
+Lysets|6|48.87|24.61
+Lysovychi|14|49.12|23.89
+Lysyanka||49.25|30.83
+Lysychansk|13|48.91|38.42
+Lysyche|5|47.73|38.59
+Lysychovo|24|48.50|23.28
+Lytovezh|23|50.64|24.19
+Lytvynenkove|3|45.09|34.31|1
+Lyubashivka|16|47.83|30.25
+Lyubokhyny|23|51.48|24.21
+Lyuboml|23|51.23|24.03
+Lyubymivka|8|46.81|33.57
+Lyubymivka|13|48.05|39.44
+Machukhy|17|49.52|34.43
+Magazinka|3|45.86|34.05|1
+Mahala|2|48.29|26.04
+Mahdalynivka|4|48.91|34.91
+Maiak|5|47.97|38.03
+Maiaky|5|48.95|37.62
+Maidan|24|48.60|23.47
+Maiory|16|46.54|30.28
+Makariv|12|50.46|29.81
+Makariv Yar|13|48.58|39.72
+Makarovo|24|48.33|22.80
+Makhnivka|22|49.72|28.67
+Makiv|9|48.79|26.68
+Makiyivka|1|50.67|31.83
+Makiyivka|5|48.05|37.93
+Maksymilyanivka|5|47.98|37.39
+Maksymivka|17|49.18|33.17
+Mala Bilozerka|25|47.24|34.93
+Mala Burimka||49.65|32.60
+Mala Byihan|24|48.27|22.58
+Mala Danylivka|7|50.06|36.17
+Mala Divytsia|1|50.69|32.18
+Mala Dobron|24|48.44|22.36
+Mala Hlusha|23|51.79|24.99
+Mala Kardashynka|8|46.50|32.59
+Mala Kokhnivka|17|49.08|33.48
+Mala Kopania|24|48.17|23.09
+Mala Liubasha|18|50.84|26.52
+Mala Pereshchepyna|17|49.39|34.58
+Mala Rohan|7|49.94|36.49
+Mala Tokmachka|25|47.53|35.90
+Mala Uholka|24|48.18|23.66
+Mala Verhunka|13|48.58|39.38
+Mala Vilshanka|12|49.70|30.08
+Mala Vyska|10|48.65|31.63
+Malekhiv|14|49.88|24.07
+Malen’koye|3|45.08|34.00|1
+Mali Kopani|8|46.44|32.72
+Maliyivka|15|47.49|32.73
+Malodolynske|16|46.36|30.63
+Maloianysol|5|47.38|37.33
+Malokakhovka|8|46.78|33.45
+Malokaterynivka|25|47.66|35.26
+Malomykhaylivka|4|48.09|36.41
+Malomykolayivka|13|48.31|39.03
+Malorichenske|3|44.76|34.56|1
+Malotaranivka|5|48.66|37.51
+Malyatyntsi|2|48.51|25.65
+Malyi Kobeliachok|17|49.34|34.22
+Malyi Mayak|3|44.61|34.36|1
+Malyi Rakovets|24|48.26|23.21
+Malyn|26|50.77|29.24
+Malynivka|2|48.32|26.33
+Malynivka|5|47.17|37.23
+Malynivka|7|49.80|36.72
+Malynivka|25|47.68|36.48
+Malynsk|18|51.09|26.55
+Malyntsi|2|48.43|26.23
+Malyy Bereznyy|24|48.86|22.44|6
+Malyy Kuchuriv|2|48.46|25.91
+Mamalyha|2|48.26|26.58|2
+Mamayvtsi|2|48.35|25.83
+Manchenky|7|49.98|35.86
+Manevychi|23|51.29|25.53
+Manhush|5|47.06|37.31
+Maniava|6|48.65|24.37
+Mankivka||48.96|30.34
+Marazliyivka|16|46.10|30.05
+Mardarivka|16|47.54|29.74
+Marfovka|3|45.20|36.09|1
+Marhanets|4|47.63|34.62
+Mariia|13|48.43|39.15
+Mariupol|5|47.10|37.54
+Mariyampil|6|49.04|24.86
+Markivka|13|49.53|39.57
+Markivtsi|1|50.73|31.25
+Markova|6|48.68|24.43
+Marshyntsi|2|48.21|26.30|2
+Marto-Ivanivka|10|48.64|33.10
+Martonosha|10|48.76|31.79
+Martynivka|17|49.52|35.29
+Martynivske|15|47.47|31.28
+Maryanivka|16|47.44|30.15
+Maryanivka|23|50.45|24.80
+Mar’yanovka|3|45.45|34.29|1
+Maryevka|3|45.11|36.24|1
+Mar'yinka|5|47.95|37.51
+Maryivka|5|48.70|37.49
+Marynivka|15|47.78|30.89
+Masandra|3|44.52|34.18|1
+Masany|1|51.53|31.23
+Mashivka|17|49.44|34.87
+Maslovo|3|45.79|34.36|1
+Mateivtsi|6|48.50|25.16
+Matiiovo|24|48.13|22.91
+Matroska|16|45.34|28.78
+Matusiv||49.06|31.56
+Matviivka (Melitopol Raion)|25|47.07|35.14
+Matviivka (Zaporizhzhya Raion)|25|47.91|35.30
+Mayaky|16|46.41|30.27
+Maydanetske||48.82|30.70
+Mayskoye|3|45.60|34.55|1
+Mazanka|3|45.01|34.26|1
+Medenychi|14|49.43|23.75
+Medvedevka|3|45.88|34.56|1
+Medvedevo|3|45.39|33.00|1
+Medvedivka||49.17|32.38
+Medvyn|12|49.39|30.78
+Medzhybizh|9|49.44|27.41
+Mekenziyevi Hory|19|44.65|33.59|1
+Melekyne|5|46.96|37.39
+Melioratyvne|4|48.62|35.40
+Melitopol|25|46.85|35.38
+Mel’nichnoye|3|45.20|34.42|1
+Melnyky||49.55|32.24
+Melnytsya-Podilska|21|48.61|26.17
+Mena|1|51.52|32.21
+Menchykury|25|47.07|34.80
+Merefa|7|49.82|36.06
+Mervychi|14|50.00|24.02
+Metalist|5|47.82|38.29
+Metalist|13|48.62|39.28
+Mezenivka|20|50.63|35.31
+Mezhova|4|48.25|36.73
+Mezhvodnoye|3|45.59|32.85|1
+Mezhyrich|4|48.56|35.77
+Mezhyrich|18|50.31|26.48
+Mezhyrich|20|50.70|34.49
+Michurinskoye|3|45.07|34.71|1
+Mikhalkove|2|48.57|27.30
+Mikhaylovka|3|45.53|34.64|1
+Mikrorayon Fabryky Banknotnoho Paperu|26|50.76|29.23
+Mikrorayon I|7|48.88|36.29
+Mikrorayon II|7|48.88|36.29
+Mikrorayon III|7|48.88|36.28
+Mikrorayon IV|7|48.88|36.29
+Mikrorayon IX|7|48.88|36.30
+Mikrorayon V|7|48.89|36.28
+Miliyeve|2|48.33|25.29
+Milove|13|49.38|40.14
+Miluvatka|13|49.34|38.17
+Minskyi Masyv|11|50.52|30.46
+Minyaylivka|16|46.38|29.52
+Mirnovka|3|45.69|34.31|1
+Mirnoye|3|44.98|34.06|1
+Mishkovo-Pohorilove|15|46.99|32.11
+Mitrofanovka|3|45.45|34.68|1
+Mityayevo|3|45.23|33.70|1
+Miusynsk|13|48.08|38.90
+Mizhhirya|24|48.52|23.50
+Mizhlisne|24|48.17|22.86
+Mizoch|18|50.40|26.14
+Mliiv||49.34|31.52
+Mlyniv|18|50.51|25.62
+Mohyliv|4|48.87|34.49
+Mohyliv-Podilskyy|22|48.44|27.80
+Mokra Kalyhirka||48.84|31.22
+Moldavanka|16|46.48|30.72
+Molnytsya|2|48.20|26.23
+Molochansk|25|47.20|35.60
+Molochne|3|45.20|33.22|1
+Molochne|25|46.75|35.37
+Molodiia|2|48.22|26.02
+Molodizhne|10|48.18|32.66
+Molodizhne|16|46.31|30.62
+Molodizhne|17|49.15|33.43
+Molodyozhnoye|3|45.00|34.06|1
+Moloha|16|46.22|30.23
+Monakhy|5|47.98|37.89
+Monastyrets|24|48.29|23.43
+Monastyryshche||48.99|29.81
+Monastyryska|21|49.09|25.17
+Montazhnyk|11|50.41|30.49
+Morshyn|14|49.16|23.87
+Morske|3|44.83|34.80|1
+Moshanets|2|48.47|26.69
+Moshny||49.53|31.74
+Moshoryne|10|48.62|32.72
+Moskalenky||49.45|32.51
+Mospyne|5|47.89|38.06
+Mostove|15|47.42|30.99
+Mostyska|14|49.79|23.15
+Mostytskyi Masyv|11|50.50|30.44
+Motovylivka|12|50.16|30.07
+Motyzhyn|12|50.39|29.92
+Mozolevske|4|47.76|34.38
+Mryn|1|51.05|31.55
+Mukachevo|24|48.44|22.72
+Muksha Kytaihorodska|9|48.67|26.62
+Murafa|7|50.05|35.33
+Murafa|22|48.77|28.21
+Muravlivka|16|45.56|29.16
+Muromskoye|3|45.09|34.85|1
+Murovane|14|49.52|22.94
+Murovani Kurylivtsi|22|48.72|27.53
+Mushketove|5|47.97|37.87
+Muskatnoye|3|45.47|34.54|1
+Muzhiievo|24|48.18|22.70
+Muzhyliv|21|49.31|25.10
+Muzykivka|8|46.75|32.56
+Myhiia|15|48.03|30.95
+Myhove|2|48.16|25.38
+Mykhailiuchka|9|50.29|27.31
+Mykhailivka|8|46.28|32.65
+Mykhailivka|13|48.50|38.90
+Mykhailivka|17|49.30|34.86
+Mykhailivka|25|47.95|35.26
+Mykhailo-Kotsiubynske|1|51.45|31.08
+Mykhailo-Lukasheve|25|47.95|35.59
+Mykhalcha|2|48.25|25.85
+Mykhaylivka|3|45.11|33.61|1
+Mykhaylivka|15|47.14|31.63
+Mykhaylivka|16|45.95|29.70
+Mykhaylivka|25|47.27|35.22
+Mykhaylivska Borshchahivka|11|50.41|30.42
+Mykhaylo-Laryne|15|47.11|32.20
+Mykilska Borshchahivka|11|50.43|30.37
+Mykilske|5|47.21|37.32
+Mykilske|10|48.97|33.05
+Mykolaivka|4|48.36|34.69
+Mykolaivka|5|48.86|37.77
+Mykolaivka|13|48.59|39.52
+Mykolaivka|15|47.75|32.85
+Mykolaivka|16|46.31|30.33
+Mykolaivka (Sumskyi Raion)|20|50.94|34.37
+Mykolayiv|14|49.53|23.98
+Mykolayiv|15|46.98|31.99
+Mykolayivka (Berezivka Raion)|16|47.54|30.76
+Mykolayivka (Bilhorod-Dnistrovskyy Raion)|16|45.91|30.22
+Mykolayivka (Bolhrad Raion)|16|46.37|29.41
+Mykolayivka-Novorosiyska|16|46.13|29.90
+Mykolayivske|15|46.93|32.13
+Mykulychyn|6|48.41|24.61
+Mykulyntsi|21|49.39|25.61
+Mykytivskyi|5|48.31|38.00
+Myliach|18|51.67|26.74|5
+Myloradove|17|49.82|34.75
+Mylove|8|47.07|33.63
+Mynai|24|48.59|22.28
+Mynkivtsi|9|48.85|27.11
+Myrhorod|17|49.96|33.61
+Myrivka|12|49.93|30.62
+Myrne (Kramatorskyi Raion)|5|48.86|37.54
+Myrne (Volnovakha Raion)|5|47.43|37.73
+Myrne|8|46.25|33.47
+Myrne (Izmail Raion)|16|45.58|29.46
+Myrne (Odeskyi Raion)|16|46.47|30.37
+Myrne (Melitopol Raion)|25|46.72|35.26
+Myrnohrad|5|48.31|37.27
+Myrnopillia|16|46.06|29.39
+Myrnyi|3|45.31|33.04|1
+Myrnyi|4|48.39|35.00
+Myrohoshcha Druha|18|50.42|25.85
+Myroliubne|9|49.66|27.20
+Myronivka|12|49.66|30.98
+Myropil|26|50.11|27.70
+Myropillia|20|51.02|35.25
+Myrove|4|47.77|34.73
+Mysholovka|11|50.37|30.53
+Myshuryn Rih|4|48.83|33.95
+Mysovoe|3|45.45|35.84|1
+Naddnipryanske|8|46.74|32.71
+Nadiyivka|4|48.23|34.75
+Nadlak|10|48.73|31.13
+Nadlymanske|16|46.37|30.33
+Nadrichne|16|46.37|29.11
+Nadvirna|6|48.64|24.57
+Nahirianka|21|48.94|25.74
+Nahirne|16|45.43|28.45
+Naholno-Tarasivka|13|48.00|39.48
+Nankovo|24|48.20|23.43
+Naraiv|21|49.53|24.78
+Narkevychi|9|49.52|26.64
+Narodychi|26|51.20|29.08
+Nasypne|3|45.05|35.29|1
+Natalivka|25|47.84|35.34
+Natalivka|26|50.61|27.59
+Natalyne|7|49.35|35.48
+Navariia|14|49.75|23.93
+Naydenovka|3|45.27|34.45|1
+Nebyliv|6|48.82|24.22
+Nechayane|15|46.94|31.55
+Nedoboyvtsi|2|48.43|26.37
+Nedoharky|17|49.17|33.26
+Nedra|12|50.36|31.51
+Nedryhailiv|20|50.84|33.88
+Nehrovets|24|48.45|23.65
+Nehrovo|24|48.37|22.91
+Nekhaiky||50.00|31.95
+Nekhvoroshcha|17|49.15|34.72
+Nekrasove|3|45.43|34.29|1
+Nekrasovka|3|45.44|34.99|1
+Nelipyno|24|48.56|23.03
+Nelypivtsi|2|48.42|26.92
+Nemishayeve|12|50.56|30.09
+Nemovychi|18|51.26|26.63
+Nemyriv|14|50.10|23.44
+Nemyriv|22|48.97|28.84
+Nemyshlya|7|49.97|36.34
+Nemyshlyanskyi|7|49.96|36.33
+Nepolokivtsi|2|48.39|25.64
+Neresnytsia|24|48.12|23.77
+Nerubayske|16|46.54|30.63
+Nerushay|16|45.66|29.52
+Nestervarka|22|48.69|28.86
+Nestoita|16|47.77|29.35
+Nesvoya|2|48.34|26.58
+Netishyn|9|50.33|26.65
+Nevetlenfolu|24|48.02|23.00
+Nevytske|24|48.67|22.39
+Nikita|3|44.51|34.24|1
+Nikolayevka|3|44.96|33.61|1
+Nikopol|4|47.57|34.39
+Nizhnegorskiy|3|45.45|34.74|1
+Nizhyn|1|51.05|31.89
+Nosivka|1|50.94|31.58
+Nova Basan|1|50.57|31.51
+Nova Bavariya|7|49.95|36.15
+Nova Berezivka|7|49.89|36.10
+Nova Borova|26|50.69|28.63
+Nova Dacha|4|48.56|36.22
+Nova Darnytsya|11|50.42|30.66
+Nova Dilnytsya|5|48.00|37.80
+Nova Dmytrivka||49.69|32.01
+Nova Dofinivka|16|46.58|30.91
+Nova Dolyna|16|46.40|30.58
+Nova Haleshchyna|17|49.17|33.76
+Nova Ivanivka|16|45.92|29.08
+Nova Kakhovka|8|46.76|33.36
+Nova Karakuba|5|47.56|37.07
+Novaky|17|50.07|32.92
+Nova Mayachka|8|46.60|33.22
+Nova Nekrasivka|16|45.36|28.70
+Nova Odesa|15|47.31|31.77
+Nova Praha|10|48.57|32.90
+Nova Pryluka|22|49.37|28.70
+Nova Sloboda|20|51.37|34.13
+Nova Ushytsya|9|48.84|27.27
+Nova Vodolaha|7|49.72|35.86
+Nova Zabudova|11|50.43|30.52
+Nova Zburivka|8|46.45|32.45
+Nova Zhuchka|2|48.34|25.96
+Nova Znamianka|17|49.15|33.41
+Nove|10|48.53|32.12
+Nove|25|46.78|35.28
+Nove Davydkovo|24|48.44|22.62
+Nove Misto||48.98|29.83
+Nove Selo|24|48.12|22.89
+Novhorod-Siverskyi|1|52.01|33.26
+Novi Basy|20|50.86|34.88
+Novi Bilokorovychi|26|51.12|28.05
+Novi Borovychi|1|51.93|31.86
+Novi Broskivtsi|2|48.22|25.70
+Novi Chervyshcha|23|51.59|25.40
+Novi Chobruchi|16|46.87|30.07
+Novi Kodaky|4|48.49|34.96
+Novi Martynovychi|17|50.38|32.44
+Novi Petrivtsi|12|50.63|30.44
+Novi Sanzhary|17|49.33|34.31
+Novi Troyany|16|45.94|28.86|4
+Novoaidar|13|48.96|39.00
+Novoamvrosiivske|5|47.83|38.50
+Novoandreyevka|3|45.20|34.09|1
+Novoarkhanhelsk|10|48.66|30.81
+Novoavramivka|17|49.79|33.42
+Novoazovs'k|5|47.11|38.09
+Novobarovo|24|48.10|23.50
+Novobavarskyi|7|49.95|36.16
+Novobilychi|11|50.48|30.35
+Novobohdanivka|25|47.08|35.32
+Novoborysivka|16|47.10|29.99
+Novobudova|17|49.60|34.61
+Novodanylivka (Melitopol Raion)|25|46.65|35.02
+Novodanylivka (Polohy Raion)|25|47.53|35.82
+Novodmytrivka (Beryslav Raion)|8|47.36|33.35
+Novodmytrivka (Henichesk Raion)|8|46.21|34.52
+Novodniprovka|25|47.41|34.77
+Novodnistrovsk|2|48.58|27.44
+Novodonetske|5|48.64|36.98
+Novodruzhesk|13|48.96|38.35
+Novoestoniya|3|45.50|34.24|1
+Novofastiv|22|49.58|29.45
+Novofedorivka|8|46.17|32.32
+Novofedorivka|15|46.77|31.31
+Novofedorovka|3|45.09|33.57|1
+Novogrigoryevka|3|45.45|34.60|1
+Novohannivka|13|48.44|39.53
+Novoheorhiivka|16|47.77|29.99
+Novohorivka|25|47.37|35.55
+Novohradkivka|16|46.36|30.48
+Novohrodivka|5|48.20|37.34
+Novohryhorivka|8|46.41|34.98
+Novohryhorivka|15|47.50|31.43
+Novohuivynske|26|50.21|28.69
+Novoivanivka|17|49.10|33.42
+Novoivanovka|3|45.45|33.10|1
+Novokairy|8|47.01|33.60
+Novokrasne|15|48.02|31.36
+Novokrymskoye|3|45.78|34.16|1
+Novokyivka|8|46.36|33.24
+Novolativka|4|47.76|33.24
+Novoluhanske|5|48.43|38.18
+Novomykolaivka|8|46.23|32.73
+Novomykolaivka|15|46.97|32.36
+Novomykolaivka (Melitopol Raion)|25|47.12|35.26
+Novomykolayivka|4|48.56|34.38
+Novomykolayivka|25|47.97|35.90
+Novomyrhorod|10|48.79|31.65
+Novonikolayevka|3|45.31|36.06|1
+Novooleksandrivka|4|48.35|34.99
+Novooleksandrivka (Beryslav Raion)|8|47.26|33.88
+Novooleksandrivka (Skadovsk Raion)|8|46.27|33.41
+Novooleksandrivka|13|48.26|39.64
+Novooleksandrivka|25|47.75|35.37
+Novooleksiyivka|8|46.23|34.65
+Novoorikhivka|17|49.95|33.28
+Novoorzhytske|17|50.03|32.73
+Novoozerne|3|45.38|33.12|1
+Novopavlivka (Nikopol Raion)|4|47.58|34.43
+Novopavlivka (Synelnykove Raion)|4|48.14|36.79
+Novopavlovka|3|45.87|33.89|1
+Novopetrivka|15|47.06|32.67
+Novopetrivka|16|47.03|29.89
+Novopetrivske|15|47.21|31.81
+Novopidhorodnye|4|48.25|36.90
+Novopillia|4|47.96|33.53
+Novopokrovka (Feodosiya Raion)|3|45.16|35.25|1
+Novopokrovka (Kurman Raion)|3|45.42|34.45|1
+Novopokrovka|4|48.06|34.61
+Novopokrovka|7|49.84|36.55
+Novopokrovka|8|46.27|34.07
+Novopoltavka|15|47.55|32.50
+Novoraisk|8|47.01|33.48
+Novosamarka|16|47.51|29.53
+Novoselivka (Kramatorskyi Raion)|5|49.07|37.70
+Novoselivka (Berezivka Raion)|16|47.16|30.83
+Novoselivka (Bilhorod-Dnistrovskyy Raion)|16|46.00|29.61
+Novoselivka (Izmail Raion)|16|45.68|29.27
+Novoselivka (Podilsk Raion)|16|47.65|29.61
+Novoselivka|17|49.63|34.69
+Novoselovskoye|3|45.44|33.60|1
+Novosel’skoye|3|45.50|32.72|1
+Novoselytsia|9|50.07|27.52
+Novoselytsia (Berehove Raion)|24|48.13|23.23
+Novoselytsia (Khust Raion)|24|48.70|23.48
+Novoselytsia (Tyachiv Raion)|24|48.17|23.76
+Novoselytsya (Chernivetskyi Raion)|2|48.22|26.27|2
+Novoselytsya (Dnistrovskyi Raion)|2|48.43|26.99
+Novoselytsya|10|48.31|30.29
+Novosilky|12|50.31|30.08
+Novosilske|16|45.33|28.57
+Novosofiivka|8|46.16|32.51
+Novospaske|5|48.39|37.78
+Novostepnoye|3|45.66|34.39|1
+Novosvitlivka|13|48.49|39.51
+Novosvitlivka|15|47.20|31.18
+Novosyolovka|3|44.99|33.84|1
+Novotavriyske|25|47.82|35.46
+Novotoshkivske|13|48.72|38.63
+Novotroyitske|8|46.35|34.33
+Novoukrayinka|10|48.32|31.52
+Novouspenivka|25|47.05|35.03
+Novovasylivka|25|46.83|35.76
+Novovodyane|25|47.43|34.69
+Novovolodymyrivka|8|46.25|32.40
+Novovolynsk|23|50.73|24.16
+Novovorontsovka|8|47.50|33.92
+Novoyavorivs'k|14|49.93|23.57
+Novoyehorivka|15|47.32|32.49
+Novoyelizavetivka|16|47.15|30.40
+Novozavodskyi|1|51.49|31.26
+Novozhilovka|3|45.16|34.23|1
+Novozlatopil|25|47.66|36.57
+Novyi Bilous|1|51.54|31.19
+Novyi Buh|15|47.69|32.51
+Novyi Bykiv|1|50.60|31.67
+Novyi Kalyniv|14|49.56|23.31
+Novyi Korets|18|50.61|27.14
+Novyi Lviv|14|49.82|24.03
+Novyi Melitopol|25|46.85|35.33
+Novyi Rozdil|14|49.47|24.13
+Novyi Starodub|10|48.51|33.17
+Novyi Svit|3|44.83|34.91|1
+Novyi Svit (Kalmiuskyi Raion)|5|47.81|38.02
+Novyi Svit (Kramatorskyi Raion)|5|48.72|37.58
+Novyi Yarychiv|14|49.90|24.30
+Novytsia|6|48.96|24.33
+Nuino|23|51.55|24.91
+Nyrkiv|21|48.81|25.60
+Nyu-York|5|48.33|37.84
+Nyva Trudova|4|47.73|33.62
+Nyvky|11|50.46|30.41
+Nyzhankovychi|14|49.68|22.81
+Nyzhnia Apsha|24|48.00|23.83
+Nyzhnia Duvanka|13|49.59|38.17
+Nyzhnia Viznytsia|24|48.52|22.76
+Nyzhnie Bolotne|24|48.27|23.09
+Nyzhnii Bystryi|24|48.36|23.53
+Nyzhnii Dubovets|24|48.16|23.90
+Nyzhnii Studenyi|24|48.70|23.36
+Nyzhnii Verbizh|6|48.51|25.00
+Nyzhni Petrivtsi|2|48.03|25.73
+Nyzhni Sirohozy|8|46.85|34.37
+Nyzhni Stanivtsi|2|48.32|25.57
+Nyzhni Vorota|24|48.77|23.10
+Nyzhnodniprovsk|4|48.48|35.12
+Nyzhnoteple|13|48.80|39.35
+Nyzhnya Krynka|5|48.11|38.16
+Nyzhnya Syrovatka|20|50.77|34.83
+Nyzhnya Telychka|11|50.39|30.57
+Nyzhnye|13|48.78|38.62
+Nyzhnye Selyshche|24|48.20|23.45
+Nyzy|20|50.78|34.78
+Obertyn|6|48.70|25.17
+Obodivka|22|48.41|29.25
+Obolon|11|50.51|30.51
+Obolon|17|49.60|32.87
+Obroshyne|14|49.78|23.87
+Obukhiv|12|50.12|30.63
+Obukhivka|4|48.55|34.85
+Obytichne|25|46.74|36.39
+Ochakiv|15|46.61|31.55
+Ocheretyne|5|48.24|37.62
+Odesa|16|46.49|30.74
+Odradivka|8|46.38|34.45
+Odradokamyanka|8|46.79|33.30
+Okhotnikovo|3|45.24|33.59|1
+Okhotskoye|3|45.49|34.86|1
+Okhrimivka|25|46.51|35.29
+Okhtyrka|20|50.31|34.89
+Okny|16|47.54|29.46
+Okonsk|23|51.25|25.55
+Oktyabr'skoye|3|45.36|36.37|1
+Oktyabr’skoye|3|45.66|33.95|1
+Okunevka|3|45.37|32.76|1
+Oleksandrivka (Donetsk Raion)|5|47.92|37.58
+Oleksandrivka (Kramatorskyi Raion)|5|48.71|36.91
+Oleksandrivka|8|46.12|33.48
+Oleksandrivka|10|48.97|32.24
+Oleksandrivka (Bashtanka Raion)|15|46.84|32.76
+Oleksandrivka (Voznesensk Raion)|15|47.69|31.28
+Oleksandrivka (Bilhorod-Dnistrovskyy Raion)|16|46.44|29.45|4
+Oleksandrivka (Bolhrad Raion)|16|45.89|28.95
+Oleksandrivka (Odeskyi Raion)|16|46.61|30.86
+Oleksandrivka|24|48.13|23.51
+Oleksandrivka|25|46.54|35.49
+Oleksandrivsk|13|48.59|39.19
+Oleksandrivska Slobidka|11|50.42|30.48
+Oleksandrivskyi|5|47.97|37.80
+Oleksandriya|10|48.67|33.12
+Oleksandriya|18|50.73|26.35
+Oleksandriyske|10|48.60|32.99
+Oleksiivka|7|49.40|36.29
+Oleksiivka|8|46.29|32.24
+Oleksiivka|16|46.12|30.06
+Oleksiyevo-Druzhkivka|5|48.58|37.61
+Oleksiyivka|7|50.05|36.19
+Oleksiyvka|2|48.41|27.26
+Olenevka|3|45.38|32.53|1
+Olenivka|5|47.83|37.66
+Olenyne|23|51.54|25.31
+Olesha|6|48.83|25.14
+Oleshky|8|46.63|32.72
+Oleshnyk|24|48.17|22.96
+Oleshyn|9|49.47|26.94
+Olesko|14|49.96|24.89
+Olevsk|26|51.22|27.65
+Olhivka|8|46.79|33.20
+Olhopil|22|48.18|29.49
+Olhynka|5|47.70|37.51
+Olshanske|15|47.17|31.76
+Olyka|23|50.72|25.81
+Olyshivka|1|51.22|31.34
+Omelnyk|17|49.21|33.55
+Onok|24|48.22|23.00
+Onokivtsi|24|48.66|22.34
+Onufriyivka|10|48.90|33.45
+Opishnya|17|49.96|34.61
+Oprysheny|2|48.05|26.03
+Opytne|5|48.56|38.02
+Orativ|22|49.19|29.53
+Orikhiv|25|47.58|35.78
+Orikhivka|13|48.29|39.20
+Orikhivka|16|45.81|28.90
+Orikhivka|17|49.97|33.27
+Orikhove|3|45.13|33.63|1
+Orilske|4|48.59|34.81
+Orlianske|25|47.33|35.10
+Orlivka|16|45.32|28.44
+Orlove|25|47.07|35.58
+Orlovskoye|3|45.81|33.97|1
+Orlyk|17|48.86|34.23
+Orlyne|19|44.45|33.78|1
+Orshivtsi|2|48.42|25.63
+Orynyn|9|48.76|26.40
+Orzhiv|18|50.75|26.12
+Orzhytsya|17|49.79|32.70
+Oshykhliby|2|48.42|25.70
+Osii|24|48.36|23.11
+Osivtsi|23|51.68|24.90
+Oskil|7|49.18|37.42
+Osnovyanskyi|7|49.94|36.24
+Osokorky|11|50.38|30.60
+Ostanino|3|45.33|35.91|1
+Ostapie|17|49.55|33.76
+Oster|1|50.95|30.88
+Ostrivne|16|45.76|29.15
+Ostroh|18|50.33|26.52
+Ostrovskoye|3|45.74|34.07|1
+Ostrozhets|18|50.67|25.54
+Ostrytsya (Chernivetskyi Raion)|2|48.26|26.05
+Osychky|16|48.13|30.03
+Osypenko|25|46.91|36.82
+Otamanivka|13|48.35|39.65
+Otyniia|6|48.74|24.86
+Ovadne|23|50.93|24.39
+Ovidiopol|16|46.25|30.44
+Ovruch|26|51.33|28.80
+Ozera|17|48.99|33.95
+Ozerna|21|49.63|25.33
+Ozerne|16|45.41|28.67
+Ozerne|26|50.18|28.73
+Ozeryanivka|5|48.27|37.97
+Ozheve|2|48.56|27.46
+Ozhydiv|14|49.96|24.81
+Pakharevka|3|45.83|34.16|1
+Palanka||48.73|30.10
+Palmira||49.77|32.17
+Pamiatne|8|46.37|32.22
+Pancheve|10|48.74|31.85
+Panka|2|48.17|25.65
+Pantayivka|10|48.68|32.90
+Panteleymonivka|5|48.20|37.97
+Parafiivka|1|50.88|32.65
+Parkhomivka|7|50.12|35.01
+Partenit|3|44.58|34.34|1
+Partizanskoye|3|44.83|34.08|1
+Partyzany|3|45.14|35.16|1
+Parutyne|15|46.71|31.90
+Pashkivtsi|2|48.39|26.48
+Pasichna (Ivano-Frankivskyi Raion)|6|48.94|24.70
+Pasichna (Nadvirna Raion)|6|48.57|24.42
+Pasika|24|48.53|22.91
+Pasytsely|16|47.83|29.68
+Patskanovo|24|48.59|22.61
+Patskanyovo|24|48.59|22.61
+Pavlivka|10|48.99|33.27
+Pavlivka|13|49.61|38.70
+Pavlivka|15|47.06|32.85
+Pavlivka (Bolhrad Raion)|16|45.96|29.49
+Pavlivka (Rozdilna Raion)|16|47.24|29.57
+Pavlivka|22|49.44|28.46
+Pavlivka|23|50.63|24.46
+Pavlivske|25|47.94|35.46
+Pavlohrad|4|48.53|35.87
+Pavlysh|10|48.92|33.36
+Pavoloch|26|49.87|29.46
+Pechenihy|7|49.87|36.94
+Pechenizhyn|6|48.52|24.88
+Pechersk|11|50.44|30.52
+Pechersk Quarter|12|51.53|30.77
+Pelahiivka|5|48.11|38.61
+Perebykivtsi|2|48.59|26.14
+Perechyn|24|48.73|22.48
+Perehinske|6|48.81|24.19
+Perehonivka|10|48.53|30.52
+Pereiaslav|12|50.07|31.45
+Perekhrestove|16|47.44|29.80
+Peremoha|11|50.44|30.39
+Peremyl|23|50.39|25.16
+Peremyliv|21|49.26|25.93
+Peremyshliany|14|49.67|24.56
+Pererisl|6|48.70|24.64
+Peresadivka|15|47.11|32.19
+Pereshchepyne|4|49.03|35.37
+Peresichna|7|50.02|35.98
+Peresyp|16|46.53|30.73
+Perevalne|3|44.85|34.31|1
+Perevalsk|13|48.44|38.83
+Perkivtsi|2|48.45|26.65
+Perovo|3|44.93|34.06|1
+Pershozvanivka|13|48.34|39.43
+Pershyi Zanasyp|17|49.07|33.43
+Pervomaysk|15|48.04|30.85
+Pervomayske|3|45.72|33.86|1
+Pervomayske|15|47.04|32.44
+Pervomayskoye (Feodosiya Raion)|3|45.06|35.16|1
+Pervomayskoye (Simferopol Raion)|3|45.11|34.06|1
+Pervomayskyi|5|47.97|38.79
+Peschanoye|3|44.84|33.61|1
+Petranka|6|48.91|24.31
+Petrashivka|2|48.10|26.10
+Petrivka|5|48.72|37.56
+Petrivka|15|47.00|31.76
+Petrivka|16|46.31|29.95
+Petrivka|17|49.74|34.98
+Petrivka-Romenska|17|50.37|33.75
+Petrivsk|16|46.45|28.97|4
+Petrivske|7|49.17|36.90
+Petrivtsi|17|49.88|33.52
+Petrodolynske|16|46.43|30.40
+Petro-Mykhailivka|25|48.06|35.23
+Petropavlivka|4|48.46|36.43
+Petropavlivka|7|49.72|37.71
+Petropavlivka|16|46.34|29.56
+Petropavlivska Borshchahivka|12|50.43|30.33
+Petrove|10|48.34|33.27
+Petrovirivka|16|47.24|30.33
+Petrovka|3|45.50|34.29|1
+Petrovo-Krasnosillya|13|48.30|38.88
+Petrushiv|24|48.08|23.78
+Petrykiv|21|49.53|25.58
+Petrykivka|4|48.73|34.62
+Piadyky|6|48.56|25.07
+Pidberiztsi|14|49.81|24.22
+Pidbuzh|14|49.33|23.25
+Pidhaichyky|6|48.56|25.17
+Pidhaytsi|10|48.59|32.25
+Pidhaytsi|21|49.27|25.13
+Pidhaytsi|23|50.71|25.40
+Pidhirne|16|46.25|29.04|4
+Pidhirne|24|48.40|23.03
+Pidhirtsi|14|49.95|24.98
+Pidhorodna|15|48.11|30.89
+Pidhorodnye|4|48.57|35.10
+Pidhorodnye|21|49.54|25.52
+Pidkamin|14|49.95|25.32
+Pidlisne|10|48.78|32.25
+Pidloztsi|18|50.58|25.36
+Pidlyman|7|49.34|37.60
+Pidlypne|20|51.20|33.21
+Pidplesha|24|48.13|23.80
+Pidvolochysk|21|49.53|26.14
+Pidvynohradiv|24|48.14|22.97
+Pionerskoye|3|44.88|34.20|1
+Pischchana|16|48.13|29.73
+Pishcha|23|51.61|23.82|5
+Pishchane||49.75|31.84
+Pishchane (Kremenchuk Raion)|17|49.12|33.40
+Pishchane (Poltava Raion)|17|49.74|34.15
+Pishchane|20|50.95|34.07
+Pishchane|23|51.51|25.17
+Pishchanka|4|48.61|35.33
+Pishchanka|22|48.21|28.88
+Pishchanyi Brid|10|48.28|31.31
+Pishchiv|26|50.61|27.32
+Piskivka|12|50.69|29.62
+Pisky|17|50.37|33.45
+Pisky|25|46.75|36.80
+Pisky-Radkivski|7|49.27|37.61
+Pisochyn|7|49.95|36.10
+Pivdenna Borshchahivka|11|50.41|30.40
+Pivdenne|5|48.36|37.93
+Pivdenne|7|49.88|36.07
+Pivdenne|16|46.62|31.10
+Pivdennoukrainsk|15|47.83|31.18
+Pivdennyi|10|48.66|33.13
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat|4|47.84|33.34
+Pivnichna Saltivka|7|50.05|36.36
+Pivnichne|5|48.40|37.91
+Pivnichni Osokorky|11|50.39|30.61
+Pivnichno-Brovarskyi Masyv|11|50.46|30.62
+Piyi|12|49.88|31.13
+Piylo|6|49.00|24.31
+Plakhtiyivka|16|46.09|29.72
+Plavni|16|45.40|28.58
+Plodovoye|3|44.87|33.86|1
+Ploske|24|48.66|22.90
+Plotycha|21|49.62|25.56
+Pluzhne|9|50.18|26.56
+Plysky|1|51.12|32.43
+Pnikut|14|49.71|23.13
+Pniv|6|48.61|24.53
+Pobednoye|3|45.70|34.45|1
+Pobuzke|10|48.16|30.59
+Pochayiv|21|50.00|25.51
+Pochayna|11|50.49|30.50
+Pochetnoye|3|45.99|33.77|1
+Podil|11|50.47|30.52
+Podil|17|49.60|34.59
+Podilsk|16|47.75|29.53
+Podilskyi|10|48.50|32.28
+Podishor|24|48.04|23.87
+Podoly|7|49.69|37.68
+Podorozhnie|10|49.05|33.07
+Podvirky|7|49.98|36.09
+Podvirne|2|48.30|26.62
+Podviryvka|2|48.32|26.79
+Pohorilivka|2|48.55|25.96
+Pohreby||50.09|32.19
+Pohreby|12|50.55|30.64
+Pohreby|17|49.25|33.32
+Pohrebyshche|22|49.49|29.26
+Pokotylivka|7|49.91|36.18
+Pokrov|4|47.65|34.11
+Pokrovka|15|47.35|31.52
+Pokrovsk|5|48.28|37.18
+Pokrovska Bahachka|17|49.86|33.15
+Pokrovske (Nikopol Raion)|4|47.55|34.15
+Pokrovske (Synelnykove Raion)|4|47.98|36.23
+Pokrovske (Bakhmut Raion)|5|48.62|38.14
+Pokrovske (Mariupolskyi Raion)|5|47.05|37.47
+Pokrovske|13|49.74|38.22
+Pokrovske|17|49.64|34.13
+Polesian Quarter|12|51.52|30.76
+Poliana|2|48.49|26.24
+Poliana|24|48.62|22.97
+Polianka|26|50.26|27.69
+Polianytsia|6|48.35|24.43
+Polihon|15|46.98|32.13
+Polohy|25|47.48|36.25
+Polonne|9|50.12|27.51
+Polski Filvarky|9|48.68|26.57
+Poltava|17|49.59|34.55
+Poltavka|3|45.35|34.18|1
+Poltavka|25|47.72|36.48
+Polyanetske||48.70|30.21
+Polyanetske|16|48.07|30.12
+Polytsi|18|51.27|26.06
+Polyushko|19|44.74|33.59|1
+Pomichna (Novoukrayinka Raion)|10|48.24|31.41
+Pomoriany|14|49.64|24.94
+Poninka|9|50.18|27.53
+Ponornytsia|1|51.73|32.85
+Popasna|13|48.63|38.37
+Popelnaste|10|48.66|33.71
+Popilnia|26|49.95|29.45
+Popivka (Myrhorod Raion)|17|50.10|33.63
+Popivka (Poltava Raion)|17|49.45|35.18
+Popivka (Konotop Raion)|20|51.23|33.11
+Popivka (Okhtyrskiy Rayon)|20|50.50|35.45|3
+Popova Balka|5|47.81|38.29
+Porohy|6|48.68|24.25
+Poromiv|23|50.75|24.08|7
+Poroshkovo|24|48.67|22.75
+Poshtove|3|44.84|33.96|1
+Post-Volynskyi|11|50.42|30.43
+Potelych|14|50.21|23.55|7
+Potiivka|26|50.62|28.97
+Potoky|17|49.10|33.58
+Povcha|18|50.37|25.51
+Povorsk|23|51.27|25.13
+Pozharskoye|3|44.94|33.87|1
+Poznan|18|51.59|27.47|5
+Pozniaky|11|50.40|30.62
+Pravda|3|45.78|33.85|1
+Pravyi Bereh|5|47.11|37.59
+Preobrazhenka|8|46.19|33.60
+Preobrazhenka|25|47.58|35.80
+Priorka|11|50.51|30.46
+Priozyornoye|3|45.27|36.33|1
+Privetnoye|3|44.82|34.68|1
+Prolisky|12|50.39|30.78
+Prolisne|7|49.72|36.93
+Prostornoye|3|45.66|34.70|1
+Prosyana|4|48.11|36.37
+Protopopivka|7|49.24|36.91
+Protopopivka|10|48.75|33.04
+Prudianka|7|50.24|36.17
+Prudovoye|3|44.90|33.78|1
+Prudy|3|45.24|34.70|1
+Pryamobalka|16|45.89|29.30
+Pryazovske|25|46.73|35.64
+Pryborzhavske|24|48.34|23.23
+Prybuzhany|15|47.53|31.33
+Prybuzhzhya|15|47.67|31.23
+Prybuzske|15|46.78|32.10
+Prychornomorske|16|46.74|30.91
+Prydniprovsk|4|48.41|35.13
+Prydniprovske|4|47.62|34.46
+Prydnipryanske|17|48.78|34.29
+Prykolotne|7|50.16|37.35
+Prylisne|23|51.38|25.52
+Pryluky|1|50.60|32.38
+Prylymanske|16|46.42|30.61
+Prymiske|4|47.61|34.34
+Prymorsk|25|46.73|36.35
+Prymorske|5|47.31|37.94
+Prymorske|8|46.18|33.03
+Prymorske|16|45.69|29.80
+Prymors’ke|16|45.52|29.61
+Prymorske|25|47.64|35.29
+Prymorskyi|3|45.11|35.48|1
+Prymorskyi|5|47.07|37.50
+Pryozerne|16|45.61|29.16
+Prypruttya|2|48.26|26.17
+Pryshyb|17|49.05|33.73
+Pryshyb|25|47.26|35.32
+Pryvillia|13|49.01|38.30
+Pryvilne|15|47.49|32.30
+Pryvitne|3|45.12|35.06|1
+Pryvoroky|2|48.11|26.04
+Pryyutivka|10|48.73|33.07
+Pshenichnoye|3|45.65|34.84|1
+Pukhivka|12|50.61|30.72
+Pukiv|6|49.40|24.70
+Pulyny|26|50.47|28.27
+Pushcha-Vodytsya|11|50.54|30.36
+Pushkino|3|45.20|34.98|1
+Pustomyty|14|49.72|23.91
+Pustoviitove|17|49.34|33.38
+Putyla|2|47.99|25.09
+Putylivka|5|48.06|37.79
+Putyvl|20|51.34|33.87
+Puzhaykovo|16|48.11|29.83
+Pyatikhatka|3|45.32|34.26|1
+Pyatykhatka|7|50.09|36.25
+Pyatykhatky|4|48.41|33.71
+P'yatypill'ya|5|48.02|38.10
+Pyiterfolvo|24|48.07|22.92
+Pylypets|24|48.66|23.28
+Pyrizhna|16|48.16|29.10
+Pyrohiv|11|50.35|30.51
+Pyryatyn|17|50.24|32.52
+Pysarivka|16|48.05|29.05
+Radcha|6|48.85|24.66
+Radekhiv|14|50.28|24.64
+Radens’k|8|46.55|32.93
+Radisne|16|47.00|30.34
+Radisnyy Sad|15|46.90|31.99
+Radomyshl|26|50.50|29.23
+Radushne|4|47.82|33.51
+Radyvonivka|25|46.66|35.25
+Radyvyliv|18|50.13|25.25
+Rafalivka|18|51.31|25.99
+Raihorod|22|48.88|29.08
+Raihorodok|5|48.90|37.72
+Raihorodok|26|49.83|28.38
+Raikhenfeld|25|47.17|35.31
+Raivka|4|48.35|35.46
+Rakhiv|24|48.05|24.20
+Rakivka|17|49.02|33.46
+Rakiv Lis|23|51.62|24.92
+Rakosh|24|48.04|23.38
+Rakoshyno|24|48.47|22.60
+Rakove|9|49.40|27.06
+Ralivka|14|49.50|23.23
+Rashivka|17|50.23|33.89
+Rashkiv|2|48.51|26.27
+Rativtsi|24|48.52|22.27
+Ratne|23|51.67|24.53
+Raukhivka|16|47.17|30.82
+Rava-Ruska|14|50.23|23.62|7
+Rayduzhnyi Masyv|11|50.49|30.59
+Rayon AKZ|25|46.79|36.74
+Rayon Azmol|25|46.77|36.77
+Rayon KhTZ|7|49.94|36.37
+Rayon RTS|25|46.79|36.74
+Rayske|5|48.57|37.46
+Rechka|6|48.28|24.93
+Rembaza|11|50.42|30.70
+Remeniv|14|49.95|24.21
+Reni|16|45.45|28.28
+Repuzhyntsi|2|48.66|25.79
+Repynne|24|48.58|23.44
+Reshetylivka|17|49.56|34.08
+Revivka|17|49.09|33.39
+Revne|2|48.34|25.80
+Revne|12|50.29|30.83
+Riaske|17|49.18|34.91
+Richky|14|50.28|23.65|7
+Richky|20|51.12|34.49
+Ridkivtsi|2|48.34|26.07
+Riga Quarter|12|51.53|30.75
+Ripky|1|51.80|31.09
+Rivne|10|48.24|31.76
+Rivne|16|46.02|29.14
+Rivne|18|50.62|26.24
+Rivne|23|51.24|23.82
+Rodakove|13|48.56|39.03
+Rodatychi|14|49.80|23.53
+Rodnikovo|3|45.04|33.95|1
+Rodnykivka||48.80|30.23
+Rodnykivka|10|48.75|32.08
+Rodynske|5|48.35|37.21
+Rohan|7|49.90|36.48
+Rohatyn|6|49.41|24.61
+Rokosovo|24|48.21|23.18
+Roksolany|16|46.18|30.46
+Rokytne|2|48.33|26.19
+Rokytne|12|49.69|30.47
+Rokytne|17|49.14|33.53
+Rokytne|18|51.28|27.22
+Romaniv|26|50.15|27.93
+Romanivka|26|50.58|27.76
+Romankivtsi|2|48.48|27.21
+Romashkino|3|45.26|33.26|1
+Romny|20|50.74|33.50
+Romodan|17|49.99|33.33
+Ropcha|2|48.11|25.77
+Roshchino|3|45.61|34.38|1
+Rosishka|24|47.99|24.07
+Roskoshnoye|3|45.65|34.12|1
+Rososh|24|48.50|23.14
+Rososhany|2|48.40|27.00
+Rotmistrivka||49.15|31.71
+Rovantsi|23|50.73|25.35
+Rovenky|13|48.08|39.38
+Rovnoye|3|45.35|34.35|1
+Roylyanka|16|46.29|29.79
+Rozdil|14|49.46|24.06
+Rozdilna|16|46.85|30.07
+Rozdol|25|47.28|35.39
+Rozdolne (Feodosiya Raion)|3|45.36|34.85|1
+Rozdolne (Perekop Raion)|3|45.77|33.49|1
+Rozdolne|8|46.16|33.23
+Rozdory|4|48.33|35.71
+Rozhniativ|6|48.94|24.16
+Rozhniv|6|48.37|25.23
+Rozhyshche|23|50.92|25.27
+Rozivka|16|46.04|29.90
+Rozivka|24|48.58|22.28
+Rozivka|25|47.40|37.07
+Rozkishna|12|49.37|30.19
+Rozkishne|13|48.49|39.28
+Rozkvit|16|47.12|30.62
+Rozsishky||48.78|30.04
+Rozsosha|9|49.34|26.89
+Rozsoshentsi|17|49.54|34.51
+Rozsypne|5|48.15|38.58
+Roztoka|24|48.89|22.88
+Roztoky|2|48.17|25.13
+Roztoky|24|48.07|24.29
+Rozumivka|25|47.75|35.14
+Rozvadiv|14|49.50|23.96
+Rubanivka|8|47.00|34.17
+Rubizhne|13|49.01|38.38
+Ruchyi|3|45.79|33.66|1
+Rudenkivka|17|49.33|34.40
+Rudky|14|49.65|23.49
+Rudne|14|49.83|23.90
+Rudnytsya|22|48.26|28.93
+Rukshyn|2|48.49|26.40
+Rusakovka|3|45.12|34.47|1
+Rusanivka|11|50.44|30.60
+Ruska Lozova|7|50.14|36.29
+Ruska Mokra|24|48.35|23.90
+Ruska Poliana||49.42|31.92
+Ruske Pole|24|48.06|23.54
+Ruski Filvarky|9|48.67|26.57
+Ruski Komarivtsi|24|48.52|22.44
+Ruskoivanivka|16|46.37|29.77
+Rutchenkivskyi|5|47.98|37.70
+Ruzhyn|26|49.72|29.22
+Rybach'e|3|44.77|34.60|1
+Rybakivka|15|46.62|31.36
+Rybalskyi Ostriv|11|50.48|30.53
+Rybne|6|48.35|25.28
+Rykhtychi|14|49.39|23.56
+Rykove|8|46.33|34.75
+Rynhach|2|48.31|26.24
+Rzhavyntsi|2|48.51|26.08
+Rzhyshchiv|12|49.97|31.04
+Sabivka|13|48.58|39.14
+Sad|20|50.88|34.71
+Sadky|17|49.01|33.47
+Sadove|16|46.02|29.28
+Sadovoye|3|45.31|34.65|1
+Sadzhavka|6|48.57|24.80
+Safyany|16|45.40|28.88
+Sahaydak|17|49.73|33.98
+Sakharna Holovka|19|44.58|33.64|1
+Sakhnivtsi|9|49.97|26.85
+Sakhnovshchyna|7|49.15|35.87
+Saksahan|4|48.34|33.84
+Saky|3|45.13|33.60|1
+Salhany|16|46.15|30.34
+Salkove|10|48.26|29.98
+Saltivka|7|50.02|36.35
+Saltivskyi|7|50.00|36.32
+Samar|4|48.63|35.26
+Samary|23|51.86|24.62
+Samary-Orikhovi|23|51.85|24.68
+Sambir|14|49.52|23.20
+Samchyky|9|49.76|27.39
+Samhorodok|22|49.53|28.84
+Samotoyivka|20|50.81|35.15
+Samsonivka|13|48.37|39.62
+Saperna Slobidka|11|50.40|30.53
+Sarabash|5|47.76|37.79
+Saranchuky|21|49.35|24.98
+Sarata|16|46.02|29.66
+Sarazhinka|16|48.09|29.45
+Sarny|18|51.34|26.61
+Sartana|5|47.18|37.69
+Sary|17|50.31|33.93
+Sary-Bash|3|45.57|33.79|1
+Sasivka|24|48.57|23.07
+Sasovo|24|48.09|23.07
+Sataniv|9|49.25|26.25
+Savran|16|48.13|30.08
+Savyntsi|7|49.40|37.05
+Savyntsi|17|50.09|33.94
+Sazonivka|17|49.86|32.45
+Sebyne|15|47.20|31.86
+Sedlyshche|23|51.67|25.37
+Sedniv|1|51.64|31.56
+Sekretarivka|16|46.66|30.28
+Sekretarka|15|48.05|30.53
+Seleshchyna|17|49.46|34.83
+Seleznivka|13|48.39|38.79
+Seliatyn|2|47.87|25.20
+Selydove|5|48.15|37.30
+Selyshche||49.33|31.15
+Selyshche|2|48.50|27.09
+Selyshche 8 Bereznya|25|46.77|36.82
+Semenivka|1|52.18|32.58
+Semenivka|8|46.61|33.60
+Semenivka|15|47.95|31.06
+Semenivka|17|49.60|33.18
+Semenivka|25|46.90|35.41
+Semenivka|26|49.87|28.66
+Semisotka|3|45.25|35.56|1
+Semyduby|18|50.34|25.81
+Semykozivka|13|49.24|39.57
+Semypolky|12|50.73|30.93
+Sencha|17|50.25|33.35
+Senkivka|12|50.44|31.09
+Senokosnoye|3|45.73|33.52|1
+Sentyanivka|13|48.67|38.75
+Serbka|16|47.01|30.76
+Serby|16|48.10|29.06
+Serbychany|2|48.50|27.29
+Serdyte|5|48.04|38.39
+Serebrianka|5|48.92|38.14
+Serebriia|22|48.46|27.72|4
+Serebryanka|3|45.64|33.50|1
+Serednie Vodiane|24|47.98|23.91
+Serednye|24|48.54|22.50
+Seredyna-Buda|20|52.19|34.04|3
+Serekhovychi|23|51.41|24.67
+Serhiivka|16|46.00|29.96
+Serhiivka|17|50.40|33.75
+Serhiivka|18|50.72|26.30
+Serhiyi|2|47.99|25.16
+Serhiyivka|5|48.67|37.37
+Serhiyivka|16|46.03|30.37
+Serne|24|48.36|22.45
+Serpneve|16|46.30|29.02
+Sevastopol|19|44.61|33.52|1
+Severynivka|22|49.05|27.95
+Shabelkivka|5|48.75|37.49
+Shabo|16|46.13|30.39
+Shakhove|5|48.46|37.35
+Shakhtarsk|5|48.06|38.44
+Shakhtarske|4|48.35|36.40
+Shalanky|24|48.23|22.88
+Shalyhyne|20|51.57|34.13|3
+Shamrayeve|10|48.30|30.22
+Shandryholove|5|49.09|37.72
+Sharhorod|22|48.74|28.08
+Sharivka|7|50.02|35.45
+Sharovechka|9|49.42|26.92
+Shatsk|23|51.50|23.94
+Shchaslyve|12|50.38|30.79
+Shchaslyve|15|46.91|31.47
+Shchaslyvtseve|8|46.03|34.83
+Shchastya|13|48.74|39.23
+Shchebetovka|3|44.94|35.16|1
+Shchemylivka|17|49.08|33.40
+Shcherbani|15|47.52|31.75
+Shcherbani|17|49.53|34.54
+Shcherbanka|16|46.70|30.19
+Shcherbynivka|5|48.39|37.79
+Shcholkine|3|45.43|35.82|1
+Shchyborivka|9|49.67|27.02
+Shchyrets|14|49.65|23.86
+Shebutyntsi|2|48.52|27.17
+Shehyni|14|49.80|22.97
+Shelestove|24|48.48|22.75
+Sheliuhy|25|46.56|35.24
+Shelkovichnoye|3|45.19|33.69|1
+Shepetivka|9|50.18|27.07
+Sheptytskyi|14|50.39|24.24
+Shershentsi|16|47.99|29.01
+Sheshory|6|48.32|24.97
+Shevchenka|11|50.52|30.44
+Shevchenkivskyi|7|50.02|36.22
+Shevchenkivskyi|11|50.46|30.47
+Shevchenkivskyi|13|48.56|39.33
+Shevchenko|5|48.22|37.14
+Shevchenko|17|49.56|34.54
+Shevchenkove||49.19|31.09
+Shevchenkove|7|49.70|37.18
+Shevchenkove (Bashtanka Raion)|15|47.54|32.53
+Shevchenkove (Mykolayiv urban raion)|15|46.86|32.20
+Shevchenkove|16|45.55|29.33
+Shirokoye|3|45.20|34.05|1
+Shkilne|3|45.06|33.90|1
+Shklo|14|49.96|23.54
+Sholokhove|4|47.69|33.99
+Shom|24|48.29|22.44
+Shostka|20|51.86|33.47
+Shpaniv|18|50.66|26.26
+Shpola||49.01|31.39
+Shpykiv|22|48.78|28.56
+Shramkivka||50.14|32.13
+Shtormovoye|3|45.27|33.09|1
+Shturmove|19|44.57|33.62|1
+Shubranets|2|48.40|25.89
+Shulhynka|13|49.14|38.92
+Shulyavka|11|50.45|30.45
+Shumsk|21|50.12|26.12
+Shvaikivka|26|49.99|28.51
+Shybalyn|21|49.44|25.00
+Shylivtsi|2|48.43|26.20
+Shypyntsi|2|48.38|25.75
+Shyrivtsi|2|48.42|26.30
+Shyrma|11|50.40|30.49
+Shyroke|4|47.69|33.26
+Shyroke|5|47.96|38.23
+Shyroke|8|46.20|32.90
+Shyroke|16|45.96|30.09
+Shyroke|24|48.22|23.11
+Shyroke (Melitopol Raion)|25|46.94|34.93
+Shyroke (Zaporizhzhya Raion)|25|48.10|35.65
+Shyrokolanivka|15|47.17|31.43
+Shyrokyi|13|48.83|39.64
+Shyrokyi Luh|24|48.22|23.75
+Shyrokyne|5|47.10|37.82
+Shyryayeve|16|47.38|30.19
+Shyshaky|17|49.88|34.01
+Shyshkivtsi (Chernivetskyi Raion)|2|48.55|25.63
+Shyshkivtsi (Dnistrovskyi Raion)|2|48.44|27.15
+Siedove|5|47.08|38.15
+Silets|14|50.30|24.20
+Siltse|24|48.29|22.99
+Simer|24|48.73|22.52
+Simeychyne|13|48.33|39.53
+Simeyiz|3|44.41|34.01|1
+Simferopol|3|44.96|34.11|1
+Sinitsyno|3|45.24|35.25|1
+Siurte|24|48.50|22.23
+Siversk|5|48.86|38.10
+Siverskodonetsk|13|48.94|38.49
+Sizovka|3|45.35|33.88|1
+Skadovsk|8|46.11|32.91
+Skala-Podilska|21|48.85|26.20
+Skalat|21|49.43|25.98
+Skalistoye|3|44.82|33.98|1
+Skelivka|14|49.54|22.97
+Skelky|25|47.44|35.12
+Skhidni Kvartaly|13|48.57|39.38
+Skhidnytsia|14|49.22|23.35
+Sknyliv|14|49.80|23.95
+Skole|14|49.04|23.51
+Skorodystyk||49.54|32.31
+Skorokhodove|17|49.77|35.07
+Skoryky|21|49.60|26.14
+Skosarivka|16|47.44|30.53
+Skotarske|24|48.73|23.27
+Skvortsovo|3|45.08|33.82|1
+Skvyra|12|49.73|29.66
+Slatyne|7|50.21|36.15
+Slavhorod|4|48.10|35.52
+Slavnoye|3|45.72|33.24|1
+Slavske|14|48.85|23.45
+Slavuta|9|50.30|26.87
+Slavutych|12|51.52|30.72
+Slavyanskoye|3|45.73|33.32|1
+Slobidka|16|47.88|29.34
+Slobidka|25|46.74|36.81
+Slobidka-Kulchiievetska|9|48.66|26.66
+Slobidskyi|7|49.94|36.28
+Sloboda||49.37|32.16
+Sloboda|2|48.28|26.20
+Sloboda|20|51.20|33.61
+Sloboda-Komarivtsi|2|48.23|25.63
+Slobozhanske|4|48.53|35.07
+Slobozhanske (Berestynskyi Raion)|7|49.37|35.87
+Slobozhanske (Chuhuiv Raion)|7|49.59|36.52
+Slobozhanske (Kharkiv Raion)|7|50.18|36.42
+Slout|20|51.76|33.79|3
+Slovechne|26|51.38|28.35
+Slovyanka|4|48.40|36.72
+Slov`yanoserbsk|13|48.70|38.98
+Slovyansk|5|48.85|37.60
+Smidyn|23|51.30|24.43
+Smila||49.23|31.88
+Smile|13|48.68|38.92
+Smile|20|50.93|33.58
+Smoline|10|48.60|31.31
+Smolyanskyi|5|48.01|37.74
+Smotrych (Kamyanets-Podilskyy Raion)|9|48.95|26.56
+Smyha|18|50.24|25.76
+Smyrnove|25|47.22|36.54
+Sniatyn|6|48.45|25.56
+Snihurivka|15|47.08|32.82
+Snizhne|5|48.02|38.76
+Snovsk|1|51.82|31.94
+Snyachiv|2|48.19|25.84
+Sobatyn|24|48.32|23.00
+Sobolivka|22|48.62|29.49
+Soborne|16|46.23|29.20
+Sofiivka|15|48.08|31.07
+Sofiivska Borschahivka|12|50.41|30.36
+Sofiyivka|3|45.09|34.00|1
+Sofiyivka|4|48.05|33.87
+Sofiyivka|5|48.26|38.16
+Sofiyivka|10|48.78|31.63
+Sofiyivka|15|47.68|32.36
+Sofiyivka|25|46.91|36.33
+Sofiyivska Borschagivka|12|50.41|30.37
+Sokal|14|50.47|24.28
+Sokilnyky|14|49.78|23.98
+Sokolivka|6|48.29|25.00
+Sokolohirsk|13|48.63|38.52
+Sokolova Balka|17|49.20|34.62
+Sokolyne|3|44.55|33.96|1
+Sokyrnytsia|24|48.12|23.40
+Sokyryany|2|48.45|27.41
+Soledar|5|48.69|38.07
+Solnechnoye|3|45.05|34.08|1
+Solobkivtsi|9|49.09|26.92
+Solochyn|24|48.60|22.96
+Solomonovo|24|48.43|22.16
+Solomyanka|11|50.43|30.45
+Solone|4|48.21|34.88
+Solone|24|48.13|23.88
+Solonka|14|49.76|24.01
+Solontsi|8|46.58|32.67
+Solonytsia|17|49.97|33.04
+Solonytsivka|7|50.00|36.03
+Solotvyn|6|48.71|24.42
+Solotvyno|24|47.95|23.87
+Soltanivka|16|47.86|30.11
+Sonyachna Dolyna|3|44.87|35.11|1
+Sonyachnohirske|3|44.75|34.54|1
+Sonyachnyi (Kramatorskyi Raion)|5|48.51|37.68
+Sonyachnyi|19|44.79|33.62|1
+Sopachiv|18|51.42|25.89
+Sorokyne|13|48.29|39.73
+Soshychne|23|51.47|24.88
+Sosnivka|14|50.29|24.25
+Sosnivka|17|50.29|34.01
+Sosnove|18|50.82|27.00
+Sosnytsia|1|51.52|32.50
+Sotsmistechko|5|48.01|37.81
+Sotsmisto|5|48.74|37.59
+Sovkhoznoye (Perekop Raion)|3|45.96|33.77|1
+Sovkhoznoye (Simferopol Raion)|3|45.03|34.01|1
+Sovky|11|50.41|30.48
+Soymy|24|48.57|23.47
+Spartak|5|48.08|37.77
+Spas|6|48.89|24.06
+Spaske|4|48.66|35.05
+Sribne|1|50.66|32.92
+Stakhanovka|3|45.37|33.95|1
+Stalnivtsi|2|48.30|26.55
+Stal’noye|3|45.71|34.56|1
+Stanislav|8|46.57|32.15
+Stanislavchyk|22|48.97|28.11
+Stanislavka|16|47.73|29.25
+Stanivtsi|2|48.08|26.07
+Stantsiyne|15|47.69|32.57
+Stanyshivka|26|50.22|28.73
+Stanytsya-Luhanska|13|48.66|39.48
+Stara Darnytsya|11|50.43|30.63
+Stara Kulna|16|47.69|29.31
+Stara Mykolayivka|18|50.22|25.77
+Stara Nekrasivka|16|45.34|28.92
+Stara Sil|14|49.49|22.97
+Stara Synyava|9|49.60|27.61
+Stara Tsarychanka|16|46.29|29.87
+Stara Ushytsya|9|48.59|27.07
+Stara Vyzhivka|23|51.44|24.44
+Stara Zburivka|8|46.47|32.42
+Stara Zhadova|2|48.20|25.52
+Stare Misto|5|48.73|37.55
+Stare Misto|11|50.45|30.53
+Stare Selo|14|49.71|24.19
+Stare Selo|18|51.61|27.13|5
+Stare Selo|20|50.83|34.81
+Stari Bohorodchany|6|48.83|24.53
+Stari Broskivtsi|2|48.24|25.75
+Stari Kodaky|4|48.38|35.12
+Stari Kuty|6|48.28|25.16
+Stari Sanzhary|17|49.42|34.45
+Stari Troyany|16|45.67|29.18
+Starobesheve|5|47.75|38.03
+Starobilsk|13|49.28|38.91
+Starobohdanivka|25|47.12|35.49
+Starohorozhene|15|47.50|32.34
+Starokostyantyniv|9|49.76|27.21
+Starokozache|16|46.34|29.99
+Staromlynivka|5|47.70|36.83
+Staromykhailivka|5|47.99|37.59
+Starosillya|16|46.33|29.47
+Starosiltsi|26|50.41|28.99
+Starovirivka|7|49.55|35.75
+Starychi|14|49.98|23.56
+Staryi Bilous|1|51.49|31.21
+Staryi Chortoryisk|23|51.23|25.88
+Staryi Dobrotvir|14|50.23|24.38
+Staryi Krym|3|45.03|35.09|1
+Staryi Krym|5|47.16|37.49
+Staryi Liubar|26|49.93|27.74
+Staryi Saltiv|7|50.07|36.79
+Staryi Sambir|14|49.44|23.00
+Staryi Uhryniv|6|48.95|24.37
+Staryy Merchyk|7|49.98|35.76
+Staryy Vovchynets|2|48.00|25.93|2
+Stasi|17|49.75|34.57
+Stavchany (Chernivetskyi Raion)|2|48.51|25.68
+Stavchany (Dnistrovskyi Raion)|2|48.39|26.40
+Stavkove|16|47.18|30.64
+Stavky|26|50.42|29.22
+Stavne|24|48.99|22.70
+Stavrove|16|47.62|29.56
+Stavyshche|12|49.39|30.19
+Stayky|12|50.08|30.90
+Stebliv||49.40|31.10
+Steblivka|24|48.09|23.42
+Stebnyk|14|49.30|23.55
+Stepan|18|51.13|26.31
+Stepanhorod|18|51.63|26.18
+Stepanivka|16|46.79|29.99
+Stepanivka|20|50.95|34.61
+Stepanivka Persha|25|46.48|35.55
+Stepanky||49.32|31.98
+Stepantsi||49.70|31.30
+Stepkivka|15|47.89|30.91
+Stepne|17|49.57|34.81
+Stepne|25|47.80|35.31
+Stepnohirsk|25|47.59|35.36
+Stepnoye|3|45.65|33.77|1
+Stepove|15|47.19|31.52
+Stepove|16|46.70|30.08
+Sterche|2|48.03|26.04|2
+Stetseva|6|48.53|25.57
+Stizhkivske|5|48.12|38.47
+Stobykhivka|23|51.37|24.98
+Stolbovoye|3|45.36|33.50|1
+Storozhnytsia|24|48.60|22.23
+Storozhynets|2|48.16|25.72
+Strabychovo|24|48.39|22.55
+Strilecha|7|50.30|36.40
+Striletskyy Kut|2|48.33|25.82
+Strilkove|8|45.90|34.88|1
+Strilky|14|49.33|22.98
+Striukove|16|47.37|30.58
+Strogonovka|3|44.95|34.18|1
+Stroine|24|48.52|23.04
+Stroyntsi|2|48.25|26.26|2
+Strumok|16|45.72|29.44
+Stryi|14|49.26|23.85
+Stryieva|26|50.53|27.62
+Strymba|24|48.04|23.92
+Stryzhavka|22|49.31|28.47
+Studena|22|48.14|28.85
+Studenok|7|49.09|37.49
+Studenyky|12|50.20|31.62
+Styla|5|47.70|37.85
+Subottsi|10|48.65|32.52
+Sucheveny|2|48.06|25.84
+Sudak|3|44.85|34.97|1
+Sudche|23|51.74|25.59
+Sudiivka|17|49.50|34.42
+Sudova Vyshnia|14|49.79|23.37
+Sudylkiv|9|50.17|27.13
+Sukha|24|48.43|23.30
+Sukhanivka|5|48.82|37.55
+Sukhodilsk|13|48.35|39.73
+Sukholuzhzhia|16|46.22|30.26
+Sukhopolova|1|50.63|32.38
+Sukhoverkhiv|2|48.46|25.75
+Sukhovolya|14|49.82|23.84
+Sukhyi Lyman|16|46.39|30.65
+Sukhyi Yelanets|15|47.37|31.99
+Sumy|20|50.92|34.80
+Suprunivka|17|49.58|34.44
+Sursko-Lytovske|4|48.34|34.94
+Sursko-Mykhaylivka|4|48.27|34.73
+Susanino|3|45.50|33.70|1
+Suskovo|24|48.54|22.91
+Sutysky|22|49.04|28.42
+Suvorove|3|46.09|33.69|1
+Suvorovskoye|3|45.25|33.37|1
+Svalyava|24|48.55|22.99
+Svarychiv|6|48.96|24.19
+Svatove|13|49.41|38.16
+Svesa|20|51.95|33.93|3
+Svetloye|3|45.63|34.66|1
+Sviatovasylivka|4|48.18|34.56
+Svitle (Pokrovsk Raion)|5|48.40|37.12
+Svitlodarsk|5|48.43|38.22
+Svitlodolynske|16|46.09|29.59
+Svitlohirske|17|48.89|34.07
+Svitlovodsk|10|49.06|33.25
+Svityaz|23|51.48|23.86
+Svyatohirsk|5|49.04|37.57
+Svyatopetrivske|12|50.38|30.32
+Svyato-Pokrovske|5|47.17|37.17
+Svyatoshyn|11|50.46|30.35
+Svyatylivka|17|49.46|32.82
+Sychavka|16|46.64|31.10
+Syeverne|5|48.10|38.68
+Sykhiv|14|49.79|24.06
+Symoniv|18|50.57|26.63
+Synelnykove|4|48.32|35.53
+Synevyr|24|48.49|23.62
+Synevyrska Poliana|24|48.58|23.69
+Syniukhyn Brid|15|48.14|30.82
+Synivka|20|50.54|34.10
+Synyoozernyi Masyv|11|50.51|30.41
+Syrets|11|50.48|30.44
+Syrotyne|13|48.92|38.51
+Syrove|15|47.90|30.46
+Sytkivtsi|22|48.91|29.20
+Syvaske|8|46.39|34.55
+Tabachnoye (Bakhchysarai Raion)|3|44.90|33.68|1
+Tabachnoye (Dzhankoyskiy rayon)|3|45.61|34.61|1
+Tabaky|16|45.73|28.61
+Taborivka|15|47.61|31.38
+Takhtaulove|17|49.66|34.53
+Talakivka|5|47.18|37.72
+Talalaivka (Nizhyns’ka Mis’krada)|1|50.96|31.92
+Talalaivka (Prylutskyi Raion)|1|50.84|33.14
+Tallinn Quarter|12|51.53|30.75
+Talne||48.89|30.70
+Talove|13|48.31|39.67
+Tamaryne|15|47.02|33.00
+Tankovoye|3|44.66|33.81|1
+Tarakaniv|18|50.38|25.71
+Tarashany|2|48.11|26.01
+Tarashcha|12|49.56|30.50
+Tarasivka|8|46.14|33.12
+Tarasivka (Lubny Raion)|17|50.19|32.49
+Tarasivka (Poltava Raion)|17|50.25|34.35
+Tarasivka|24|48.21|23.81
+Tarasivtsi|2|48.21|26.36|2
+Tarkhankut|3|45.55|33.08|1
+Taromske|4|48.44|34.79
+Tashan|12|50.05|31.84
+Tashlyk||49.07|31.73
+Tatarbunary|16|45.84|29.61
+Tatariv|6|48.34|24.58
+Tatarka|11|50.47|30.49
+Tavilzhanka|7|49.84|37.78
+Tavriia|8|46.33|33.03
+Tavriiske|8|46.37|32.56
+Tavriiske|25|46.69|35.61
+Tavriysk|8|46.75|33.42
+Tavrychanka|8|46.55|33.82
+Tavryiske|25|47.65|35.70
+Tayirove|16|46.36|30.65
+Tekovo|24|48.12|23.10
+Tekstylnyk|5|47.95|37.70
+Telychka|11|50.40|30.57
+Temriuk|5|47.27|36.98
+Tenistoye|3|44.74|33.67|1
+Teofipol|9|49.84|26.42
+Teple|13|48.31|39.56
+Teplivka|17|50.26|32.15
+Teplodar|16|46.50|30.32
+Teplovka|3|45.03|33.70|1
+Teplychne|13|48.58|39.23
+Teplyk|22|48.67|29.74
+Teplytsia|16|45.99|29.34
+Terebleche|2|48.02|26.05|2
+Tereblia|24|48.11|23.60
+Terebovlia|21|49.30|25.69
+Teremky|11|50.37|30.46
+Teremky-I|11|50.37|30.46
+Teremky-II|11|50.38|30.45
+Teremky-III|11|50.37|30.44
+Tereshky|17|49.55|34.61
+Teresva|24|48.00|23.70|2
+Ternavka|2|48.12|26.22
+Ternivka||49.13|31.84
+Ternivka|4|48.53|36.07
+Ternivka|19|44.58|33.75|1
+Ternopil|21|49.55|25.59
+Ternova|7|50.19|36.67|3
+Ternovo|24|48.08|23.74
+Ternuvate|25|47.83|36.13
+Terny|4|48.15|33.56
+Terny|5|49.09|37.96
+Terny|20|50.99|33.97
+Terpinnia|25|46.98|35.42
+Teterivka|26|50.24|28.57
+Tetiiv|12|49.37|29.67
+Tiachivka|24|48.04|23.59|2
+Tiahynka|8|46.78|33.06
+Tinky||49.19|32.63
+Tlumach|6|48.87|25.00
+Toboly|23|51.60|25.34
+Tochylove|16|47.77|29.75
+Tokarevo|3|45.28|35.15|1
+Tokari|17|50.41|33.42
+Tokari|20|50.92|34.90
+Tokarivka|15|47.31|31.02
+Tokmak|25|47.26|35.71
+Tomakivka|4|47.81|34.74
+Tomashhorod|18|51.37|27.07
+Tomashivka|12|50.20|29.83
+Tomashpil|22|48.54|28.51
+Tomyna Balka|8|46.62|32.31
+Topaly|16|47.60|29.30
+Topchyno|24|48.04|23.83
+Topolyne|5|47.24|37.39
+Toporivtsi|2|48.39|26.09
+Topory|26|49.65|29.32
+Torchyn|23|50.77|25.00
+Toretsk|5|48.39|37.85
+Torkanivka|22|48.32|29.16
+Torske|5|49.02|37.96
+Torun|24|48.67|23.60
+Toshkivka|13|48.78|38.56
+Tovste|21|48.85|25.73
+Tovtry|2|48.57|25.87
+Trapivka|16|45.79|29.70
+Trebukhiv|12|50.48|30.90
+Tretiy Mikrorayon|25|47.58|35.36
+Tretiy Zanasyp|17|49.08|33.46
+Troiandove|16|46.89|30.86
+Troitske|4|48.41|35.87
+Troitske|13|49.91|38.28
+Trosnyk|24|48.10|22.95
+Trostianets|14|49.55|24.01
+Trostyanets|20|50.48|34.97
+Trostyanets|22|48.51|29.23
+Troyeshchyna|11|50.52|30.59
+Troyitske|15|47.33|31.74
+Troyitske (Odeskyi Raion)|16|46.54|30.02
+Troyitske (Podilsk Raion)|16|47.64|30.29
+Troyitsko-Safonove|15|47.68|32.87
+Trudivskyi|5|47.95|37.56
+Trudove|16|45.62|29.40
+Trudovoye (Simferopol Raion)|3|44.99|34.20|1
+Trudovoye (Yevpatoriya Raion)|3|45.24|33.76|1
+Trukhaniv|14|49.06|23.64
+Truskavets|14|49.28|23.50
+Trybukhivtsi|21|49.05|25.45
+Tryduby|15|48.08|30.41
+Trykhaty|15|47.14|31.82
+Trykraty|15|47.72|31.41
+Tryokhizbenka|13|48.76|38.97
+Trypillia|12|50.12|30.78
+Tsarychanka|4|48.94|34.49
+Tsebrykove|16|47.15|30.11
+Tselinnoye|3|45.91|34.18|1
+Tsentralne|1|51.48|30.69|5
+Tsentralne|15|46.91|32.47
+Tsentralno-Miskyi (Donetsk Raion)|5|48.06|37.97
+Tsentralno-Miskyi (Horlivskyi Raion)|5|48.30|38.03
+Tsentralnyi|5|47.10|37.55
+Tsukuryne|5|48.08|37.31
+Tsuman|23|50.83|25.88
+Tsupivka|7|50.27|36.18
+Tsvetochnoye|3|45.09|34.39|1
+Tsvitkove||49.15|31.53
+Tsvitne|10|48.96|32.50
+Tsybli|12|49.99|31.56
+Tsybuleve|10|48.81|32.49
+Tsybuliv||49.07|29.84
+Tsybulivka|22|48.39|29.12
+Tsymbaliv Yar|11|50.40|30.52
+Tsyr|23|51.82|25.29
+Tsyrkuny|7|50.08|36.39
+Tukhlia|14|48.92|23.47
+Tulchyn|22|48.67|28.87
+Tupychiv|1|51.77|31.43
+Turbiv|22|49.34|28.72
+Turgenevka|3|44.70|33.83|1
+Turia-Bystra|24|48.66|22.81
+Turia Poliana|24|48.70|22.80
+Turiatka|2|48.04|26.14|2
+Turiisk|23|51.09|24.53
+Tur'i Remety|24|48.72|22.59
+Turka|14|49.15|23.03
+Tur'ya Pasika|24|48.69|22.68
+Turytsia|24|48.73|22.64
+Tuzly|16|45.87|30.10
+Tyachiv|24|48.01|23.57|2
+Tymanivka|22|48.57|28.84
+Tymoshivka|25|47.18|35.11
+Tynne|18|50.60|26.18
+Tysalovo|24|48.18|23.75
+Tyshkivka|10|48.50|30.94
+Tysmenychany|6|48.77|24.66
+Tysmenytsia|6|48.90|24.85
+Tysovets|2|48.17|25.90
+Tytarenkove|13|48.43|39.20
+Tyvriv|22|49.01|28.50
+Udachne|5|48.24|36.99
+Udobne|16|46.38|30.05
+Udy|7|50.39|36.06|3
+Uglovoye|3|44.82|33.60|1
+Uhersko|14|49.30|23.91
+Uhlia|24|48.15|23.63
+Uhroidy|20|50.86|35.28
+Uhryniv|6|48.96|24.69
+Ukrainka|3|44.89|34.14|1
+Ukrainske|4|48.50|36.57
+Ukrayinka|12|50.14|30.75
+Ukrayinka|15|46.83|32.14
+Ukrayinsk|5|48.10|37.37
+Ukromnoye|3|45.04|34.00|1
+Ulaniv|22|49.70|28.13
+Ulashanivka|9|50.34|26.86
+Ulianivka|8|46.21|32.95
+Ulychne|14|49.23|23.65
+Uman||48.75|30.22
+Uralo-Kavkaz|13|48.32|39.80
+Urozhaynoye (Feodosiya Raion)|3|45.34|35.07|1
+Urozhaynoye (Simferopol Raion)|3|45.05|34.14|1
+Urzuf|5|46.91|37.10
+Usatove (Odeskyi Raion)|16|46.53|30.65
+Ushomyr|26|50.86|28.47
+Uspenivka|16|46.19|29.86
+Uspenivka (Berdyansk Raion)|25|47.06|36.61
+Uspenivka (Polohy Raion)|25|47.78|36.41
+Uspenka|5|47.73|38.71
+Uspenka|13|48.39|39.16
+Ust-Chorna|24|48.32|23.93
+Ustyluh|23|50.86|24.15
+Ustynivka|10|47.96|32.54
+Ustyvytsia|17|49.86|33.80
+Utkivka|7|49.79|36.02
+Utkonosivka|16|45.50|28.96
+Uvarovka|3|45.45|34.79|1
+Uvarovo|3|45.26|35.67|1
+Uyutnoye|3|45.20|33.30|1
+Uzhhorod|24|48.62|22.29
+Uzyn|12|49.82|30.42
+Vakulenchuk|26|49.94|28.30
+Vakulove|4|47.90|33.93
+Vakulyntsi|17|49.63|34.61
+Valeryanivka|5|47.64|37.38
+Valky|7|49.84|35.61
+Valya Kuzmyna|2|48.18|26.02
+Valyanivske|13|48.07|39.55
+Valyava|2|48.43|25.84
+Vanchikivtsi|2|48.22|26.45|2
+Vapnyarka|22|48.53|28.75
+Varash|18|51.34|25.86
+Varkovychi|18|50.48|25.97
+Varshava|5|48.84|37.61
+Vartykivtsi|2|48.43|26.79
+Varva|1|50.50|32.72
+Varvarivka|17|49.54|35.20
+Vary|24|48.12|22.71
+Vashkivtsi (Dnistrovskyi Raion)|2|48.41|27.13
+Vashkivtsi (Vyzhnytsya Raion)|2|48.38|25.52
+Vasilyevka|3|45.14|34.72|1
+Vasiutyntsi||49.45|32.46
+Vasyliv|2|48.61|25.84
+Vasylivka|2|48.53|27.47
+Vasylivka (Bolhrad Raion)|16|45.64|28.83
+Vasylivka (Izmail Raion)|16|45.52|29.16
+Vasylivka (Odeskyi Raion)|16|46.61|30.31
+Vasylivka|25|47.44|35.28
+Vasylkiv|12|50.18|30.31
+Vasylkivka|4|48.21|36.02
+Vasylkivtsi|21|49.09|26.08
+Vasyshcheve|7|49.83|36.33
+Vatutine|7|49.78|35.97
+Vedmezhe|13|48.12|39.59
+Velbivka|17|50.35|34.03
+Velbivno|18|50.36|26.57
+Velyatyno|24|48.11|23.32
+Velyka Andrusivka|10|49.06|32.95
+Velyka Bahachka|17|49.80|33.72
+Velyka Bakta|24|48.16|22.66
+Velyka Balka|16|46.56|30.61
+Velyka Berezovytsya|21|49.50|25.61
+Velyka Bilozerka|25|47.28|34.68
+Velyka Buda|2|48.15|26.10
+Velyka Burimka||49.61|32.64
+Velyka Byihan|24|48.25|22.58
+Velyka Chernihivka|13|48.96|39.42
+Velyka Danylivka|7|50.04|36.33
+Velyka Dobron|24|48.42|22.39
+Velyka Dolyna|4|47.53|33.72
+Velyka Dymerka|12|50.59|30.90
+Velyka Hlusha|23|51.82|25.05
+Velyka Kardashynka|8|46.51|32.66
+Velyka Kokhnivka|17|49.12|33.48
+Velyka Kopanya|24|48.19|23.13
+Velyka Krucha|17|50.19|32.56
+Velyka Lepetykha|8|47.17|33.93
+Velyka Luka|21|49.45|25.59
+Velyka Mechetnya|15|48.09|30.59
+Velyka Mykhaylivka|16|47.08|29.85
+Velyka Novosilka|5|47.84|36.84
+Velyka Oleksandrivka|8|47.32|33.29
+Velyka Palad|24|48.00|22.88
+Velyka Pavlivka|17|50.24|34.27
+Velyka Pysarivka|20|50.42|35.48|3
+Velyka Rublivka|17|49.90|34.80
+Velyka Severynka|10|48.61|32.23
+Velyka Uholka|24|48.20|23.66
+Velyka Verhunka|13|48.61|39.38
+Velyka Vyska|10|48.56|31.85
+Velyka Znamianka|25|47.45|34.35
+Velyki Berehy|24|48.23|22.75
+Velyki Birky|21|49.52|25.75
+Velyki Budyshcha (Myrhorod Raion)|17|50.46|34.15
+Velyki Budyshcha (Poltava Raion)|17|49.86|34.58
+Velyki Dederkaly|21|50.03|26.12
+Velyki Hai|21|49.52|25.65
+Velyki Heyivtsi|24|48.51|22.33
+Velyki Kanivtsi||49.60|32.35
+Velyki Komiaty|24|48.24|22.98
+Velyki Kopani|8|46.49|32.97
+Velyki Korovyntsi|26|49.98|28.30
+Velyki Krynky|17|49.46|33.49
+Velyki Lazy|24|48.56|22.39
+Velyki Luchky|24|48.42|22.57
+Velyki Mezhyrichi|18|50.65|26.87
+Velyki Mosty|14|50.24|24.14
+Velyki Prokhody|7|50.20|36.33
+Velyki Sorochyntsi|17|50.02|33.94
+Velykodolynske|16|46.35|30.58
+Velykokomarivka|16|47.09|29.65|4
+Velykomykhaylivka|4|47.97|36.47
+Velykoploske|16|47.01|29.67
+Velykosillya|2|48.16|26.30|2
+Velykotsk|13|49.35|40.03
+Velykyi Buialyk|16|46.94|30.65
+Velykyi Burluk|7|50.06|37.38
+Velykyi Dalnyk|16|46.47|30.56
+Velykyi Khutir||49.86|32.10
+Velykyi Kliuchiv|6|48.46|24.94
+Velykyi Liubin|14|49.72|23.73
+Velykyi Rakovets|24|48.27|23.15
+Velykyi Trostianets|17|49.50|34.54
+Velykyy Bereznyy|24|48.89|22.46|6
+Velykyy Bychkiv|24|47.97|24.01|2
+Velykyy Kuchuriv|2|48.19|25.90
+Velymche|23|51.58|24.74
+Velytsk|23|51.12|25.20
+Vendychany|22|48.62|27.79
+Vepryk|17|50.37|34.18
+Verba|18|50.28|25.60
+Verbivka|6|48.90|24.26
+Verbivka (Berestynskyi Raion)|7|49.42|35.53
+Verbivka (Izyum Raion)|7|49.49|36.83
+Verbky|4|48.59|35.90
+Verblyany|14|50.05|23.42
+Verbove|25|47.43|35.99
+Verbovets|24|48.17|22.90
+Verchnia Rozhanka|14|48.78|23.52
+Verenchanka|2|48.55|25.74
+Veresayevo|3|45.31|33.50|1
+Verhulivka|13|48.40|38.49
+Verhunskyi|13|48.59|39.37
+Verhunskyi Rozyizd|13|48.64|39.40
+Veriatsia|24|48.17|23.16
+Verkhivtseve|4|48.48|34.24
+Verkhnia|6|49.10|24.31
+Verkhnia Bilka|14|49.82|24.30
+Verkhnia Krynytsia|25|47.48|35.28
+Verkhnia Vyznytsia|24|48.54|22.75
+Verkhnie Synevydne|14|49.10|23.59
+Verkhnii Bystryi|24|48.63|23.52
+Verkhnii Koropets|24|48.43|22.79
+Verkhni Petrivtsi|2|48.07|25.70
+Verkhni Stanivtsi|2|48.29|25.59
+Verkhni Vorota|24|48.75|23.14
+Verkhniy Rohachyk|8|47.25|34.34
+Verkhniy Yasenov|6|48.16|24.95
+Verkhnodniprovsk|4|48.66|34.33
+Verkhnosadove|19|44.69|33.70|1
+Verkhnotoretske|5|48.22|37.87
+Verkhnyachka||48.83|30.04
+Verkhnya Syrovatka|20|50.83|34.96
+Verkhnya Telychka|11|50.40|30.57
+Verkhnye Vodyane|24|48.00|23.96
+Verkhorechye|3|44.70|33.99|1
+Verkhovyna|6|48.16|24.83
+Verstatobud|5|48.76|37.59
+Vertiyivka|1|51.17|31.86
+Vesela Dolyna|16|46.23|29.32
+Vesela Hora|13|48.71|39.26
+Vesela Tarasivka (Luhansk Raion)|13|48.51|39.08
+Vesele|3|44.86|34.88|1
+Vesele|5|48.71|37.59
+Vesele|25|47.01|34.92
+Veseli Terny|4|48.10|33.56
+Veselovka|3|45.38|33.21|1
+Veselyi Podil|17|49.60|33.26
+Veselynivka|12|50.24|31.27
+Veselynove|15|47.36|31.23
+Veselyy Kut|16|46.05|29.29
+Vesnyane|15|46.98|31.89
+Vetly|23|51.89|25.13
+Vidradnyi|11|50.43|30.42
+Viitivka|22|48.42|29.54
+Viitivtsi|22|49.62|27.89
+Vikno|2|48.57|25.97
+Viktoriia|17|50.24|32.28
+Vilcha|7|50.25|36.94
+Vilino|3|44.85|33.67|1
+Vilkhivchyk|24|48.13|23.74
+Vilkhivka|7|49.99|36.51
+Vilkhivka|24|48.27|23.07
+Vilkhivskyi|13|48.54|39.28
+Vilkhivtsi|24|48.11|23.75
+Vilkhivtsi-Lazy|24|48.13|23.69
+Vilkhovatyi|24|48.01|24.17
+Vilkhovets||49.04|30.89
+Vilkhuvatka|7|50.19|37.52|3
+Vilna Tereshkivka|17|49.18|33.40
+Vilne|4|47.64|34.82
+Vilne|16|45.98|29.05|4
+Vilnius Quarter|12|51.53|30.75
+Vilnohirsk|4|48.48|34.02
+Vilnyansk|25|47.95|35.44
+Vilshana||49.22|31.22
+Vilshana|20|50.82|34.02
+Vilshanka|10|48.23|30.87
+Vilshanka|26|50.02|28.14
+Vilshany|7|50.05|35.88
+Vilshany|24|48.34|23.61
+Vinkivtsi|9|49.03|27.23
+Vinnytske|3|44.98|33.74|1
+Vinnytski Khutory|22|49.21|28.55
+Vinnytsya|22|49.23|28.47
+Vishennoye|3|45.15|34.60|1
+Vishnyovka|3|45.96|33.95|1
+Vita-Lytovska|11|50.33|30.55
+Vita-Poshtova|12|50.32|30.38
+Vitka|5|48.04|37.79
+Vitove||49.11|32.75
+Vitrianka|2|48.54|27.25
+Vitryani Hory|11|50.51|30.44
+Vladimirovka|3|45.15|33.58|1
+Vladislavovka|3|45.17|35.37|1
+Vladychen|16|45.56|28.61
+Vladychna|2|48.43|26.34
+Vlasivka|10|49.12|33.28
+Vodiane|25|47.49|34.50
+Vodyanske|5|48.41|37.11
+Vodytsia|24|48.07|23.95
+Voiehoshcha|23|51.66|25.09
+Voinivka|10|48.71|33.06
+Voinka|3|45.87|33.99|1
+Voinykha|17|49.96|33.07
+Voinyliv|6|49.13|24.49
+Voleykiv|11|50.47|30.43
+Volnovakha|5|47.60|37.49
+Vol’noye|3|45.57|34.30|1
+Volochysk|9|49.54|26.21
+Volodarka|12|49.53|29.91
+Volodymyrets|18|51.42|26.14
+Volodymyrivka|5|47.73|37.39
+Volodymyrivka|10|48.29|33.44
+Volodymyrivka|15|47.52|32.93
+Volodymyrivka|25|46.66|35.16
+Volodymyr-Volynskyi|23|50.85|24.32
+Voloka|2|48.20|25.94
+Voloske|4|48.31|35.14
+Volovets|24|48.71|23.19
+Vonihove|24|48.07|23.52
+Vorobyovo|3|45.33|33.25|1
+Vorokhta|6|48.29|24.56
+Vorokomle|23|51.71|25.07
+Voronivka|15|47.66|31.41
+Voronizh|20|51.78|33.46
+Voronkiv|12|50.22|30.90
+Voronky|17|50.21|33.03
+Voronovytsya|22|49.11|28.69
+Vorozhba|20|51.17|34.23
+Vorzel|12|50.54|30.15
+Voskhod|3|45.51|34.39|1
+Voskresenka|11|50.48|30.60
+Voskresenka|25|47.47|36.36
+Voskresenske|15|47.01|32.15
+Voskresenskyi-1|11|50.47|30.60
+Voskresenskyi-2|11|50.48|30.60
+Vovchansk|7|50.29|36.94
+Vovchanski Khutori|7|50.30|37.03
+Vovchyk|17|50.08|33.19
+Vovchynets|2|48.46|26.92
+Vovkovyntsi|9|49.21|27.66
+Voyevodske|15|48.07|31.23
+Voykovo (Kerch Raion)|3|45.38|36.44|1
+Voykovo (Kurman Raion)|3|45.51|33.87|1
+Voyutychi|14|49.56|23.09
+Vozdvyzhivka|25|47.75|36.08
+Voznesenivka|13|48.08|39.79
+Voznesenka|25|46.87|35.46
+Voznesenka Persha|16|46.13|29.48
+Voznesensk|15|47.56|31.34
+Voznesenske||49.76|32.16
+Voznesenske|15|47.62|31.53
+Voznesenskyi|5|47.93|37.63
+Vozsiyatske|15|47.66|32.11
+Vradiyivka|15|47.86|30.59
+Vrubivskyi|13|48.44|39.11
+Vuhledar|5|47.78|37.25
+Vuhlehirsk|5|48.31|38.27
+Vuhliar|5|48.02|38.06
+Vvedenka|7|49.82|36.50
+Vvedenka|16|46.17|29.53
+Vyderta|23|51.73|25.02
+Vydrychka|24|48.05|24.31
+Vyhoda|6|48.93|23.91
+Vyhoda|16|46.62|30.40
+Vyhurivshchyna-Troyeshchyna|11|50.51|30.60
+Vylkove|16|45.40|29.59|2
+Vylok|24|48.11|22.84
+Vynnyky|14|49.82|24.14
+Vynohrad||49.24|30.55
+Vynohradar|11|50.51|30.42
+Vynohradar|16|46.68|30.34
+Vynohradiv|24|48.14|23.04
+Vynohradivka|15|47.19|32.27
+Vynohradivka (Bolhrad Raion)|16|46.08|29.12
+Vynohradne (Kerch Raion)|3|45.29|35.84|1
+Vynohradne (Yalta Raion)|3|44.48|34.12|1
+Vynohradne|5|47.09|37.69
+Vynohradne (Berezivka Raion)|16|47.22|31.10
+Vynohradne (Bolhrad Raion)|16|45.81|28.99
+Vynohradove|3|45.39|33.65|1
+Vynohradove|8|46.37|32.94
+Vypasne|16|46.19|30.26
+Vyrishalne|17|50.19|33.45
+Vyry|18|51.24|26.94
+Vyshchetarasivka|4|47.57|34.88
+Vyshchyi Bulatets|17|50.03|32.90
+Vyshenky|12|50.30|30.72
+Vyshevychi|26|50.63|29.40
+Vyshhorod|12|50.58|30.49
+Vyshhorodskyi Masyv|11|50.51|30.45
+Vyshkovo|24|48.05|23.42
+Vyshneve|4|48.44|33.91
+Vyshneve|12|50.39|30.37
+Vyshneve (Bilhorod-Dnistrovskyy Raion)|16|45.81|29.77
+Vyshneve (Izmail Raion)|16|45.48|29.05
+Vyshneve|17|50.00|32.63
+Vyshniaky|17|49.76|33.31
+Vyshniv|23|51.20|24.03
+Vyshnivchyk|21|49.23|25.37
+Vyshnivets|21|49.90|25.74
+Vyshovatyi|24|48.10|23.77
+Vysoke|1|51.33|32.56
+Vysoke|8|46.92|33.10
+Vysoke|26|50.41|28.81
+Vysokopillya|8|47.49|33.53
+Vysokyi|7|49.89|36.12
+Vysotsk|18|51.72|26.66
+Vysunsk|15|47.26|32.82
+Vytvytsia|6|48.99|23.85
+Vytylivka|2|48.40|25.80
+Vyzhenka|2|48.21|25.18
+Vyzhnytsya|2|48.24|25.18
+Vyzyrka|16|46.69|31.00
+Yabluniv|6|48.40|24.94
+Yablunivka|1|50.46|32.18
+Yablunivka|24|48.01|23.51|2
+Yablunytsia|6|48.31|24.48
+Yahilnytsia|21|48.94|25.75
+Yahotyn|12|50.28|31.76
+Yakhnyky|17|50.42|33.25
+Yakivtsi|17|49.63|34.57
+Yakovlivka|5|48.71|38.15
+Yakushyntsi|22|49.26|28.36
+Yakymivka|25|46.70|35.16
+Yalta|3|44.50|34.17|1
+Yalta|5|46.96|37.27
+Yamky|11|50.44|30.49
+Yamnytsia|6|48.99|24.71
+Yampil’|5|48.94|37.96
+Yampil|9|49.96|26.24
+Yampil’|20|51.95|33.79|3
+Yampil|22|48.24|28.28
+Yanoshi|24|48.25|22.63
+Yantarne|3|45.43|34.22|1
+Yany Kapu|3|45.96|33.79|1
+Yaponka|3|45.37|36.46|1
+Yaremche|6|48.45|24.55
+Yaresky|17|49.84|33.91
+Yarivka|2|48.36|26.53
+Yarkoye|3|45.69|34.26|1
+Yarkoye Pole (Dzhankoyskiy rayon)|3|45.61|34.32|1
+Yarkoye Pole (Feodosiya Raion)|3|45.21|35.20|1
+Yarmolyntsi|9|49.19|26.83
+Yaroslavka|16|46.08|29.87
+Yaroslavychi|18|50.64|25.43
+Yarove|16|46.04|29.10
+Yarun|26|50.55|27.46
+Yaryshiv|22|48.51|27.63
+Yasenove Druhe|16|47.90|30.01
+Yashchykove|13|48.40|38.74
+Yasinya|24|48.27|24.36
+Yasky|16|46.51|30.08
+Yasna Polyana|5|48.74|37.53
+Yasnohirka|5|48.77|37.55
+Yasnopolyanskoye|3|45.94|34.35
+Yastrubynove|15|47.51|31.39
+Yasynivka|5|48.13|37.94
+Yasynuvata|5|48.13|37.86
+Yats’kivka|5|49.18|37.52
+Yavkyne|15|47.27|32.61
+Yavoriv|14|49.94|23.38
+Yavornytske|4|48.40|35.28
+Yedy-Kuyu|3|45.30|35.78|1
+Yelanets|15|47.70|31.85
+Yelyzavethradka|10|48.80|32.40
+Yelyzavetivka|4|48.62|34.65
+Yemelyanovka|3|45.53|34.90|1
+Yemilchyne|26|50.87|27.80
+Yenakiyeve|5|48.24|38.20
+Yerky||48.99|31.00
+Yermakovo|3|45.85|34.49|1
+Yevhenivka|15|47.09|32.90
+Yevpatoriya|3|45.20|33.37|1
+Yevsuh|13|49.21|39.31
+Yezupil|6|49.04|24.78
+Yizhivtsi|2|48.03|25.65
+Yordaneshty|2|48.10|25.81
+Yosypivka|10|48.36|30.21
+Yosypivka|16|46.41|30.44
+Yunakivka|20|51.12|35.04|3
+Yurivka|13|48.50|38.98
+Yurkivka||49.01|31.09
+Yurkivtsi|2|48.50|25.93
+Yuryivka|4|48.74|36.02
+Yuvileyne|8|46.49|33.22
+Yuzhna Lomuvatka|13|48.44|38.53
+Yuzhynets|2|48.54|25.66
+Yuzivskyi|5|48.00|37.80
+Yuzvyn|22|49.20|28.22
+Zaaydarivka|13|49.56|39.10
+Zabolotiv|6|48.47|25.29
+Zabolottsi|14|50.03|24.97
+Zabolottya|23|51.63|24.25|5
+Zabrid|24|48.29|23.57
+Zabrod'|24|48.93|22.46|6
+Zabrody|23|51.67|24.60
+Zachepylivka|7|49.20|35.24
+Zadnistryanske|6|49.19|24.69
+Zahattia|24|48.40|22.95
+Zahnitkiv|16|48.05|28.89
+Zahvizdia|6|48.92|24.66
+Zaitseve|4|48.43|35.67
+Zaitseve (Bakhmut Raion)|5|48.53|38.07
+Zakharivka|16|47.33|29.75
+Zakupne|9|49.12|26.33
+Zalazzia|23|51.73|25.17
+Zalesye|3|44.89|34.10|1
+Zalishchyky|21|48.64|25.73
+Zalisne|13|48.03|38.81
+Zalissia|23|51.55|24.95
+Zalizne|5|48.37|37.89
+Zaliznychne|16|45.75|28.61
+Zaliznychne|17|49.57|34.60
+Zaliznychne|25|47.65|36.17
+Zaliznyi Port|8|46.12|32.30
+Zaliznytsia|23|51.70|25.57
+Zaliztsi|21|49.80|25.38
+Zalom|24|48.25|23.32
+Zaluzhzhia|24|48.36|22.85
+Zamostia|2|48.35|25.42
+Zaozerne|3|45.16|33.28|1
+Zaperedillia|24|48.48|23.51
+Zaporizhzhya (Polohy Raion)|25|47.15|35.74
+Zaporizhzhya (Zaporizhzhya Raion)|25|47.85|35.12
+Zaporizhzhya-Live|25|47.87|35.21
+Zaporizke|4|47.65|33.81
+Zapson|24|48.28|22.47|8
+Zarechnoye (Dzhankoyskiy rayon)|3|45.74|34.48|1
+Zarechnoye (Simferopol Raion)|3|44.85|34.26|1
+Zarichchia|6|48.52|24.65
+Zarichchia|24|48.28|22.99
+Zarichne|4|48.73|35.31
+Zarichne|5|49.02|37.93
+Zarichne|18|51.81|26.13
+Zarichnyi|20|50.90|34.81
+Zarichovo|24|48.77|22.52
+Zarih|17|49.81|32.66
+Zarozhany|2|48.42|26.30
+Zarudchi|23|51.77|25.53
+Zashkiv|14|49.95|23.99
+Zasluchne|9|49.66|26.77
+Zastavna|2|48.52|25.84
+Zasullia|17|49.99|33.03
+Zatoka|16|46.07|30.46
+Zaturtsi|23|50.78|24.85
+Zatyshne|4|48.21|34.25
+Zatyshshya|16|47.33|29.88
+Zavadka|24|48.79|23.13
+Zavallya|10|48.22|30.02
+Zavet-Leninskiy|3|45.86|34.39|1
+Zavetnoye (Feodosiya Raion)|3|45.33|34.81|1
+Zavetnoye (Kerch Raion)|3|45.12|36.40|1
+Zavodivka|16|47.23|30.81
+Zavodske|17|50.40|33.40
+Zavodske|21|49.00|25.85
+Zavorychi|12|50.71|31.14
+Zavydovo|24|48.39|22.90
+Zbarazh|21|49.66|25.78
+Zboriv|21|49.66|25.14
+Zdolbuniv|18|50.52|26.25
+Zdorivka|12|50.20|30.25
+Zdovbytsia|18|50.50|26.25
+Zelena|2|48.36|26.73
+Zelene|3|44.60|34.01|1
+Zelene|6|48.05|24.75
+Zelenivka|8|46.72|32.66
+Zelenodolsk|4|47.55|33.66
+Zelenogorskoye|3|45.01|34.47|1
+Zelenohirske|16|47.88|30.10
+Zelenyi Hai|15|46.94|32.24
+Zelenyi Pid|8|46.68|33.78
+Zelenyy Hay|2|48.23|26.21
+Zemlianky|5|48.13|37.91
+Zemlyanichnoye|3|44.97|34.84|1
+Zernovoye (Kurman Raion)|3|45.32|34.48|1
+Zernovoye (Yevpatoriya Raion)|3|45.29|33.86|1
+Zhadove|1|52.05|32.69
+Zhar||49.65|32.10
+Zhashkiv||49.25|30.10
+Zhdanivka|5|48.15|38.26
+Zhdany|17|50.20|33.21
+Zhdeniyevo|24|48.77|22.97
+Zheleznodorozhnoye|3|44.72|33.80|1
+Zhelyabovka|3|45.40|34.76|1
+Zhemchuzhina|3|45.27|34.66|1
+Zherebkove|16|47.84|29.87
+Zhmerynka|22|49.04|28.11
+Zhniatyno|24|48.35|22.59
+Zhovkva|14|50.06|23.97
+Zhovnyne||49.38|32.68
+Zhovtantsi|14|49.99|24.24
+Zhovte|4|48.50|33.54
+Zhovte|13|48.65|39.11
+Zhovti Vody|4|48.35|33.50
+Zhovtneve|5|48.73|37.52
+Zhovtneve|11|50.44|30.37
+Zhuky|17|49.67|34.50
+Zhulyany|11|50.39|30.44
+Zhuravka|1|50.48|32.59
+Zhuravki|3|45.13|35.22|1
+Zhuravli|3|45.25|33.64|1
+Zhuravlivka|7|50.01|36.27
+Zhuravlivka|22|48.64|28.72
+Zhuravlykha|12|49.42|30.35
+Zhuravlyovka|3|45.18|34.00|1
+Zhuravno|14|49.26|24.28
+Zhuravychi|23|50.98|25.72
+Zhurivka|12|50.50|31.78
+Zhvanets|9|48.55|26.49
+Zhvyrka|14|50.47|24.27
+Zhydachiv|14|49.38|24.14
+Zhylivka|13|48.49|38.77
+Zhytomyr|26|50.26|28.68
+Zimino|3|45.51|33.51|1
+Zinkiv|9|49.09|27.08
+Zinkiv|17|50.21|34.36
+Zlatopil|7|49.38|36.22
+Zlatopil|10|48.82|31.65
+Zlazne|18|50.93|26.22
+Zlynka|10|48.48|31.54
+Zmiyiv|7|49.70|36.36
+Znamyanka|10|48.72|32.66
+Znamyanka|16|47.02|30.29
+Znamyanka Druha|10|48.71|32.60
+Znob Novhorodske|20|52.26|33.60
+Znyats’ovo|24|48.48|22.51
+Zolochiv|7|50.27|35.98
+Zolochiv|14|49.81|24.90
+Zolotarivka|5|48.00|38.19
+Zolotarovo|24|48.18|23.50
+Zolote|13|48.70|38.52
+Zolotnyky|21|49.29|25.38
+Zolotonosha||49.67|32.04
+Zolotoye Pole|3|45.13|34.99|1
+Zolotyi Potik|21|48.91|25.34
+Zoria|18|50.73|26.03
+Zorivka||49.82|32.24
+Zorkino|3|45.55|34.71|1
+Zorya|16|45.99|29.69
+Zorynsk|13|48.41|38.62
+Zoziv|22|49.32|29.01
+Zrazkove|13|48.56|39.22
+Zrub-Komarivskyy|2|48.16|25.57
+Zubivka|17|50.02|33.70
+Zubra|14|49.76|24.05
+Zubrets|21|48.99|25.29
+Zuhres|5|48.01|38.27
+Zuhres-2|5|48.02|38.30
+Zuivtsi|17|50.18|33.75
+Zuya|3|45.05|34.32|1
+Zuyivka|5|48.06|38.25
+Zvanivka|5|48.81|38.08
+Zvenyhorod|14|49.74|24.25
+Zvenyhorodka||49.08|30.96
+Zvenyhorodka|10|48.62|33.14
+Zvirove|5|48.25|37.13
+Zvirynets|11|50.42|30.55
+Zvyahel|26|50.59|27.61
+Zybiny|3|45.24|34.65|1
+Zymna Voda|14|49.83|23.88
+Zymne|23|50.80|24.33
+Zymohirya|13|48.59|38.94

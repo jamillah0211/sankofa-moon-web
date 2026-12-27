@@ -1,0 +1,4 @@
+America/St_Johns
+Miquelon-Langlade|Saint-Pierre
+Miquelon||47.10|-56.38
+Saint-Pierre|1|46.78|-56.18

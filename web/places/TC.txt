@@ -1,0 +1,9 @@
+America/Grand_Turk|America/Santo_Domingo
+
+Blue Hills Settlements||21.81|-72.28
+Cockburn Town||21.46|-71.14|1
+Five Cays Settlement||21.76|-72.27
+Kew||21.91|-71.99
+Providenciales||21.78|-72.25
+The Bight Settlements||21.78|-72.20
+Wheeland||21.81|-72.28

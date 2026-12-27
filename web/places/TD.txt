@@ -1,0 +1,74 @@
+Africa/Ndjamena|Africa/Douala
+Barh el Gazel|Batha|Borkou|Chari-Baguirmi|Ennedi-Est|Ennedi-Ouest|Guéra|Hadjer-Lamis|Kanem|Lac|Logone Occidental|Logone Oriental|Mandoul|Mayo-Kebbi Est|Mayo-Kebbi Ouest|Moyen-Chari|N’Djaména|Ouadaï|Salamat|Sila|Tandjilé|Tibesti|Wadi Fira
+Abdi|17|12.80|21.30
+Abéché|17|13.83|20.83
+Abou Déïa|18|11.45|19.28
+Adré|17|13.47|22.20
+Am Dam|19|12.77|20.48
+Amdjarass|4|16.07|22.84
+Am Timan|18|11.04|20.28
+Aozou|21|21.84|17.43
+Ati|1|13.21|18.34
+Baïbokoum|11|7.74|15.69
+Bardaï|21|21.35|17.00
+Bébédja|11|8.68|16.57
+Béboto|11|8.27|16.94
+Bédiondo|12|8.63|17.19
+Beïnamar|10|8.67|15.38
+Benoy|10|8.98|16.32
+Béré|20|9.32|16.16
+Biltine|22|14.53|20.93
+Bitkine|6|11.98|18.21
+Bodo|3|11.79|15.71
+Bokoro|7|12.38|17.06
+Bol|9|13.47|14.71
+Bongor|13|10.28|15.37
+Bousso|3|10.48|16.71
+Déressia|20|9.76|16.27
+Doba|11|8.66|16.85
+Dourbali|3|11.81|15.87
+Fada|5|17.19|21.58
+Faya-Largeau|2|17.93|19.10
+Fianga|13|9.91|15.14
+Goré|11|8.65|16.52
+Goundi|12|9.36|17.37
+Gounou Gaya|13|9.63|15.51
+Goz Béïda|17|13.95|20.55
+Goz Beida|19|12.23|21.41
+Guelendeng|13|10.92|15.55
+Guéréda|22|14.52|22.08
+Haraze|18|9.94|20.91
+Iriba|22|15.12|22.25
+Kelo|20|9.31|15.81
+Kirdimi|2|18.15|18.54
+Koumra|12|8.92|17.55
+Krim Krim|10|8.97|15.80
+Kyabé|15|9.45|18.94
+Laï|20|9.40|16.30
+Léré|14|9.64|14.22
+Mandelia|3|11.73|15.24
+Mangalmé|6|12.35|19.61
+Mao|8|14.12|15.31
+Maro|12|9.22|17.71
+Massaguet|7|12.48|15.44
+Massakory|7|13.00|15.73
+Massenya|3|11.40|16.17
+Mboursou Léré|14|9.76|14.15
+Melfi|6|11.06|17.94
+Moïssala|12|8.34|17.77
+Mondo|8|13.78|15.54
+Mongo|6|12.19|18.69
+Moundou|10|8.57|16.08
+Moussoro||13.64|16.49
+N'Djamena|16|12.11|15.04
+Ngama|3|11.78|17.17
+Ngama|7|11.79|17.16
+Ngouri|10|8.51|16.01
+Nokou|8|14.58|14.78
+Ounianga Kébir|5|19.05|20.49
+Pala|14|9.36|14.91|1
+Salal||14.84|17.23
+Sarh|15|9.15|18.38
+Umm Hājar|1|13.30|19.70
+Yao|1|12.85|17.56
+Zouar|21|20.46|16.53

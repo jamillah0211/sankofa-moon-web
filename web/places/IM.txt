@@ -1,0 +1,23 @@
+Europe/Isle_of_Man|Europe/London
+Andreas|Arbory|Ballaugh|Braddan|Bride|Castletown|Douglas|Jurby|Laxey|Lezayre|Malew|Marown|Maughold|Michael|Onchan|Patrick|Peel|Port Erin|Port St Mary|Ramsey|Santon
+Andreas||54.37|-4.43
+Ballabeg|1|54.10|-4.68
+Ballasalla|10|54.10|-4.63
+Ballaugh|2|54.31|-4.54
+Bride|4|54.38|-4.39|1
+Castletown|5|54.07|-4.65
+Crosby|11|54.18|-4.57
+Douglas|6|54.15|-4.48
+Jurby|7|54.36|-4.52
+Kirk Braddan|3|54.17|-4.52
+Kirkmichael|13|54.29|-4.59
+Laxey|8|54.23|-4.40
+Lezayre|9|54.32|-4.42
+Maughold|12|54.30|-4.32
+Onchan|14|54.17|-4.45
+Patrick|15|54.20|-4.69
+Peel|16|54.22|-4.69
+Port Erin|17|54.08|-4.75
+Port Saint Mary|18|54.07|-4.74
+Ramsey|19|54.32|-4.39
+Santon|20|54.12|-4.58

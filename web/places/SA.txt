@@ -1,0 +1,160 @@
+Asia/Riyadh|Asia/Aden|Asia/Amman
+|'Asir Region|Al Bahah Region|Al Jawf Region|Al-Qassim Region|Eastern Province|Ha'il Region|Jazan Region|Mecca Region|Medina Region|Najran Region|Northern Borders Region|Riyadh Region|Tabuk Region
+Abha|1|18.22|42.51
+Abqaiq|5|25.93|49.67
+Abū ‘Arīsh|7|16.97|42.83
+Ad Darb|7|17.72|42.25
+Ad Dawādimī|12|24.51|44.39
+Ad Dilam|12|23.99|47.16
+Ad Dir‘īyah|12|24.75|46.54
+Adh Dhibiyah|4|26.03|43.16
+Afif|12|23.91|42.92
+Ain AlBaraha|12|24.76|43.77
+Al ‘Aqīq|2|20.65|41.42
+Al ‘Aqīq (Al ‘Aqīq)|2|20.27|41.66
+Al Arţāwīyah|12|26.50|45.35
+Al Awjām|5|26.56|49.94
+Al ‘Awwāmīyah|5|26.59|49.98
+Al Badā’i‘ al Wusţá|4|25.99|43.74
+Al Bahah|2|20.01|41.47
+Al Baţţālīyah|5|25.43|49.63
+Al Bukayrīyah|4|26.14|43.66
+Al Fuwayliq|4|26.44|43.25
+Al Hadā|8|21.36|40.28
+Al Hayāthim|12|24.17|47.24
+Al Hufūf|5|25.36|49.59
+Al Ḩulwah|12|23.44|46.79
+Al Jafr|5|25.38|49.72
+Al Jarādīyah|7|16.58|42.91
+Al Ju‘aymah|5|26.75|49.90
+Al Jubayl|5|27.02|49.62
+Al Jubaylah|12|24.91|46.45
+Al Jumūm|8|21.62|39.70
+Al-Juwain|7|17.54|42.85
+Al Khabrā’|4|26.07|43.62
+Al Khafjī|5|28.44|48.49
+Al Kharj|12|24.16|47.33
+Al Khurmah|8|21.91|42.03
+Al Līth|8|20.15|40.27
+Al Majāridah|1|19.13|41.92
+Al Majma‘ah|12|25.91|45.36
+Al Markaz|5|25.40|49.73
+Al Mash‘ilīyah|10|17.76|44.47
+Al Mindak|2|20.16|41.28
+Al Mithnab|4|25.86|44.22
+Al Mubarraz|5|25.41|49.59
+Al Mulaydā’|4|26.32|43.79
+Al Munayzilah|5|25.38|49.67
+Al Muţayrifī|5|25.48|49.56
+Al Muwayh|8|22.43|41.76
+Al Qārah|5|25.42|49.67
+Al Qaţīf|5|26.57|50.01
+Al Qurayn|5|25.48|49.60
+Al-`Ula|9|26.61|37.92
+Al ‘Uyaynah|12|24.91|46.38
+Al Wadī‘ah|10|17.06|47.09
+Al Wajh|13|26.23|36.46
+An Nimas|1|19.15|42.12
+Arar|11|30.98|41.04
+Ar Rass|4|25.87|43.50
+Ar Rayn|12|23.54|45.52
+Ash Shafā|8|21.07|40.32
+Ash Shamli|6|26.86|40.33
+Ash-Shaqīq|7|17.72|42.03
+Ash Shuqayrī|7|17.13|42.83
+As Saffānīyah|5|27.97|48.73
+As Sulayyil|12|20.46|45.58
+Aţ Ţaraf|5|25.36|49.73
+At Tūbī|5|26.56|49.99
+Ayn Ibn Fuhayd|4|26.77|44.21
+Az̧ Z̧abyah|7|17.12|42.67
+Az Zulfī|12|26.30|44.82
+Badr al-Janūb||17.89|43.71
+Badr Ḩunayn|9|23.78|38.79
+Baljurashi|2|19.86|41.56
+Baq‘ā’|6|27.91|42.39
+Bariq|1|18.93|41.93
+Bīshah|1|20.00|42.61
+Buraydah|4|26.33|43.97
+Ḑamad|7|17.10|42.78
+Dammam|5|26.43|50.10
+Dhahabān|7|18.10|41.62
+Dhahran|5|26.29|50.11
+Duba|13|27.35|35.69
+Dukhnah|4|25.36|43.62
+Farasān|7|16.70|42.12
+Fayfā’|7|17.28|43.14|1
+Ḩabūnā|10|17.85|44.02
+Hafar Al-Batin|5|28.43|45.97
+Ha'il|6|27.52|41.69
+Ḩaql|3|29.29|34.95
+Ḥawṭah Banī Tamīm|12|23.50|46.88
+‘Inak|5|26.52|50.03
+‘Irqah|12|24.68|46.61
+Jeddah|8|21.49|39.19
+Jizan|7|16.89|42.55
+Julayjilah|5|25.50|49.60
+Khamis Mushait|1|18.30|42.73
+Khaybar|9|25.71|39.28
+Khobar|5|26.28|50.21
+Khubāsh|10|17.56|44.75
+Khulayş|8|22.16|39.32
+King Abdullah City|8|22.45|39.12
+King Faisal Military City|5|28.45|45.97
+King Khalid Military City|5|27.91|45.55
+Laylá|12|22.29|46.72
+Madinah|9|24.47|39.61
+Mahd adh Dhahab|9|23.50|40.88
+Makkah|8|21.43|39.83
+Marāt|12|25.07|45.46
+Mislīyah|7|17.46|42.56
+Mizhirah|7|16.83|42.73
+Mulayjah|5|27.27|48.42
+Najrān|10|17.49|44.13
+Qaisumah|5|28.31|46.13
+Qibah|4|27.40|44.33
+Qurayyat|3|31.33|37.34|2
+Rābigh|8|22.80|39.03
+Raḩīmah|5|26.71|50.06
+Ranyah|1|21.25|42.85
+Ras Tanura|5|26.71|50.07
+Riyāḑ al Khabrā’|4|26.07|43.55
+Riyadh|12|24.69|46.72
+Rumāḩ|12|25.56|47.16
+Sabt Alalayah|1|19.58|41.96
+Şabyā|7|17.15|42.63
+Şafwá|5|26.65|49.96
+Sājir|12|25.18|44.60
+Sakakah|3|29.97|40.21
+Şāmitah|7|16.60|42.94
+Sarāt ‘Abīdah|1|18.09|43.13
+Sayhāt|5|26.48|50.05
+Shaqra|12|25.24|45.25
+shokhaibٍ|12|24.49|46.27
+Sulţānah|9|24.49|39.59
+Şuwayr|3|30.12|40.39
+Tabālah|1|19.95|42.40
+Tabuk|13|28.40|36.57
+Ta’if|8|21.27|40.42
+Tanūmah|4|27.10|44.13
+Tārūt|5|26.57|50.04
+Tathlīth|1|19.53|43.52
+Taymā’|13|27.62|38.54
+Thuqbah|5|26.26|50.20
+Thuwal|8|22.28|39.11
+Ţubarjal|3|30.50|38.22
+Tumayr|12|25.70|45.87
+Turabah|8|21.21|41.63
+Turaif|11|31.67|38.66
+Ţurayf|11|31.67|38.66
+Turubah|6|28.26|42.92
+Udhailiyah|5|25.14|49.30
+Umluj|13|25.02|37.27
+Umm as Sāhik|5|26.65|49.92
+Unaizah|4|26.10|44.00
+Unaizah (Governorate of Unaizah)|4|26.09|43.96
+‘Uqlat aş Şuqūr|4|25.83|42.20
+‘Uyūn al Jiwā’|4|26.50|43.63
+Wed Alnkil|4|25.43|42.83
+Yadamah|10|18.53|44.20
+Yanbu|9|24.09|38.06

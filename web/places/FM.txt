@@ -1,0 +1,54 @@
+Pacific/Chuuk|Pacific/Pohnpei|Pacific/Kosrae
+Chuuk|Kosrae|Pohnpei State|Yap State
+Colonia|3|9.52|138.12
+Eauripik|3|6.69|143.04
+Eauripik Village|3|6.68|143.08
+Elato|3|7.50|146.17
+Ettal||5.58|153.59
+Fais|3|9.77|140.52
+Fananu||8.56|151.91
+Faraulep|3|8.59|144.51
+Houk||6.69|149.30
+Ifalik|3|7.25|144.44
+Kapingamarangi|2|1.08|154.81|1
+Kolonia|2|6.96|158.21|1
+Kolonia Town|2|6.96|158.21|1
+Kuttu||5.45|153.46
+Lamotrek|3|7.49|146.31
+Lelu|1|5.33|163.02|2
+Losap||6.89|152.74
+Lukunor||5.51|153.82|1
+Madolenihm Municipality Government|2|6.83|158.30|1
+Makur||8.98|150.13
+Malem|1|5.29|163.03|2
+Moch||5.49|153.54
+Mokil|2|6.69|159.76|1
+Murilo||8.69|152.34
+Namoluk||5.92|153.15
+Nema||6.99|152.57
+Ngatik|2|5.79|157.16|1
+Ngulu|3|8.45|137.48
+Nomwin||8.43|151.75
+Nukuoro|2|3.84|154.97|1
+Oneop||5.51|153.71
+Onou||8.80|150.29
+Onoun||8.57|149.69
+Palikir|2|6.92|158.16|1
+Piis||6.83|152.70
+Pingelap|2|6.21|160.70|1
+Pisaras||8.57|150.42
+Polowat||7.36|149.20
+Pulap||7.64|149.43
+Rumung|3|9.62|138.15
+Ruo||8.61|152.25
+Satawal|3|7.38|147.03
+Satowan||5.33|153.74
+Sorol|3|8.14|140.39
+Ta||5.28|153.65
+Tafunsak|1|5.37|162.99|2
+Tamatam||7.54|149.41
+Tofol|1|5.32|163.01|2
+Tonoas Municipal Building||7.38|151.88
+Unanu||8.75|150.34
+Utwe|1|5.27|162.98|2
+Weno||7.45|151.84

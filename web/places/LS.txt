@@ -1,0 +1,50 @@
+Africa/Maseru|Africa/Johannesburg
+|Berea|Butha-Buthe|Leribe|Mafeteng District|Maseru District|Mohale's Hoek District|Mokhotlong District|Qacha's Nek District|Quthing|Thaba-Tseka
+Butha-Buthe|2|-28.77|28.25
+Hlotse|3|-28.87|28.05
+Katse|10|-29.34|28.48
+Ketane|6|-30.07|27.86
+Kolo|5|-29.69|27.69
+Kolonyama||-29.07|27.73
+Lejone||-29.11|28.49
+Mabote|1|-29.28|27.52|1
+Mafeteng|4|-29.82|27.24
+Makhakhe|4|-29.76|27.54
+Mamathes||-29.13|27.83
+Mantsebo||-29.48|27.52
+Mantsonyane|10|-29.53|28.27
+Mapholaneng|7|-29.20|28.87
+Mapoteng|1|-29.11|27.97
+Maputsoe|3|-28.89|27.90|1
+Marakabeis|10|-29.54|28.14
+Maseru|5|-29.32|27.48
+Matsieng||-29.62|27.57
+Mazenod|5|-29.42|27.57
+Mohale|10|-29.48|28.06
+Mohale's Hoek|6|-30.15|27.48
+Mokhotlong|7|-29.29|29.07|1
+Morija|5|-29.63|27.51
+Morunyaneng||-29.83|27.53
+Mount Moorosi|9|-30.27|27.87
+Mphaki|9|-30.19|28.13|1
+Mpharane||-30.02|27.55
+Nako|5|-29.62|27.77
+Nazareth|5|-29.40|27.80
+Peka|3|-28.97|27.76
+Phamong|6|-30.25|27.80
+Pitseng|3|-29.01|28.21
+Qacha’s Nek|8|-30.12|28.69|1
+Quthing|9|-30.40|27.70
+Ramabanta|5|-29.67|27.79
+Roma|5|-29.45|27.71
+Rothe|5|-29.57|27.46
+Sefikeng|1|-29.28|27.81
+Sehlabathebe||-29.88|29.05
+Sehonghong|10|-29.78|28.80
+Sekake||-30.00|28.35
+Semonkong|5|-29.84|28.05
+Seshote|3|-29.27|28.55
+Teyateyaneng|1|-29.15|27.75
+Thabana Morena||-29.96|27.42
+Thaba-Tseka|10|-29.52|28.61
+Tsa Kholo||-29.67|27.15|1

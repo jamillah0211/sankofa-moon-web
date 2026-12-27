@@ -1,0 +1,24 @@
+Pacific/Palau
+Aimeliik|Airai|Angaur|Hatohobei|Kayangel|Koror|Melekeok|Ngaraard|Ngarchelong|Ngardmau|Ngatpang|Ngchesar|Ngeremlengui|Ngiwal|Peleliu|Sonsorol
+Angaur State|2|6.91|134.13
+Imeong Hamlet|12|7.53|134.53
+Kayangel|4|8.08|134.72
+Kloulklubed|14|7.04|134.26
+Koror|5|7.34|134.47
+Koror Town|5|7.34|134.48
+Medalaii Hamlet|5|7.34|134.47
+Melekeok Village|6|7.50|134.64
+Mengellang|8|7.70|134.63
+Ngardmau|9|7.61|134.57
+Ngchemiangel||7.45|134.48
+Ngchesar Hamlet|11|7.47|134.61
+Ngerbeched Hamlet|5|7.33|134.48
+Ngerchemai Hamlet|5|7.35|134.49
+Ngereklmadel|10|7.49|134.49
+Ngerkeai|13|7.55|134.64
+Ngermid Hamlet|5|7.34|134.50
+Ngerulmud|6|7.50|134.62
+Ngetkib|1|7.36|134.51
+Sonsorol Village|15|5.33|132.22
+Tobi Village|3|3.00|131.12
+Ulimang|7|7.62|134.64

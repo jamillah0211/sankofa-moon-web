@@ -1,0 +1,1067 @@
+Asia/Bangkok|Asia/Vientiane|Asia/Yangon|Asia/Phnom_Penh|Asia/Kuala_Lumpur
+Amnat Charoen|Ang Thong|Bangkok|Bueng Kan|Buriram|Chachoengsao|Chai Nat|Chaiyaphum|Chanthaburi|Chiang Mai|Chiang Rai|Chon Buri|Chumphon|Kalasin|Kamphaeng Phet|Kanchanaburi|Khon Kaen|Krabi|Lampang|Lamphun|Loei|Lopburi|Mae Hong Son|Maha Sarakham|Mukdahan|Nakhon Nayok|Nakhon Pathom|Nakhon Phanom|Nakhon Ratchasima|Nakhon Sawan|Nakhon Si Thammarat|Nan|Narathiwat|Nong Bua Lamphu|Nong Khai|Nonthaburi|Pathum Thani|Pattani|Phang Nga|Phatthalung|Phayao|Phetchabun|Phetchaburi|Phichit|Phitsanulok|Phra Nakhon Si Ayutthaya|Phrae|Phuket|Prachin Buri|Prachuap Khiri Khan|Ranong province|Ratchaburi|Rayong|Roi Et|Sa Kaeo|Sakon Nakhon|Samut Prakan|Samut Sakhon|Samut Songkhram|Saraburi|Satun|Si Sa Ket|Sing Buri|Songkhla|Sukhothai|Suphan Buri|Surat Thani|Surin|Tak|Trang|Trat|Ubon Ratchathani|Udon Thani|Uthai Thani|Uttaradit|Yala|Yasothon
+Akat Amnuai|55|17.60|103.98
+Amnat Charoen||15.86|104.63
+Amphawa|58|13.42|99.96
+Amphoe Sikhiu|28|14.90|101.71
+Ang Thong|1|14.59|100.45
+Anusawari|2|13.89|100.61
+Ao Luek|17|8.38|98.72
+Aranyaprathet|54|13.69|102.50|3
+Arun Amarin|2|13.77|100.48
+At Samat|53|15.84|103.88
+Bacho|32|6.52|101.65
+Bamnet Narong|7|15.50|101.69
+Ban Aen Mai|9|18.04|98.63
+Ban Ang Sila|11|13.34|100.93
+Ban Ao Nang|17|8.05|98.81
+Ban Aranyik|44|16.83|100.28
+Ban Bang Bamru|2|13.78|100.48
+Ban Bang Boribun|48|14.03|101.43
+Ban Bang Decha|48|14.01|101.33
+Ban Bang Kadi|36|14.00|100.55
+Ban Bueng|11|13.31|101.11
+Ban Chalong|47|7.84|98.34
+Ban Chang|52|12.72|101.06
+Ban Chang Lo|2|13.75|100.48
+Ban Dan|4|15.11|103.18
+Ban Dan Lan Hoi|64|17.01|99.57
+Ban Dong Phra Ram|48|14.07|101.40
+Ban Don Kaeo|40|19.22|100.32
+Ban Dung|72|17.70|103.26
+Ban Fang|16|16.45|102.64
+Bang Ban|45|14.37|100.49
+Bang Bo|56|13.57|100.84
+Bang Bo District|56|13.58|100.82
+Bang Bon|2|13.66|100.40
+Bang Bon Nuea|2|13.65|100.36
+Bangbontai|2|13.65|100.37
+Bang Bua Thong|35|13.92|100.42
+Bang Kaeo|39|7.43|100.18
+Bang Kapi|2|13.77|100.65
+Bang Khae|2|13.69|100.41
+Bang Khae Nuea|2|13.71|100.39
+Bang Khan|30|8.03|99.47
+Bang Khen|2|13.88|100.63
+Bang Khla|5|13.72|101.21
+Bang Khlo|2|13.70|100.51
+Bang Kho Laem|2|13.69|100.50
+Bang Kho Laem subdistrict|2|13.69|100.50
+Bang Khon Thi|58|13.47|99.94
+Bang Khun Non|2|13.76|100.47
+Bang Khun Si|2|13.75|100.47
+Bang Khun Thian|2|13.66|100.43
+Bang Klam|63|7.09|100.41
+Bangkok|2|13.75|100.50
+Bangkok Noi|2|13.76|100.48
+Bangkok Riverside|2|13.75|100.52
+Bangkok Yai|2|13.72|100.48
+Bang Krathum|44|16.58|100.30
+Bang Kruai|35|13.80|100.47
+Bang Lamung|11|13.05|100.93
+Bang Len|26|14.02|100.17
+Bang Mun Nak|43|16.03|100.38
+Bang Na|2|13.67|100.64
+Bang Nam Priao|5|13.85|101.05
+Bang O|35|13.84|100.46
+Bang Pahan|45|14.46|100.54
+Bang Pa-in|45|14.23|100.58
+Bang Pakong|5|13.54|100.99
+Bang Phae|51|13.69|99.93
+Bang Phai|2|13.71|100.39
+Bang Phlat|2|13.79|100.50
+Bang Phli|56|13.61|100.71
+Bang Pla Ma|65|14.40|100.16
+Bang Racham|62|14.89|100.32
+Bang Rachan|62|14.80|100.31
+Bang Rak|2|13.73|100.52
+Bang Rakam|44|16.76|100.12
+Bang Rak Subdistrict|2|13.73|100.51
+Bang Sai|45|14.33|100.30
+Bang Sao Thong|56|13.60|100.83
+Bang Saphan|49|11.21|99.51
+Bang Saphan Noi|49|11.08|99.44
+Bang Sue|2|13.81|100.53
+Bang Sue subdistrict|2|13.81|100.53
+Bang Yai|35|13.84|100.36
+Bang Yi Khan|2|13.76|100.49
+Ban Haet|16|16.20|102.76
+Ban Hat Lek|70|11.66|102.91
+Ban Hin Laem|15|14.64|98.68|2
+Ban Hong|19|18.33|98.82
+Ban Huai I Huak|22|18.08|98.03
+Ban Huai Malai|15|15.15|98.35|2
+Ban Huai Thalaeng|28|14.98|102.65
+Ban I Chang|51|13.71|99.90
+Ban I Let|12|10.38|99.24
+Ban I Loet|41|17.00|101.25
+Ban I Lup|73|15.07|99.48
+Ban I Pat|8|12.54|102.30
+Ban I Toeng|55|17.00|103.92
+Ban Kamala|47|7.96|98.28
+Ban Karon|47|7.85|98.30
+Ban Kata|47|7.82|98.31
+Ban Kha|51|13.43|99.41
+Ban Khai|52|12.78|101.30
+Ban Khao Lak|38|8.62|98.24
+Ban Khao Nang Sang Hua|15|14.54|99.77
+Ban Khlong Bang Bon|2|13.64|100.38
+Ban Khlong Bang Phran|2|13.66|100.39
+Ban Khlong Bang Phrom|2|13.76|100.41
+Ban Khlong Bang Ramat|2|13.77|100.43
+Ban Khlong Bang Sao Thong|56|13.64|100.83
+Ban Khlong Chak Phra|2|13.77|100.45
+Ban Khlong Prawet|2|13.72|100.68
+Ban Khlong Sakae|2|13.73|100.62
+Ban Khlong Yai Tho|48|14.05|101.38
+Ban Khok|74|18.03|101.07
+Ban Khok Mai Lai|48|14.14|101.31
+Ban Khwao|7|15.78|101.91
+Ban Ko Kaeo|47|7.94|98.40
+Ban Ko Lan|11|12.92|100.79
+Ban Ko Sire|47|7.89|98.43
+Ban Kruat|4|14.42|103.10
+Ban Laem|42|13.20|99.98
+Ban Lak Song|2|13.69|100.40
+Ban Lam Luk Ka|36|13.98|100.78
+Ban Lat|42|13.05|99.92
+Ban Lin Thin|15|14.57|98.81|2
+Ban Luang|31|18.85|100.44
+Ban Lueam|28|15.61|102.13
+Ban Mae Thalop|9|19.72|99.18|2
+Ban Mae Waen|9|19.31|99.19
+Ban Mai|63|7.20|100.55
+Ban Mai Chaiyaphot|4|15.57|102.83
+Ban Mai Khao|47|8.13|98.31
+Ban Mi|21|15.04|100.54
+Ban Mo|59|14.62|100.73
+Ban Muang|55|17.85|103.57
+Ban Mueang Pon|22|18.74|97.93
+Ban Na|25|14.26|101.07
+Ban Na|64|17.02|99.73
+Ban Na Doem|66|8.88|99.31
+Ban Na Muang|72|17.24|103.01
+Ban Nam Yuen|12|9.88|98.87
+Ban Nang Sata|75|6.27|101.26
+Ban Na San|66|8.80|99.36
+Ban Na Saton|30|8.10|100.31
+Ban Noen Hom|48|14.18|101.35
+Ban Nong Pradu|15|14.49|99.71
+Ban Nong Wua So|72|17.27|103.22
+Ban Non Hom|48|14.08|101.44
+Ban Pa Pae|22|18.28|98.06
+Ban Phaeng|27|17.97|104.22|1
+Ban Phaeo|57|13.59|100.11
+Ban Phai|16|16.06|102.73
+Ban Phan Don|72|17.14|102.97
+Ban Phe|52|12.63|101.44
+Ban Pho|5|13.60|101.08
+Banphot Phisai|29|15.94|99.98
+Ban Phra|48|14.09|101.39
+Ban Phraek|45|14.65|100.58
+Ban Phru Nai|38|7.95|98.59
+Ban Phue|72|17.69|102.48
+Ban Pong|51|13.82|99.88
+Ban Rai|73|15.08|99.52
+Ban Ratsada|47|7.91|98.40
+Ban Sai Khao|30|8.06|100.21
+Ban Samae Dam|2|13.59|100.39
+Ban Sam Chuk|65|14.74|100.10
+Ban Sang|48|14.00|101.22
+Ban Selaphum|53|16.02|103.95
+Ban Su-ngai Pa Di|32|6.07|101.87
+Ban Tak|68|17.04|99.08
+Ban Takhun|66|8.90|98.88
+Ban Talat Bueng|11|13.07|101.00
+Ban Talat Nua|47|7.88|98.39
+Ban Talat Yai|47|7.88|98.40
+Ban Thaen|7|16.41|102.34
+Ban Thai Tan|1|14.62|100.49
+Ban Tha Kham|2|13.64|100.44
+Ban Tha Ngam|48|14.03|101.41
+Ban Thi|19|18.63|99.12
+Ban Thung Klang|31|19.02|100.94
+Ban Wang Man|68|17.21|99.09
+Ban Wat Bot|48|14.04|101.34
+Benchalak|61|14.80|104.67
+Betong|75|5.77|101.07|4
+Bo Kluea|31|19.15|101.16
+Bo Phloi|15|14.33|99.51
+Borabue|23|16.04|103.12
+Bo Rai|70|12.57|102.54
+Bo Thong|11|13.28|101.44
+Bua Chet|67|14.53|103.95|3
+Bua Lai|28|15.67|102.50
+Bua Yai|28|15.59|102.43
+Bueng Bun|61|15.33|104.04
+Bueng Kan|3|18.36|103.65
+Bueng Khong Long|3|17.96|104.05
+Bueng Kum|2|13.79|100.67
+Bueng Na Rang|43|16.17|100.13
+Bueng Samakkhi|14|16.19|99.98
+Bueng Sam Phan|41|15.83|100.92
+Bung Khla|3|18.30|103.97
+Buntharik|71|14.76|105.41|3
+Buri Ram|4|14.99|103.10
+Cha-am|42|12.80|99.97
+Chachoengsao|5|13.69|101.07
+Chae Hom|18|18.71|99.56
+Chaem Luang|9|19.03|98.29
+Chai Badan|21|15.20|101.13
+Chai Buri|66|8.46|99.08
+Chai Nat|6|15.19|100.12
+Chai Prakan|9|19.73|99.14|2
+Chaiwan|72|17.29|103.23
+Chai Wari|53|16.33|103.77
+Chaiya|66|9.39|99.20
+Chaiyaphum|7|15.81|102.03
+Chaiyo (Amphoe Chaiyo)|1|14.65|100.48
+Chakkarat|28|15.01|102.41
+Chaloem Phra Kiat|4|14.56|102.92
+Chaloem Phra Kiat|28|15.01|102.27
+Chaloem Phra Kiat|30|8.18|100.04
+Chaloem Phra Kiat|31|19.58|101.08
+Chaloem Phra Kiat|59|14.61|100.91
+Chamni|4|14.79|102.82
+Chana|63|6.92|100.74
+Chanae|32|6.10|101.69
+Changhan|53|16.14|103.60
+Chang Klang|30|8.37|99.56
+Chan Kasem|2|13.82|100.58
+Chanthaburi|8|12.61|102.10
+Chanuman||16.23|105.00|1
+Charoen Sin|55|17.58|103.54
+Chat Trakan|44|17.28|100.60
+Chatturat|7|15.57|101.85
+Chatuchak|2|13.83|100.56
+Chatuchak subdistrict|2|13.83|100.56
+Chaturaphak Phiman|53|15.85|103.56
+Cha-uat|30|7.97|100.00
+Chawang|30|8.43|99.50
+Chiang Dao|9|19.37|98.96
+Chiang Kham|40|19.52|100.30
+Chiang Khan|20|17.89|101.66|1
+Chiang Khong|10|20.26|100.40|1
+Chiang Khwan|53|16.16|103.75
+Chiang Klang|31|19.29|100.86
+Chiang Mai|9|18.79|98.98
+Chiang Muan|40|18.89|100.31
+Chiang Rai|10|19.91|99.83
+Chiang Saen|10|20.28|100.09
+Chiang Yuen|23|16.41|103.10
+Chian Yai|30|8.17|100.14
+Cho-airong|32|6.23|101.81
+Chok Chai|28|14.73|102.17
+Chom Bueng|51|13.62|99.59
+Chomphon|2|13.80|100.56
+Chom Phra|67|15.12|103.61
+Chom Thong|2|13.68|100.48
+Chom Thong|9|18.42|98.67
+Chon Buri|11|13.36|100.98
+Chon Daen|41|16.19|100.86
+Chong Nonsi|2|13.69|100.55
+Chonnabot|16|16.09|102.62
+Chorakhe Bua|2|13.84|100.61
+Chuen Chom|23|16.55|103.18
+Chulabhorn|30|8.08|99.87
+Chum Phae|16|16.54|102.10
+Chumphon|12|10.50|99.18
+Chumphon Buri|67|15.35|103.39
+Chum Phuang|28|15.35|102.74
+Chumsaeng|29|15.89|100.31
+Chum Ta Bong|29|15.63|99.55
+Chun|40|19.34|100.13
+Damnoen Saduak|51|13.52|99.95
+Dan Chang|65|14.84|99.70
+Dan Khun Thot|28|15.21|101.77
+Dan Makham Tia|15|13.85|99.41
+Dan Sai|20|17.28|101.15
+Den Chai|46|17.98|100.05
+Det Udom|71|14.91|105.08|3
+Din Daeng|2|13.79|100.57
+Doembang Nangbuat|65|14.83|100.10
+Doem Bang Nang Buat|65|14.85|100.10
+Doi Lo|9|18.46|98.78
+Doi Luang|10|20.12|100.10
+Doi Tao|9|17.95|98.68
+Dok Kham Tai|40|19.16|99.99
+Don Chan|13|16.46|103.70
+Don Chedi|65|14.63|100.02
+Dong Charoen|43|16.02|100.66
+Dong Khilek|48|14.08|101.43
+Dong Luang|24|16.82|104.54
+Don Mot Daeng|71|15.38|105.03|1
+Don Mueang|2|13.91|100.59
+Don Phut|59|14.59|100.63
+Don Sak|66|9.32|99.69
+Don Tan|24|16.32|104.92
+Don Tum|26|13.96|100.08
+Dusit|2|13.78|100.52
+Erawan|20|17.30|101.95
+Fak Tha|74|18.00|100.88
+Fang|9|19.92|99.21|2
+Fao Rai|34|18.02|103.30
+Godown|2|13.72|100.50
+Hang Chat|18|18.33|99.35
+Hang Dong|9|18.69|98.92
+Hankha|6|14.98|100.02
+Hat Samran|69|7.24|99.58
+Hat Yai|63|7.01|100.48
+Hot|9|18.19|98.61
+Hua Hin|49|12.57|99.96
+Huai Khot|73|15.29|99.62
+Huai Khwang|2|13.78|100.58
+Huai Krachao|15|14.33|99.67
+Huai Mek|13|16.59|103.24
+Huai Phueng|13|16.65|103.91
+Huai Rat|4|14.96|103.19
+Huai Thalaeng|28|15.00|102.65
+Huai Thap Than|61|15.05|104.03
+Huai Yot|69|7.79|99.63
+Huamak|2|13.76|100.65
+Hua Sai|30|8.04|100.31
+Hua Taphan||15.70|104.49
+In Buri|62|15.01|100.33
+Inner Huai Khwang|2|13.78|100.58
+Ka Bang|75|6.42|101.05
+Kabin Buri|48|13.95|101.72
+Kae Dam|23|16.02|103.38
+Kaeng Hang Maeo|8|13.01|101.90
+Kaeng Khoi|59|14.59|101.00
+Kaeng Khro|7|16.11|102.26
+Kaeng Krachan|42|12.91|99.65
+Kaeng Sanam Nang|28|15.75|102.25
+Kalasin|13|16.43|103.51
+Kamalasai|13|16.34|103.58
+Kamphaeng Phet|14|16.48|99.52
+Kamphaeng Saen|26|14.00|99.99
+Kanchanaburi|15|14.00|99.55
+Kanchanadit|66|9.17|99.47
+Kantang|69|7.41|99.52
+Kantharalak|61|14.64|104.65
+Kanthararom|61|15.10|104.57
+Kantharawichai|23|16.33|103.30
+Kao Liao|29|15.85|100.08
+Kap Choeng|67|14.47|103.59|3
+Kapho|37|6.56|101.53
+Kapoe|50|9.59|98.60
+Kapong|38|8.70|98.41
+Kaset Sombun|7|16.28|101.95
+Kaset Wisai|53|15.66|103.58
+Kathu|47|7.92|98.33
+Khaen Dong|4|15.32|103.13
+Khamcha-i|24|16.58|104.42
+Kham Khuean Kaeo|76|15.65|104.31
+Kham Muang|13|16.93|103.64
+Kham Sakae Saeng|28|15.33|102.17
+Kham Ta Kla|55|17.85|103.76
+Kham Thale So|28|14.96|101.95
+Khan Na Yao|2|13.83|100.68
+Khanu Woralaksaburi|14|16.06|99.86
+Khao Chaison|39|7.46|100.13
+Khao Chakan|54|13.65|102.09
+Khao Chamao|52|12.98|101.69
+Khao Khitchakut|8|12.80|102.12
+Khao Kho|41|16.66|101.02
+Khao Phanom|17|8.27|99.05
+Khao Saming|70|12.35|102.43
+Khao Wong|13|16.70|104.09
+Khao Yoi|42|13.24|99.82
+Khemarat|71|16.04|105.22|1
+Khet Rop Mueang|48|14.06|101.36
+Khetsamsenok|2|13.79|100.58
+Khian Sa|66|8.84|99.20
+Khiri Mat|64|16.83|99.80
+Khlong Chan|2|13.78|100.65
+Khlong Hat|54|13.45|102.30|3
+Khlong Hoi Khong|63|6.90|100.39
+Khlong Khlung|14|16.22|99.72
+Khlong Khuean|5|13.79|101.16
+Khlong Kum|2|13.79|100.68
+Khlong Lan|14|16.20|99.32
+Khlong Luang|36|14.06|100.65
+Khlong Sam Wa|2|13.87|100.74
+Khlong San|2|13.73|100.51
+Khlong Thom|17|7.94|99.14
+Khlong Toei|2|13.71|100.58
+Khlong Yai|70|11.78|102.89
+Khlung|8|12.45|102.22
+Khok Charoen|21|15.38|100.82
+Khok Pho|37|6.73|101.10
+Khok Pho Chai|16|16.08|102.40
+Khok Samrong|21|15.07|100.72
+Khok Si Suphan|55|17.05|104.28
+Khok Sung|54|13.84|102.62|3
+Khon Buri|28|14.53|102.25
+Khong|28|15.44|102.33
+Khong Chai|13|16.26|103.46
+Khong Chiam|71|15.32|105.50|1
+Khon Kaen|16|16.45|102.83
+Khon San|7|16.61|101.92
+Khon Sawan|7|15.93|102.28
+Kho Wang|76|15.37|104.35
+Khuan Don|60|6.79|100.08
+Khuan Kalong|60|6.85|100.07
+Khuan Khanun|39|7.73|100.01
+Khuan Niang|63|7.19|100.35
+Khueang Nai|71|15.39|104.55
+Khuean Ubonrat|16|16.75|102.63
+Khu Khan|61|14.71|104.20
+Khu Mueang|4|15.27|103.00
+Khun Han|61|14.62|104.43
+Khun Tan|10|19.83|100.26
+Khun Yuam|22|18.83|97.93
+Khura Buri|38|9.19|98.42
+Khwaeng Bang Khae|2|13.69|100.40
+Khwaeng Bang Plat|2|13.79|100.49
+Khwao Sinarin|67|15.00|103.59
+Klaeng|52|12.78|101.65
+Ko Chan|11|13.42|101.33
+Ko Chang (Amphoe Ko Chang)|70|12.10|102.35
+Ko Chang Tai|70|12.00|102.37
+Koh Tao|66|10.10|99.84
+Ko Kha|18|18.19|99.39
+Ko Kood|70|11.66|102.54
+Ko Kut|70|11.66|102.54
+Ko Lanta|17|7.53|99.09
+Kong Krailat|64|16.95|99.98
+Kong Ra|39|7.40|99.95
+Ko Pha Ngan (Amphoe Ko Pha-ngan)|66|9.72|100.00
+Kosamphi Nakhon|14|16.63|99.35
+Ko Samui|66|9.54|99.94
+Ko Si Chang|11|13.16|100.81
+Kosum Phisai|23|16.25|103.07
+Ko Yao|38|8.11|98.59
+Krabi|17|8.07|98.91
+Kra Buri|50|10.40|98.77|2
+Kranuan|16|16.71|103.08
+Krasae Sin|63|7.62|100.33
+Krasang|4|14.92|103.30
+Krathum Baen|57|13.65|100.26
+Krok Phra|29|15.56|100.07
+Krong Pi Nang|75|6.41|101.27
+Kuchinarai|13|16.54|104.05
+Kui Buri|49|12.08|99.85
+Ku Kaeo|72|17.17|103.15
+Kumphawapi|72|17.11|103.01
+Kusuman|55|17.33|104.33
+Kut Bak|55|17.09|103.82
+Kut Chap|72|17.43|102.57
+Kut Chum|76|16.03|104.34
+Kut Khaopun|71|15.79|105.00
+Kut Rang|23|16.09|103.01
+Laem Chabang|11|13.09|100.88
+Laem Ngop|70|12.17|102.39
+Laem Sing|8|12.48|102.07
+Lahan Sai|4|14.41|102.86
+Lak Si|2|13.89|100.58
+Lamae|12|9.77|99.09
+Lamduan|67|14.72|103.67
+Lam Luk Ka|36|13.93|100.75
+Lampang|18|18.29|99.49
+Lamphun|19|18.58|99.01
+Lam Plai Mat|4|15.03|102.84
+Lam Sonthi|21|15.30|101.36
+Lam Thamen Chai|28|15.35|102.92
+Lam Thap|17|8.07|99.29
+Lang Suan|12|9.95|99.08
+La-ngu|60|6.88|99.79
+Lan Krabue|14|16.60|99.85
+Lan Sak|73|15.45|99.58
+Lan Saka|30|8.37|99.81
+Lao Khwan|15|14.60|99.77
+Lao Suea Kok|71|15.42|104.92
+Lap Lae|74|17.65|100.04
+Laplae|74|17.65|100.04
+Lat Bua Luang|45|14.17|100.31
+Lat Krabang|2|13.72|100.78
+Latkrabang|2|13.73|100.75
+Lat Lum Kaeo|36|14.04|100.40
+Lat Phrao|2|13.80|100.61
+Lat Yao|2|13.85|100.56
+Lat Yao|29|15.75|99.79
+La-Un|50|10.12|98.75
+Li|19|17.80|98.95
+Loei|20|17.49|101.73
+Loeng Nok Tha|76|16.21|104.56
+Lom Kao|41|16.89|101.23
+Lom Sak|41|16.78|101.24
+Long|46|18.07|99.83
+Lop Buri|21|14.80|100.65
+Lue Amnat||15.69|104.65
+Mae Ai|9|20.03|99.30|2
+Mae Chaem|9|18.50|98.36
+Mae Chai|40|19.35|99.81
+Mae Chan|10|20.15|99.85
+Mae Charim|31|18.71|101.01
+Mae Fa Luang|10|20.27|99.80|2
+Mae Hi|22|19.34|98.45
+Mae Hong Son|22|19.30|97.97
+Mae Lan|37|6.66|101.24
+Mae La Noi|22|18.38|97.94
+Mae Lao|10|19.79|99.70
+Mae Mo|18|18.28|99.65
+Mae On|9|18.78|99.25
+Mae Phrik|18|17.45|99.11
+Mae Poen|29|15.66|99.47
+Mae Ramat|68|16.98|98.52
+Mae Sai|10|20.43|99.88
+Mae Sot|68|16.72|98.57
+Mae Suai|10|19.66|99.54
+Mae Taeng|9|19.12|98.94
+Mae Tha|18|18.13|99.51
+Mae Tha|19|18.46|99.14
+Mae Wang|9|18.62|98.77
+Mae Wong|29|15.78|99.52
+Maha Chana Chai|76|15.53|104.24
+Maha Rat|45|14.53|100.53
+Maha Sarakham|23|16.18|103.30
+Mai Kaen|37|6.61|101.67
+Mai Khet|48|14.11|101.33
+Makham|8|12.67|102.20
+Makkasan|2|13.75|100.54
+Manang|60|7.00|99.92
+Mancha Khiri|16|16.13|102.54
+Manorom|6|15.31|100.08
+Mayo|37|6.72|101.41
+Min Buri|2|13.81|100.73
+Moeiwadi|53|16.39|104.16
+Muak Lek|59|14.65|101.20
+Muang Sam Sip|71|15.51|104.73
+Muban Thep Thani|2|13.70|100.69
+Mueang Chan|61|15.16|104.04
+Mueang Nonthaburi|35|13.86|100.51
+Mueang Pan|18|18.77|99.50
+Mueang Phuket|47|7.86|98.36
+Mueang Suang|53|15.82|103.73
+Mueang Yang|28|15.42|102.89
+Mukdahan|24|16.55|104.72
+Na Bon|30|8.26|99.59
+Na Chaluai|71|14.52|105.24|3
+Na Chueak|23|15.79|103.03
+Na Di|48|14.12|101.78
+Na Dun|23|15.72|103.23
+Na Haeo|20|17.49|101.07
+Nai Harn|47|7.78|98.31
+Na Kae|27|16.95|104.50
+Nakhon Chai Si|26|13.80|100.18
+Nakhon Luang|45|14.46|100.61
+Nakhon Nayok|25|14.20|101.21
+Nakhon Pathom|26|13.82|100.04
+Nakhon Phanom|27|17.41|104.78
+Nakhon Ratchasima|28|14.97|102.10
+Nakhon Sawan|29|15.70|100.14
+Nakhon Si Thammarat|30|8.43|99.97
+Nakhon Thai|44|17.10|100.84
+Na Khu|13|16.76|104.03
+Na Klang|33|17.31|102.19
+Na Kluea|11|12.96|100.90
+Nam Khun|71|14.58|104.92
+Nam Kliang|61|14.93|104.51
+Nam Nao|41|16.77|101.67
+Na Mom|63|6.96|100.56
+Na Mon|13|16.58|103.79
+Nam Pat|74|17.73|100.68
+Nam Phong|16|16.70|102.86
+Nam Som|72|17.77|102.19
+Na Muen|31|18.19|100.66
+Nan|31|18.78|100.78
+Nang Rong|4|14.64|102.79
+Na Noi|31|18.33|100.71
+Na Pho|4|15.64|102.95
+Narathiwat|32|6.43|101.82
+Na Tan|71|15.90|105.29|1
+Na Thawi|63|6.74|100.69
+Na Thom|27|17.78|104.09
+Nathom|27|17.79|104.09
+Na Wa|27|17.49|104.10
+Na Wang|33|17.32|102.08
+Na Yai Am|8|12.78|101.82
+Na Yia|71|15.06|105.06|1
+Na Yong|69|7.56|99.69
+Na Yung|72|17.90|102.15|1
+Ngao|18|18.76|99.98
+Nikhom Kham Soi|24|16.37|104.55
+Nikhom Nam Un|55|17.18|103.72
+Nikhom Phattana|52|12.83|101.20
+Noen Kham|6|14.95|99.94
+Noen Maprang|44|16.57|100.63
+Noen Sa-nga|7|15.56|102.00
+Non Daeng|28|15.41|102.54
+Non Din Daeng|4|14.31|102.75
+Nong Bua|29|15.86|100.59
+Nong Bua Daeng|7|16.08|101.80
+Nong Bua Lamphu|33|17.20|102.44
+Nong Bua Rawe|7|15.75|101.76
+Nong Bun Nak|28|14.74|102.37
+Nong Chang|73|15.39|99.84
+Nong Chik|37|6.84|101.18
+Nong Chok|2|13.86|100.86
+Nong Don|59|14.68|100.71
+Nong Han|72|17.36|103.11
+Nong Hi|53|15.61|103.99
+Nong Hin|20|17.12|101.86
+Nong Hong|4|14.85|102.68
+Nong Khae|59|14.34|100.87
+Nong Khaem|2|13.71|100.35
+Nong Khai|34|17.88|102.74
+Nong Kha Yang|73|15.36|99.93
+Nong Ki|4|14.69|102.54
+Nong Kung Si|13|16.65|103.30
+Nong Mamong|6|15.28|99.87
+Nong Muang|21|15.25|100.65
+Nong Muang Khai|46|18.26|100.19
+Nong Na Kham|16|16.80|102.34
+Nong Phai|41|15.99|101.06
+Nong Phok|53|16.31|104.20
+Nong Prue|15|14.61|99.46
+Nong Ruea|16|16.49|102.43
+Nong Saeng|59|14.49|100.78
+Nong Saeng|72|17.17|102.78
+Nong Suea|36|14.13|100.83
+Nong Sung|24|16.48|104.35
+Nong Wua So|72|17.16|102.57
+Nong Yai|11|13.15|101.37
+Nong Ya Plong|42|13.16|99.70
+Nong Yasai|65|14.78|99.91
+Non Kho|61|14.92|104.73
+Non Narai|67|15.24|103.91
+Non Sa-at|72|16.98|102.89
+Non Sang|33|16.87|102.57
+Non Sila|16|15.97|102.67
+Non Sung|28|15.18|102.26
+Non Suwan|4|14.58|102.60
+Non Thai|28|15.20|102.07
+Nopphitam|30|8.72|99.75
+Nuea Khlong|17|8.07|99.00
+Om Koi|9|17.80|98.36|2
+Ongkharak|25|14.12|101.00
+Pa Bon|39|7.27|100.17
+Pa Daet|10|19.50|99.99
+Pai|9|19.36|98.44
+Pak Chom|20|18.02|101.90|1
+Pak Chong|28|14.71|101.42
+Pakham|4|14.44|102.73
+Pa Kham|4|14.44|102.73
+Pak Khat|3|18.31|103.30
+Pakkhat|34|18.30|103.31
+Pak Kret|35|13.91|100.50
+Pak Phanang|30|8.35|100.20
+Pak Phayun|39|7.34|100.32
+Pak Phli|25|14.16|101.27
+Pak Tho|51|13.37|99.84
+Pak Thong Chai|28|14.72|102.03
+Palian|69|7.17|99.69
+Pa Mok|1|14.49|100.45
+Panare|37|6.86|101.49
+Pang Sila Thong|14|16.10|99.49
+Pa Phayom|39|7.84|99.92
+Pa Sang|19|18.53|98.94
+Pathio|12|10.71|99.32
+Pathum Rat|53|15.63|103.34
+Pathum Ratchawongsa||15.89|104.91
+Pathum Thani|36|14.01|100.53
+Pathum Wan|2|13.74|100.52
+Pa Tio|76|15.83|104.39
+Patong|47|7.90|98.30
+Pattani|37|6.87|101.25
+Pattaya|11|12.93|100.88
+Phachi|45|14.45|100.73
+Phai Sali|29|15.60|100.65
+Phakdi Chumphon|7|15.91|101.42
+Phak Hai|45|14.46|100.37
+Pha Khao|20|17.07|102.03
+Phan|10|19.55|99.74
+Phana||15.68|104.85
+Phanat Nikhom|11|13.45|101.18
+Phang Khon|55|17.39|103.72
+Phang Nga|38|8.45|98.53
+Phanna Nikhom|55|17.35|103.85
+Phanom|66|8.85|98.81
+Phanom Dong Rak|67|14.45|103.31|3
+Phanom Phrai|53|15.68|104.11
+Phanom Sarakham|5|13.75|101.35
+Phanom Thuan|15|14.13|99.70
+Phan Thong|11|13.47|101.09
+Phasi Charoen|2|13.71|100.44
+Phato|12|9.79|98.78
+Phatthalung|39|7.62|100.08
+Phatthana Nikhom|21|14.86|100.99
+Phayakkhaphum Phisai|23|15.52|103.19
+Phaya Mengrai|10|19.85|100.15
+Phayao|40|19.19|99.88
+Phaya Thai|2|13.78|100.54
+Phayu|61|14.91|104.39
+Phayuha Khiri|29|15.46|100.14
+Phen|72|17.70|102.91
+Phetchabun|41|16.42|101.16
+Phetchaburi|42|13.11|99.94
+Phibun Mangsahan|71|15.24|105.23|1
+Phibun Rak|72|17.55|103.06
+Phichai|74|17.29|100.09
+Phichit|43|16.44|100.35
+Phimai|28|15.22|102.49
+Phipun|30|8.56|99.61
+Phitsanulok|44|16.82|100.26
+Phlapphla Chai|4|14.73|103.17
+Phon|16|15.82|102.60
+Phon Charoen|3|18.03|103.71
+Phon Charoen|34|18.03|103.17
+Phon Na Kaeo|55|17.22|104.29
+Phon Phisai|34|18.02|103.08
+Phonphisai|34|18.02|103.08
+Phon Sai|53|15.49|104.00
+Phop Phra|68|16.38|98.69|2
+Pho Sai|71|15.83|105.26|1
+Pho Si Suwan|61|15.23|104.08
+Pho Tak|34|17.87|102.40
+Pho Thale|43|16.09|100.26
+Photharam|51|13.69|99.85
+Pho Thong|1|14.67|100.41
+Phrae|46|18.15|100.14
+Phrai Bueng|61|14.75|104.36
+Phra Khanong|2|13.70|100.60
+Phra Nakhon|2|13.77|100.50
+Phra Nakhon Si Ayutthaya|45|14.35|100.58
+Phran Kratai|14|16.67|99.59
+Phrao|9|19.37|99.20
+Phra Phrom|30|8.34|99.90
+Phra Phutthabat|59|14.73|100.80
+Phra Pradaeng|56|13.66|100.53
+Phrasaeng|66|8.57|99.25
+Phra Samut Chedi|56|13.60|100.57
+Phra Thong Kham|28|15.31|101.98
+Phra Yuen|16|16.33|102.65
+Phrom Buri|62|14.79|100.45
+Phrom Khiri|30|8.52|99.82
+Phrom Phiram|44|17.03|100.20
+Phu Kam Yao|40|19.27|99.97
+Phuket|47|7.89|98.40
+Phu Khiao|7|16.38|102.13
+Phu Kradueng|20|16.88|101.88
+Phu Luang|20|17.14|101.66
+Phu Pha Man|16|16.65|101.90
+Phu Phan|55|17.00|103.97
+Phu Phiang|31|18.74|100.80
+Phu Ruea|20|17.45|101.36
+Phu Sang|40|19.60|100.32
+Phu Sing|61|14.55|104.13
+Phutthaisong|4|15.55|103.02
+Phu Wiang|16|16.65|102.38
+Plaeng Yao|5|13.58|101.29
+Plai Phraya|17|8.53|98.86
+Pla Pak|27|17.18|104.53
+Pluak Daeng|52|12.97|101.21
+Pom Prap Sattru Phai|2|13.76|100.51
+Pong|40|19.15|100.28
+Pong Nam Ron|8|12.90|102.26
+Prachamtakham|48|14.06|101.52
+Prachantakham|48|14.06|101.52
+Prachin Buri|48|14.05|101.37
+Prachin Buri Town|48|14.05|101.37
+Prachuap Khiri Khan|49|11.82|99.78
+Prakhon Chai (Amphoe Prakhon Chai)|4|14.61|103.08
+Pran Buri|49|12.38|99.90
+Prang Ku|61|14.86|104.04
+Prasat|67|14.64|103.40
+Prathai|28|15.53|102.72
+Pua|31|19.18|100.92
+Pueai Noi|16|15.87|102.91
+Raman|75|6.48|101.42
+Ra-ngae|32|6.30|101.73
+Ranong|50|9.97|98.63
+Ranot|63|7.78|100.32
+Rasi Salai|61|15.34|104.15
+Rat Burana|2|13.68|100.51
+Ratchaburi|51|13.54|99.82
+Ratchasan|5|13.78|101.28
+Ratchathewi|2|13.76|100.53
+Ratsada|69|7.97|99.63
+Rattanaburi|67|15.32|103.85
+Rattanawapi|34|18.21|103.18
+Rattaphum|63|7.13|100.26
+Rawai|47|7.78|98.33
+Rayong|52|12.68|101.26
+Renu Nakhon|27|17.05|104.68
+Roi Et|53|16.06|103.65
+Rong Kham|13|16.27|103.75
+Rong Kwang|46|18.34|100.32
+Ron Phibun|30|8.18|99.85
+Rueso|32|6.39|101.52
+Saba Yoi|63|6.62|100.95
+Sa Bot|21|15.21|100.83
+Sadao|63|6.64|100.42
+Sahatsakhan|13|16.71|103.52
+Sai Buri|37|6.70|101.62
+Sai Mai|2|13.92|100.65
+Sai Mun|76|15.94|104.21
+Sai Ngam|14|16.47|99.89
+Sai Noi|35|13.98|100.31
+Sai Yok|15|14.12|99.14|2
+Sa Kaeo|54|13.81|102.07
+Sa Khrai|34|17.68|102.75
+Sak Lek|43|16.51|100.47
+Sakon Nakhon|55|17.16|104.15
+Saladan|17|7.61|99.04
+Salaya|26|13.80|100.32
+Sam Chai|13|16.86|103.54
+Sam Chuk|65|14.76|100.09
+Sam Khok|36|14.07|100.52
+Samko|1|14.61|100.22
+Sam Ngam|43|16.51|100.20
+Sam Ngao|68|17.24|99.02
+Samoeng|9|18.85|98.73
+Samphantawong|2|13.74|100.51
+Samphanthawong|2|13.74|100.51
+Sam Phran|26|13.73|100.22
+Samran|13|16.86|103.54
+Sam Roi Yot|49|12.27|99.87
+Samrong|71|15.01|104.78
+Samrong Thap|67|15.02|103.94
+Sam Sen Nai|2|13.78|100.55
+Sam Sung|16|16.54|103.08
+Samut Prakan|56|13.60|100.60
+Samut Sakhon|57|13.55|100.27
+Samut Songkhram|58|13.41|100.00
+Sanam Chai Khet|5|13.66|101.44
+Sangkha|67|14.64|103.85
+Sangkhla Buri|15|15.16|98.45
+Sangkhom|34|18.06|102.27|1
+Sang Khom|72|17.83|103.09
+San Kamphaeng|9|18.74|99.12
+Sankhaburi|6|15.05|100.16
+Sanom|67|15.20|103.76
+San Pa Tong|9|18.63|98.90
+San Sai|9|18.85|99.05
+Santi Suk|31|18.91|100.94
+Sao Hai|59|14.55|100.84
+Saphan Sung|2|13.77|100.68
+Sapphaya|6|15.15|100.24
+Sap Yai|7|15.64|101.62
+Saraburi|59|14.53|100.92
+Saraphi|9|18.71|99.04
+Sathing Phra|63|7.47|100.44
+Sathon|2|13.71|100.53
+Sathorn|2|13.75|100.52
+Sattahip|11|12.67|100.90
+Satuek|4|15.30|103.29
+Satun|60|6.62|100.07
+Sawaengha|1|14.75|100.33
+Sawang Arom|73|15.58|99.86
+Sawang Daen Din|55|17.48|103.46
+Sawang Wirawong|71|15.24|105.09|1
+Sawankhalok|64|17.32|99.83
+Sawi|12|10.24|99.11
+Seka|3|17.93|103.96
+Selaphum|53|16.03|103.94
+Sena|45|14.33|100.41
+Senangkhanikhom||16.04|104.67
+Sena Nikhom|2|13.84|100.58
+Siao|61|14.80|104.67
+Si Banphot|39|7.72|99.88
+Si Bun Rueang|33|16.97|102.28
+Si Chiang Mai|34|17.96|102.59
+Si Chomphu|16|16.80|102.18
+Sida|28|15.55|102.57
+Sikao|69|7.57|99.34
+Sikhio|28|14.89|101.72
+Si Khoraphum|67|14.94|103.80
+Sila Lat|61|15.47|104.07
+Si Maha Phot|48|13.97|101.51
+Si Mahosot|48|13.89|101.41
+Si Mueang Mai|71|15.49|105.28|1
+Si Nakhon|64|17.35|99.99
+Si Narong|67|14.77|103.87
+Sing Buri|62|14.89|100.40
+Singhanakhon|63|7.24|100.55
+Si Prachan|65|14.62|100.14
+Si Racha|11|13.17|100.93
+Si Rattana|61|14.79|104.47
+Sirindhorn|71|15.20|105.39|1
+Siriraj|2|13.76|100.48
+Si Sa Ket|61|15.11|104.33
+Si Sakhon|32|6.23|101.50
+Si Samrong|64|17.16|99.86
+Si Satchanalai|64|17.52|99.76
+Si Sawat|15|14.60|99.11|2
+Si Somdet|53|16.00|103.49
+Si Songkhram|27|17.63|104.25
+Si That|72|16.97|103.22
+Si Thep|41|15.45|101.07
+Si Wilai|3|18.18|103.75
+Soem Ngam|18|18.07|99.25
+Soeng Sang|28|14.43|102.46
+Soi Dao|8|13.13|102.21|3
+Somdet|13|16.70|103.75
+Song|46|18.47|100.18
+Song Dao|55|17.34|103.48
+Songkhla|63|7.20|100.60
+Song Khwae|31|19.36|100.70
+Song Phi Nong|65|14.22|100.02
+So Phisai|3|18.08|103.44
+Sop Moei|22|17.96|97.93
+Sop Pong|22|19.52|98.26
+Sop Prap|18|17.88|99.34
+Srinagarindra|39|7.57|99.94
+Suan Luang|2|13.73|100.65
+Suan Phueng|51|13.54|99.34|2
+Sukhirin|32|5.94|101.77
+Sukhothai|64|17.01|99.82
+Suk Samran|50|9.34|98.43
+Su-ngai Kolok|32|6.03|101.97
+Su-ngai Padi|32|6.09|101.88
+Sung Men|46|18.05|100.11
+Sung Noen|28|14.90|101.82
+Suphan Buri|65|14.47|100.12
+Surat Thani|66|9.14|99.33
+Surin|67|14.88|103.49
+Suwannakhuha|33|17.56|102.28
+Suwannaphum|53|15.60|103.80
+Tak|68|16.87|99.13
+Tak Bai|32|6.26|102.05
+Tak Fa|29|15.35|100.50
+Takhli|29|15.26|100.34
+Takua Pa|38|8.87|98.34
+Takua Thung|38|8.38|98.45
+Takuk Nuea|66|9.24|98.98
+Taling Chan|2|13.78|100.46
+Tamot|39|7.34|100.11
+Tan Sum|71|15.32|105.15|1
+Tao Ngoi|55|17.00|104.17
+Taphan Hin|43|16.22|100.42
+Ta Phraya|54|14.01|102.81|3
+Tha Bo|34|17.85|102.58
+Tha Chana|66|9.57|99.17
+Tha Chang|62|14.76|100.39
+Tha Chang|66|9.26|99.19
+Thai Charoen|76|16.07|104.44
+Thai Mueang|38|8.40|98.26
+Tha Kham|66|9.11|99.23
+Tha Khanon|66|9.03|98.95
+Tha Khantho|13|16.94|103.25
+Thalang|47|8.03|98.33
+Tha Li|20|17.62|101.42
+Tha Luang|21|15.07|101.10
+Tha Mai|8|12.62|102.00
+Tha Maka (Amphoe Tha Maka)|15|13.90|99.77
+Thambon Na Mueang|48|14.06|101.37
+Tham Phannara|30|8.42|99.40
+Tha Muang|15|13.96|99.64
+Than To|75|6.17|101.18
+Thanyaburi|36|14.02|100.73
+Tha Phae|60|6.79|99.97
+Thap Khlo|43|16.16|100.60
+Tha Pla|74|17.79|100.38
+Thap Put|38|8.52|98.64
+Thap Sakae|49|11.50|99.62
+Thap Than|73|15.46|99.89
+Tha Raeng|2|13.87|100.65
+Tha Ruea|45|14.57|100.73
+Tha Sae|12|10.66|99.17
+Tha Sala|30|8.67|99.93
+Tha Song Yang|68|17.23|98.23|2
+Tha Takiap|5|13.45|101.61
+Tha Tako|29|15.64|100.48
+That Phanom|27|16.94|104.71
+Tha Tum|67|15.32|103.68
+Tha Uthen|27|17.58|104.60
+Tha Wang Pha|31|19.12|100.81
+Thawat Buri|53|16.04|103.75
+Thawi Watthana|2|13.78|100.38
+Tha Wung|21|14.81|100.50
+Tha Yang|42|12.96|99.91
+Thepha|63|6.83|100.96
+Thepharak|28|15.31|101.55
+Thep Sathit|7|15.39|101.45
+Thoen|18|17.61|99.22
+Thoeng|10|19.69|100.19
+Thon Buri|2|13.72|100.49
+Thong Pha Phum|15|14.74|98.63|2
+Thong Saen Khan|74|17.47|100.33
+Thung Chang|31|19.39|100.88
+Thung Fon|72|17.47|103.26
+Thung Hua Chang|19|18.00|99.03
+Thung Khao Luang|53|15.99|103.86
+Thung Khru|2|13.63|100.51
+Thung Sai|14|16.31|99.83
+Thung Saliam|64|17.32|99.56
+Thung Si Udom|71|14.73|104.91
+Thung Song|30|8.16|99.68
+Thung Tako|12|10.11|99.08
+Thung Wa|60|7.11|99.76
+Thung Yai|30|8.30|99.37
+Thung Yang Daeng|37|6.62|101.43
+Trakan Phut Phon|71|15.61|105.02|1
+Trang|69|7.56|99.61
+Trat|70|12.24|102.52
+Tron|74|17.48|100.11
+Ubonratana|16|16.75|102.63
+Ubon Ratchathani|71|15.24|104.85
+Udon Thani|72|17.42|102.79
+Umphang|68|16.02|98.86|2
+Uthai|45|14.36|100.67
+Uthai Thani|73|15.38|100.02
+U Thong|65|14.38|99.89
+Uthumphon Phisai|61|15.11|104.14
+Uttaradit|74|17.63|100.09
+Wachira Barami|43|16.52|100.14
+Waeng|32|5.93|101.88
+Waeng|53|16.30|103.98
+Waeng Noi|16|15.80|102.42
+Waeng Yai|16|15.96|102.55
+Wang Chan|52|12.94|101.52
+Wang Chao|68|16.67|99.27
+Wang Chin|46|17.88|99.61
+Wang Hin|61|14.95|104.23
+Wang Muang|59|14.84|101.13
+Wang Nam Khiao|28|14.42|101.86
+Wang Nam Yen|54|13.50|102.18
+Wang Noi|45|14.23|100.72
+Wang Nuea|18|19.15|99.62
+Wang Pong|41|16.34|100.79
+Wang Sai Phun|43|16.39|100.54
+Wang Sam Mo|72|16.95|103.44
+Wang Saphung|20|17.30|101.77
+Wang Sombun|54|13.36|102.19|3
+Wang Thong|44|16.82|100.43
+Wang Thonglang|2|13.79|100.61
+Wang Wiset|69|7.74|99.40
+Wang Yang|27|17.06|104.45
+Wanon Niwat|55|17.63|103.75
+Wan Yai|24|16.72|104.74
+Wapi Pathum|23|15.85|103.38
+Warichaphum|55|17.29|103.64
+Warin Chamrap|71|15.19|104.86
+Wat Arun|2|13.74|100.49
+Wat Bot|44|16.98|100.33
+Wat Phleng|51|13.45|99.89
+Wat Sing|6|15.26|100.04
+Watthana|2|13.73|100.59
+Watthana Nakhon|54|13.74|102.32|3
+Wat Tha Phra|2|13.73|100.48
+Wiang Chai|10|19.88|99.93
+Wiang Chiang Rung|10|20.01|100.06
+Wiang Haeng|9|19.56|98.64
+Wiang Kaen|10|20.11|100.51|1
+Wiang Kao|16|16.68|102.29
+Wiang Nong Long|19|18.42|98.75
+Wiang Nuea|22|19.38|98.45
+Wiang Pa Pao|10|19.35|99.51
+Wiang Sa|31|18.60|100.74
+Wiang Sa|66|8.64|99.37
+Wichian Buri|41|15.66|101.11
+Wichit|47|7.89|98.39
+Wihan Daeng|59|14.34|100.99
+Wiset Chaichan|1|14.60|100.34
+Wong Sawang|2|13.82|100.52
+Yaha|75|6.48|101.13
+Yala|75|6.54|101.28
+Yang Chum Noi|61|15.26|104.40
+Yang Si Surat|23|15.68|103.10
+Yang Talat|13|16.40|103.37
+Yan Nawa|2|13.70|100.54
+Yan Ta Khao|69|7.39|99.67
+Yarang|37|6.76|101.29
+Yaring|37|6.87|101.37
+Yasothon|76|15.79|104.15
+Yi-ngo|32|6.40|101.71

@@ -1,0 +1,733 @@
+Asia/Kuala_Lumpur|Asia/Kuching|Asia/Jakarta|Asia/Pontianak|Asia/Bangkok|Asia/Brunei|Asia/Makassar
+Johor|Kedah|Kelantan|Kuala Lumpur|Labuan|Melaka|Negeri Sembilan|Pahang|Penang|Perak|Perlis|Putrajaya|Sabah|Sarawak|Selangor|Terengganu
+Ajil|15|5.08|103.09
+Alam Damai|3|3.06|101.74
+Alor Gajah|5|2.38|102.21
+Alor Janggus|1|6.17|100.31
+Alor Merah|1|6.17|100.38
+Alor Setar|1|6.12|100.36
+Alur Pongsu|9|5.03|100.58
+Ampang|3|3.15|101.77
+Anak Bukit|1|6.18|100.38
+Ara Damansara|14|3.12|101.59
+Assam Jawa|14|3.30|101.29
+Au Long|9|4.85|100.72
+Ayer Baloi||1.59|103.33
+Ayer Hangat|1|6.42|99.82
+Ayer Hitam||1.92|103.18
+Ayer Itam|8|5.40|100.28
+Ayer Molek|5|2.20|102.32
+Ayer Tawar|9|4.31|100.76
+Bagan Datoh|9|3.98|100.78
+Bagan Datuk|9|3.99|100.78
+Bagan Pulau Ketam|14|3.02|101.27
+Bagan Samak|1|5.09|100.56
+Bagan Serai|9|5.01|100.54
+Bagan Tiang|9|5.12|100.42
+Bahau|6|2.81|102.40
+Bakri||2.04|102.65
+Balik Pulau|8|5.35|100.24
+Balingian|13|2.93|112.54|1
+Bandar 16 Sierra|14|2.97|101.65
+Bandar Al-Muktafi Billah Shah|15|4.61|103.21
+Bandar Baharu|1|5.13|100.50
+Bandar Baru Ayer Itam|8|5.39|100.28
+Bandar Baru Enstek|6|2.75|101.77
+Bandar Baru Salak Tinggi|14|2.81|101.74
+Bandar Botanic|14|2.99|101.44
+Bandar Bukit Raja|14|3.09|101.43
+Bandar Country Homes|14|3.33|101.53
+Bandar Kinrara|14|3.05|101.64
+Bandar Labuan|12|5.28|115.25|1
+Bandar Laguna Merbok|1|5.69|100.50
+Bandar Mahkota Cheras|14|3.05|101.80
+Bandar Nabawan|12|5.04|116.43|1
+Bandar Parklands|14|2.97|101.46
+Bandar Penawar||1.55|104.23|2
+Bandar Permaisuri|15|5.52|102.75
+Bandar Puncak Alam|14|3.24|101.43
+Bandar Putra Kulai||1.65|103.63
+Bandar Saujana Utama|14|3.21|101.48
+Bandar Seri Alam||1.50|103.88
+Bandar Springhill|6|2.60|101.86
+Bandar Sri Damansara|14|3.19|101.61
+Bandar Sri Sendayan|6|2.67|101.87
+Bandar Sungai Mati||2.15|102.57
+Bandar Sunway|14|3.07|101.61
+Bandar Tasik Puteri|14|3.29|101.47
+Bandar Tenggara||1.87|103.62
+Bandar Tun Hussein Onn|14|3.05|101.76
+Bandar Tun Razak|7|2.90|102.89
+Bandar Utama|3|3.15|101.61
+Bandau|12|6.52|116.75|1
+Bangi|14|2.90|101.78
+Bangsar|3|3.13|101.67
+Banting|14|2.81|101.50
+Batang Berjuntai|14|3.38|101.42
+Batang Kali|14|3.47|101.64
+Batu Anam||2.58|102.71
+Batu Arang|14|3.32|101.47
+Batu Berendam|5|2.25|102.25
+Batu Caves|14|3.24|101.68
+Batu Feringgi|8|5.47|100.25
+Batu Gajah|9|4.47|101.04
+Batu Hitam|8|5.39|100.23
+Batu Itam|8|5.40|100.22
+Batu Kawan|8|5.26|100.43
+Batu Kurau|9|4.97|100.80
+Batu Pahat||1.85|102.93
+Batu Tiga|14|3.08|101.55
+Bau|13|1.42|110.15|1
+Bayan Lepas|8|5.30|100.26
+Beaufort|12|5.35|115.75|1
+Bedong|1|5.73|100.51
+Behrang Stesen|9|3.74|101.45
+Bekenu|13|4.05|113.84|1
+Bekok||2.30|103.13
+Belaga|13|2.70|113.78|1
+Belawai|13|2.23|111.22|1
+Beluran|12|5.90|117.56|1
+Beluru|13|3.98|114.10|1
+Bemban|5|2.27|102.37
+Bentong Town|7|3.52|101.91
+Bentung|7|3.53|101.90
+Bercham|9|4.64|101.14
+Berincang|7|4.49|101.39
+Beruas|9|4.50|100.78
+Betong|13|1.40|111.52|3
+Bidur|9|4.12|101.28
+Binatang|13|2.17|111.63|1
+Bintulu|13|3.17|113.03|1
+Blue Valley|7|4.58|101.41
+Bongawan|12|5.53|115.85|1
+Brickfields|3|3.13|101.68
+Brinchang|7|4.49|101.39
+Budu|13|1.77|111.50|3
+Bukit Beruntung|14|3.42|101.56
+Bukit Bintang|3|3.15|101.71
+Bukit Damansara|3|3.15|101.65
+Bukit Gambir||2.21|102.65
+Bukit Gemuroh|8|5.30|100.21
+Bukit Ibam|7|3.16|102.98
+Bukit Indah||1.48|103.66
+Bukit Jalil|3|3.05|101.68
+Bukit Jambul|8|5.33|100.29
+Bukit Kayu Hitam|1|6.52|100.42
+Bukit Kerinchi|3|3.11|101.67
+Bukit Mertajam|8|5.36|100.47
+Bukit Pinang|1|5.93|100.45
+Bukit Rahman Putra|14|3.22|101.56
+Bukit Rambai|5|2.26|102.18
+Bukit Tambun|8|5.27|100.46
+Bukit Tengah|8|5.35|100.44
+Buloh Kasap||2.55|102.76
+Butterworth|8|5.40|100.36
+Cangkat Jong|9|3.99|101.12
+Cenderiang|9|4.27|101.23
+Ceruh|7|3.90|101.81
+Chaah||2.25|103.05
+Chaah Bahru||2.10|103.02
+Changloon|1|6.43|100.43
+Chemor|9|4.72|101.12
+Chenderong|9|4.41|101.05
+Cherang Ruku|2|5.87|102.49
+Cheras|14|3.11|101.73
+Cukai|15|4.25|103.42
+Cyberjaya|14|2.92|101.66
+Dabong|2|5.38|102.01
+Dalat|13|2.67|112.08|1
+Damansara Damai|14|3.20|101.59
+Daro|13|2.52|111.43|1
+Data Kakus|13|2.65|113.62|1
+Debak|13|1.57|111.42|3
+Denai Alam|14|3.16|101.52
+Dengkil|14|2.86|101.68
+Derga|1|6.12|100.39
+Desa Parkcity|3|3.19|101.63
+Desa Petaling|3|3.08|101.71
+Donggongon|12|5.91|116.10|1
+Dungun|15|4.78|103.42
+Durian Tunggal|5|2.31|102.28
+Eburu|12|4.60|115.72|1
+Eco Sanctuary|14|2.94|101.54
+Elmina|14|3.19|101.52
+Empaong|13|1.42|111.53|3
+Engkilili|13|1.14|111.67|3
+FELCRA Lubek Sireh|10|6.65|100.22|4
+FELDA Bukit Damar|7|3.54|102.12
+FELDA Chini|7|3.37|102.94
+Felda Gugusan Adela||1.48|104.18|2
+FELDA Kemansul|7|3.29|102.23
+FELDA Maokil||2.30|102.97
+FELDA Semenchu||1.57|104.10|2
+FELDA Soeharto|14|3.68|101.39
+FELDA Taib Andak||1.73|103.65
+Forest City||1.34|103.59|2
+Gambang|7|3.71|103.10
+Gedangsa|14|3.73|101.40
+Gelang Patah||1.45|103.59
+Gelung Pepuyu|9|4.37|100.82
+Gemas|6|2.58|102.61
+Gemencheh|6|2.53|102.40
+George Town|8|5.41|100.34
+Gerik|9|5.42|101.13
+Gerisek||2.21|102.71
+Glenmarie Estate|14|3.08|101.58
+Glugor|8|5.37|100.31
+Gopeng|9|4.47|101.17
+Gua Musang|2|4.88|101.97
+Guar Chempedak|1|5.86|100.46
+Gunong|1|6.19|100.34
+Gurun|1|5.82|100.47
+Hendrop|2|4.72|101.55
+Horizon Hills||1.46|103.65
+Hulu Langat|14|3.11|101.81
+Hulu Yam Lama|14|3.45|101.64
+Hutan Melintang|9|3.88|100.93
+Igan|13|2.82|111.71|1
+Ijok|14|3.32|101.40
+Inanam|12|5.99|116.13|1
+Ipoh|9|4.58|101.08
+Iskandar Puteri||1.39|103.62
+Jawi|8|5.22|100.49
+Jelutong|8|5.39|100.32
+Jenjarum|14|2.87|101.49
+Jerantut|7|3.94|102.36
+Jertih|15|5.73|102.49
+Jinjang|3|3.21|101.66
+Jitra|1|6.27|100.42
+Johor Bahru||1.47|103.76
+Johor Jaya||1.54|103.81
+Julau|13|2.02|111.92|1
+Juru|8|5.31|100.44
+Kajang|14|2.99|101.79
+Kampar|9|4.30|101.15
+Kampong Baharu Cheras Batu Sebelas|14|3.05|101.77
+Kampong Bakai|1|5.53|100.73
+Kampong Chap|2|6.05|102.35
+Kampong Chenderong Balai|9|4.13|101.08
+Kampong Cherang Hangus|2|6.03|102.35
+Kampong Datuk Keramat|3|3.17|101.73
+Kampong Dungun|9|3.22|101.32
+Kampong Gunong|2|5.72|101.75|4
+Kampong Indarasabak|12|4.30|118.17|1
+Kampong Kadok|2|6.00|102.25
+Kampong Masjid Tanah|5|2.35|102.12
+Kampong Menumbok|12|5.30|115.37|1
+Kampong Merbok|1|5.72|100.42
+Kampong Pangkal Kalong|2|5.92|102.22
+Kampong Sidam|1|5.53|100.57
+Kampong Sijangkang|14|2.94|101.46
+Kampong Sungai Batu|1|5.32|100.70
+Kampong Sungai Kechil Ulu|1|5.11|100.54
+Kampong Sungai Rusa|8|5.38|100.22
+Kampong Tajar|1|6.10|100.42
+Kampong Tanjong Chat|2|6.15|102.25
+Kampong Tok Bali|2|5.89|102.48
+Kampong Wang Tepus|1|6.25|100.48
+Kampung Air Lanas|2|5.78|101.89|4
+Kampung Alor Mengkudu|1|6.09|100.39
+Kampung Asun|1|6.33|100.33
+Kampung Ayer Keroh|5|2.27|102.28
+Kampung Ayer Molek|5|2.21|102.33
+Kampung Ayer Puteh|1|5.18|100.60
+Kampung Bagan||1.85|102.86
+Kampung Baharu Nilai|6|2.80|101.80
+Kampung Baharu Paroi|6|2.72|102.00
+Kampung Baru|3|3.17|101.70
+Kampung Baru Balakong|14|3.03|101.75
+Kampung Baru Subang|14|3.15|101.53
+Kampung Baru Ulu Melaka|1|6.35|99.79
+Kampung Batang Melaka Ulu|5|2.46|102.41
+Kampung Batu Empat||1.78|103.87
+Kampung Batu Feringgi|8|5.47|100.24
+Kampung Batu Lima|1|5.79|100.69
+Kampung Batu Sembilan Luar|15|4.35|103.39
+Kampung Bertam Ulu|5|2.29|102.19
+Kampung Bongor|1|5.70|100.91
+Kampung Bukit Baharu|5|2.22|102.29
+Kampung Bukit Beruang|5|2.24|102.28
+Kampung Bukit Bunga|2|5.83|101.90|4
+Kampung Bukit Jering|2|5.48|101.91
+Kampung Bukit Tinggi, Bentong|7|3.35|101.83
+Kampung Cangkat Jering|9|4.78|100.72
+Kampung Cangkat Keruing|9|4.38|100.69
+Kampung Cheng|5|2.26|102.22
+Kampung Chui Chak|9|4.05|101.17
+Kampung Chuping|10|6.50|100.26
+Kampung Dong|7|3.90|101.89
+Kampung Enggor|9|4.83|100.97
+Kampung Gedung Siam|7|3.69|102.96
+Kampung Gula|9|4.93|100.47
+Kampung Haji Kudong|1|5.58|100.36
+Kampung Hutan Arau|10|6.43|100.28
+Kampung Jeli|2|5.70|101.83|4
+Kampung Jelutong Tengah||1.47|103.57
+Kampung Jerlun|1|6.21|100.27
+Kampung Kangkar Pulai||1.56|103.59
+Kampung Kangkar Teberau||1.53|103.75
+Kampung Kerubong|5|2.30|102.25
+Kampung Kilim|1|6.41|99.85
+Kampung Kobah|1|5.97|100.43
+Kampung Kok|1|6.37|99.68
+Kampung Kuala Balah|2|5.42|101.92
+Kampung Kuala Besut|15|5.83|102.55
+Kampung Kuala Linggi|5|2.39|101.97
+Kampung Kuala Matu|13|2.72|111.47|1
+Kampung Kuala Muda|8|5.57|100.34
+Kampung Kuala Selama|1|5.24|100.68
+Kampung Kuala Sepetang|9|4.54|100.66
+Kampung Kunak|12|4.69|118.25|1
+Kampung Kundassang|12|5.98|116.57|1
+Kampung Kupang|1|5.64|100.85
+Kampung Labohan Dagang|14|2.80|101.62
+Kampung Ladang Sawit Lepar|7|3.58|103.10
+Kampung Lalang|1|5.79|100.90
+Kampung Lambor Kanan|9|4.27|100.90
+Kampung Larkin Lama||1.50|103.74
+Kampung Lemal|2|6.03|102.14|4
+Kampung Lubok Merbau|1|6.02|100.73
+Kampung Machap Baru|5|2.38|102.33
+Kampung Manjoi|9|4.62|101.07
+Kampung Minyak Beku||1.80|102.90
+Kampung Naga Lilit|1|5.48|100.55
+Kampung Olak Lempit|14|2.84|101.59
+Kampung On Lok|5|2.47|102.38
+Kampung Oran|10|6.47|100.25
+Kampung Padang Cina|1|5.44|100.58
+Kampung Padang Lalang|1|6.16|100.31
+Kampung Pantai Aceh|8|5.42|100.20
+Kampung Parit Belahan Tampok||1.66|103.19
+Kampung Parit Panjang|1|5.71|100.75
+Kampung Pasir Gudang Baru||1.47|103.88
+Kampung Pengkalan Gelong|1|6.19|100.38
+Kampung Perak|7|3.87|102.59
+Kampung Pering|1|6.38|100.34
+Kampung Permatang Pasir|8|5.37|100.21
+Kampung Pondok Upih|8|5.34|100.23
+Kampung Pulai|1|5.66|100.89
+Kampung Ramuan China Kechil|5|2.43|102.08
+Kampung Relau|1|5.23|100.56
+Kampung Sedenak||1.71|103.53
+Kampung Selang||2.35|102.88
+Kampung Setia|14|3.24|101.53
+Kampung Simpang Durian|6|3.10|102.22
+Kampung Simpang Pulai|9|5.71|101.00
+Kampung Simpang Renggam||1.83|103.30
+Kampung Siong|1|5.79|100.91
+Kampung Sirusa|6|2.50|101.84
+Kampung Sok|1|5.77|100.73
+Kampung Sri Jaya|7|3.83|101.93
+Kampung Sungai Acheh|8|5.15|100.42
+Kampung Sungai Ara|8|5.33|100.27
+Kampung Sungai Glugur|8|5.37|100.31
+Kampung Sungai Kajang|14|3.42|101.17|2
+Kampung Sungai Penchala|3|3.16|101.63
+Kampung Sungai Rusa|8|5.38|100.22
+Kampung Sungai Terap|1|5.29|100.63
+Kampung Sungai Udang Besar|8|5.16|100.43
+Kampung Tanjung Karang|14|3.42|101.18|2
+Kampung Tanjung Keling|5|2.23|102.17
+Kampung Tanjung Minyak|5|2.27|102.20
+Kampung Tawar Besar|1|5.56|100.81
+Kampung Tebong|5|2.44|102.33
+Kampung Teh|7|3.96|102.35
+Kampung Tekek|7|2.81|104.16
+Kampung Telaga Papan|15|5.76|102.64
+Kampung Teluk Air Tawar|8|5.48|100.38
+Kampung Teluk Kemang|6|2.46|101.86
+Kampung Teluk Kumbar|8|5.29|100.25
+Kampung Titi Tinggi|10|6.64|100.26|4
+Kampung Ulu Tris|14|2.67|101.67
+Kampung Umbai|5|2.16|102.35
+Kampung Wakaf Sku|2|6.12|102.24
+Kampung Wakaf Stan|2|6.08|102.29
+Kamunting|9|4.88|100.73
+Kangar|10|6.44|100.20
+Kangkar Baru||1.99|103.08
+Kangkar Sedili Kecil||1.75|104.15|2
+Kangkong|1|6.00|100.34
+Kanowit|13|2.10|112.15|1
+Kapar|14|3.13|101.38
+Kapit|13|2.00|112.93|1
+Karak|7|3.40|102.03
+Kawasan Penempatan Ulu Benut Lima||1.74|103.32
+Kawasan Penempatan Ulu Benut Tiga||1.75|103.28
+Kawasan Penempatan Ulu Sungai Benut||1.75|103.28
+Kawasan Perindustrian Cheng|5|2.26|102.23
+Kelapa Sawit||1.67|103.53
+Kemajuan Tanah Bukit Aping Barat||1.83|103.99
+Kemajuan Tanah Bukit Aping Timur||1.83|104.02
+Kemajuan Tanah Bukit Besar||1.77|103.71
+Kemajuan Tanah Bukit Easter||1.75|104.08|2
+Kemajuan Tanah Bukit Goh|7|3.91|103.26
+Kemajuan Tanah Bukit Kepayang|7|3.32|102.58
+Kemajuan Tanah Bukit Ramon||1.75|103.73
+Kemajuan Tanah Chemplak||2.38|102.94
+Kemajuan Tanah Chemplak Barat||2.39|102.93
+Kemajuan Tanah Inas Utara dan Selatan||1.77|103.61
+Kemajuan Tanah Lok Heng Barat||1.72|104.09|2
+Kemajuan Tanah Pasir Raja||1.76|103.67
+Kemajuan Tanah Rentam|7|3.27|102.62
+Kemajuan Tanah Sebertak|7|3.26|102.60
+Kemajuan Tanah Simpang Waha||1.76|104.07|2
+Kemajuan Tanah Sungai Pancing Selatan|7|3.79|103.17
+Kemajuan Tanah Sungai Pancing Timur|7|3.82|103.20
+Kemajuan Tanah Sungai Pancing Utara|7|3.84|103.16
+Kemajuan Tanah Tembangau|7|3.03|102.52
+Kemajuan Tanah Tementi|7|3.27|102.61
+Kemajuan Tanah Ulu Tebrau||1.64|103.76
+Kemasik|15|4.43|103.45
+Kemayan|7|3.14|102.36
+Kempas||1.55|103.70
+Keningau|12|5.34|116.16|1
+Kepala Batas|1|6.20|100.41
+Kepala Batas|8|5.52|100.43
+Kepong|3|3.21|101.64
+Kerling|14|3.59|101.60
+Kertih|15|4.51|103.45
+Keruh|9|5.72|101.00
+Ketengah Jaya|15|4.57|103.32
+Ketereh|2|5.96|102.25
+Kinabatangan|12|5.59|117.85|1
+Kinarut|12|5.82|116.05|1
+Klang|14|3.04|101.44
+Klebang Besar|5|2.22|102.20
+Kluang||2.03|103.32
+Kobang|12|4.44|118.69|1
+Kodiang|1|6.40|100.31
+Kota Belud|12|6.35|116.43|1
+Kota Bharu|2|6.12|102.24
+Kota Damansara|14|3.15|101.58
+Kota Kinabalu|12|5.97|116.07|1
+Kota Kuala Muda|1|5.59|100.37
+Kota Samarahan|13|1.46|110.49|1
+Kota Sarang Samut|1|5.95|100.36
+Kota Tinggi||1.74|103.90
+Kota Warisan|14|2.82|101.69
+Kuah|1|6.33|99.84
+Kuala Baram|13|4.59|113.99|1
+Kuala Besut|15|5.83|102.56
+Kuala Geris|2|5.38|102.07
+Kuala Kangsar|9|4.77|100.93
+Kuala Kedah|1|6.10|100.30
+Kuala Ketil|1|5.60|100.65
+Kuala Klawang|6|2.94|102.07
+Kuala Krai|2|5.53|102.20
+Kuala Kubu Baharu|14|3.56|101.66
+Kuala Kurau|9|5.02|100.43
+Kuala Lipis|7|4.18|102.05
+Kuala Lumpur|3|3.14|101.69
+Kuala Nerang|1|6.26|100.61
+Kuala Nerus|15|5.37|103.02
+Kuala Pahang|7|3.53|103.46
+Kuala Pegang|1|5.64|100.81
+Kuala Penyu|12|5.57|115.60|1
+Kuala Perlis|10|6.40|100.13
+Kuala Pilah|6|2.74|102.25
+Kuala Rompin|7|2.82|103.48
+Kuala Sanglang|1|6.26|100.20
+Kuala Selangor|14|3.35|101.25|2
+Kuala Sungai Baru|5|2.36|102.04
+Kuala Terengganu|15|5.33|103.14
+Kuala Teriang|1|6.36|99.72
+Kuang|14|3.26|101.55
+Kuantan|7|3.81|103.33
+Kubang Semang|8|5.40|100.46
+Kuchai Lama|3|3.08|101.69
+Kuching|13|1.55|110.33|1
+Kudat|12|6.89|116.82|1
+Kukup||1.32|103.44|2
+Kulai||1.66|103.60
+Kulim|1|5.36|100.56
+Labis||2.38|103.02
+Labuan|4|5.28|115.25|1
+Ladang Seri Kundang|14|3.29|101.52
+Lahad Datu|12|5.02|118.33|1
+Lahat|9|4.54|101.04
+Laman Permai|14|3.17|101.54
+Langgar|1|6.15|100.43
+Lawas|13|4.86|115.41|1
+Layang Layang||1.82|103.48
+Lenggeng|6|2.86|101.94
+Lenggong|9|5.11|100.97
+Lengkuas|1|6.03|100.38
+Lepai|1|6.08|100.37
+Lidung Jelo|13|2.65|114.79|6
+Limbang|13|4.75|115.01|1
+Limbong|1|6.13|100.42
+Lingga|13|1.35|111.17|3
+Linggi|6|2.49|102.01
+Long Ampan Aing or Abanang|13|2.66|114.74|6
+Long Bedian|13|3.80|114.73|1
+Long Lama|13|3.77|114.40|1
+Lubok Antu|13|1.04|111.83|3
+Lubok Buntar|1|5.14|100.59
+Lubok China|5|2.45|102.07
+Lukut|6|2.57|101.83
+Lumut|9|4.23|100.63
+Lunas|1|5.43|100.53
+Lundu|13|1.67|109.85|1
+Lurah Bilut|7|3.66|101.89
+Machap|5|2.39|102.29
+Mahang|1|5.33|100.75
+Malacca|5|2.20|102.24
+Malim Nawar|9|4.35|101.12
+Maludam|13|1.65|111.03|3
+Mambang Di Awan|9|4.27|101.15
+Mantin|6|2.82|101.89
+Maradong|13|2.08|111.62|1
+Maran|7|3.59|102.77
+Marang|15|5.21|103.21
+Marudi|13|4.18|114.32|1
+Masai||1.49|103.88
+Matu|13|2.68|111.53|1
+Mawai||1.87|103.96
+Melor|2|5.97|102.29
+Menglembu|9|4.56|101.05
+Mentakab|7|3.49|102.35
+Merlimau|5|2.14|102.43
+Mersing||2.43|103.84
+Meru|14|3.14|101.44
+Metro City New Township|13|1.57|110.31|1
+Miri|13|4.40|113.99|1
+Mont Kiara|3|3.17|101.65
+Morib|14|2.75|101.44
+Muadzam Shah|7|3.06|103.09
+Muar||2.04|102.57
+Mukah|13|2.89|112.09|1
+Mukim Pulai||1.53|103.67
+Mukim Tioman||2.78|104.17
+Mulu|13|1.68|111.38|3
+Mutiara Damansara|3|3.16|101.61
+Nanga Medamit|13|4.47|114.92|1
+Nanga Merit|13|2.28|113.13|1
+Neram Satu|15|4.01|103.28
+Niah|13|3.86|113.72|1
+Nibong Tebal|8|5.17|100.48
+Niyor||2.09|103.28
+Nyalas|5|2.43|102.47
+Oya|13|2.87|111.88|1
+Padang Besar|1|6.38|100.30
+Padang Endau||2.66|103.62
+Padang Hang|1|6.21|100.30
+Padang Mat Sirat|1|6.35|99.73
+Padang Rengas|9|4.77|100.85
+Padang Serai|1|5.51|100.55
+Padang Sira|1|6.36|100.34
+Padang Tengku|7|4.23|101.99
+Pagoh||2.15|102.77
+Paka|15|4.64|103.44
+Pakan|13|1.88|111.68|1
+Paloh||2.19|103.20
+Pandamaran|14|3.01|101.42
+Pangkor|9|4.21|100.57
+Pantai Belimbing|5|2.34|102.26
+Pantai Cenang|1|6.29|99.73
+Pantai Remis|9|4.46|100.63
+Pantu|13|1.14|111.12|3
+Papar|12|5.73|115.93|1
+Parit|9|4.48|100.92
+Parit Buntar|9|5.13|100.49
+Parit Jawa||1.96|102.64
+Parit Raja||1.87|103.11
+Parit Sulung||1.98|102.88
+Pasir Gudang||1.46|103.91
+Pasir Mas|2|6.05|102.14|4
+Pasir Panjang|6|2.43|101.94
+Pasir Puteh|2|5.83|102.40
+Paya Terubong|8|5.37|100.28
+Pekan|7|3.48|103.40
+Pekan Nenas||1.51|103.51
+Pekan Serkat||1.30|103.49|2
+Pelabuhan Klang|14|3.00|101.39
+Pelentong||1.52|103.82
+Penaga|8|5.53|100.38
+Pendang|1|6.00|100.48
+Pengerang||1.37|104.11|2
+Pengkalan Chepa|2|6.17|102.29
+Pengkalan Kundor|1|6.08|100.36
+Penyabong||1.63|104.15|2
+Perai|8|5.38|100.38
+Peringat|2|6.03|102.28
+Perling||1.48|103.68
+Permatang Kuching|8|5.46|100.38
+Permatang Pasir|8|5.42|100.44
+Petagas|12|5.91|116.05|1
+Petaling Jaya|14|3.11|101.61
+Pokok Sena|1|6.17|100.52
+Pontian Besar||1.51|103.38
+Pontian Kechil||1.49|103.39
+Port Dickson|6|2.52|101.80
+Proton City|9|3.74|101.54
+Puchong|14|3.00|101.62
+Pudu|3|3.13|101.72
+Pulai|1|5.65|100.90
+Pulai Chondong|2|5.87|102.23
+Pulau Sebang|5|2.46|102.23
+Pusa|13|1.58|111.25|3
+Pusing|9|4.49|101.01
+Putatan|12|5.93|116.06|1
+Putra Heights|14|2.99|101.57
+Putrajaya|11|2.94|101.69
+Ranau|12|5.95|116.66|1
+Rantau|6|2.59|101.96
+Rantau Panjang|2|6.02|101.98|4
+Rasa|14|3.50|101.63
+Raub|7|3.79|101.86
+Rawang|14|3.32|101.58
+Redang Panjang|9|5.12|100.78
+Relau|8|5.33|100.28
+Rembau|6|2.59|102.09
+Rembia|5|2.33|102.21
+Rengit||1.68|103.15
+Ringlet|7|4.42|101.38
+Roban|13|1.92|111.33|1
+Rompin|6|2.71|102.50
+Sabak Bernam|14|3.77|100.99
+Sala Kechik|1|5.98|100.35
+Sandakan|12|5.84|118.12|1
+Saratok|13|1.73|111.33|3
+Sarikei|13|2.12|111.52|1
+Sebauh|13|3.12|113.27|1
+Sebuyau|13|1.52|110.93|3
+Segamat||2.51|102.82
+Sekinchan|14|3.51|101.10|2
+Selama|9|5.22|100.69
+Selama Kedah|1|5.23|100.68
+Selangau|13|2.52|112.33|1
+Selayang Baru Utara|14|3.25|101.67
+Sematan|13|1.80|109.77|1
+Semenyih|14|2.95|101.84
+Semerah||1.88|102.78
+Seminyih|14|2.95|101.85
+Semporna|12|4.48|118.61|1
+Senggarang||1.75|103.05
+Sentul|3|3.18|101.68
+Sepang|14|2.69|101.75
+Seputeh|3|3.12|101.68
+Serdang|9|5.20|100.62
+Seremban|6|2.73|101.94
+Seremban 2|6|2.69|101.91
+Seremban 3|6|2.67|101.93
+Serendah|14|3.36|101.60
+Serian|13|1.17|110.57|1
+Seri Iskandar|9|4.36|100.98
+Seri Kembangan|14|3.03|101.72
+Seri Manjung|9|4.20|100.67
+Setapak|14|3.21|101.73
+Setia Alam|14|3.10|101.46
+Setia Tropika||1.55|103.72
+Shah Alam|14|3.09|101.53
+Sibu|13|2.30|111.82|1
+Sibu Jaya|13|2.24|111.97|1
+Siburan|13|1.37|110.40|1
+Sik|1|5.83|100.75
+Simpang|9|4.82|100.70
+Simpang Empat|1|6.03|100.40
+Simpang Empat|8|5.28|100.48
+Simpang Empat|9|4.95|100.63
+Simpang Pertang|6|2.94|102.26
+Simpang Renggam||1.82|103.31
+Simunjan|13|1.38|110.75|3
+Sintok|1|6.44|100.52
+Sipitang|12|5.08|115.55|1
+Sitiawan|9|4.22|100.70
+Skudai||1.54|103.66
+Slim River|9|3.83|101.40
+Song|13|2.02|112.55|1
+Spaoh|13|1.50|111.50|3
+Sri Aman|13|1.25|111.45|3
+Sri Petaling|3|3.07|101.69
+SS2|3|3.12|101.62
+Subang Jaya|14|3.04|101.58
+Sundar|13|4.89|115.21|5
+Sungai Baharu|1|6.16|100.33
+Sungai Bakap|8|5.22|100.50
+Sungai Besar|14|3.67|100.99|2
+Sungai Buloh|14|3.21|101.56
+Sungai Chenaam|8|5.15|100.41
+Sungai Dua|8|5.44|100.43
+Sungai Durian|9|4.32|101.05
+Sungai Jawi|8|5.20|100.49
+Sungai Kob|1|5.43|100.64
+Sungai Koyan|7|4.22|101.80
+Sungai Lalang|1|5.70|100.51
+Sungai Lembing|7|3.92|103.04
+Sungai Pelek New Village|14|2.65|101.70
+Sungai Petani|1|5.65|100.49
+Sungai Siput|9|4.39|101.19
+Sungai Sumun|9|3.89|100.85
+Sungai Udang|5|2.27|102.14
+Sungkai|9|4.00|101.32
+Taiping|9|4.85|100.73
+Taman Desa|3|3.11|101.69
+Taman Dusun Setia|6|2.71|101.96
+Taman Greenwood|14|3.23|101.70
+Taman Ikan Emas|3|3.12|101.72
+Taman Kota Sarang Semut|1|5.98|100.40
+Taman Melati|3|3.22|101.72
+Taman Melawati|14|3.21|101.75
+Taman Mount Austin||1.56|103.78
+Taman Naga Emas|3|3.08|101.70
+Taman OUG|3|3.07|101.68
+Taman Pelangi||2.43|102.68
+Taman Permas Jaya||1.51|103.82
+Taman Petaling|3|3.20|101.65
+Taman Rajawali|12|5.89|118.05|1
+Taman Scientex||1.51|103.92
+Taman Senai||1.60|103.64
+Taman Senawang Indah|6|2.69|101.99
+Taman Sepang Putra|14|2.62|101.70
+Taman Seremban Jaya|6|2.68|101.97
+Taman Sri Sinar|3|3.19|101.65
+Taman Tun Dr Ismail|3|3.15|101.63
+Taman Universiti||1.53|103.62
+Tambunan|12|5.72|116.40|1
+Tampin|6|2.47|102.23
+Tanah Merah|2|5.80|102.15|4
+Tanah Rata|7|4.46|101.38
+Tangkak||2.27|102.55
+Tanjong Malim|9|3.68|101.52
+Tanjung Bungah|8|5.46|100.28
+Tanjung Piandang|9|5.07|100.38
+Tanjung Rambutan|9|4.67|101.15
+Tanjung Sepat|14|2.66|101.56
+Tanjung Tokong|8|5.46|100.31
+Tapah Road|9|4.17|101.20
+Tasek Glugor|8|5.48|100.50
+Tatau|13|2.88|112.85|1
+Tawau|12|4.24|117.89|1
+Tebedu|13|1.03|110.36|1
+Tebengau|1|6.05|100.33
+Telaga Batu|8|5.47|100.23
+Telaga Mas|1|6.17|100.47
+Teloi Kanan|1|5.72|100.66
+Teluk Bahang|8|5.46|100.22
+Teluk Intan|9|4.02|101.02
+Teluk Mas|5|2.17|102.32
+Teluk Panglima Garang|14|2.91|101.47
+Temerluh|7|3.45|102.42
+Templer Bestari|14|3.29|101.64
+Tenom|12|5.12|115.94|1
+Teras|7|3.74|101.81
+Terung|9|4.72|100.73
+Tikam Batu|1|5.59|100.44
+Titi|6|3.00|102.08
+Titi Gajah|1|6.20|100.39
+Titiwangsa|3|3.18|101.70
+Tokai|1|6.03|100.41
+Tongkang Pechah||1.92|102.96
+Tropicana Indah|14|3.14|101.59
+Trusan|13|4.78|115.27|5
+Tumpat|2|6.20|102.17|4
+Ujong Pasir|5|2.19|102.27
+Ulu Kelang|14|3.18|101.77
+Ulu Kinta|9|4.67|101.22
+Ulu Tiram||1.60|103.82
+Val Dor|8|5.25|100.49
+Wakaf Baharu|2|6.12|102.20
+Wallace Bay|12|4.26|117.67|1
+Wangsa Maju|3|3.20|101.74
+Yan Besar|1|5.80|100.37
+Yong Peng||2.01|103.07

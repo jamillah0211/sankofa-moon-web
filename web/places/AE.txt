@@ -1,0 +1,107 @@
+Asia/Dubai|Asia/Muscat|Asia/Tehran
+|Abu Dhabi|Ajman|Dubai|Fujairah|Ras Al Khaimah|Sharjah|Umm Al Quwain
+Abu Dhabi|1|24.45|54.40
+Abū Hayl|3|25.28|55.33
+Abū Mūsá||25.87|55.02|2
+Adh Dhayd|6|25.29|55.88
+Ajman|2|25.40|55.48
+Al Ain City|1|24.19|55.76
+Al Bada'a|3|25.22|55.27
+Al Faqaa|1|24.71|55.67
+Al Furjan|3|25.03|55.15
+Al Ḩamīdīyah|2|25.40|55.53
+Al Ḩamrīyah|6|25.48|55.53
+Al Hudaiba|3|25.24|55.28
+Al Jazīrah al Ḩamrā’|5|25.71|55.81
+Al Jurf|2|25.42|55.51
+Al Karama|3|25.24|55.30
+Al Khabaisi|3|25.27|55.33
+Al Khawaneej 1|3|25.25|55.49
+Al Lusaylī|3|24.93|55.48
+Al Madam|6|24.97|55.78
+Al Majaz|6|25.32|55.39
+Al Manāmah|2|25.33|56.02
+Al Mizhar First|3|25.25|55.44
+Al Mizhar Second|3|25.24|55.46
+Al Murar al Qadīm|3|25.28|55.31
+Al Muteena|3|25.27|55.32
+Al Qusais 1|3|25.28|55.37
+Al Qusais Second|3|25.27|55.39
+Al Raafah|7|25.55|55.69
+Al Safa|3|25.17|55.23
+Al Sajaah|6|25.32|55.63
+Al Shamkhah City|1|24.39|54.71
+Al Sufouh|3|25.12|55.18
+Al Twar 3|3|25.25|55.39
+Al Twar First|3|25.27|55.36
+AL Twar Second|3|25.26|55.38
+Al Waheda|3|25.29|55.34
+Al Warqaa|3|25.19|55.42
+Al Wasl|3|25.20|55.26
+Al Wiqan|1|23.75|55.33|1
+Ar Rams|5|25.88|56.02
+Ar Rāshidīyah|3|25.22|55.39
+Ar Riqqah|3|25.27|55.31
+Ar Rumaylah|2|25.40|55.43
+Ar Ruways|1|24.11|52.73
+Ash Sha‘m|5|26.03|56.08|1
+As Saţwah|3|25.22|55.27
+As Saţwah Sharq|3|25.24|55.29
+Bani Yas City|1|24.31|54.63
+Bur Dubai|3|25.26|55.30
+Būr Sa‘īd|3|25.26|55.33
+Business Bay|3|25.19|55.27
+DAMAC Hills|3|25.03|55.25
+Dayrah|3|25.27|55.30
+Dibba Al-Fujairah|4|25.59|56.26
+Dibba Al-Hisn|4|25.62|56.27
+Downtown Dubai|3|25.19|55.28
+Dubai|3|25.08|55.31
+Dubai Festival City|3|25.22|55.36
+Dubai International Financial Centre|3|25.21|55.28
+Dubai Internet City|3|25.10|55.16
+Dubai Investments Park|3|25.01|55.16
+Dubai Marina|3|25.09|55.15
+Dubai Motor City|3|25.05|55.24
+Dubai Silicon Oasis|3|25.12|55.39
+Dubai Sports City|3|25.04|55.22
+Fujairah|4|25.12|56.34
+Halwan|6|25.35|55.42
+Ḩattā|3|24.80|56.13|1
+Hawr al ‘Anz|3|25.28|55.34
+International City|3|25.16|55.41
+Jebel Ali|3|25.00|55.11
+Jumayrā|3|25.21|55.25
+Kalbā|6|25.05|56.35
+Khalifah A City|1|24.43|54.60
+Khawr Fakkān|6|25.33|56.34
+Knowledge Village|3|25.10|55.16
+Lahbab|3|25.04|55.59
+Mankhūl|3|25.25|55.29
+Margham|3|24.90|55.63
+Masdar City|1|24.43|54.62
+Maşfūţ|2|24.81|56.11|1
+Mirdif|3|25.22|55.41
+Mohammed Bin Zayed City|1|24.35|54.55
+Murbaḩ|6|25.28|56.36
+Musaffah|1|24.36|54.48
+Mushayrif|2|25.41|55.47
+Muzayri‘|1|23.14|53.79
+Nadd al Ḩumr|3|25.20|55.38
+Nāyf|3|25.27|55.30
+Oud Metha|3|25.24|55.31
+Ras Al Khaimah|5|25.79|55.94
+Reef Al Fujairah City|4|25.14|56.25
+Sha'biyyat Al Hiyar|1|24.58|55.75
+Sha'biyyat Milе̄hah|6|25.14|55.88
+Shakhbout City|1|24.37|54.64
+Sharjah|6|25.33|55.41
+Suwayḩān|1|24.46|55.34
+Ţarīf Kalbā|4|25.07|56.33
+The Palm Jumeirah|3|25.12|55.14
+Umm Al Quwain City|7|25.56|55.56
+Umm Al Sheif|3|25.13|55.21
+Umm Suqaym|3|25.15|55.21
+Warīsān|3|25.17|55.41
+Za'abeel|3|25.23|55.30
+Zayed City|1|23.65|53.71

@@ -1,0 +1,148 @@
+America/La_Paz|America/Porto_Velho|America/Cuiaba|America/Campo_Grande|America/Rio_Branco|America/Argentina/Salta
+Beni Department|Chuquisaca Department|Cochabamba|La Paz Department|Oruro|Pando|Potosí Department|Santa Cruz Department|Tarija Department
+Abapó Viejo|7|-18.89|-63.38
+Achacachi|3|-16.05|-68.69
+Achocalla|3|-16.57|-68.15
+Aiquile|2|-18.20|-65.18
+Amarete|3|-15.24|-68.99
+Andamarca|4|-18.78|-67.51
+Arani|2|-17.57|-65.77
+Ascención de Guarayos|7|-15.89|-63.19
+Ascensión|7|-15.70|-63.08
+Atocha|6|-20.94|-66.22
+Batallas|3|-16.30|-68.53
+Bermejo|8|-22.73|-64.34|5
+Betanzos|6|-19.55|-65.45
+Boyuibe|7|-20.43|-63.28
+Buena Vista|7|-17.46|-63.67
+Calchani|2|-17.32|-66.69
+Camargo|1|-20.64|-65.21
+Camiri|7|-20.04|-63.52
+Campamento Colquiri|3|-17.39|-67.13
+Capinota|2|-17.71|-66.26
+Caranavi|3|-15.83|-67.57
+Challapata|4|-18.90|-66.77
+Charagua|7|-19.79|-63.20
+Chimoré|2|-16.99|-65.15
+Chulumani|3|-16.41|-67.53
+Ckochas|6|-19.91|-64.86
+Cliza|2|-17.59|-65.93
+Cobija|5|-11.03|-68.77|4
+Cochabamba|2|-17.38|-66.16
+Colcapirhua|2|-17.39|-66.24
+Colchani|6|-20.30|-66.93
+Colomi|2|-17.35|-65.87
+Colquechaca|6|-18.70|-66.00
+Comarapa|7|-17.92|-64.53
+Concepción|7|-16.43|-60.90
+Copacabana|3|-16.17|-69.08
+Coripata|3|-16.30|-67.60
+Coroico|3|-16.19|-67.73
+Cotoca|7|-17.82|-63.05
+Cruz de Machacamarca|4|-18.88|-68.42
+Curahuara de Carangas|4|-17.84|-68.41
+Desaguadero|3|-16.57|-69.03
+El Torno|7|-18.00|-63.39
+Entre Ríos|8|-21.53|-64.17
+Eucaliptus|3|-17.58|-67.52
+Guanay|3|-15.50|-67.88
+Guayaramerín||-10.83|-65.36|1
+Huachacalla|4|-18.79|-68.26
+Huanuni|4|-18.29|-66.84
+Huarina|3|-16.19|-68.60
+Huatajata|3|-16.21|-68.70
+Independencia|2|-17.08|-66.82
+Irpa Irpa|2|-17.72|-66.27
+Ixiamas|3|-13.77|-68.13
+Jorochito|7|-18.06|-63.43
+La Bélgica|7|-17.55|-63.22
+Lahuachaca|3|-17.38|-67.67
+Laja|3|-16.53|-68.38
+La Paz|3|-16.50|-68.15
+Limoncito|7|-18.03|-63.40
+Llallagua|6|-18.42|-66.58
+Los Negros|7|-17.73|-63.43
+Machacamarca|4|-18.17|-67.02
+Mairana|7|-18.12|-63.96
+Mapiri|3|-15.25|-68.17
+Mecapaca|3|-16.67|-68.02
+Mineros|7|-17.12|-63.23
+Mizque|2|-17.94|-65.34
+Mocomoco|3|-15.46|-69.00
+Monteagudo|1|-19.80|-63.96
+Montero|7|-17.34|-63.25
+Nueva Manoa|5|-9.72|-65.40|1
+Okinawa Número Uno|7|-17.23|-62.82
+Okinawa Uno|7|-17.22|-62.90
+Oruro|4|-17.97|-67.09
+Padilla|1|-19.31|-64.30
+Pailón|7|-17.66|-62.72
+Patacamaya|3|-17.24|-67.91
+Paurito|7|-17.88|-62.94
+Poopó|4|-18.38|-66.97
+Porco|6|-21.05|-66.43
+Portachuelo|7|-17.35|-63.40
+Potosí|6|-19.58|-65.75
+Pucarani|3|-16.40|-68.48
+Puearto Pailas|7|-17.66|-62.81
+Puerto Pailas|7|-17.67|-62.79
+Puerto Quijarro|7|-17.78|-57.77|3
+Puerto Suárez|7|-18.97|-57.80
+Puerto Villarroel|2|-16.84|-64.80
+Punata|2|-17.54|-65.83
+Quillacollo|2|-17.39|-66.28
+Quime|3|-16.98|-67.22
+Reyes||-14.30|-67.34
+Riberalta||-11.01|-66.05
+Roboré|7|-18.33|-59.76
+Rurrenabaque||-14.44|-67.53
+Sacaba|2|-17.40|-66.04
+Samaipata|7|-18.18|-63.88
+San Borja||-14.85|-66.75
+San Carlos|7|-17.40|-63.73
+San Ignacio de Moxo||-14.99|-65.64
+San Ignacio de Velasco|7|-16.38|-60.96
+San Juan del Surutú|7|-17.48|-63.70
+San Julian|7|-17.78|-62.87
+San Matías|7|-16.36|-58.40|2
+San Pablo de Tiquina|3|-16.22|-68.84
+San Pedro|3|-16.24|-68.85
+San Pedro|7|-18.29|-59.82
+San Ramón||-13.27|-64.62
+Santa Ana de Yacuma||-13.74|-65.43
+Santa Bárbara|6|-20.92|-66.05
+Santa Cruz de la Sierra|7|-17.79|-63.18
+Santa Fe|7|-17.91|-63.04
+Santa Rita|7|-17.98|-63.37
+Santa Rosa del Sara|7|-17.11|-63.60
+Santa Rosa de Yacuma||-14.08|-66.79
+Santiago de Cotagaita|6|-20.82|-65.66
+Santiváñez|2|-17.55|-66.25
+Sipe Sipe|2|-17.45|-66.36
+Sorata|3|-15.77|-68.65
+Sucre|1|-19.03|-65.26
+Tarabuco|1|-19.18|-64.92
+Tarata|2|-17.61|-66.02
+Tarija|8|-21.54|-64.73
+Tiahuanaco|3|-16.55|-68.68
+Tiquipaya|2|-17.34|-66.22
+Totora|2|-17.73|-65.19
+Totoral|4|-18.50|-66.87
+Trinidad||-14.83|-64.90
+Tupiza|6|-21.44|-65.72
+Uncía|6|-18.47|-66.57
+Urubichá|7|-15.39|-62.95
+Uyuni|6|-20.46|-66.83
+Vallegrande|7|-18.49|-64.11
+Viacha|3|-16.65|-68.30
+Villa Charcas|1|-20.72|-64.88
+Villamontes|8|-21.26|-63.47
+Villa Serrano|1|-19.12|-64.32
+Villa Yapacaní|7|-17.40|-63.83
+Villazón|6|-22.09|-65.59
+Viloco|3|-16.95|-67.55
+Vinto|2|-17.39|-66.32
+Warnes|7|-17.52|-63.17
+Yacuiba|8|-22.02|-63.68
+Yamparáez|1|-19.19|-65.12
+Yumani|3|-16.04|-69.15

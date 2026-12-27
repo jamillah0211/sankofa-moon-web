@@ -1,0 +1,1181 @@
+America/Argentina/Cordoba|America/Argentina/Buenos_Aires|America/Argentina/Salta|America/Argentina/Catamarca|America/Argentina/Mendoza|America/Argentina/San_Juan|America/Argentina/La_Rioja|America/Argentina/Jujuy|America/Argentina/Tucuman|America/Argentina/San_Luis|America/Asuncion|America/Argentina/Rio_Gallegos|America/Sao_Paulo|America/Punta_Arenas|America/La_Paz|America/Argentina/Ushuaia|America/Coyhaique
+Buenos Aires|Buenos Aires F.D.|Catamarca|Chaco|Chubut|Cordoba|Corrientes|Entre Rios|Formosa|Jujuy|La Pampa|La Rioja|Mendoza|Misiones|Neuquen|Rio Negro|Salta|San Juan|San Luis|Santa Cruz|Santa Fe|Santiago del Estero|Tierra del Fuego|Tucuman
+28 de Noviembre|19|-51.58|-72.21|13
+Abra Pampa|9|-22.72|-65.70|7
+Achiras|5|-33.18|-64.99
+Adelia María|5|-33.63|-64.02
+Adolfo Gonzáles Chaves||-38.03|-60.10|1
+Adrogué||-34.80|-58.38|1
+Agua de Oro|5|-31.06|-64.30
+Aguaray|16|-22.24|-63.74|2
+Aguas Blancas|16|-22.74|-64.35|2
+Aguilares|23|-27.43|-65.61|8
+Aimogasta|11|-28.56|-66.81|6
+Alba Posse|13|-27.57|-54.68
+Albardón|17|-31.44|-68.53|5
+Alberti||-35.03|-60.28|1
+Aldea San Antonio|7|-32.62|-58.71
+Alderetes|23|-26.82|-65.14|8
+Alejandro Roca|5|-33.35|-63.72
+Alejo Ledesma|5|-33.61|-62.62
+Alfredo Demarchi||-35.29|-61.41|1
+Algarrobo del Águila|10|-36.40|-67.14|2
+Alicia|5|-31.94|-62.46
+Alijilán|2|-28.18|-65.50|3
+Allen|15|-38.98|-67.83|2
+Almafuerte|5|-32.19|-64.26
+Almafuerte|13|-27.51|-55.40
+Alpachiri|10|-37.38|-63.77|2
+Alta Gracia|5|-31.65|-64.43
+Alta Italia|10|-35.33|-64.12|2
+Alto Alegre|5|-32.34|-62.88
+Alto de la Sierra|16|-22.74|-62.50|2
+Alto Río Senguer|4|-45.04|-70.82|3
+Altos de Chipión|5|-30.96|-62.34
+Aluminé|14|-39.24|-70.92|2
+Alvear|6|-29.10|-56.55
+América||-35.50|-62.97|1
+Aminga|11|-28.85|-66.93|6
+Añatuya|21|-28.46|-62.83
+Ancasti|2|-28.81|-65.50|3
+Andacollo|14|-37.18|-70.67|2
+Andalgalá|2|-27.58|-66.32|3
+Andresito|13|-25.67|-54.05|12
+Añelo|14|-38.35|-68.79|2
+Ángel Gallardo|20|-31.56|-60.68
+Anguil|10|-36.53|-64.01|2
+Animaná|16|-25.97|-65.95|2
+Antofagasta de la Sierra|2|-26.06|-67.41|2
+Apolinario Saravia|16|-24.43|-64.00|2
+Apóstoles|13|-27.91|-55.75
+Aranguren|7|-32.24|-60.16
+Arata|10|-35.64|-64.36|2
+Arauco|11|-28.58|-66.79|6
+Arias|5|-33.64|-62.40
+Aristóbulo del Valle|13|-27.10|-54.89
+Armstrong|20|-32.78|-61.60
+Árraga|21|-28.05|-64.22
+Arrecifes||-34.06|-60.10|1
+Arroyito|5|-31.42|-63.05
+Arroyo Cabral|5|-32.49|-63.40
+Arroyo del Medio|13|-27.70|-55.40
+Arroyo Leyes|20|-31.57|-60.53
+Arroyo Seco|20|-33.15|-60.51
+Arrufo|20|-30.23|-61.73
+Avellaneda||-34.66|-58.37|1
+Avellaneda|20|-29.12|-59.66
+Avia Terai|3|-26.69|-60.73
+Ayacucho||-37.15|-58.49|1
+Azara|13|-28.06|-55.68
+Azul||-36.78|-59.86|1
+Bahía Blanca||-38.72|-62.27|1
+Balcarce||-37.85|-58.26|1
+Balnearia|5|-31.01|-62.67
+Balvanera|1|-34.61|-58.40|1
+Bañado de Ovanta|2|-28.11|-65.32|8
+Banda del Río Salí|23|-26.84|-65.16|8
+Bandera|21|-28.89|-62.27
+Banderaló||-35.01|-63.38
+Banfield||-34.75|-58.39|1
+Baradero||-33.81|-59.50|1
+Barda del Medio|15|-38.73|-68.15|2
+Barracas|1|-34.65|-58.38|1
+Barrancas|14|-36.82|-69.92|2
+Barranqueras|3|-27.48|-58.94
+Barreal|17|-31.65|-69.47|5
+Barrio Chacra Monte|15|-39.05|-67.64|2
+Barrio Costa Oeste|15|-39.03|-67.84|2
+Barrio La Rotonda|16|-25.08|-65.54|2
+Barrio Sadop|17|-31.53|-68.40|5
+Basail|3|-27.89|-59.28
+Basavilbaso|7|-32.37|-58.88
+Belén|2|-27.65|-67.03|3
+Belén de Escobar||-34.35|-58.79|1
+Belgrano|1|-34.56|-58.46|1
+Bella Italia|20|-31.28|-61.41
+Bella Vista||-34.57|-58.69|1
+Bella Vista|6|-28.51|-59.04
+Bella Vista|23|-27.03|-65.30|8
+Bell Ville|5|-32.63|-62.69
+Beltrán|21|-27.83|-64.06
+Benito Juárez||-37.67|-59.81|1
+Berazategui||-34.77|-58.21|1
+Berisso||-34.87|-57.88|1
+Bermejo|12|-32.87|-68.78|4
+Bernardo de Irigoyen|13|-26.26|-53.65
+Bernardo Larroudé|10|-35.03|-63.58
+Bernasconi|10|-37.90|-63.74|1
+Berón de Astrada|6|-27.55|-57.53|10
+Berrotarán|5|-32.45|-64.39
+Boedo|1|-34.63|-58.42|1
+Bonpland|6|-29.82|-57.43
+Bonpland|13|-27.48|-55.48
+Bovril|7|-31.34|-59.45
+Bowen|12|-35.00|-67.51|4
+Bragado||-35.12|-60.49|1
+Brea Pozo|21|-28.24|-63.95
+Brinkmann|5|-30.87|-62.04
+Buena Esperanza|18|-34.76|-65.25|9
+Buenos Aires|1|-34.61|-58.38|1
+Burzaco||-34.83|-58.40|1
+Buta Ranquil|14|-37.05|-69.88|2
+Cacharí||-36.38|-59.50|1
+Cachi|16|-25.12|-66.16|2
+Cafayate|16|-26.07|-65.98|2
+Caimancito|9|-23.74|-64.59|2
+Calchaquí|20|-29.89|-60.28
+Caleta Olivia|19|-46.45|-67.52|11
+Caleufú|10|-35.59|-64.56|2
+Calilegua|9|-23.77|-64.77|7
+Calingasta|17|-31.33|-69.42|5
+Camarones|4|-44.80|-65.71|3
+Camilo Aldao|5|-33.13|-62.09
+Campana||-34.16|-58.96|1
+Campo Gallo|21|-26.58|-62.85
+Campo Grande|13|-27.21|-54.98
+Campo Largo|3|-26.80|-60.84
+Campo Quijano|16|-24.91|-65.64|2
+Campo Ramón|13|-27.45|-55.02
+Campo Viera|13|-27.33|-55.06
+Cañada de Gómez|20|-32.82|-61.40
+Cañada de Luque|5|-30.74|-63.72
+Canals|5|-33.56|-62.89
+Candelaria|13|-27.46|-55.74
+Candelaria|18|-32.06|-65.82|9
+Candioti|20|-31.40|-60.75
+Canning||-34.86|-58.50|1
+Cañuelas||-35.05|-58.76|1
+Capayán|2|-28.77|-66.05|3
+Capilla del Monte|5|-30.86|-64.53
+Capilla del Señor||-34.29|-59.10|1
+Capioví|13|-26.93|-55.06
+Capitán Bermúdez|20|-32.82|-60.72
+Capitán Montoya|12|-34.58|-68.46|4
+Capitán Sarmiento||-34.17|-59.79|1
+Capitán Solari|3|-26.80|-59.56
+Caraguatay|13|-26.61|-54.78
+Carcarañá|20|-32.86|-61.15
+Carhué||-37.18|-62.76|1
+Cariló||-37.17|-56.89|1
+Carlos Casares||-35.62|-61.37|1
+Carlos Tejedor||-35.39|-62.42|1
+Carmen de Areco||-34.38|-59.82|1
+Carmen de Patagones||-40.80|-62.98|1
+Carmensa|12|-35.15|-67.65|4
+Carnerillo|5|-32.91|-64.02
+Carrilobo|5|-31.87|-63.12
+Caseros||-34.61|-58.56|1
+Caseros|7|-32.47|-58.48
+Casilda|20|-33.04|-61.16
+Castelar||-34.65|-58.64|1
+Castelli||-36.09|-57.81|1
+Castro Barros|11|-30.58|-65.73|6
+Catamarca|2|-28.47|-65.79|3
+Catriel|15|-37.88|-67.79|2
+Catriló|10|-36.41|-63.42|2
+Caucete|17|-31.65|-68.28|5
+Cavanagh|5|-33.48|-62.34
+Ceibas|7|-33.50|-58.80
+Centenario|14|-38.83|-68.13|2
+Ceres|20|-29.88|-61.95
+Cerro Azul|13|-27.63|-55.50
+Cerro Corá|13|-27.51|-55.61
+Cervantes|15|-39.05|-67.39|2
+Chacabuco||-34.64|-60.47|1
+Chajarí|7|-30.75|-57.98
+Chamical|11|-30.36|-66.31|6
+Chañar Ladeado|20|-33.33|-62.04
+Chañar Punco|2|-26.72|-66.07|3
+Chapanay|12|-32.98|-68.47|4
+Charadai|3|-27.66|-59.86
+Charata|3|-27.22|-61.19
+Charras|5|-33.02|-64.05
+Chascomús||-35.58|-58.01|1
+Chavarría|6|-28.96|-58.57
+Chazón|5|-33.08|-63.28
+Chepes|11|-31.34|-66.59|6
+Chichinales|15|-39.11|-66.94|2
+Chicoana|16|-25.11|-65.53|2
+Chilecito|11|-29.16|-67.50|6
+Chillar||-37.31|-59.99|1
+Chimbas|17|-31.49|-68.53|5
+Chimpay|15|-39.17|-66.15|2
+Chivilcoy||-34.90|-60.02|1
+Choele Choel|15|-39.29|-65.66|2
+Chorotis|3|-27.92|-61.40
+Chos Malal|14|-37.38|-70.27|2
+Chumbicha|2|-28.85|-66.24|6
+Ciervo Petiso|3|-26.58|-59.63
+Cinco Saltos|15|-38.82|-68.06|2
+Cintra|5|-32.31|-62.65
+Cipolletti|15|-38.93|-67.99|2
+Ciudad de Las Heras|12|-32.85|-68.84|4
+Ciudad del Libertador General San Martín||-34.58|-58.54|1
+Claromecó||-38.86|-60.07|1
+Clodomira|21|-27.58|-64.13
+Clorinda|8|-25.29|-57.72
+Colegiales|1|-34.57|-58.45|1
+Colón||-33.90|-61.10|1
+Colón|7|-32.22|-58.14
+Colonia Alberdi|13|-27.36|-55.23
+Colonia Aurora|13|-27.47|-54.52
+Colonia Barón|10|-36.15|-63.86|2
+Colonia Benítez|3|-27.33|-58.95
+Colonia Caroya|5|-31.02|-64.06
+Colonia Dora|21|-28.60|-62.95
+Colonia Elía|7|-32.67|-58.33
+Colonia Elisa|3|-26.93|-59.52
+Colonia Libertad|6|-30.04|-57.82
+Colonia Nueva Coneta|2|-28.58|-65.84|3
+Colonia San Bartolomé|5|-31.53|-62.72
+Colonia Segovia|12|-32.85|-68.71|4
+Colonias Unidas|3|-26.70|-59.63
+Colonia Victoria|13|-26.33|-54.62
+Colonia Wanda|13|-25.97|-54.56
+Comallo|15|-41.03|-70.27|2
+Comandante Fontana|8|-25.34|-59.68
+Comandante Luis Piedrabuena|19|-49.99|-68.92|11
+Comandante Nicanor Otamendi||-38.11|-57.84|1
+Comodoro Rivadavia|4|-45.86|-67.49|3
+Concarán|18|-32.56|-65.24|9
+Concepción|6|-28.39|-57.89
+Concepción|23|-27.34|-65.60|8
+Concepción de la Sierra|13|-27.98|-55.52
+Concepción del Bermejo|3|-26.60|-60.95
+Concepción del Uruguay|7|-32.48|-58.23
+Concordia|7|-31.39|-58.02
+Conscripto Bernardi|7|-31.05|-59.08
+Contralmirante Cordero|15|-38.76|-68.10|2
+Córdoba|5|-31.41|-64.19
+Coronda|20|-31.97|-60.92
+Coronel Baigorria|5|-32.85|-64.36
+Coronel Belisle|15|-39.19|-65.95|2
+Coronel Brandsen||-35.17|-58.24|1
+Coronel Dorrego||-38.72|-61.29|1
+Coronel Du Graty|3|-27.68|-60.90
+Coronel Juan Solá|16|-23.47|-62.88|2
+Coronel Moldes|5|-33.62|-64.60
+Coronel Moldes|16|-25.28|-65.48|2
+Coronel Mollinedo|16|-24.54|-64.10|2
+Coronel Pringles||-37.99|-61.35|1
+Coronel Suárez||-37.46|-61.93|1
+Coronel Vidal||-37.45|-57.73|1
+Corral de Bustos|5|-33.28|-62.19
+Corralito|5|-32.02|-64.19
+Corrientes|6|-27.47|-58.83
+Corzuela|3|-26.95|-60.97
+Cosquín|5|-31.25|-64.47
+Costa de Araujo|12|-32.76|-68.40|4
+Costa del Este||-36.61|-56.69|1
+Costasacate|5|-31.65|-63.76
+Cote Lai|3|-27.53|-59.57
+Crespo|7|-32.03|-60.31
+Cruz Alta|5|-33.01|-61.81
+Cruz del Eje|5|-30.73|-64.80
+Cruz de los Milagros|6|-28.84|-59.01
+Cuchillo Có|10|-38.33|-64.64|2
+Cuesta Blanca|5|-31.49|-64.57
+Curuzú Cuatiá|6|-29.79|-58.05
+Cutral-Có|14|-38.93|-69.23|2
+Daireaux||-36.60|-61.75|1
+Dalmacio Vélez|5|-32.61|-63.58
+Darregueira||-37.69|-63.16|1
+Darwin|15|-39.20|-65.74|2
+Deán Funes|5|-30.42|-64.35
+Del Campillo|5|-34.38|-64.50
+Despeñaderos|5|-31.81|-64.29
+Devoto|5|-31.40|-62.31
+Diamante|7|-32.07|-60.64
+Dina Huapi|15|-41.07|-71.16|2
+Doblas|10|-37.15|-64.01|2
+Dolavón|4|-43.31|-65.71|3
+Dolores||-36.32|-57.68|1
+Domselaar||-35.07|-58.29|1
+Don Torcuato||-34.49|-58.63|1
+Dos Arroyos|13|-27.70|-55.25|12
+Dos de Mayo|13|-27.02|-54.68
+Dos Hermanas|13|-26.29|-53.76
+Dragones|16|-23.25|-63.34|2
+Eduardo Castex|10|-35.92|-64.30|2
+El Aguilar|9|-23.22|-65.68|7
+El Alcázar|13|-26.71|-54.81
+El Alto|2|-28.31|-65.36|3
+El Arañado|5|-31.74|-62.89
+El Bolsón|15|-41.96|-71.53|2
+El Bordo|16|-24.66|-65.11|2
+El Calafate|19|-50.34|-72.28|11
+El Carmen|9|-24.39|-65.26|2
+El Carril|16|-25.07|-65.49|2
+El Chaltén|19|-49.33|-72.89|11
+El Colorado|8|-26.31|-59.37
+El Cuy|15|-39.93|-68.34|2
+Eldorado|13|-26.40|-54.62
+Elena|5|-32.57|-64.39
+El Espinillo|8|-24.98|-58.55
+El Galpón|16|-25.38|-64.65|2
+El Hoyo|4|-42.06|-71.52|2
+El Hoyo|21|-27.02|-63.23
+El Huecú|14|-37.64|-70.58|2
+El Maitén|4|-42.05|-71.17|3
+El Nihuil|12|-35.03|-68.67|4
+El Palomar||-34.62|-58.60|1
+El Quebachal|16|-25.33|-64.02|2
+El Quebrachal|16|-25.28|-64.07|2
+El Rodeo|2|-28.21|-65.88|3
+El Simbolar|21|-27.97|-64.90
+El Soberbio|13|-27.30|-54.20|12
+El Tío|5|-31.39|-62.83
+El Trébol|20|-32.20|-61.70
+Embajador Martini|10|-35.39|-64.28|2
+Embalse|5|-32.21|-64.40
+Embarcación|16|-23.21|-64.10|2
+Empedrado|6|-27.95|-58.81
+Ensenada||-34.86|-57.91|1
+Esperanza|20|-31.45|-60.93
+Esquel|4|-42.91|-71.32|3
+Esquina|6|-30.01|-59.53
+Estación Apóstoles|13|-27.91|-55.81
+Estación Camet||-37.89|-57.61|1
+Estanislao del Campo|8|-25.05|-60.09
+Etruria|5|-32.94|-63.25
+Ezeiza||-34.85|-58.52|1
+Famaillá|23|-27.05|-65.40|8
+Famatina|11|-28.92|-67.52|6
+Federación|7|-30.99|-57.92
+Federal|7|-30.96|-58.78
+Felipe Yofré|6|-29.10|-58.34
+Fernández|21|-27.93|-63.89
+Ferri|15|-38.89|-68.01|2
+Fiambalá|2|-27.67|-67.62|3
+Firmat|20|-33.46|-61.48
+Florentino Ameghino||-34.84|-62.47|1
+Florentino Ameghino|13|-27.63|-55.08
+Fontana|3|-27.42|-59.04
+Formosa|8|-26.18|-58.17
+Fortín Olavarría||-35.70|-63.02|1
+Fraile Pintado|9|-23.94|-64.80|7
+Franck|20|-31.59|-60.94
+Fray Luis A. Beltrán|20|-32.79|-60.73
+Fray Luis Beltrán|12|-33.01|-68.66|4
+Fray Luis Beltrán|15|-39.31|-65.76|2
+Freyre|5|-31.16|-62.10
+Frías|21|-28.64|-65.13
+Funes|20|-32.92|-60.81
+Gaiman|4|-43.29|-65.50|3
+Gálvez|20|-32.03|-61.22
+Gancedo|3|-27.49|-61.68
+Gaona|16|-25.24|-64.04|2
+Garruchos|6|-28.17|-55.65|12
+Garuhapé|13|-26.82|-54.96
+Garupá|13|-27.48|-55.83
+Garza|21|-28.15|-63.54
+Gastre|4|-42.26|-69.22|3
+Gato Colorado|20|-28.02|-61.19
+General Acha|10|-37.38|-64.60|2
+General Alvear||-36.02|-60.01|1
+General Alvear|12|-34.98|-67.70|4
+General Alvear|13|-27.43|-55.17
+General Arenales||-34.30|-61.31|1
+General Baldissera|5|-33.12|-62.30
+General Belgrano||-35.77|-58.49|1
+General Cabrera|5|-32.81|-63.87
+General Campos|7|-31.52|-58.41
+General Conesa||-36.52|-57.32|1
+General Conesa|15|-40.10|-64.46|2
+General Daniel Cerri||-38.72|-62.40|1
+General Enrique Godoy|15|-39.08|-67.16|2
+General Fernández Oro|15|-38.95|-67.92|2
+General Galarza|7|-32.72|-59.40
+General Güemes|16|-24.67|-65.05|2
+General Guido||-36.64|-57.79|1
+General José de San Martín|3|-26.54|-59.34
+General Juan Madariaga||-37.00|-57.14|1
+General La Madrid||-37.25|-61.26|1
+General Las Heras||-34.93|-58.95|1
+General Lavalle||-36.41|-56.94|1
+General Levalle|5|-34.01|-63.92
+General Manuel J. Campos|10|-37.46|-63.59|1
+General Mosconi|8|-23.18|-62.31
+General Mosconi|16|-22.60|-63.81|2
+General Pacheco||-34.45|-58.64|1
+General Pico|10|-35.66|-63.76|2
+General Pinedo|3|-27.33|-61.28
+General Pinto||-34.76|-61.89|1
+General Pizarro|16|-24.23|-63.99|2
+General Ramírez|7|-32.18|-60.20
+General Roca|5|-32.73|-61.92
+General Roca|15|-39.03|-67.58|2
+General Rodríguez||-34.61|-58.95|1
+General San Martín|10|-37.98|-63.60|1
+General Vedia|3|-26.93|-58.66
+General Villegas||-35.03|-63.01|1
+Germania||-34.58|-62.05|1
+Gobernador Costa|4|-44.05|-70.60|3
+Gobernador Gálvez|20|-33.03|-60.64
+Gobernador Gregores|19|-48.75|-70.25|11
+Gobernador Juan E. Martínez|6|-28.91|-58.94
+Gobernador López|13|-27.67|-55.21|12
+Gobernador Mansilla|7|-32.55|-59.36
+Gobernador Roca|13|-27.19|-55.47
+Gobernador Virasora|6|-28.05|-56.03
+Godoy Cruz|12|-32.93|-68.84|4
+Goya|6|-29.14|-59.26
+Granadero Baigorria|20|-32.86|-60.72
+Graneros|23|-27.65|-65.44|8
+Gregoria Pérez de Denis|20|-28.23|-61.53
+Guachipas|16|-25.52|-65.51|2
+Gualeguay|7|-33.14|-59.31
+Gualeguaychú|7|-33.01|-58.52
+Guaminí||-37.01|-62.42|1
+Guaraní|13|-27.52|-55.16
+Guatimozín|5|-33.46|-62.44
+Guatraché|10|-37.67|-63.54|1
+Guernica||-34.92|-58.38|1
+Haedo||-34.64|-58.59|1
+Hasenkamp|7|-31.51|-59.84
+Helvecia|20|-31.10|-60.09
+Henderson||-36.30|-61.72|1
+Herlitzka|6|-27.57|-58.26
+Hermoso Campo|3|-27.61|-61.34
+Hernández|7|-32.34|-60.03
+Hernando|5|-32.43|-63.73
+Herradura|8|-26.49|-58.31
+Herrera|7|-32.43|-58.63
+Herrera|21|-28.48|-63.07
+Hersilia|20|-30.00|-61.84
+Hickmann|16|-23.21|-63.57|2
+Hilario Ascasubi||-39.38|-62.65|1
+Hipólito Bouchard|5|-34.72|-63.51
+Hipólito Yrigoyen|13|-27.09|-55.29
+Hipólito Yrigoyen|16|-23.25|-64.28|2
+Hualfín|2|-27.23|-66.83|3
+Huanchillas|5|-33.67|-63.64
+Huerta Grande|5|-31.08|-64.49
+Huillapima|2|-28.73|-65.98|3
+Huinca Renancó|5|-34.84|-64.37
+Humahuaca|9|-23.21|-65.35|7
+Hurlingham||-34.59|-58.63|1
+Ibarreta|8|-25.21|-59.86
+Icaño|2|-28.92|-65.33|3
+Idiazabal|5|-32.81|-63.03
+Iglesia|17|-30.41|-69.22|5
+Ingeniero Giagnoni|12|-33.12|-68.41|4
+Ingeniero Guillermo N. Juárez|8|-23.90|-61.86|10
+Ingeniero Jacobacci|15|-41.33|-69.55|3
+Ingeniero Luiggi|10|-35.39|-64.47|2
+Ingeniero Luis A. Huergo|15|-39.07|-67.24|2
+Ingeniero Pablo Nogués||-34.48|-58.71|1
+Inriville|5|-32.94|-62.23
+Intendente Alvear|10|-35.23|-63.59|2
+Iruya|16|-22.79|-65.22|7
+Isidro Casanova||-34.70|-58.59|1
+Isla de Cañas|16|-22.90|-64.67|2
+Isla Verde|5|-33.24|-62.40
+Itá Ibaté|6|-27.43|-57.34|10
+Italó|5|-34.79|-63.78
+Itatí|6|-27.27|-58.24
+Ituzaingó||-34.66|-58.67|1
+Ituzaingó|6|-27.59|-56.69|10
+Jacinto Aráuz|10|-38.09|-63.43|1
+James Craik|5|-32.16|-63.47
+Jardín América|13|-27.04|-55.23
+Jesús María|5|-30.98|-64.09
+Joaquín V. González|16|-25.11|-64.13|2
+Jocolí|12|-32.58|-68.67|4
+José C. Paz||-34.52|-58.77|1
+José de San Martín|4|-44.05|-70.47|3
+Jovita|5|-34.52|-63.94
+Juan A. Pradere||-39.60|-62.65|1
+Juan Bautista Alberdi||-34.44|-61.81|1
+Juan Cousté||-38.89|-63.14|1
+Juan José Castelli|3|-25.95|-60.62
+Juan Pujol|6|-30.42|-57.86
+Junín||-34.59|-60.95|1
+Junín|12|-33.15|-68.49|4
+Junín de los Andes|14|-39.95|-71.08|2
+Justiniano Posse|5|-32.88|-62.68
+Justo Daract|18|-33.86|-65.18|9
+La Adela|10|-38.98|-64.08|2
+La Banda|21|-27.73|-64.24
+Laborde|5|-33.15|-62.86
+Laboulaye|5|-34.13|-63.39
+La Caldera|16|-24.60|-65.38|2
+La Calera|5|-31.35|-64.34
+La Cañada|21|-27.71|-63.77
+La Candelaria|16|-26.13|-65.05|2
+La Carlota|5|-33.42|-63.30
+La Cesira|5|-33.95|-62.98
+La Clotilde|3|-27.18|-60.63
+La Cocha|23|-27.77|-65.59|8
+La Colonia|12|-33.10|-68.48|4
+La Consulta|12|-33.73|-69.12|4
+La Criolla|7|-31.27|-58.11
+La Cruz|6|-29.18|-56.64
+La Cumbre|5|-30.98|-64.49
+La Dormida|12|-33.35|-67.92|4
+La Eduvigis|3|-26.84|-59.06
+La Escondida|3|-27.11|-59.45
+La Esperanza|9|-24.22|-64.84|7
+La Falda|5|-31.09|-64.48
+Laferrere||-34.75|-58.58|1
+La Francia|5|-31.41|-62.63
+Lago Puelo|4|-42.07|-71.60|2
+La Granja|5|-31.01|-64.27
+Laguna Larga|5|-31.78|-63.80
+Laguna Limpia|3|-26.50|-59.68
+Laguna Naick-Neck|8|-25.22|-58.12
+Laguna Paiva|20|-31.31|-60.66
+Laguna Yema|8|-24.26|-61.24|10
+La Leonesa|3|-27.04|-58.70
+Lamarque|15|-39.43|-65.70|2
+La Maruja|10|-35.67|-64.94|2
+La Mendieta|9|-24.31|-64.97|7
+La Merced|2|-28.15|-65.66|3
+La Merced|16|-22.23|-62.68|10
+La Merced (Departamento de Cerrillos)|16|-24.97|-65.49|2
+Lanús||-34.71|-58.39|1
+Lapachito|3|-27.16|-59.39
+La Para|5|-30.89|-63.00
+La Paz|7|-30.74|-59.65
+La Paz|12|-33.46|-67.55|4
+La Plata||-34.92|-57.95|1
+La Playosa|5|-32.10|-63.03
+La Poma|16|-24.72|-66.20|2
+Laprida||-37.54|-60.80|1
+La Primavera|12|-32.92|-68.67|4
+La Puerta|2|-28.16|-65.79|3
+La Puerta|5|-30.89|-63.25
+La Punta|18|-33.18|-66.31|9
+La Quiaca|9|-22.10|-65.60|7
+La Rioja|11|-29.41|-66.86|6
+Larroque|7|-33.04|-59.00
+Las Acequias|5|-33.28|-63.98
+Las Breñas|3|-27.09|-61.08
+Las Coloradas|14|-39.56|-70.59|2
+Las Flores||-36.01|-59.10|1
+Las Flores|17|-30.32|-69.20|5
+Las Garcitas|3|-26.62|-59.80
+Las Heras|12|-32.85|-68.84|4
+Las Heras|19|-46.54|-68.93|11
+Las Higueras|5|-33.09|-64.29
+Las Junturas|5|-31.83|-63.45
+Las Lajas|14|-38.52|-70.37|2
+Las Lajitas|16|-24.73|-64.19|2
+Las Lomitas|8|-24.71|-60.59
+Las Mojarras|2|-26.67|-66.06|3
+Las Ovejas|14|-36.99|-70.75|2
+Las Parejas|20|-32.68|-61.52
+Las Perdices|5|-32.70|-63.70
+Las Perlas|15|-38.99|-68.14|2
+Las Plumas|4|-43.72|-67.28|3
+Las Rosas|20|-32.48|-61.58
+Las Toninas||-36.49|-56.70|1
+Las Toscas|20|-28.35|-59.26
+Las Varas|5|-31.80|-62.62
+Las Varillas|5|-31.87|-62.72
+La Tigra|3|-27.11|-60.59
+La Toma|18|-33.05|-65.62|9
+La Tordilla|5|-31.24|-63.06
+La Unión||-34.88|-58.54|1
+La Verde|3|-27.13|-59.38
+La Viña|16|-25.47|-65.57|2
+Leandro N. Alem|13|-27.60|-55.32
+Leleque|4|-42.41|-71.07|3
+Leones|5|-32.66|-62.30
+Libertador General San Martín|9|-23.81|-64.79|7
+Lima||-34.04|-59.20|1
+Limay Mahuida|10|-37.16|-66.67|2
+Lincoln||-34.87|-61.53|1
+Lobería||-38.16|-58.78|1
+Lobos||-35.19|-59.10|1
+Lomas de Vallejos|6|-27.74|-57.92|10
+Lomas de Zamora||-34.76|-58.40|1
+Loncopué|14|-38.07|-70.61|2
+Londres|2|-27.71|-67.14|3
+Lonquimay|10|-36.47|-63.62|2
+Loreto|6|-27.77|-57.28|10
+Loreto|13|-27.33|-55.52
+Los Altos|2|-28.05|-65.50|8
+Los Amores|20|-28.10|-59.98
+Los Antiguos|19|-46.55|-71.63|11
+Los Barriales|12|-33.10|-68.57|4
+Los Berros|17|-31.95|-68.65|5
+Los Blancos|16|-23.61|-62.60|2
+Los Charrúas|7|-31.17|-58.19
+Los Cocos|5|-30.93|-64.50
+Los Cóndores|5|-32.32|-64.28
+Los Conquistadores|7|-30.59|-58.47
+Los Corralitos|12|-32.90|-68.70|4
+Los Frentones|3|-26.41|-61.41
+Los Helechos|13|-27.56|-55.08
+Los Juríes|21|-28.46|-62.11
+Los Laureles|20|-29.37|-59.74
+Los Menucos|15|-40.84|-68.09|2
+Los Polvorines||-34.50|-58.71|1
+Los Surgentes|5|-32.98|-62.02
+Los Telares|21|-28.99|-63.45
+Los Toldos||-35.00|-61.04|1
+Los Toldos|16|-22.28|-64.70|2
+Los Varela|2|-27.93|-65.87|3
+Lucas González|7|-32.38|-59.53
+Luján||-34.57|-59.11|1
+Luján|18|-32.37|-65.94|9
+Luján de Cuyo|12|-33.04|-68.88|4
+Lules|23|-26.93|-65.34|8
+Luque|5|-31.65|-63.35
+Macachín|10|-37.14|-63.67|1
+Machagai|3|-26.93|-60.05
+Maciá|7|-32.17|-59.40
+Magdalena||-35.08|-57.51|1
+Maimará|9|-23.62|-65.41|7
+Mainqué|15|-39.06|-67.31|2
+Maipú||-36.86|-57.88|1
+Maipú|12|-32.98|-68.79|4
+Makallé|3|-27.21|-59.29
+Malabrigo|20|-29.35|-59.97
+Malagueño|5|-31.47|-64.36
+Malanzán|11|-30.80|-66.60|6
+Malargüe|12|-35.48|-69.59|4
+Malvinas Argentinas|5|-31.38|-64.06
+Manuel J. Cobo||-35.87|-57.90|1
+Maquinchao|15|-41.25|-68.70|2
+Marcos Juárez|5|-32.70|-62.11
+Marcos Paz||-34.78|-58.84|1
+Mar de Ajó||-36.73|-56.68|1
+Mar del Plata||-38.00|-57.56|1
+Mar del Tuyú||-36.57|-56.69|1
+Margarita Belén|3|-27.26|-58.97
+María Grande|7|-31.67|-59.90
+María Magdalena|13|-26.24|-54.60
+Mariano I. Loza|6|-29.38|-58.19
+Mariano Moreno|14|-38.76|-70.04|2
+María Teresa|20|-34.01|-61.91
+Mártires|13|-27.42|-55.38
+Marull|5|-30.99|-62.83
+Mattaldi|5|-34.48|-64.17
+Máximo Paz||-34.94|-58.62|1
+Mayor Buratovich||-39.26|-62.62|1
+Mburucuyá|6|-28.05|-58.23
+Mechita||-35.07|-60.41|1
+Medanitos|2|-27.53|-67.59|3
+Médanos||-38.83|-62.69|1
+Melincué|20|-33.66|-61.46
+Mendiolaza|5|-31.26|-64.31
+Mendoza|12|-32.89|-68.85|4
+Mercedes||-34.65|-59.43|1
+Mercedes|6|-29.18|-58.08
+Merlo||-34.67|-58.73|1
+Merlo|18|-32.34|-65.01|9
+Miguel Riglos|10|-36.85|-63.69|1
+Milagro|11|-31.01|-65.99|6
+Mina Clavero|5|-31.73|-65.01
+Ministro Ramos Mexía|15|-40.51|-67.26|2
+Miraflores|2|-28.60|-65.90|3
+Miramar||-38.27|-57.84|1
+Miramar|5|-30.92|-62.68
+Misión Chaqueña|16|-23.26|-63.74|2
+Mocoretá|6|-30.62|-57.97
+Mojón Grande|13|-27.71|-55.16|12
+Molinos|16|-25.44|-66.29|2
+Monte Buey|5|-32.92|-62.46
+Montecarlo|13|-26.57|-54.76
+Monte Caseros|6|-30.25|-57.64
+Monte Chingolo||-34.73|-58.35|1
+Monte Comán|12|-34.59|-67.88|4
+Montecristo|5|-31.34|-63.95
+Monte Hermoso||-38.98|-61.29|1
+Monte Maíz|5|-33.20|-62.60
+Monte Quemado|21|-25.80|-62.83
+Monteros|23|-27.17|-65.50|8
+Monte Vera|20|-31.52|-60.68
+Moreno||-34.63|-58.79|1
+Morón||-34.65|-58.62|1
+Morrison|5|-32.59|-62.83
+Morteros|5|-30.71|-62.01
+Muñiz||-34.56|-58.71|1
+Mutquin|2|-28.32|-66.15|3
+Napenay|3|-26.73|-60.62
+Naschel|18|-32.92|-65.38|9
+Navarro||-35.01|-59.28|1
+Nazareno|16|-22.51|-65.10|7
+Necochea||-38.55|-58.74|1
+Neuquén|14|-38.95|-68.06|2
+Noetinger|5|-32.37|-62.31
+Nogoyá|7|-32.39|-59.79
+Nono|5|-31.80|-65.00
+Norberto de la Riestra||-35.27|-59.78|1
+Ñorquincó|15|-41.85|-70.90|3
+Nuestra Señora del Rosario de Caá Catí|6|-27.75|-57.62|10
+Nuestra Señora de Talavera|16|-25.46|-63.78|2
+Nueva Esperanza|21|-26.20|-64.24|2
+Nueve de Julio||-35.44|-60.88|1
+Nueve de Julio|6|-28.84|-58.83
+Nueve de Julio|17|-31.67|-68.39|5
+Nueve de Julio Kilómetro 20|13|-26.41|-54.50
+Oberá|13|-27.49|-55.12
+Obispo Trejo|5|-30.78|-63.41
+Olavarría||-36.89|-60.32|1
+Oliva|5|-32.04|-63.57
+Olivos||-34.51|-58.48|1
+Olta|11|-30.63|-66.27|6
+Oncativo|5|-31.91|-63.68
+Open Door||-34.49|-59.08|1
+Ordoñez|5|-32.84|-62.87
+Oro Verde|7|-31.82|-60.52
+Palermo|1|-34.59|-58.43|1
+Palmar Grande|6|-27.94|-57.90|10
+Palma Sola|9|-23.98|-64.30|2
+Palo Blanco|2|-27.33|-67.75|3
+Palo Santo|8|-25.56|-59.34
+Palpalá|9|-24.26|-65.21|7
+Pampa Almirón|3|-26.70|-59.12
+Pampa del Indio|3|-26.05|-59.94
+Pampa del Infierno|3|-26.50|-61.18
+Pampa de los Guanacos|21|-26.23|-61.84
+Panambí|13|-27.72|-54.91|12
+Paraná|7|-31.73|-60.53
+Parera|10|-35.15|-64.50
+Pascanas|5|-33.12|-63.04
+Pasco|5|-32.75|-63.34
+Paso de Indios|4|-43.86|-69.05|3
+Paso de la Patria|6|-27.32|-58.57
+Paso de los Libres|6|-29.71|-57.09
+Patquía|11|-30.05|-66.88|6
+Pavón||-36.71|-56.75|1
+Pedro Luro||-39.50|-62.68|1
+Pedro R. Fernández|6|-28.75|-58.65
+Pehuajó||-35.81|-61.90|1
+Pellegrini||-36.27|-63.17|1
+Perdriel|12|-33.07|-68.89|4
+Pérez|20|-33.00|-60.77
+Pérez Millán||-33.77|-60.09|1
+Pergamino||-33.89|-60.57|1
+Perito Moreno|19|-46.59|-70.93|11
+Perugorría|6|-29.34|-58.61
+Pichanal|16|-23.32|-64.22|2
+Pico Truncado|19|-46.80|-67.96|11
+Picún Leufú|14|-39.52|-69.29|2
+Piedra del Águila|14|-40.05|-70.08|2
+Piedras Blancas|7|-31.19|-59.95
+Pigüé||-37.60|-62.41|1
+Pila||-36.00|-58.14|1
+Pilar||-34.46|-58.91|1
+Pilar|5|-31.68|-63.88
+Pilcaniyeu|15|-41.12|-70.72|2
+Pinamar||-37.11|-56.87|1
+Piquillín|5|-31.30|-63.76
+Pirané|8|-25.73|-59.11
+Plaza Huincul|14|-38.93|-69.21|2
+Plottier|14|-38.97|-68.23|2
+Pocito|17|-31.68|-68.58|5
+Pomán|2|-28.40|-66.22|3
+Pontevedra||-34.75|-58.70|1
+Porteña|5|-31.01|-62.06
+Posadas|13|-27.39|-55.92
+Pozo Azul|13|-26.35|-54.15
+Pozo del Molle|5|-32.02|-62.92
+Pozo del Tigre|8|-24.90|-60.32
+Pozo Hondo|21|-27.17|-64.49
+Presidencia de la Plaza|3|-27.00|-59.84
+Presidencia Roca|3|-26.14|-59.60
+Presidencia Roque Sáenz Peña|3|-26.79|-60.44
+Profesor Salvador Mazza|16|-22.05|-63.69|2
+Pronunciamiento|7|-32.34|-58.44
+Puán||-37.55|-62.77|1
+Pueblo Libertador|6|-30.22|-59.39
+Puelches|10|-38.15|-65.91|2
+Puente de Hierro|12|-32.87|-68.67|4
+Puerta de Corral Quemado|2|-27.23|-66.93|3
+Puerta de San José|2|-27.55|-67.01|3
+Puerto Bermejo|3|-26.93|-58.51
+Puerto Delicia|13|-26.19|-54.59
+Puerto Deseado|19|-47.75|-65.90|11
+Puerto Esperanza|13|-26.02|-54.61
+Puerto Ibicuy|7|-33.75|-59.18|1
+Puerto Iguazú|13|-25.60|-54.57
+Puerto Leoni|13|-26.99|-55.17
+Puerto Libertad|13|-25.92|-54.58
+Puerto Madryn|4|-42.77|-65.04|3
+Puerto Pinares|13|-26.43|-54.68
+Puerto Piray|13|-26.47|-54.71
+Puerto Rico|13|-26.81|-55.02
+Puerto San Julián|19|-49.31|-67.73|11
+Puerto Santa Cruz|19|-50.02|-68.52|11
+Puerto Tirol|3|-27.37|-59.09
+Puerto Vilelas|3|-27.51|-58.94
+Puerto Yeruá|7|-31.53|-58.02
+Punta Alta||-38.88|-62.08|1
+Quemú Quemú|10|-36.05|-63.57|2
+Quilino|5|-30.21|-64.50
+Quilmes||-34.72|-58.25|1
+Quimilí|21|-27.65|-62.42
+Quirós|2|-28.79|-65.11|3
+Quitilipi|3|-26.87|-60.22
+Rada Tilly|4|-45.92|-67.55|3
+Rafaela|20|-31.25|-61.49
+Ramallo||-33.49|-60.01|1
+Ranchos||-35.52|-58.32|1
+Rancul|10|-35.07|-64.68
+Rauch||-36.77|-59.09|1
+Rawson|4|-43.30|-65.11|3
+Rawson|17|-31.58|-68.54|5
+Real del Padre|12|-34.84|-67.76|4
+Realicó|10|-35.04|-64.25
+Reconquista|20|-29.15|-59.65
+Recreo|2|-29.28|-65.06|3
+Recreo|20|-31.49|-60.73
+Remedios de Escalada de San Martín||-34.73|-58.40|1
+Resistencia|3|-27.46|-58.99
+Retiro|1|-34.58|-58.38|1
+Riacho He-He|8|-25.36|-58.28
+Riachuelo|6|-27.58|-58.74
+Rinconada|9|-22.44|-66.17|14
+Rincón de Los Sauces|14|-37.40|-68.93|2
+Río Ceballos|5|-31.17|-64.32
+Río Colorado|15|-38.99|-64.10|2
+Río Cuarto|5|-33.13|-64.35
+Río Gallegos|19|-51.63|-69.25|11
+Río Grande|22|-53.79|-67.71|15
+Río Mayo|4|-45.69|-70.26|3
+Río Pico|4|-44.18|-71.37|16
+Río Piedras|16|-25.31|-64.91|2
+Río Primero|5|-31.33|-63.62
+Río Segundo|5|-31.65|-63.91
+Río Tercero|5|-32.18|-64.11
+Río Turbio|19|-51.54|-72.34|13
+Rivadavia|12|-33.19|-68.46|4
+Rivadavia|16|-24.19|-62.89|2
+Rivadavia|17|-31.53|-68.60|5
+Rodeo|17|-30.21|-69.13|5
+Rodeo del Medio|12|-32.99|-68.69|4
+Rodríguez Peña|12|-33.12|-68.60|4
+Rojas||-34.20|-60.73|1
+Roldán|20|-32.90|-60.91
+Roque Pérez||-35.40|-59.33|1
+Rosario|20|-32.95|-60.64
+Rosario de la Frontera|16|-25.80|-64.97|2
+Rosario de Lerma|16|-24.99|-65.58|2
+Rosario del Tala|7|-32.30|-59.14
+Rufino|20|-34.26|-62.71
+Ruiz de Montoya|13|-26.97|-55.05
+Sacanta|5|-31.66|-63.05
+Sachayoj|21|-26.68|-61.81
+Saladas|6|-28.26|-58.62
+Saladillo||-35.64|-59.78|1
+Saldán|5|-31.32|-64.31
+Salliqueló||-36.75|-62.96|1
+Salsacate|5|-31.32|-65.09
+Salsipuedes|5|-31.14|-64.29
+Salta|16|-24.81|-65.42|2
+Salto||-34.29|-60.25|1
+Salto de las Rosas|12|-34.72|-68.23|4
+Salto Encantado|13|-27.09|-54.83
+Sampacho|5|-33.38|-64.72
+Samuhú|3|-27.52|-60.39
+San Agustín|5|-31.98|-64.37
+San Andrés de Giles||-34.45|-59.44|1
+San Antonio|2|-28.01|-65.71|3
+San Antonio|9|-24.37|-65.33|7
+San Antonio|13|-26.06|-53.74|12
+San Antonio de Areco||-34.25|-59.47|1
+San Antonio de Litín|5|-32.21|-62.63
+San Antonio de los Cobres|16|-24.22|-66.32|7
+San Antonio de Padua||-34.66|-58.70|1
+San Antonio Oeste|15|-40.73|-64.95|2
+San Basilio|5|-33.50|-64.31
+San Benito|7|-31.78|-60.44
+San Bernardo|3|-27.29|-60.71
+San Bernardo del Tuyú||-36.70|-56.68|1
+San Blas|11|-28.41|-67.09|6
+San Carlos|6|-27.75|-55.90
+San Carlos|12|-33.77|-69.04|4
+San Carlos|16|-25.89|-65.93|2
+San Carlos Centro|20|-31.73|-61.09
+San Carlos de Bariloche|15|-41.15|-71.31|2
+San Carlos de Bolívar||-36.23|-61.12|1
+San Carlos Minas|5|-31.18|-65.10
+San Cayetano||-38.35|-59.61|1
+San Clemente del Tuyú||-36.35|-56.73|1
+San Cosme|6|-27.37|-58.51
+San Cristóbal|20|-30.31|-61.23
+San Francisco|5|-31.42|-62.08
+San Francisco de Laishi|8|-26.24|-58.63
+San Francisco del Chañar|5|-29.79|-63.94
+San Francisco del Monte de Oro|18|-32.60|-66.13|9
+San Guillermo|20|-30.36|-61.92
+San Gustavo|7|-30.69|-59.40
+San Ignacio|13|-27.26|-55.54
+San Isidro||-34.47|-58.52|1
+San Isidro|2|-28.46|-65.72|3
+San Javier|13|-27.87|-55.13|12
+San Javier|20|-30.58|-59.93
+San Jorge|20|-31.90|-61.86
+San José (Departamento de Fray Mamerto Esquiú)|2|-28.39|-65.70|3
+San José (Departamento de Santa María)|2|-26.80|-66.07|3
+San José|13|-27.77|-55.78
+San José de Feliciano|7|-30.39|-58.75
+San José de Jáchal|17|-30.24|-68.75|5
+San José de la Dormida|5|-30.36|-63.95
+San José de los Cerrillos|16|-24.90|-65.48|2
+San José del Rincón|20|-31.60|-60.57
+San José de Metán|16|-25.50|-64.97|2
+San Juan|17|-31.54|-68.53|5
+San Juan Bautista||-34.81|-58.28|1
+San Justo||-34.68|-58.56|1
+San Justo|20|-30.79|-60.59
+San Lorenzo|6|-28.13|-58.77
+San Lorenzo|16|-24.74|-65.49|2
+San Lorenzo|20|-32.74|-60.74
+San Luis|18|-33.29|-66.32|9
+San Luis del Palmar|6|-27.51|-58.56
+San Marcos Sierra|5|-30.78|-64.64
+San Martín|12|-33.08|-68.47|4
+San Martín|18|-32.41|-65.68|9
+San Martín de los Andes|14|-40.16|-71.35|2
+San Miguel||-34.54|-58.71|1
+San Miguel|6|-28.00|-57.59|10
+San Miguel del Monte||-35.44|-58.81|1
+San Miguel de Tucumán|23|-26.82|-65.21|8
+San Nicolás de los Arroyos||-33.33|-60.21|1
+Sañogasta|11|-29.10|-67.12|6
+San Pedro||-33.68|-59.67|1
+San Pedro|13|-26.62|-54.11
+San Pedro de Guasayán|21|-27.95|-65.17|8
+San Pedro de Jujuy|9|-24.23|-64.87|7
+San Rafael|12|-34.62|-68.33|4
+San Ramón de la Nueva Orán|16|-23.14|-64.32|2
+San Roque|6|-28.57|-58.71
+San Roque|12|-33.03|-68.60|4
+San Salvador|7|-31.62|-58.51
+San Salvador de Jujuy|9|-24.19|-65.29|7
+Santa Ana|7|-30.90|-57.93
+Santa Ana|13|-27.37|-55.58
+Santa Anita|7|-32.17|-58.79
+Santa Catalina|9|-21.95|-66.05|14
+Santa Catalina - Dique Lujan||-34.38|-58.71|1
+Santa Clara|9|-24.31|-64.66|2
+Santa Clara del Mar||-37.83|-57.51|1
+Santa Elena|7|-30.94|-59.79
+Santa Eufemia|5|-33.18|-63.28
+Santa Fe|20|-31.65|-60.71
+Santa Isabel|10|-36.23|-66.94|2
+Santa Lucía|6|-28.99|-59.10
+Santa Lucía|17|-31.54|-68.50|5
+Santa María|2|-26.69|-66.05|3
+Santa María|13|-27.93|-55.41
+Santa María|16|-22.15|-62.81|10
+Santa Rita|13|-27.52|-54.73
+Santa Rosa|6|-28.27|-58.12
+Santa Rosa|10|-36.62|-64.29|2
+Santa Rosa|12|-33.25|-68.15|4
+Santa Rosa|16|-23.39|-64.43|2
+Santa Rosa de Calamuchita|5|-32.06|-64.54
+Santa Rosa de Calchines|20|-31.42|-60.33
+Santa Rosa del Conlara|18|-32.34|-65.21|9
+Santa Rosa de Río Primero|5|-31.15|-63.40
+Santa Rosa de Tastil|16|-24.45|-65.95|2
+Santa Sylvina|3|-27.83|-61.14
+Santa Teresita||-36.54|-56.69|1
+Santa Victoria|16|-22.25|-64.97|2
+Santa Victoria Este|16|-22.27|-62.71|10
+Santiago del Estero|21|-27.80|-64.26
+Santiago Temple|5|-31.39|-63.42
+Santo Pipó|13|-27.14|-55.41|10
+Santos Lugares||-34.60|-58.54|1
+Santo Tomé|6|-28.55|-56.04
+Santo Tomé|20|-31.66|-60.77
+San Vicente||-35.02|-58.42|1
+San Vicente (Departamento de Guaraní)|13|-27.00|-54.48
+San Vicente (Departamento de San Pedro)|13|-26.62|-54.13
+Sarandí||-34.68|-58.35|1
+Sarmiento|4|-45.59|-69.07|3
+Sastre|20|-31.77|-61.83
+Saturnino María Laspiur|5|-31.70|-62.48
+Sauce|6|-30.09|-58.79
+Sauce de Luna|7|-31.24|-59.22
+Saujil|2|-28.17|-66.22|3
+Sebastián Elcano|5|-30.16|-63.59
+Seguí|7|-31.96|-60.13
+Selva|21|-29.77|-62.05
+Senillosa|14|-39.01|-68.43|2
+Serrano|5|-34.47|-63.54
+Serrezuela|5|-30.64|-65.39
+Sierra Colorada|15|-40.59|-67.76|2
+Sierra de la Ventana||-38.14|-61.80|1
+Sierra Grande|15|-41.61|-65.36|2
+Siján|2|-28.26|-66.22|3
+Simoca|23|-27.26|-65.36|8
+Stroeder||-40.19|-62.62|1
+Suardi|20|-30.53|-61.96
+Suipacha||-34.77|-59.69|1
+Sumampa|21|-29.38|-63.48
+Sunchales|20|-30.94|-61.56
+Suncho Corral|21|-27.93|-63.43
+Susques|9|-23.40|-66.37|7
+Tabossi|7|-31.80|-59.94
+Taco Pozo|3|-25.62|-63.27
+Tacuarendí|20|-28.41|-59.26
+Tafí del Valle|23|-26.85|-65.71|3
+Tafí Viejo|23|-26.73|-65.26|8
+Tama|11|-30.51|-66.53|6
+Tamberías|17|-31.46|-69.42|5
+Tancacha|5|-32.24|-63.98
+Tandil||-37.33|-59.14|1
+Tapalqué||-36.36|-60.03|1
+Tartagal|16|-22.52|-63.81|2
+Tecka|4|-43.49|-70.81|3
+Telén|10|-36.26|-65.51|2
+Telsen|4|-42.44|-66.94|3
+Termas de Río Hondo|21|-27.49|-64.86
+Ticino|5|-32.69|-63.44
+Tigre||-34.43|-58.58|1
+Tilcara|9|-23.58|-65.40|7
+Tilisarao|18|-32.73|-65.29|9
+Tinogasta|2|-28.07|-67.56|3
+Tintina|21|-27.03|-62.71
+Tío Pujio|5|-32.29|-63.35
+Toay|10|-36.67|-64.38|2
+Toledo|5|-31.55|-64.01
+Tolhuin|22|-54.51|-67.20|15
+Tornquist||-38.10|-62.22|1
+Tortuguitas||-34.48|-58.75|1
+Tostado|20|-29.23|-61.77
+Totoras|20|-32.58|-61.17
+Trancas|23|-26.23|-65.28|2
+Trelew|4|-43.25|-65.31|3
+Trenel|10|-35.70|-64.13|2
+Trenque Lauquen||-35.97|-62.73|1
+Tres Algarrobos||-35.20|-62.77|1
+Tres Arroyos||-38.38|-60.28|1
+Tres Capones|13|-28.00|-55.61
+Tres de Mayo|12|-32.68|-68.64|4
+Tres Isletas|3|-26.34|-60.43
+Tres Lomas||-36.46|-62.86|1
+Trevelin|4|-43.09|-71.46|3
+Tristán Suárez||-34.89|-58.57|1
+Tumbaya|9|-23.86|-65.47|7
+Tunuyán|12|-33.58|-69.02|4
+Tupelí|17|-31.84|-68.36|5
+Tupungato|12|-33.37|-69.15|4
+Ubajay|7|-31.80|-58.32
+Ucacha|5|-33.03|-63.51
+Ulapes|11|-31.57|-66.24|6
+Umberto I|20|-30.87|-61.35
+Unión|18|-35.15|-65.95|9
+Unquillo|5|-31.24|-64.31
+Urdinarrain|7|-32.69|-58.89
+Uribelarrea||-35.12|-58.89|1
+Uriburu|10|-36.51|-63.86|2
+Urundel|16|-23.56|-64.40|2
+Ushuaia|22|-54.81|-68.32|13
+Valcheta|15|-40.68|-66.16|2
+Valentín Alsina||-34.67|-58.41|1
+Valle Grande|9|-23.48|-64.95|7
+Valle Hermoso|5|-31.11|-64.48
+Vaqueros|16|-24.70|-65.41|2
+Vedia||-34.50|-61.54|1
+Veinticinco de Mayo||-35.43|-60.17|1
+Veinticinco de Mayo|10|-37.77|-67.71|2
+Veinticinco de Mayo|12|-34.58|-68.54|4
+Veinticinco de Mayo|13|-27.38|-54.75
+Venado Tuerto|20|-33.75|-61.97
+Vera|20|-29.46|-60.21
+Verónica||-35.39|-57.34|1
+Viale|7|-31.87|-60.01
+Viamonte|5|-33.75|-63.10
+Victoria|7|-32.62|-60.15
+Victorica|10|-36.22|-65.44|2
+Vicuña Mackenna|5|-33.92|-64.39
+Viedma|15|-40.82|-63.00|2
+Villa Aberastain|17|-31.66|-68.58|5
+Villa Allende|5|-31.29|-64.30
+Villa Ángela|3|-27.58|-60.71
+Villa Ascasubi|5|-32.16|-63.89
+Villa Atamisqui|21|-28.50|-63.82
+Villa Atuel|12|-34.83|-67.92|4
+Villa Basilio Nievas|17|-31.55|-68.73|5
+Villa Berna|5|-31.91|-64.73
+Villa Berthet|3|-27.29|-60.42
+Villa Borjas|17|-31.81|-68.33|5
+Villa Burruyacú|23|-26.50|-64.74|8
+Villa Bustos|11|-29.29|-67.02|6
+Villa Cañás|20|-34.00|-61.61
+Villa Carlos Paz|5|-31.42|-64.49
+Villa Castelli|11|-29.01|-68.22|6
+Villa Concepción del Tío|5|-31.32|-62.81
+Villa Constitución|20|-33.23|-60.33
+Villa Cura Brochero|5|-31.71|-65.02
+Villa de las Rosas|5|-31.95|-65.05
+Villa del Dique|5|-32.18|-64.46
+Villa del Rosario|5|-31.55|-63.54
+Villa del Rosario|7|-30.80|-57.91
+Villa del Totoral|5|-30.82|-63.72
+Villa de María|5|-29.91|-63.72
+Villa de Mayo||-34.51|-58.68|1
+Villa de Soto|5|-30.86|-64.98
+Villa Dolores|5|-31.95|-65.19
+Villa Domínguez|7|-31.99|-58.96
+Villa Don Bosco|17|-31.55|-68.34|5
+Villa Elisa|7|-32.16|-58.40
+Villa El Salvador|17|-31.45|-68.40|5
+Villa Escolar|8|-26.62|-58.67
+Villa General Belgrano|5|-31.98|-64.56
+Villa General Guemes|8|-24.76|-59.49
+Villa General Mitre|21|-29.14|-62.65
+Villa General Roca|18|-32.67|-66.45|9
+Villa General San Martín|17|-31.44|-68.52|5
+Villa Gesell||-37.26|-56.97|1
+Villa Giardino|5|-31.05|-64.50
+Villaguay|7|-31.87|-59.03
+Villa Hernandarias|7|-31.23|-59.98
+Villa Huidobro|5|-34.84|-64.59
+Villa Independencia|17|-31.62|-68.31|5
+Villa Iris||-38.17|-63.24|1
+Villa Krause|17|-31.57|-68.53|5
+Villa La Angostura|14|-40.76|-71.65|2
+Villa Las Pirquitas|2|-28.28|-65.73|3
+Villalonga||-39.92|-62.62|1
+Villa Lugano|1|-34.68|-58.47|1
+Villa Mantero|7|-32.40|-58.75
+Villa Manzano|15|-38.68|-68.22|2
+Villa María|5|-32.41|-63.24
+Villa Media Agua|17|-31.98|-68.42|4
+Villa Mercedes|17|-30.11|-68.70|5
+Villa Mercedes|18|-33.68|-65.46|9
+Villa Minetti|20|-28.62|-61.63
+Villa Mugueta|20|-33.31|-61.06
+Villa Nueva|5|-32.43|-63.25
+Villa Nueva|12|-32.90|-68.79|4
+Villa Ocampo|20|-28.49|-59.35
+Villa Ojo de Agua|21|-29.50|-63.69
+Villa Ortúzar|1|-34.58|-58.47|1
+Villa Paranacito|7|-33.71|-58.66
+Villa Paula de Sarmiento|17|-31.49|-68.54|5
+Villa Reducción|5|-33.20|-63.86
+Villa Regina|15|-39.10|-67.08|2
+Villa Roulet|13|-26.44|-54.64
+Villa Rumipal|5|-32.19|-64.48
+Villa San Agustín|17|-30.63|-67.47|6
+Villa San Justo|7|-32.45|-58.44
+Villa Santa Rita|1|-34.61|-58.48|1
+Villa Santa Rosa|17|-31.74|-68.31|5
+Villa Sarmiento||-34.63|-58.57|1
+Villa Trinidad|20|-30.22|-61.88
+Villa Tulumaya|12|-32.72|-68.60|4
+Villa Tulumba|5|-30.40|-64.12
+Villa Unión|11|-29.32|-68.23|6
+Villa Unión|21|-29.41|-62.79
+Villa Urquiza|7|-31.65|-60.38
+Villa Valeria|5|-34.34|-64.92|9
+Vinchina|11|-28.76|-68.21|6
+Vista Alegre Norte|14|-38.73|-68.17|2
+Vista Alegre Sur|14|-38.77|-68.14|2
+Wenceslao Escalante|5|-33.17|-62.77
+Winifreda|10|-36.23|-64.23|2
+Yacimientos Río Turbio|19|-51.54|-72.34|13
+Yapeyú|6|-29.47|-56.82
+Yatayti Calle|6|-29.03|-58.91
+Yerba Buena|23|-26.81|-65.30|8
+Yuto|9|-23.64|-64.47|2
+Zapala|14|-38.90|-70.07|2
+Zárate||-34.10|-59.02|1

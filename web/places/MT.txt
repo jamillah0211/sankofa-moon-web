@@ -1,0 +1,71 @@
+Europe/Malta
+Attard|Balzan|Birkirkara|Birżebbuġa|Bormla|Dingli|Floriana|Ghajnsielem|Il-Birgu|Il-Fgura|Il-Fontana|Il-Gudja|Il-Gżira|Il-Kalkara|Il-Marsa|Il-Mellieħa|Il-Mosta|Il-Munxar|Il-Qala|Il-Qrendi|Il-Ħamrun|In-Nadur|In-Naxxar|Ir-Rabat|Is-Siġġiewi|Is-Swieqi|Ix-Xagħra|Ix-Xewkija|Ix-Xgħajra|Iż-Żebbuġ|Iż-Żejtun|Iż-Żurrieq|Kirkop|L-Għarb|L-Iklin|L-Imdina|L-Imqabba|L-Imsida|L-Imġarr|Lija|Luqa|Marsaskala|Marsaxlokk|Mtarfa|Paola|Pembroke|Qormi|Safi|Saint John|Saint Julian|Saint Lawrence|Saint Lucia|Saint Paul’s Bay|Saint Venera|Sannat|Senglea|Tal-Pietà|Tarxien|Tas-Sliema|Ta’ Kerċem|Ta’ Xbiex|Valletta|Victoria|Ħal Għargħur|Ħal Għaxaq|Ħaż-Żabbar|Ħaż-Żebbuġ
+Attard||35.89|14.44
+Balzan|1|35.90|14.45
+Baħar iċ-Ċagħaq|22|35.94|14.45
+Birkirkara|2|35.90|14.46
+Birżebbuġa|3|35.83|14.53
+Cospicua|4|35.89|14.53
+Dingli|5|35.86|14.38
+Fgura|9|35.87|14.51
+Floriana|6|35.90|14.51
+Fontana|10|36.04|14.24
+Gudja|11|35.85|14.51
+Gżira|12|35.91|14.49
+Għajnsielem|7|36.03|14.29
+Għarb|33|36.06|14.21
+Għaxaq|64|35.85|14.52
+Hal Gharghur|63|35.92|14.45
+Haz-Zebbug|66|35.87|14.44
+Imdina|35|35.89|14.40
+Imġarr|38|35.92|14.37
+Imsida|37|35.89|14.48
+Imtarfa|43|35.89|14.40
+Kalkara|13|35.89|14.53
+Kerċem|59|36.04|14.23
+Kirkop|32|35.84|14.49
+Lija|39|35.90|14.45
+L-Iklin|34|35.90|14.45
+Luqa|40|35.86|14.49
+Marsa|14|35.88|14.49
+Marsaskala|41|35.86|14.57
+Marsaxlokk|42|35.84|14.54
+Mellieħa|15|35.96|14.36
+Mġarr|38|36.03|14.29
+Mosta|16|35.91|14.43
+Mqabba|36|35.85|14.47
+Munxar|17|36.03|14.23
+Nadur|21|36.04|14.29
+Naxxar|22|35.91|14.44
+Paola|44|35.87|14.50
+Pembroke|45|35.93|14.48
+Pietà|56|35.89|14.49
+Qala|18|36.04|14.31
+Qormi|46|35.88|14.47
+Qrendi|19|35.83|14.46
+Rabat|23|35.88|14.40
+Safi|47|35.83|14.48
+San Ġiljan|49|35.92|14.49
+San Ġwann|48|35.91|14.48
+San Lawrenz|50|36.06|14.20
+Sannat|54|36.02|14.24
+San Pawl il-Baħar|52|35.95|14.42
+Santa Luċija|51|35.86|14.51
+Santa Venera|53|35.89|14.47
+Senglea|55|35.89|14.52
+Siġġiewi|24|35.86|14.44
+Sliema|58|35.91|14.50
+Swieqi|25|35.92|14.48
+Tarxien|60|35.87|14.52
+Ta’ Xbiex|57|35.90|14.49
+Valletta|61|35.90|14.51
+Victoria|62|36.04|14.24
+Vittoriosa|8|35.89|14.52
+Xagħra|26|36.05|14.26
+Xewkija|27|36.03|14.26
+Xgħajra|28|35.89|14.55
+Żabbar|65|35.88|14.54
+Żebbuġ|29|36.07|14.24
+Żejtun|30|35.86|14.53
+Żurrieq|31|35.83|14.48
+Ħamrun|20|35.88|14.48

@@ -1,0 +1,19 @@
+Pacific/Apia|Pacific/Pago_Pago
+Eastern District|Manu'a|Swains Island|Western District
+Aūa||-14.27|-170.67
+Fagatogo||-14.28|-170.69
+Faleāsao|1|-14.22|-169.51|1
+Faleniu|3|-14.33|-170.74
+Ili‘ili|3|-14.35|-170.75
+Leone|3|-14.34|-170.78
+Malaeimi|3|-14.32|-170.73
+Mapusaga|3|-14.32|-170.76
+Mapusagafou|3|-14.32|-170.75
+Nu‘uuli||-14.32|-170.70
+Ofu|1|-14.17|-169.68|1
+Pago Pago||-14.28|-170.70
+Tāfuna|3|-14.34|-170.72
+Ta`ū|1|-14.23|-169.51|1
+Taulaga|2|-11.06|-171.09|1
+Vailoatai|3|-14.35|-170.78
+Vaitogi|3|-14.35|-170.74

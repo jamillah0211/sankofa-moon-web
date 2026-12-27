@@ -1,0 +1,3007 @@
+America/Toronto|America/Edmonton|America/Vancouver|America/Halifax|America/Moncton|America/Regina|America/St_Johns|America/Winnipeg|America/Glace_Bay|America/Swift_Current|America/Iqaluit|America/New_York|America/Los_Angeles|America/Goose_Bay|America/Dawson_Creek|America/Rankin_Inlet|America/Inuvik|America/Cambridge_Bay|America/Whitehorse|America/Denver|America/Atikokan|America/Creston|America/Chicago|America/Fort_Nelson|America/Blanc-Sablon|America/Dawson
+Alberta|British Columbia|Manitoba|New Brunswick|Newfoundland and Labrador|Northwest Territories|Nova Scotia|Nunavut|Ontario|Prince Edward Island|Quebec|Saskatchewan|Yukon
+100 Mile House|1|51.65|-121.29|2
+108 Mile Ranch|1|51.75|-121.37|2
+Abbeydale||51.06|-113.93|1
+Abbotsford|1|49.06|-122.25|2
+Abbottsfield||53.57|-113.39|1
+Aberdeen|1|50.65|-120.37|2
+Academy Heights|8|48.42|-89.24
+Acadia||50.97|-114.06|1
+Acton|8|43.63|-80.04
+Acton Vale|10|45.65|-72.57
+Adelaide/Churchill|11|52.10|-106.65|5
+Adstock|10|46.05|-71.08
+Agassiz|1|49.23|-121.77|2
+Agincourt North|8|43.80|-79.28
+Agincourt South-Malvern West|8|43.79|-79.27
+Ahuntsic-Cartierville|10|45.57|-73.67
+Airdrie||51.30|-114.04|1
+Airport Heights|4|47.60|-52.75|6
+Ajax|8|43.85|-79.03
+Albanel|10|48.88|-72.45
+Albany||53.63|-113.55|1
+Alberta Avenue||53.57|-113.48|1
+Albert Bridge|6|46.02|-60.06|8
+Alberton|9|46.82|-64.07|3
+Albert Park|11|50.41|-104.63|5
+Albert Park/Radisson Heights||51.04|-114.00|1
+Albion|1|49.19|-122.56|2
+Albro Lake|6|44.68|-63.58|3
+Aldergrove||53.52|-113.64|1
+Aldergrove|1|49.06|-122.47|2
+Aldergrove East|1|49.06|-122.45|2
+Alderwood|8|43.60|-79.55
+Alexandria|8|45.31|-74.64
+Alison|8|43.36|-80.30
+Allard||53.40|-113.53|1
+Allendale||53.50|-113.51|1
+Alliston|8|44.15|-79.87
+Alma|10|48.55|-71.65
+Almonte|8|45.23|-76.20
+Alnwick|3|47.22|-65.18|4
+Aloha Estates|1|49.13|-122.69|2
+Alpine|8|43.42|-80.48
+Al Ritchie|11|50.44|-104.58|5
+Altadore||51.02|-114.10|1
+Altamont|1|49.34|-123.20|2
+Alta Vista|8|45.39|-75.66
+Altona|2|49.10|-97.56|7
+Alwington|8|44.22|-76.51
+Ambleside||53.43|-113.60|1
+Ambleside|1|49.33|-123.14|2
+Amethyst Harbour|8|48.54|-88.87
+Amherst|6|45.83|-64.20|3
+Amherst|10|46.05|-74.77
+Amherstburg|8|42.10|-83.10
+Amherstview|8|44.22|-76.65
+Amigo Beach|8|44.69|-79.39
+Amos|10|48.57|-78.12
+Amqui|10|48.46|-67.43
+Anahim Lake|1|52.47|-125.31|2
+Ancaster|8|43.22|-79.99
+Ange-Gardien|10|45.35|-72.93
+Angus|8|44.32|-79.88
+Anmore|1|49.32|-122.85|2
+Annex|8|43.67|-79.40
+Antigonish|6|45.62|-62.00|3
+Applewood Park||51.04|-113.92|1
+Arbor Creek|11|52.13|-106.57|5
+Arborg|2|50.91|-97.22|7
+Arbour Lake||51.13|-114.20|1
+Arbutus Ridge|1|49.25|-123.17|2
+Arcadia|3|45.81|-66.06|4
+Arcola East|11|50.43|-104.54|5
+Ardmore|1|48.64|-123.47|2
+Ardrossan||53.55|-113.14|1
+Argyle Park|11|50.49|-104.63|5
+Armdale|6|44.64|-63.63|3
+Armstrong|1|50.45|-119.20|2
+Arnprior|8|45.43|-76.35
+Arviat|7|61.11|-94.06|15
+Ashcroft|1|50.72|-121.28|2
+Aspen Gardens||53.48|-113.54|1
+Aspen Ridge|11|52.18|-106.55|5
+Aspen Woods||51.04|-114.19|1
+Assiniboia|11|49.63|-105.98|5
+Assiniboine South|2|49.86|-97.27|7
+Athabasca||54.72|-113.29|1
+Athlone||53.59|-113.55|1
+Atholville|3|47.99|-66.71
+Atikokan|8|48.76|-91.62|7
+Attawapiskat|8|52.93|-82.42|10
+Auburn Bay||50.89|-113.96|1
+Auden Park|8|44.23|-76.58
+Auditorium|8|43.45|-80.47
+Aurora|8|44.00|-79.47
+Austin Heights|1|49.25|-122.87|2
+Avalon|11|52.10|-106.66|5
+Avonmore||53.51|-113.45|1
+Ayer's Cliff|10|45.17|-72.04
+Aylmer|8|42.77|-80.98
+Aylmer|10|45.40|-75.81
+Ayr|8|43.28|-80.45
+Azilda|8|46.55|-81.10
+Baden|8|43.40|-80.65
+Baie-Comeau|10|49.22|-68.15
+Baie-D'Urfé|10|45.41|-73.92
+Baie-Saint-Paul|10|47.44|-70.50
+Baie Ste. Anne|3|47.05|-64.95|4
+Baie Verte|4|49.93|-56.18|6
+Baker Lake|7|64.32|-96.02|15
+Balgonie|11|50.48|-104.27|5
+Ballantrae|8|44.03|-79.30
+Bally Haly|4|47.59|-52.70|6
+Balmoral|3|47.97|-66.45
+Balwin||53.59|-113.45|1
+Banbury-Don Mills|8|43.74|-79.35
+Bancroft|8|45.06|-77.86
+Banff||51.18|-115.57|1
+Banff Trail||51.07|-114.11|1
+Bankview||51.03|-114.10|1
+Bannerman||53.60|-113.38|1
+Bannerman|4|47.57|-52.71|6
+Baranow||53.61|-113.53|1
+Barkers Point|3|45.95|-66.62|4
+Barraute|10|48.43|-77.63
+Barrhead||54.13|-114.40|1
+Barrie|8|44.40|-79.67
+Barrière|1|51.18|-120.12|2
+Barrington|6|43.56|-65.56|3
+Bas-Caraquet|3|47.80|-64.83|4
+Bassano||50.79|-112.47|1
+Batchelor Hills|1|50.72|-120.37|2
+Bath|8|44.18|-76.78
+Bathurst|3|47.62|-65.65|4
+Bathurst Manor|8|43.76|-79.46
+Battleford|11|52.73|-108.31|9
+Baturyn||53.63|-113.50|1
+Bay Bulls|4|47.32|-52.81|6
+Bayridge East|8|44.24|-76.59
+Bayridge West|8|44.25|-76.60
+Bay Roberts|4|47.60|-53.26|6
+Bay St. George South|4|48.23|-58.84|6
+Bay Street Corridor|8|43.66|-79.39
+Bayview Village|8|43.78|-79.38
+Bayview Woods-Steeles|8|43.80|-79.38
+Beacon Heights||53.57|-113.41|1
+Beaconsfield|10|45.43|-73.87
+Bearspaw (Calgary)||51.13|-114.30|1
+Bearspaw (Edmonton)||53.44|-113.50|1
+Beaubassin East|3|46.21|-64.42|3
+Beauceville|10|46.22|-70.78
+Beauharnois|10|45.31|-73.87
+Beaumaris||53.62|-113.51|1
+Beaumont||53.35|-113.42|1
+Beaumont|2|49.84|-97.16|7
+Beauport|10|46.86|-71.19
+Beaupré|10|47.04|-70.90
+Beaurivage|3|46.68|-64.96|4
+Beausejour|2|50.06|-96.52|7
+Beausoleil|3|46.30|-64.60|3
+Beaver Bank|6|44.82|-63.68|3
+Beaverbrook|8|45.33|-75.91
+Beaverlodge||55.22|-119.44|1
+Beaverton|8|44.43|-79.15
+Bécancour|10|46.34|-72.43
+Beddington Heights||51.13|-114.08|1
+Bedford|6|44.73|-63.67|3
+Bedford|10|45.12|-72.98
+Bedford Park-Nortown|8|43.73|-79.42
+Beechborough-Greenbrook|8|43.69|-79.48
+Beechville|6|44.64|-63.68|3
+Beechwood|8|43.46|-80.55
+Beechwood West|8|43.46|-80.57
+Beeton|8|44.08|-79.78
+Behchokǫ̀|5|62.80|-116.05|1
+Bel Ayr Park|6|44.68|-63.51|3
+Belfast|9|46.08|-62.88|3
+Belgravia||53.51|-113.53|1
+Bella Bella|1|52.16|-128.14|2
+Bella Coola|1|52.37|-126.75|2
+Belle-Baie|3|47.77|-65.74|4
+Belledune|3|47.89|-65.81
+Belle Rive||53.62|-113.48|1
+Belle River|8|42.29|-82.71
+Belleville|8|44.17|-77.38
+Bells Corners|8|45.32|-75.83
+Bell's Turn|4|47.59|-52.73|6
+Belmead||53.53|-113.64|1
+Belmont||53.59|-113.39|1
+Belmont|8|42.88|-81.08
+Beloeil|10|45.57|-73.21
+Beltline||51.04|-114.07|1
+Belvedere||53.59|-113.44|1
+Bendale|8|43.77|-79.25
+Bentley||52.47|-114.05|1
+Beresford|3|47.69|-65.70|4
+Bergman||53.58|-113.41|1
+Berry Mills Heights|3|46.10|-64.85|4
+Berthierville|10|46.08|-73.18
+Bertrand|3|47.76|-65.07|4
+Berwick|6|45.05|-64.73|4
+Betsiamites|10|48.94|-68.65
+Betsworth|2|49.85|-97.30|7
+Beverly Heights||53.57|-113.40|1
+Bible Hill|6|45.38|-63.24|3
+Big Bend|1|49.20|-122.98|2
+Big Eddy|1|51.00|-118.22|2
+Biggar|11|52.06|-107.99|9
+Binbrook|8|43.12|-79.81
+Birchcliffe-Cliffside|8|43.69|-79.27
+Birchwood|2|49.87|-97.26|7
+Bishop's Falls|4|49.02|-55.48|6
+Bisset||53.46|-113.40|1
+Blackburne||53.43|-113.50|1
+Blackburn Hamlet|8|45.44|-75.56
+Black Creek|8|43.76|-79.52
+Black Diamond||50.69|-114.23|1
+Blackfalds||52.38|-113.79|1
+Blackmud Creek||53.42|-113.51|1
+Black River-Hardwicke|3|47.02|-65.21|4
+Blainville|10|45.67|-73.88
+Blairmore||49.60|-114.44|1
+Blairmore|11|52.13|-106.74|5
+Blairmore Urban Centre|11|52.13|-106.76|5
+Blair Road|8|43.37|-80.33
+Blake-Jones|8|43.68|-79.34
+Blind Bay|1|50.88|-119.39|2
+Blind River|8|46.18|-82.96
+Blossom Park|8|45.35|-75.63
+Blue Quill||53.46|-113.53|1
+Blue Quill Estates||53.46|-113.54|1
+Blueridge|1|49.33|-122.99|2
+Bluewater|8|43.47|-81.60
+Blundell|1|49.16|-123.16|2
+Bobcaygeon|8|44.55|-78.54
+Boisbriand|10|45.62|-73.83
+Boischatel|10|46.89|-71.14
+Bois-des-Filion|10|45.67|-73.75
+Bois-Joli|3|47.99|-66.51
+Boissevain|2|49.23|-100.06|7
+Bolton|8|43.88|-79.74
+Bon Accord||53.83|-113.42|1
+Bonaventure|10|48.05|-65.49|4
+Bonavista|4|48.65|-53.11|6
+Bonnie Doon||53.52|-113.47|1
+Bonnyville||54.27|-110.74|1
+Booth|2|49.89|-97.27|7
+Boothill|11|50.43|-104.57|5
+Botwood|4|49.15|-55.35|6
+Boucherville|10|45.59|-73.44
+Bouctouche|3|46.47|-64.74|4
+Boulderwood|6|44.62|-63.60|3
+Boundary|1|49.33|-123.05|2
+Bourget|8|45.43|-75.16
+Bowden||51.93|-114.03|1
+Bowen Island|1|49.38|-123.34|2
+Bow Island||49.87|-111.37|1
+Bowmanville|8|43.92|-78.68
+Bowness||51.08|-114.17|1
+Bowser|1|49.44|-124.69|2
+Boyle Street||53.55|-113.48|1
+Bracebridge|8|45.03|-79.32
+Bradford|8|44.12|-79.57
+Bradner|1|49.10|-122.42|2
+Braeside||50.95|-114.11|1
+Brampton|8|43.68|-79.77
+Brander Gardens||53.50|-113.58|1
+Brandon|2|49.85|-99.95|7
+Brant|8|43.13|-80.35
+Brantford|8|43.13|-80.27
+Breakeyville|10|46.68|-71.22
+Brébeuf|10|46.08|-74.68
+Breckenridge Greens||53.52|-113.68|1
+Brentwood||51.10|-114.13|1
+Brentwood Bay|1|48.58|-123.45|2
+Brentwood Park|1|49.27|-122.99|2
+Breslau|8|43.47|-80.42
+Brevoort Park|11|52.11|-106.61|5
+Briar Hill-Belgravia|8|43.70|-79.45
+Briarwood|11|52.11|-106.56|5
+Bridgeport|1|49.20|-123.11|2
+Bridgeport|8|43.48|-80.48
+Bridgeport East|8|43.48|-80.47
+Bridgeport North|8|43.49|-80.48
+Bridgeport West|8|43.48|-80.48
+Bridgeview|1|49.21|-122.86|2
+Bridgeview|6|44.67|-63.66|3
+Bridgewater|6|44.38|-64.52|3
+Bridgwater Centre|2|49.79|-97.20|7
+Bridgwater Forest|2|49.80|-97.18|7
+Bridgwater Lakes|2|49.80|-97.21|7
+Bridgwater Trails|2|49.79|-97.20|7
+Bridle Path-Sunnybrook-York Mills|8|43.73|-79.38
+Bridlewood||50.90|-114.11|1
+Bridlewood|8|45.29|-75.86
+Brigadoon|8|43.39|-80.46
+Brighouse-City Centre|1|49.17|-123.13|2
+Brighton|9|46.24|-63.14|3
+Brighton|11|52.13|-106.56|5
+Brintnell||53.62|-113.41|1
+Bristol|10|45.53|-76.46
+Britannia Youngstown||53.55|-113.60|1
+British Properties|1|49.35|-123.13|2
+Broadmoor|1|49.15|-123.13|2
+Broadview North|8|43.69|-79.36
+Brocklehurst|1|50.71|-120.41|2
+Brockville|2|49.85|-97.19|7
+Brockville|8|44.59|-75.69
+Bromont|10|45.32|-72.65
+Brookhaven-Amesbury|8|43.70|-79.49
+Brooklin|8|43.96|-78.96
+Brooks||50.58|-111.89|1
+Brookside||53.49|-113.57|1
+Brookside|6|44.55|-63.72|3
+Brookside West|3|46.00|-66.65|4
+Brookswood|1|49.07|-122.67|2
+Brossard|10|45.45|-73.47
+Brownsburg-Chatham|10|45.68|-74.42
+Brow of the Hill|1|49.20|-122.92|2
+Bruce Park|2|49.88|-97.22|7
+Brussels|8|43.74|-81.25
+Buckingham|10|45.59|-75.42
+Buena Vista|11|52.11|-106.67|5
+Buffalo Narrows|11|55.86|-108.48|5
+Bulyea Heights||53.47|-113.57|1
+Burford|8|43.10|-80.43
+Burgeo|4|47.62|-57.62|6
+Burin|4|47.08|-55.19|6
+Burke Mountain|1|49.29|-122.76|2
+Burlington|8|43.39|-79.84
+Burnaby|1|49.27|-122.95|2
+Burnaby Heights|1|49.28|-123.00|2
+Burnside|6|44.70|-63.60|3
+Burnside-Gorge|1|48.44|-123.38|2
+Burns Lake|1|54.23|-125.76|2
+Burnt Church|3|47.20|-65.14|4
+Burquitlam|1|49.27|-122.88|2
+Butternut Valley|3|45.83|-65.53|4
+ByWard Market|8|45.43|-75.69
+Cabano|10|47.68|-68.88|11
+Cabbagetown-South St.James Town|8|43.67|-79.37
+Cache Creek|1|50.81|-121.32|2
+Cacouna|10|47.92|-69.50
+Cadboro Bay|1|48.47|-123.30|2
+Caernarvon||53.61|-113.53|1
+Calder||53.59|-113.53|1
+Caledon|8|43.87|-79.99
+Caledon East|8|43.87|-79.87
+Caledonia-Fairbank|8|43.69|-79.46
+Calgary||51.05|-114.09|1
+Callaghan||53.41|-113.53|1
+Callander|8|46.22|-79.37
+Callingwood North||53.51|-113.62|1
+Callingwood South||53.50|-113.62|1
+Calmar||53.27|-113.82|1
+Calvin Park|8|44.23|-76.52
+Cambrian Heights||51.09|-114.09|1
+Cambridge|8|43.36|-80.31
+Cambridge Bay|7|69.11|-105.05|17
+Cameron|1|49.26|-122.91|2
+Cameron Heights||53.47|-113.63|1
+Camlachie|8|43.04|-82.16
+Campbellford|8|44.31|-77.80
+Campbell River|1|50.02|-125.24|2
+Campbellton|3|48.01|-66.67
+Camrose||53.02|-112.84|1
+Candiac|10|45.38|-73.52
+Caniapiscau|10|54.87|-69.92
+Canmore||51.08|-115.35|1
+Canoe|1|50.75|-119.23|2
+Canon Ridge||53.58|-113.38|1
+Canora||53.54|-113.58|1
+Canora|11|51.63|-102.43|5
+Canossa||53.63|-113.52|1
+Cantley|10|45.57|-75.78
+Canyon Heights|1|49.35|-123.10|2
+Canyon Meadows||50.94|-114.08|1
+Canyon Springs|1|49.29|-122.80|2
+Cap-Acadie|3|46.20|-64.32|3
+Cap-aux-Meules|10|47.38|-61.86|3
+Cap-Chat|10|49.10|-66.69
+Cap-de-Richibucto|3|46.59|-64.78|4
+Cape Horn|1|49.23|-122.84|2
+Capilano||53.55|-113.43|1
+Capilano|1|49.34|-123.11|2
+Capitol Hill||51.07|-114.10|1
+Capitol Hill|1|49.28|-122.98|2
+Caplan|10|48.10|-65.68
+Cap-Pele|3|46.21|-64.28|3
+Capreol|8|46.71|-80.92
+Cap-Rouge|10|46.75|-71.35
+Cap-Santé|10|46.67|-71.79
+Caraquet|3|47.79|-64.94|4
+Carberry|2|49.87|-99.36|7
+Carbonear|4|47.74|-53.23|6
+Cardston||49.20|-113.30|19
+Carey|1|48.47|-123.39|2
+Cariboo|1|49.25|-122.88|2
+Carignan|10|45.45|-73.30
+Carisbrooke|1|49.34|-123.07|2
+Carleton|10|48.10|-66.12
+Carleton North|3|46.50|-67.56|4
+Carleton Place|8|45.13|-76.15
+Carleton-sur-Mer|10|48.11|-66.13
+Carlisle||53.60|-113.53|1
+Carlton||53.62|-113.56|1
+Carlyle|11|49.63|-102.27|5
+Carman|2|49.50|-98.00|7
+Carp|8|45.35|-76.03
+Carrington||51.18|-114.09|1
+Carstairs||51.57|-114.10|1
+Carter Crest||53.46|-113.58|1
+Cartierville|10|45.53|-73.70
+Casa Loma|8|43.68|-79.41
+Cascade Heights|1|49.25|-123.02|2
+Casselman||53.61|-113.42|1
+Casselman|8|45.32|-75.08
+Castlegar|1|49.32|-117.66|2
+Castleridge||51.11|-113.96|1
+Caswell Hill|11|52.14|-106.68|5
+Cataraqui North|8|44.26|-76.55
+Cataraqui River East|8|44.25|-76.46
+Cataraqui Westbrook|8|44.27|-76.60
+Cathedral|11|50.45|-104.63|5
+Caulfeild|1|49.35|-123.25|2
+Causapscal|10|48.36|-67.23
+Cawston|1|49.18|-119.76|12
+Cedar|1|49.12|-123.85|2
+Cedarbrae||50.96|-114.13|1
+Cedar Cove|1|49.29|-123.06|2
+Cedar Hill|8|43.44|-80.48
+Cedar Valley|1|49.16|-122.31|2
+Centennial Place|3|46.08|-64.82|4
+Centennial Scarborough|8|43.78|-79.15
+Central|8|43.46|-80.52
+Central Business District|11|52.13|-106.66|5
+Central Coquitlam|1|49.26|-122.84|2
+Central Frederick|8|43.45|-80.48
+Central Lonsdale|1|49.33|-123.07|2
+Central Lynn|1|49.34|-123.04|2
+Central McDougall||53.55|-113.50|1
+Central Moncton|3|46.10|-64.80|4
+Central Saanich|1|48.57|-123.42|2
+Central St. John's|4|47.57|-52.72|6
+Central York|3|46.01|-66.91|4
+Centre City||51.05|-114.07|1
+Centre District|8|43.45|-80.49
+Centre Square|11|50.44|-104.61|5
+Centretown|8|45.42|-75.70
+Centreville|6|45.13|-64.53|3
+Centreville Chicopee|8|43.44|-80.43
+Centreville-Wareham-Trinity|4|49.01|-53.89|6
+CFB Kingston|8|44.24|-76.45
+Chalk River|8|46.02|-77.45
+Chamberlains|4|47.51|-52.93|6
+Chambery||53.64|-113.51|1
+Chambly|10|45.45|-73.28
+Chambord|10|48.43|-72.07
+Champdoré|3|46.39|-64.78|4
+Champlain Heights|1|49.21|-123.03|2
+Chandler|10|48.35|-64.68|4
+Channel-Port aux Basques|4|47.57|-59.14|6
+Chapais|10|49.78|-74.85
+Chaparral||50.89|-114.03|1
+Chapleau|8|47.84|-83.40
+Charlemagne|10|45.72|-73.48
+Charlesbourg|10|46.90|-71.31
+Charleswood||51.09|-114.12|1
+Charlesworth||53.43|-113.42|1
+Charlo|3|48.00|-66.33
+Charlottetown|9|46.23|-63.13|3
+Chartersville|3|46.08|-64.73|4
+Chartwell|1|49.35|-123.15|2
+Chase|1|50.82|-119.69|2
+Chase River|1|49.13|-123.92|2
+Châteauguay|10|45.38|-73.75
+Château-Richer|10|46.96|-71.03
+Chatham|8|42.41|-82.18
+Chelsea|10|45.50|-75.78
+Chemainus|1|48.92|-123.72|2
+Cherry Hill|8|43.44|-80.51
+Chertsey|10|46.07|-73.89
+Chester|6|44.54|-64.24|3
+Chestermere||51.03|-113.82|1
+Chéticamp|6|46.63|-61.02|8
+Chetwynd|1|55.70|-121.64|14
+Chibougamau|10|49.92|-74.37
+Chicoutimi|10|48.42|-71.06
+Chilliwack|1|49.17|-121.95|2
+Chilliwack-Downtown|1|49.16|-121.96|2
+Chilliwack Mountain|1|49.16|-122.01|2
+Chinatown||51.05|-114.06|1
+Chinatown|1|49.28|-123.11|2
+Chineside|1|49.27|-122.83|2
+Chinook Park||50.98|-114.09|1
+Chipman|3|46.17|-65.88|4
+Chippawa|8|43.06|-79.05
+Chisasibi|10|53.78|-78.90|10
+Chomedey|10|45.53|-73.75
+Christie Park||51.04|-114.17|1
+Christina Lake|1|49.04|-118.21|2
+Christopher-Champlain|8|43.35|-80.30
+Churchill Park|4|47.58|-52.72|6
+Church-Yonge Corridor|8|43.66|-79.38
+Chute-aux-Outardes|10|49.12|-68.40
+Citadel||51.15|-114.18|1
+City Commercial Core|8|43.45|-80.49
+City Park|11|52.14|-106.65|5
+Clair Hills|8|43.46|-80.58
+Clairlea-Birchmount|8|43.71|-79.28
+Clairmont||55.27|-118.79|1
+Clanton Park|8|43.74|-79.45
+Clarence-Rockland|8|45.55|-75.29
+Clarenceville|10|45.07|-73.25
+Clarendon|10|45.65|-76.52
+Clarenville|4|48.17|-53.96|6
+Clarenville-Shoal Harbour|4|48.18|-53.97|6
+Claresholm||50.03|-113.59|1
+Clareview Town Centre||53.60|-113.41|1
+Clarke's Beach|4|47.54|-53.28|6
+Clayburn|1|49.07|-122.26|2
+Clayton Park|6|44.66|-63.65|3
+Clayton Park West|6|44.66|-63.67|3
+Clearwater|1|51.64|-120.03|2
+Cleveland|1|49.36|-123.09|2
+Cleveland|10|45.67|-72.08
+Cliff Bungalow||51.03|-114.07|1
+Cliffcrest|8|43.72|-79.23
+Clinton|1|51.08|-121.59|2
+Clinton|8|43.62|-81.53
+Clinton-Glenwood|1|49.21|-122.98|2
+Clovelly Trails|4|47.62|-52.71|6
+Cloverdale|1|49.11|-122.73|2
+Clyde River|7|70.47|-68.59|10
+Coach Hill||51.06|-114.18|1
+Coaldale||49.72|-112.62|1
+Coal Harbour|1|49.29|-123.12|2
+Coalhurst||49.75|-112.93|1
+Coaticook|10|45.13|-71.80
+Cobden|8|45.63|-76.88
+Cobourg|8|43.96|-78.17
+Cocagne|3|46.33|-64.62|3
+Cochrane||51.18|-114.47|1
+Cochrane|8|49.07|-81.03
+Colby Village|6|44.67|-63.48|3
+Colchester|8|41.98|-82.93
+Coldbrook|6|45.07|-64.58|3
+Cold Lake||54.47|-110.18|5
+Coldstream|1|50.22|-119.20|2
+Cole Harbour|6|44.67|-63.48|3
+Coleman||49.63|-114.50|1
+College Heights|8|48.44|-89.23
+College Hill|3|45.95|-66.64|4
+College Park|1|49.28|-122.88|2
+College Park|8|48.39|-89.29
+College Park|11|52.12|-106.59|5
+College Park East|11|52.12|-106.58|5
+Collingwood||51.08|-114.10|1
+Collingwood|8|44.48|-80.22
+Colonial Acres|8|43.50|-80.52
+Columbia|8|43.48|-80.53
+Columbia Hills|8|43.47|-80.60
+Colwood|1|48.43|-123.49|2
+Commodore Park|6|44.68|-63.53|3
+Comox|1|49.68|-124.94|2
+Conception Bay South|4|47.50|-53.00|6
+Concord|8|43.80|-79.48
+Confederation|11|52.14|-106.70|5
+Confederation Park|11|52.14|-106.74|5
+Confederation Urban Centre|11|52.13|-106.72|5
+Connaught Heights|1|49.20|-122.95|2
+Conservation|8|43.49|-80.58
+Constance Bay|8|45.50|-76.08
+Contrecoeur|10|45.85|-73.23
+Convoy Place|6|44.67|-63.61|3
+Cookshire|10|45.42|-71.63
+Cookshire-Eaton|10|45.42|-71.63
+Cookstown|8|44.18|-79.70
+Coombs|1|49.30|-124.42|2
+Copperfield||50.92|-113.93|1
+Coquitlam|1|49.28|-122.78|2
+Coquitlam Town Centre|1|49.28|-122.80|2
+Coquitlam West|1|49.26|-122.88|2
+Coral Harbour|7|64.14|-83.17|20
+Coral Springs||51.10|-113.93|1
+Cordova Bay|1|48.52|-123.37|2
+Core Neighbourhoods|11|52.13|-106.67|5
+Corner Brook|4|48.95|-57.95|6
+Cornwall|8|45.02|-74.73
+Cornwall|9|46.23|-63.22|3
+Cornwall Heights|4|47.55|-52.73|6
+Coronation Park|1|49.28|-122.82|2
+Coronation Park|11|50.48|-104.62|5
+Corso Italia-Davenport|8|43.68|-79.45
+Corunna|8|42.88|-82.43
+Coteau-du-Lac|10|45.30|-74.18
+Côte-Saint-Luc|10|45.47|-73.67
+Cougar Ridge||51.07|-114.21|1
+Country Hills||51.16|-114.05|1
+Country Hills|8|43.41|-80.47
+Country Hills East|8|43.42|-80.47
+Country Hills Village||51.16|-114.07|1
+Country Hills West|8|43.41|-80.49
+County Park|8|48.46|-89.25
+Courtenay|1|49.69|-124.99|2
+Cove Cliff|1|49.32|-122.95|2
+Coventry Hills||51.17|-114.06|1
+Cowan Heights|4|47.53|-52.77|6
+Cowansville|10|45.20|-72.75
+Cow Bay|6|44.63|-63.43|3
+Cowichan Bay|1|48.73|-123.62|2
+Cowie Hill|6|44.63|-63.62|3
+Coxheath|6|46.12|-60.23|8
+Crabtree|10|45.97|-73.47
+Cranbrook|1|49.50|-115.77|1
+Cranston||50.89|-113.98|1
+Crawford Plains||53.44|-113.41|1
+Creighton|11|54.75|-101.90|7
+Crescent Beach|1|49.05|-122.88|2
+Crescent Heights||51.06|-114.07|1
+Crescent Park|2|49.84|-97.14|7
+Crestmont||51.09|-114.26|1
+Creston|1|49.10|-116.50|21
+Crestwood||53.53|-113.57|1
+Crichton Park|6|44.68|-63.57|3
+Crofton|1|48.87|-123.65|2
+Cromdale||53.56|-113.46|1
+Crossfield||51.43|-114.04|1
+Cross Lake 19A|2|54.65|-97.77|7
+Crystal Beach|8|42.86|-79.06
+Ct 0001|10|45.60|-73.51
+Ct 0002|10|45.60|-73.52
+Ct 0003|10|45.61|-73.53
+Ct 0004|10|45.61|-73.52
+Ct 0005|10|45.61|-73.51
+Ct 0006|10|45.60|-73.51
+Ct 0007|10|45.59|-73.53
+Ct 0008|10|45.59|-73.51
+Ct 0009|10|45.58|-73.52
+Ct 0010|10|45.58|-73.53
+Ct 0011|10|45.58|-73.54
+Ct 0012|10|45.58|-73.54
+Ct 0013|10|45.57|-73.54
+Ct 0014|10|45.56|-73.54
+Ct 0015|10|45.55|-73.54
+Ct 0016|10|45.55|-73.53
+Ct 0017|10|45.55|-73.53
+Ct 0018|10|45.55|-73.54
+Ct 0019|10|45.55|-73.54
+Ct 0021|10|45.55|-73.54
+Ct 0022|10|45.54|-73.54
+Ct 0023|10|45.54|-73.55
+Ct 0024|10|45.54|-73.55
+Ct 0025|10|45.54|-73.55
+Ct 0026|10|45.55|-73.55
+Ct 0027|10|45.55|-73.55
+Ct 0028|10|45.54|-73.55
+Ct 0029|10|45.55|-73.55
+Ct 0030|10|45.55|-73.55
+Cultus Lake|1|49.07|-121.97|2
+Cumberland||53.61|-113.55|1
+Cumberland|1|49.62|-125.04|2
+Current River|8|48.47|-89.19
+Currie Barracks||51.02|-114.12|1
+Dalhousie||51.11|-114.16|1
+Dalhousie|3|48.06|-66.37
+Dallas|1|50.67|-120.17|2
+Dalmeny|11|52.34|-106.77|5
+Daly Grove||53.45|-113.40|1
+Danforth|8|43.68|-79.33
+Danforth East York|8|43.69|-79.33
+Danville|10|45.78|-72.02
+Dartmouth|6|44.67|-63.58|3
+Dauphin|2|51.15|-100.05|7
+Daveluyville|10|46.20|-72.13
+Davidson|11|51.27|-105.98|5
+Davie Village|1|49.28|-123.13|2
+Dawson City|12|64.06|-139.43|25
+Dawson Creek|1|55.76|-120.24|14
+Dearborn|8|43.49|-80.52
+Debert|6|45.43|-63.47|3
+Dechene||53.49|-113.64|1
+Deep Cove (Capital Regional District)|1|48.68|-123.47|2
+Deep Cove (Metro Vancouver Regional District)|1|49.33|-122.95|2
+Deep River|8|46.10|-77.50
+Deer Lake|4|49.17|-57.43|6
+Deer Lodge|2|49.88|-97.23|7
+Deer Ridge||50.93|-114.01|1
+Deer Run||50.92|-114.01|1
+Dégelis|10|47.55|-68.64|11
+Delaware|8|42.92|-81.42
+Delbrook|1|49.35|-123.08|2
+Delhi|8|42.85|-80.50
+Delisle|11|51.92|-107.14|9
+Deloraine|2|49.19|-100.49|7
+Delson|10|45.37|-73.55
+Delta|1|49.09|-123.05|2
+Delton||53.58|-113.48|1
+Delwood||53.59|-113.46|1
+Denman Island|1|49.53|-124.82|2
+Denman Island Trust Area|1|49.55|-124.80|2
+Departure Bay|1|49.20|-123.98|2
+Desbiens|10|48.42|-71.95
+Deschambault-Grondines|10|46.65|-71.93
+Deseronto|8|44.20|-77.05
+Desmarchais-Crawford|10|45.45|-73.58
+Deux-Montagnes|10|45.53|-73.90
+Devon||53.37|-113.74|1
+Devon|3|45.96|-66.62|4
+Dewdney East|11|50.45|-104.55|5
+Didsbury||51.67|-114.14|1
+Dieppe|3|46.08|-64.69|3
+Dieppe-Westerra|11|50.46|-104.68|5
+Digby|6|44.62|-65.76|3
+Discovery Ridge||51.02|-114.21|1
+Disraeli|10|45.90|-71.35
+Dolbeau-Mistassini|10|48.88|-72.23
+Dollard-Des Ormeaux|10|45.49|-73.82
+Dollarton|1|49.32|-122.95|2
+Dominion|6|46.22|-60.02|8
+Donnacona|10|46.68|-71.72
+Donovans|4|47.52|-52.84|6
+Donsdale||53.48|-113.64|1
+Don Valley Village|8|43.78|-79.35
+Doon South|8|43.38|-80.43
+Dorchester|8|42.98|-81.07
+Dorset Park|8|43.75|-79.28
+Dorval|10|45.45|-73.75
+Douglas (Metro Vancouver Regional District)|1|49.00|-122.74|2
+Douglas|3|45.98|-66.73|4
+Douglasdale||50.94|-113.99|1
+Douglas-Gilpin|1|49.24|-122.98|2
+Dover||51.02|-113.99|1
+Dovercourt||53.57|-113.56|1
+Dovercourt-Wallace Emerson-Junction|8|43.67|-79.44
+Dowling|8|46.59|-81.34
+Downsview-Roding-CFB|8|43.73|-79.49
+Downtown||53.54|-113.50|1
+Downtown|11|52.13|-106.66|5
+Downtown Cambridge|8|43.36|-80.31
+Downtown Charlottetown|9|46.23|-63.13|3
+Downtown Commercial Core||51.05|-114.07|1
+Downtown Dartmouth|6|44.67|-63.57|3
+Downtown Dieppe|3|46.10|-64.74|4
+Downtown Eastside|1|49.28|-123.09|2
+Downtown Fredericton|3|45.96|-66.64|4
+Downtown Halifax|6|44.65|-63.58|3
+Downtown Moncton|3|46.09|-64.79|4
+Downtown St. John's|4|47.56|-52.71|6
+Downtown Vancouver|1|49.28|-123.12|2
+Downtown West End||51.05|-114.09|1
+Drayton Valley||53.22|-114.99|1
+Drumheller||51.46|-112.71|1
+Drummondville|10|45.88|-72.48
+Dryden|8|49.78|-92.75|7
+Dufferin|1|50.67|-120.38|2
+Dufferin Grove|8|43.66|-79.43
+Duggan||53.47|-113.51|1
+Dunbar-Southlands|1|49.24|-123.19|2
+Duncan|1|48.78|-123.70|2
+Dundalk|8|44.17|-80.39
+Dundarave|1|49.34|-123.19|2
+Dundonald|11|52.15|-106.73|5
+Dunham|10|45.13|-72.80
+Dunluce||53.62|-113.53|1
+Dunmore||49.97|-110.60|9
+Dunnville|8|42.90|-79.62
+Duvernay|10|45.58|-73.67
+Duvernay-Est|10|45.65|-73.61
+Eagle Ridge|1|49.29|-122.82|2
+East Angus|10|45.48|-71.67
+Eastbridge|8|43.51|-80.51
+East Broughton|10|46.21|-71.08
+East Cambie|1|49.18|-123.09|2
+East Clayton|1|49.12|-122.70|2
+East End|4|47.59|-52.69|6
+East End|8|48.40|-89.23
+East End-Danforth|8|43.68|-79.30
+Eastern Charlotte|3|45.10|-66.79|4
+Eastern Hillsides|1|49.14|-121.83|2
+Eastern Passage|6|44.62|-63.48|3
+East Galt|8|43.36|-80.30
+East Gwillimbury|8|44.10|-79.44
+East Hastings|1|49.27|-123.06|2
+East Hespeler|8|43.43|-80.30
+East Meadows|4|47.60|-52.70|6
+Eastmount|3|45.31|-66.03|4
+East Newton North|1|49.14|-122.81|2
+East Newton South|1|49.13|-122.81|2
+East Richmond-Fraser Lands|1|49.16|-123.03|2
+East Royalty|9|46.28|-63.10|3
+East Sooke|1|48.37|-123.68|2
+Eastview (Regina)|11|50.46|-104.59|5
+Eastview (Saskatoon)|11|52.09|-106.61|5
+East Village||51.05|-114.05|1
+East Wellington|1|49.17|-124.02|2
+Eastwood||53.57|-113.47|1
+Eastwood|8|43.44|-80.46
+Eau Claire||51.05|-114.08|1
+Eaux Claires||53.62|-113.49|1
+Ecclesiastical District|4|47.57|-52.71|6
+Eckville||52.36|-114.37|1
+Edenbridge-Humber Valley|8|43.67|-79.52
+Edgeland|2|49.87|-97.21|7
+Edgemont||51.13|-114.15|1
+Edgemont Village|1|49.34|-123.10|2
+Edmonds|1|49.21|-122.94|2
+Edmonton||53.55|-113.47|1
+Edmundston|3|47.37|-68.33|4
+Edson||53.58|-116.44|1
+Eel Ground|3|46.97|-65.63|4
+Eel River Crossing|3|48.02|-66.42
+Eganville|8|45.53|-77.10
+Eglinton East|8|43.74|-79.25
+Ekota||53.45|-113.44|1
+Elbow Park||51.02|-114.08|1
+Elboya||51.01|-114.07|1
+Elginburg/Silvers Corners/Shannons Corners|8|44.32|-76.51
+Elkford|1|50.02|-114.92|1
+Elk Point||53.90|-110.90|1
+Ellenvale|6|44.68|-63.52|3
+Ellerslie||53.43|-113.46|1
+Elliot Lake|8|46.38|-82.63
+Ellison|1|49.93|-119.37|2
+Elmhurst|2|49.85|-97.26|7
+Elmira|8|43.60|-80.55
+Elms-Old Rexdale|8|43.72|-79.55
+Elmvale|8|44.58|-79.87
+Elmvale Acres|8|45.40|-75.63
+Elmwood||53.52|-113.60|1
+Elmwood Park||53.58|-113.46|1
+Elora|8|43.68|-80.43
+Elsinore||53.64|-113.50|1
+Elsipogtog First Nation|3|46.59|-64.99|4
+Embrun|8|45.28|-75.27
+Emo|8|48.63|-93.83|22
+Empire Park||53.48|-113.50|1
+Enderby|1|50.55|-119.15|2
+Enfield|6|44.94|-63.54|3
+Englehart|8|47.82|-79.87
+Englemount-Lawrence|8|43.72|-79.44
+English Bay|1|49.28|-123.14|2
+English Corner|6|44.73|-63.78|3
+Eric Coy|2|49.85|-97.28|7
+Erin|8|43.77|-80.06
+Erindale|11|52.14|-106.57|5
+Eringate-Centennial-West Deane|8|43.66|-79.58
+Erin Woods||51.02|-113.97|1
+Erlton||51.03|-114.06|1
+Ermineskin||53.46|-113.50|1
+Eskasoni 3|6|45.95|-60.62|8
+Espanola|8|46.26|-81.77
+Esquimalt|1|48.44|-123.41|2
+Essex|8|42.18|-82.82
+Essondale|1|49.23|-122.81|2
+Esterhazy|11|50.65|-102.08|5
+Estevan|11|49.13|-102.98|5
+Estey's Bridge|3|46.03|-66.71|4
+Etobicoke|8|43.64|-79.57
+Etobicoke West Mall|8|43.65|-79.57
+Evansdale||53.61|-113.48|1
+Evanston||51.16|-114.12|1
+Evergreen (Calgary)||50.93|-114.10|1
+Evergreen (Edmonton)||53.63|-113.35|1
+Evergreen|11|52.17|-106.57|5
+Evergreen Village|4|47.54|-52.83|6
+Exeter|8|43.34|-81.48
+Exhibition|11|52.10|-106.68|5
+Fairfield (Capital Regional District)|1|48.42|-123.35|2
+Fairfield (Fraser Valley Regional District)|1|49.07|-122.32|2
+Fairfield|8|43.46|-80.50
+Fairfield Island|1|49.19|-121.94|2
+Fairfield Park|2|49.80|-97.17|7
+Fairhaven|11|52.12|-106.73|5
+Fairmount|6|44.64|-63.63|3
+Fairvale|3|45.40|-65.97|4
+Fairview (Calgary)||50.98|-114.06|1
+Fairview (Fairview)||56.07|-118.39|1
+Fairview|1|49.26|-123.13|2
+Fairview|6|44.65|-63.64|3
+Fairview Acres|4|47.54|-52.74|6
+Fairville Plateau|3|45.25|-66.10|4
+Fairwinds|1|49.28|-124.13|2
+Falconer Heights||53.47|-113.59|1
+Falconridge||51.10|-113.94|1
+Falher||55.73|-117.20|1
+Fallingbrook|8|45.48|-75.48
+Fall River|6|44.82|-63.62|3
+Farnham|10|45.28|-72.98
+Fenelon Falls|8|44.53|-78.75
+Fergus|8|43.71|-80.38
+Ferme-Neuve|10|46.70|-75.45
+Fermont|10|52.79|-67.08|13
+Fernie|1|49.50|-115.07|1
+Fernwood|1|48.43|-123.34|2
+Fiddlesticks|8|43.39|-80.29
+Five Rivers|3|46.56|-64.90|4
+Flatrock|4|47.70|-52.71|6
+Fleetwood|1|49.17|-122.80|2
+Flemingdon Park|8|43.72|-79.33
+Flin Flon|2|54.77|-101.87|7
+Florence|6|46.26|-60.27|8
+Florenceville-Bristol|3|46.44|-67.62|4
+Foam Lake|11|51.65|-103.53|5
+Fogo Island|4|49.72|-54.17|6
+Forest|8|43.10|-82.00
+Forest Grove|11|52.14|-106.59|5
+Forest Heights (Calgary)||51.05|-113.97|1
+Forest Heights (Edmonton)||53.55|-113.45|1
+Forest Heights|8|43.42|-80.52
+Forest Hill North|8|43.70|-79.43
+Forest Hills|3|45.31|-66.01|4
+Forest Hills|6|44.68|-63.49|3
+Forest Hills|8|43.43|-80.51
+Forest Hill South|8|43.69|-79.41
+Forest Lawn||51.04|-113.97|1
+Forestville|10|48.74|-69.08
+Fort-Coulonge|10|45.84|-76.74
+Fort Erie|8|42.90|-78.93
+Fort Frances|8|48.62|-93.40|7
+Fort Garry|2|49.81|-97.18|7
+Fort Langley|1|49.17|-122.58|2
+Fort Macleod||49.72|-113.42|1
+Fort McMurray||56.73|-111.38|1
+Fort Nelson|1|58.81|-122.70|23
+Fort Qu'Appelle|11|50.77|-103.80|5
+Fort Richmond|2|49.79|-97.14|7
+Fort Saskatchewan||53.70|-113.21|1
+Fort Simpson|5|61.86|-121.35|16
+Fort Smith|5|60.00|-111.89|1
+Fort St. James|1|54.46|-124.26|2
+Fort St. John|1|56.25|-120.85|14
+Fortune|4|47.07|-55.83|6
+Fort William|4|47.57|-52.70|6
+Fossambault-sur-le-Lac|10|46.88|-71.62
+Fox Creek||54.40|-116.80|1
+Foxtrap|4|47.51|-52.98|6
+Franklin|10|45.03|-73.92
+Fraser||53.61|-113.37|1
+Fraser Heights|1|49.20|-122.78|2
+Fredericton|3|45.95|-66.67|4
+Fredericton Northside|3|45.98|-66.64|4
+French Creek|1|49.34|-124.36|2
+Fruitvale|1|49.12|-117.55|12
+Fulton Place||53.55|-113.42|1
+Fundy Albert|3|45.80|-64.66|3
+Fundy Bay|3|44.74|-66.76|4
+Fundy Heights|3|45.25|-66.07|4
+Fundy Shores|3|45.17|-66.39|4
+Fundy-St. Martins|3|45.41|-65.44|4
+Gabriola|1|49.17|-123.85|2
+Galt|8|43.36|-80.31
+Gambo|4|48.78|-54.21|6
+Gamèti|5|64.11|-117.35|1
+Gananoque|8|44.33|-76.17
+Gander|4|48.96|-54.62|6
+Ganges|1|48.85|-123.50|2
+Garden City|1|49.17|-123.12|2
+Garden Creek|3|45.96|-66.71|4
+Garden Village|1|49.23|-123.00|2
+Gardiners/Meadowbrook|8|44.25|-76.56
+Gariepy||53.49|-113.62|1
+Garneau||53.52|-113.51|1
+Garrison Green||51.00|-114.12|1
+Garrison Woods||51.01|-114.11|1
+Gaspé|10|48.83|-64.48
+Gastown|1|49.29|-123.11|2
+Gatineau|10|45.48|-75.70
+Gellatly|1|49.82|-119.62|2
+Gentilly|10|46.40|-72.27
+Georgestown|4|47.57|-52.72|6
+Georgetown|8|43.65|-79.92
+Geraldton|8|49.73|-86.95
+Gibbons||53.83|-113.34|1
+Gibsons|1|49.40|-123.51|2
+Gillam|2|56.35|-94.71|7
+Gimli|2|50.63|-96.99|7
+Gjoa Haven|7|68.63|-95.88|17
+Glace Bay|6|46.20|-59.96|8
+Gladmer Park|11|50.44|-104.60|5
+Glamorgan||51.02|-114.15|1
+Glastonbury||53.50|-113.67|1
+Glenayre|1|49.27|-122.88|2
+Glenbrook||51.03|-114.15|1
+Glenbrooke North|1|49.22|-122.92|2
+Glen Cairn|3|46.12|-64.85|4
+Glen Cairn|8|45.29|-75.88
+Glencoe|8|42.75|-81.72
+Glendale||51.03|-114.14|1
+Glendale|4|47.51|-52.82|6
+Glenfield-Jane Heights|8|43.75|-79.51
+Glengarry||53.60|-113.48|1
+Glen Moir|6|44.72|-63.68|3
+Glenmore|1|49.36|-123.12|2
+Glenora||53.55|-113.55|1
+Glenridge Crescent|4|47.58|-52.71|6
+Glenrosa|1|49.85|-119.67|2
+Glenwood||53.54|-113.60|1
+Glenwood|1|49.27|-122.78|2
+Gloucester|8|45.35|-75.63
+Glovertown|4|48.68|-54.03|6
+Godefroy|10|51.75|-68.08
+Goderich|8|43.74|-81.71
+Godmanchester|10|45.13|-74.17
+Gold Bar||53.55|-113.41|1
+Golden|1|51.30|-116.97|1
+Golden|8|51.06|-93.74|7
+Golden Village|1|49.19|-123.13|2
+Gold River|1|49.78|-126.05|2
+Gonzales|1|48.42|-123.33|2
+Gordon Head|1|48.48|-123.32|2
+Gore|10|45.77|-74.25
+Goulds|4|47.46|-52.78|6
+Government Road|1|49.25|-122.94|2
+Gracefield|10|46.10|-76.05
+Granby|10|45.40|-72.73
+Grand Bank|4|47.10|-55.77|6
+Grand Bay-Westfield (Kings County)|3|45.34|-66.25|4
+Grand Bend|8|43.32|-81.75
+Grand-Bouctouche|3|46.49|-64.71|4
+Grand Centre||54.42|-110.21|5
+Grande Cache||53.88|-119.14|1
+Grande-Digue|3|46.30|-64.57|3
+Grande Prairie||55.17|-118.80|1
+Grande-Riviere|10|48.40|-64.50|4
+Grande-Vallée|10|49.22|-65.13
+Grand Falls|3|47.05|-67.74|4
+Grand Falls-Windsor|4|48.93|-55.66|6
+Grand Forks|1|49.03|-118.44|2
+Grand Lake|3|46.11|-65.96|4
+Grand Manan|3|44.70|-66.82|4
+Grand River North|8|43.46|-80.43
+Grand River South|8|43.45|-80.40
+Grandview-Woodlands|1|49.28|-123.07|2
+Granville||53.50|-113.68|1
+Gravelbourg|11|49.88|-106.55|5
+Gravenhurst|8|44.92|-79.37
+Greater Lakeburn|3|46.08|-64.67|3
+Greater Napanee|8|44.25|-76.95
+Greater Sudbury|8|46.49|-80.99
+Greektown|1|49.26|-123.18|2
+Greely|8|45.26|-75.56
+Green Acres|6|44.59|-63.60|3
+Greendale|1|49.12|-122.05|2
+Greendale|3|45.25|-66.10|4
+Greenfield||53.47|-113.53|1
+Greenfield Park|10|45.49|-73.46
+Greenough|6|44.69|-63.51|3
+Greenstone|8|49.73|-87.17
+Greenview (Calgary)||51.10|-114.06|1
+Greenview (Edmonton)||53.47|-113.42|1
+Greenway-Chaplin|8|43.38|-80.31
+Greenwood|6|44.97|-64.93|3
+Greenwood-Coxwell|8|43.68|-79.33
+Greenwood/St. Lawrence South|8|44.27|-76.44
+Grenville Park|8|44.24|-76.53
+Greystone Heights|11|52.12|-106.61|5
+Griesbach||53.61|-113.50|1
+Grimsby|8|43.20|-79.57
+Grimshaw||56.18|-117.60|1
+Grindrod|1|50.63|-119.12|2
+Grosvenor Park|11|52.12|-106.63|5
+Grousewoods|1|49.36|-123.10|2
+Grovenor||53.55|-113.57|1
+Grunthal|2|49.41|-96.86|7
+Guelph|8|43.55|-80.26
+Guildford|1|49.19|-122.80|2
+Guildwood|8|43.75|-79.19
+Gunningsville|3|46.07|-64.77|4
+Haddow||53.46|-113.60|1
+Haileybury|8|47.45|-79.64
+Hairsine||53.60|-113.39|1
+Halfmoon Bay|1|49.51|-123.91|2
+Haliburton Village|8|45.05|-78.51
+Halifax|6|44.64|-63.58|3
+Halifax North End|6|44.67|-63.61|3
+Halifax South End|6|44.63|-63.58|3
+Halifax West End|6|44.65|-63.62|3
+Halton Hills|8|43.64|-79.93
+Hamilton|1|49.17|-122.97|2
+Hamilton|8|43.25|-79.85
+Hammond|1|49.22|-122.65|2
+Hammonds Plains|6|44.73|-63.78|3
+Hampstead|10|45.48|-73.65
+Hampton|3|45.53|-65.85|4
+Hamptons||51.14|-114.15|1
+Hampton Village|11|52.15|-106.72|5
+Hanceville|1|51.92|-123.04|2
+Handsworth|1|49.35|-123.10|2
+Haney|1|49.22|-122.60|2
+Hanna||51.63|-111.90|1
+Hanover|8|44.15|-81.03
+Hantsport|6|45.07|-64.18|3
+Hanwell|3|45.88|-66.77|4
+Happy Valley-Goose Bay|4|53.30|-60.33|13
+Harbour Breton|4|47.48|-55.80|6
+Harbour Chines|1|49.27|-122.85|2
+Harbour Grace|4|47.69|-53.23|6
+Harbour Landing|11|50.41|-104.65|5
+Harbour Main-Chapel's Cove-Lakeview|4|47.42|-53.16|6
+Harbourview|6|44.68|-63.59|3
+Harbour Village|1|49.27|-122.82|2
+Harewood|1|49.15|-123.95|2
+Harrison Hot Springs|1|49.30|-121.79|2
+Harriston|8|43.91|-80.87
+Harrisville|3|46.12|-64.72|4
+Harrow|8|42.03|-82.92
+Harvest Hills||51.15|-114.05|1
+Hastings-Sunrise|1|49.28|-123.03|2
+Hatzic|1|49.15|-122.25|2
+Haultain|11|52.11|-106.65|5
+Hauterive|10|49.20|-68.26
+Hautes-Terres|3|47.63|-65.09|4
+Haut-Madawaska|3|47.26|-68.64|11
+Havre-Saint-Pierre|10|50.24|-63.60
+Hawkesbury|8|45.60|-74.62
+Hawkwood||51.13|-114.17|1
+Hayes Subdivision|6|45.06|-64.59|3
+Hay River|5|60.82|-115.80|1
+Haysboro||50.97|-114.08|1
+Hazeldean||53.50|-113.48|1
+Headingley|2|49.88|-97.41|7
+Hearst|8|49.68|-83.67
+Hébertville-Station|10|48.45|-71.66
+Heidelberg|8|43.52|-80.62
+Henderson|8|44.22|-76.58
+Henderson Estates||53.47|-113.60|1
+Henry Farm|8|43.77|-79.35
+Henryville|10|45.13|-73.18
+Hensall|8|43.43|-81.50
+Heritage|11|50.45|-104.60|5
+Heritage Mountain|1|49.29|-122.83|2
+Heritage Park|8|43.46|-80.44
+Heritage Pointe||50.84|-114.00|1
+Heron Bay|3|48.02|-66.40
+Hérouxville|10|46.67|-72.63
+Herring Cove|6|44.57|-63.57|3
+Hespeler|8|43.43|-80.32
+Hidden Valley||51.15|-114.11|1
+Highfield Park|6|44.69|-63.59|3
+Highland Creek|8|43.79|-79.18
+Highland Park||51.08|-114.07|1
+Highlands||53.57|-113.43|1
+Highlands (Capital Regional District)|1|48.52|-123.50|2
+Highlands (Metro Vancouver Regional District)|1|49.34|-123.10|2
+Highland West|8|43.43|-80.54
+High Level||58.52|-117.14|1
+High Park||53.55|-113.58|1
+High Park North|8|43.66|-79.47
+High Park-Swansea|8|43.65|-79.47
+High Prairie||55.43|-116.49|1
+High River||50.58|-113.87|1
+Highway 11|1|49.04|-122.28|2
+Highwood||51.09|-114.08|1
+Hildegarde|3|46.12|-64.85|4
+Hillcrest Village|8|43.80|-79.35
+Hillhurst||51.05|-114.09|1
+Hillsborough|3|45.92|-64.66|3
+Hillsborough Park|9|46.27|-63.11|3
+Hillsdale|11|50.42|-104.61|5
+Hillside-Quadra|1|48.44|-123.36|2
+Hillview||53.47|-113.43|1
+Hinton||53.40|-117.59|1
+Hintonburg|8|45.40|-75.73
+Historic Downtown|1|49.05|-122.29|2
+Hockaday|1|49.30|-122.77|2
+Hodgson||53.46|-113.56|1
+Holiday Park|11|52.11|-106.70|5
+Hollick-Kenyon||53.62|-113.42|1
+Holliston|11|52.11|-106.63|5
+Holmwood|11|52.12|-106.54|5
+Holyrood||53.53|-113.45|1
+Holyrood|4|47.38|-53.13|6
+Homesteader||53.58|-113.40|1
+Hope|1|49.38|-121.44|2
+Hornby Island|1|49.53|-124.67|2
+Hornepayne|8|49.21|-84.78
+Horseshoe Bay|1|49.37|-123.27|2
+Hounsfield Heights/Briar Hill||51.06|-114.11|1
+Houston|1|54.40|-126.67|2
+Howie Centre|6|46.08|-60.27|8
+Hubley|6|44.67|-63.82|3
+Hudson||53.61|-113.55|1
+Hudson|10|45.45|-74.15
+Hudson Bay|11|52.85|-102.38|5
+Hudson Bay Park|11|52.15|-106.69|5
+Hull|10|45.43|-75.71
+Humber Arm South|4|49.01|-58.13|6
+Humber Heights-Westmount|8|43.69|-79.52
+Humbermede|8|43.75|-79.54
+Humber Summit|8|43.76|-79.58
+Humboldt|11|52.20|-105.13|5
+Humewood-Cedarvale|8|43.69|-79.43
+Humphrey|3|46.12|-64.78|4
+Humphreys Mills|3|46.11|-64.76|4
+Huntingdon|1|49.01|-122.26|12
+Huntingdon|10|45.08|-74.17
+Huntington Hills||51.12|-114.07|1
+Huntsville|8|45.33|-79.22
+Huron East|8|43.62|-81.30
+Huron Park|8|43.40|-80.48
+Idlewood|8|43.45|-80.43
+Idylwylde||53.52|-113.45|1
+Igloolik|7|69.38|-81.80|10
+Ignace|8|49.42|-91.66|7
+Ilderton|8|43.08|-81.38
+Île-de-Lamèque|3|47.85|-64.60|4
+Ile des Chênes|2|49.71|-96.99|7
+Ile-des-Soeurs|10|45.46|-73.55
+Imperoyal|6|44.64|-63.53|3
+Indian Head|11|50.53|-103.67|5
+Indian River|1|49.32|-122.96|2
+Indiantown|3|45.28|-66.08|4
+Ingersoll|8|43.03|-80.88
+Inglewood (Calgary)||51.04|-114.02|1
+Inglewood (Edmonton)||53.56|-113.54|1
+Ingonish|6|46.70|-60.37|8
+Inlet Centre|1|49.28|-122.85|2
+Inner Harbour|8|44.24|-76.48
+Innisfail||52.03|-113.95|1
+Innisfil|8|44.30|-79.65
+Intercity|8|48.41|-89.25
+Inukjuak|10|58.45|-78.10
+Inuvik|5|68.36|-133.73|16
+Invermere|1|50.52|-116.04|1
+Inverness|6|46.23|-61.30|8
+Ionview|8|43.74|-79.27
+Iqaluit|7|63.75|-68.52|10
+Irishtown-Summerside|4|48.98|-57.98|6
+Ironwood|1|49.13|-123.10|2
+Iroquois Falls|8|48.77|-80.68
+Irricana||51.32|-113.60|1
+Island View Heights|3|45.23|-66.13|4
+Islington-City Centre West|8|43.63|-79.54
+Jackson Heights||53.48|-113.41|1
+James Bay|1|48.42|-123.38|2
+Jameswood|2|49.89|-97.25|7
+Jamieson Place||53.49|-113.65|1
+Jarvis|8|42.89|-80.11
+Jasper||52.88|-118.08|1
+Jasper Park||53.52|-113.58|1
+Jasper Park Lodge||52.89|-118.06|1
+Joliette|10|46.02|-73.42
+Jonquière|10|48.42|-71.25
+Jubilee|1|48.43|-123.33|2
+Junction Area|8|43.67|-79.47
+Juniper Ridge|1|50.67|-120.25|2
+Kahnawake|10|45.41|-73.68
+Kaleden|1|49.40|-119.60|2
+Kameyosek||53.46|-113.44|1
+Kamloops|1|50.67|-120.32|2
+Kamsack|11|51.57|-101.90|5
+Kanata|8|45.30|-75.92
+Kanata-Lakes|8|45.32|-75.92
+Kapuskasing|8|49.42|-82.43
+Karwood Estates|4|47.53|-52.85|6
+Kashechewan|8|52.29|-81.64
+Kaslo|1|49.92|-116.92|2
+Kearney Lake|6|44.69|-63.68|3
+Keating|1|48.57|-123.40|2
+Kedgwick|3|47.64|-67.34|4
+Keelesdale-Eglinton West|8|43.69|-79.47
+Keheewin||53.45|-113.50|1
+Keith-Lynn|1|49.32|-123.07|2
+Kelligrews|4|47.50|-53.01|6
+Kelowna|1|49.88|-119.49|2
+Kelvin|1|49.22|-122.93|2
+Kelvin Grove||50.99|-114.09|1
+Kenilworth||53.52|-113.43|1
+Kenmount Terrace|4|47.55|-52.79|6
+Kennedy Park|8|43.72|-79.26
+Kenora|8|49.77|-94.49|7
+Kensington||53.60|-113.53|1
+Kensington|9|46.43|-63.65|3
+Kensington|11|52.13|-106.76|5
+Kensington-Cedar Cottage|1|49.25|-123.07|2
+Kensington-Chinatown|8|43.65|-79.40
+Kentville|6|45.08|-64.50|3
+Keremeos|1|49.20|-119.84|12
+Kernohan||53.59|-113.38|1
+Kerrisdale|1|49.23|-123.16|2
+Kerrobert|11|51.92|-109.13|9
+Keswick|8|44.25|-79.47
+Keswick Ridge|3|46.00|-66.88|4
+Keystone Village|6|44.71|-63.54|3
+Kilbride|4|47.51|-52.76|6
+Kildare||53.60|-113.46|1
+Kilkenny||53.61|-113.45|1
+Killam||52.78|-111.85|1
+Killarney (Calgary)||51.03|-114.14|1
+Killarney (Edmonton)||53.59|-113.48|1
+Killarney|1|49.23|-123.04|2
+Killarney|2|49.18|-99.66|7
+Kimberley|1|49.67|-115.98|1
+Kincardine|8|44.18|-81.63
+Kincora||51.16|-114.13|1
+Kindersley|11|51.47|-109.17|9
+King|8|43.97|-79.59
+King City|8|43.93|-79.53
+King East|8|43.44|-80.47
+King Edward|2|49.88|-97.21|7
+King Edward Park||53.52|-113.46|1
+King George|11|52.12|-106.69|5
+Kingsclear|3|45.88|-66.91|4
+Kingscourt|8|44.25|-76.50
+Kingsey Falls|10|45.85|-72.07
+Kingsland||50.99|-114.08|1
+Kingston|6|44.99|-64.94|3
+Kingston|8|44.23|-76.48
+Kingsview Village-The Westway|8|43.70|-79.55
+Kingsville|8|42.10|-82.73
+Kingsway-Beresford|1|49.22|-122.96|2
+Kingsway South|8|43.65|-79.51
+King William Estates|4|47.61|-52.70|6
+Kiniski Gardens||53.48|-113.40|1
+Kinngait|7|64.23|-76.54|10
+Kippens|4|48.55|-58.63|6
+Kirkland|10|45.45|-73.87
+Kirkland Lake|8|48.14|-80.04
+Kirkness||53.61|-113.39|1
+Kirkstone|1|49.33|-123.04|2
+Kitchener|8|43.43|-80.51
+Kitimat|1|54.05|-128.65|2
+Kitsilano|1|49.27|-123.17|2
+Kits Point|1|49.27|-123.15|2
+Klarvatten||53.63|-113.47|1
+Koksilah|1|48.77|-123.68|2
+Kugluktuk|7|67.83|-115.10|17
+Kuujjuaq|10|58.11|-68.40
+La Baie|10|48.34|-70.89
+Labelle|10|46.28|-74.73
+Labrador City|4|52.95|-66.91|13
+Labrecque|10|48.67|-71.53
+La Broquerie|2|49.52|-96.50|7
+Lac-Alouette|10|45.82|-73.96
+Lac-au-Saumon|10|48.42|-67.35
+Lac-Brome|10|45.22|-72.52
+Lac-Connelly|10|45.90|-73.97
+Lac-des-Aigles|10|47.99|-68.68
+Lac du Bonnet|2|50.25|-96.06|7
+Lachute|10|45.65|-74.33
+La Cité-Limoilou|10|46.83|-71.23
+Lac La Biche||54.77|-111.97|1
+Lac-Lapierre|10|45.90|-73.77
+Lac-Mégantic|10|45.58|-70.88
+Lacolle|10|45.08|-73.37
+Lacombe||52.47|-113.74|1
+La Conception|10|46.15|-74.70
+La Crête||58.18|-116.40|1
+Lac-Simon|10|46.16|-74.74
+Ladner|1|49.09|-123.08|2
+Ladysmith|1|48.99|-123.82|2
+Laflèche|10|45.50|-73.47
+Lago Lindo||53.64|-113.48|1
+La Guadeloupe|10|45.96|-70.94
+La Haute-Saint-Charles|10|46.89|-71.37
+Lake Bonavista||50.94|-114.05|1
+Lakeburn|3|46.10|-64.68|3
+Lake Country|1|50.01|-119.40|2
+Lake Cowichan|1|48.82|-124.05|2
+Lake Echo|6|44.73|-63.38|3
+Lakefield|8|44.43|-78.27
+Lakeland Ridges|3|45.97|-67.49|4
+Lakeridge|11|52.09|-106.58|5
+Lakeshore North-Conservation|8|43.50|-80.56
+Lakeshore Village|8|43.49|-80.55
+Lakeview||51.00|-114.12|1
+Lakeview (Regina)|11|50.43|-104.62|5
+Lakeview (Saskatoon)|11|52.10|-106.60|5
+Lakeview Heights|1|49.87|-119.53|2
+Lakewood|11|52.11|-106.59|5
+Lakewood Urban Centre|11|52.10|-106.57|5
+La Malbaie|10|47.65|-70.15
+Lambton Baby Point|8|43.66|-79.50
+Lambton Shores|8|43.17|-81.93
+Lamèque|3|47.79|-64.65|4
+La Minerve|10|46.25|-74.93
+Lamont||53.77|-112.80|1
+L'Amoreaux|8|43.80|-79.31
+Lancaster|3|45.24|-66.14|4
+Lancaster Ridge|6|44.69|-63.57|3
+L'Ancienne-Lorette|10|46.79|-71.35
+Landmark|2|49.67|-96.82|7
+Langdale|1|49.43|-123.48|2
+L'Ange-Gardien|10|46.92|-71.08
+Langenburg|11|50.85|-101.72|5
+Langford|1|48.45|-123.50|2
+Langham|11|52.36|-106.96|9
+Langley|1|49.10|-122.66|2
+Lang's Farm|8|43.40|-80.34
+Lanigan|11|51.85|-105.03|5
+Lanoraie|10|45.97|-73.22
+Lansdowne||53.49|-113.55|1
+Lansing-Westgate|8|43.75|-79.42
+Lantz|6|44.98|-63.48|3
+Lantzville|1|49.25|-124.08|2
+La Perle||53.54|-113.64|1
+La Pocatière|10|47.37|-70.03
+Lappe|8|48.57|-89.35
+La Prairie|10|45.42|-73.50
+Larkspur||53.48|-113.38|1
+La Ronge|11|55.10|-105.28|5
+LaSalle|8|42.24|-83.06
+La Sarre|10|48.80|-79.20
+L'Ascension-de-Notre-Seigneur|10|48.68|-71.67
+L'Assomption|10|45.82|-73.43
+La Tuque|10|47.43|-72.78
+Lauderdale||53.59|-113.50|1
+Laurel||53.45|-113.38|1
+Laurelwood|8|43.47|-80.58
+Laurentian Hills|8|43.42|-80.49
+Laurentides|10|47.13|-72.28
+Laurier Heights||53.52|-113.57|1
+Laurierville|10|46.30|-71.66
+Laval|10|45.57|-73.69
+Laval-des-Rapides|10|45.56|-73.70
+Lavaltrie|10|45.88|-73.28
+Lawrence Park North|8|43.73|-79.40
+Lawrence Park South|8|43.72|-79.41
+Lawrencetown|6|44.66|-63.37|3
+Lawson|11|52.16|-106.64|5
+Lawson Heights|11|52.17|-106.62|5
+Lawson Heights Urban Centre|11|52.17|-106.63|5
+Leamington|8|42.05|-82.60
+Leaside-Bennington|8|43.70|-79.37
+Lebel-sur-Quévillon|10|49.05|-76.98
+Le Bic|10|48.38|-68.69
+Leblanc|10|48.27|-74.35
+Leduc||53.27|-113.55|1
+Lee Ridge||53.47|-113.45|1
+Legacy||50.86|-114.00|1
+Leger||53.46|-113.58|1
+Lemoine Point|8|44.23|-76.60
+Le Moyne|10|45.50|-73.49
+Lendrum Place||53.49|-113.52|1
+L'Épiphanie|10|45.85|-73.48
+Le Plateau|10|45.44|-75.78
+Le Plateau-Mont-Royal|10|45.53|-73.58
+Les Cèdres|10|45.31|-74.06
+Les Coteaux|10|45.28|-74.23
+Les Escoumins|10|48.35|-69.41
+Les Rivières|10|46.82|-71.27
+Le Sud-Ouest|10|45.47|-73.59
+Lethbridge||49.70|-112.82|1
+Le Vieux-Longueuil|10|45.54|-73.51
+Lévis|10|46.80|-71.18
+Lewis Point|9|46.25|-63.16|3
+Lewisporte|4|49.24|-55.06|6
+Lewisville|3|46.10|-64.75|4
+Lexington|8|43.50|-80.49
+L'Île-Bizard–Sainte-Geneviève|10|45.49|-73.90
+L'Île-Perrot|10|45.38|-73.95
+Lillooet|1|50.69|-121.94|2
+Limoges|8|45.33|-75.25
+Lincoln|3|45.90|-66.58|4
+Lincoln|8|43.50|-80.51
+Lincoln Heights|3|45.91|-66.59|4
+Lincoln Park||51.00|-114.13|1
+Lincoln Park|1|49.28|-122.75|2
+Linden Ridge|2|49.82|-97.19|7
+Lindsay|8|44.35|-78.73
+Linière|10|46.00|-70.42
+Lions Bay|1|49.45|-123.24|2
+Lions Gate|1|49.33|-123.12|2
+L'Isle-aux-Coudres|10|47.37|-70.40
+L'Islet-sur-Mer|10|47.13|-70.37
+L'Isle-Verte|10|48.01|-69.34
+Listowel|8|43.73|-80.95
+Little Canada|4|47.60|-52.72|6
+Little Current|8|45.98|-81.92
+Little Mountain|1|49.18|-121.92|2
+Little Portugal|8|43.65|-79.43
+Little's Corners|8|43.34|-80.28
+Lively|8|46.43|-81.15
+Liverpool|6|44.04|-64.72|3
+Lloydminster||53.27|-110.02|1
+Lochdale|1|49.27|-122.96|2
+Logan Lake|1|50.49|-120.81|2
+Logy Bay-Middle Cove-Outer Cove|4|47.63|-52.68|6
+London|8|42.98|-81.23
+Long Branch|8|43.59|-79.53
+Longlac|8|49.78|-86.53
+Long Pond|4|47.51|-52.97|6
+Longueuil|10|45.52|-73.47
+Lorelei||53.62|-113.50|1
+Lorette|2|49.74|-96.87|7
+L'Orignal|8|45.62|-74.69
+Lorraine|10|45.68|-73.79
+Lougheed|1|49.25|-122.89|2
+Louisbourg|6|45.92|-59.97|8
+Louisdale|6|45.61|-61.07|8
+Louiseville|10|46.26|-72.94
+Lower Cowan Heights|4|47.53|-52.77|6
+Lower Doon|8|43.39|-80.41
+Lower Economy|6|45.40|-63.99|3
+Lower Lonsdale|1|49.31|-123.07|2
+Lower Mount Royal||51.04|-114.09|1
+Lower Sackville|6|44.78|-63.68|3
+Lowertown|8|45.43|-75.69
+Lower West Lynn|1|49.32|-123.05|2
+Lucan|8|43.18|-81.40
+Luceville|10|48.54|-68.40
+Lucknow|8|43.96|-81.51
+Lumby|1|50.25|-118.97|2
+Lumsden|11|50.65|-104.87|5
+Lunenburg|6|44.38|-64.32|3
+Lutes Mountain|3|46.15|-64.91|4
+Lymburn||53.51|-113.64|1
+Lyndhurst|1|49.27|-122.90|2
+Lynn Canyon|1|49.34|-123.02|2
+Lynnmour|1|49.32|-123.03|2
+Lynnwood||53.52|-113.58|1
+Mabou|6|46.07|-61.38|8
+Macamic|10|48.75|-79.00
+MacEwan (Calgary)||51.14|-114.11|1
+MacEwan (Edmonton)||53.43|-113.53|1
+Mackenzie|1|55.34|-123.09|2
+Macklin|11|52.33|-109.93|9
+Mactaggart||53.44|-113.56|1
+Madeira Park|1|49.62|-124.02|2
+Madoc|8|44.51|-77.47
+Magnetic Hill|3|46.13|-64.89|4
+Magog|10|45.27|-72.15
+Magrath||49.42|-112.87|1
+Magrath Heights||53.45|-113.56|1
+Mahogany||50.90|-113.92|1
+Mahone Bay|6|44.45|-64.38|3
+Maillardville|1|49.24|-122.87|2
+Malartic|10|48.14|-78.13
+Maliotenam|10|50.21|-66.18
+Malmo Plains||53.48|-113.53|1
+Malvern|8|43.81|-79.22
+Manawan|10|47.22|-74.39
+Mandeville|10|46.37|-73.35
+Manitouwadge|8|49.12|-85.84
+Maniwaki|10|46.38|-75.97
+Manners Sutton|3|45.69|-67.04|4
+Mannheim|8|43.40|-80.55
+Manning||56.92|-117.63|1
+Manor Park|6|44.67|-63.55|3
+Manuels|4|47.52|-52.94|6
+Maple Bay|1|48.82|-123.62|2
+Maple Creek|11|49.91|-109.48|9
+Maple Hills|3|46.21|-64.87|4
+Maple Leaf|8|43.72|-79.48
+Maple Ridge (Calgary)||50.96|-114.04|1
+Maple Ridge (Edmonton)||53.50|-113.36|1
+Maple Ridge|1|49.22|-122.60|2
+Maplewood|1|49.30|-123.01|2
+Maria|10|48.17|-65.99
+Marieville|10|45.43|-73.17
+Marion Bridge|6|45.98|-60.21|8
+Markdale|8|44.32|-80.65
+Markers Acres|8|44.27|-76.48
+Markham|8|43.87|-79.27
+Markland Wood|8|43.63|-79.58
+Markstay-Warren|8|46.47|-80.48
+Marlborough||51.06|-113.97|1
+Marlborough|1|49.23|-122.99|2
+Marlborough Park||51.06|-113.94|1
+Marmora|8|44.48|-77.68
+Marpole|1|49.21|-123.13|2
+Marpole South|1|49.21|-123.13|2
+Marshall-McCallum|1|49.04|-122.30|2
+Martensville|11|52.28|-106.67|5
+Martindale||51.12|-113.96|1
+Mary Hill|1|49.23|-122.78|2
+Marystown|4|47.17|-55.15|6
+Marysville|3|45.98|-66.58|4
+Mascouche|10|45.75|-73.60
+Maskinongé|10|46.23|-73.02
+Massey Drive|4|48.93|-57.90|6
+Massey Place|11|52.14|-106.72|5
+Matagami|10|49.76|-77.63
+Matane|10|48.83|-67.52
+Mattawa|8|46.32|-78.70
+Matt Berry||53.62|-113.44|1
+Maugerville|3|45.87|-66.45|4
+Maybank|2|49.84|-97.16|7
+Mayerthorpe||53.95|-115.14|1
+Mayfield||53.55|-113.60|1
+Mayland Heights||51.06|-114.01|1
+Mayliewan||53.62|-113.46|1
+Maywood|1|49.22|-123.01|2
+McAdam|3|45.59|-67.31|4
+McAllister|3|45.31|-66.02|4
+McCauley||53.56|-113.48|1
+McEwen|3|46.15|-64.79|4
+McGregor|8|42.15|-82.97
+McKee|1|49.06|-122.24|2
+McKenzie Lake||50.91|-113.98|1
+McKenzie Towne||50.91|-113.97|1
+McKernan||53.51|-113.52|1
+McLennan|1|49.16|-123.10|2
+McLeod||53.61|-113.43|1
+McMasterville|10|45.55|-73.27
+McMillan|1|49.04|-122.27|2
+McNab|11|50.45|-104.66|5
+McQueen||53.55|-113.58|1
+Meadowbrook|1|49.27|-122.78|2
+Meadowgreen|11|52.12|-106.71|5
+Meadow Lake|11|54.13|-108.43|9
+Meadowlark Park||53.53|-113.60|1
+Meaford|8|44.61|-80.61
+Medicine Hat||50.04|-110.68|1
+Melfort|11|52.87|-104.62|5
+Melita|2|49.27|-101.00|7
+Melocheville|10|45.32|-73.94
+Melville|11|50.92|-102.80|5
+Melville Cove|6|44.63|-63.61|3
+Membertou|6|46.12|-60.19|8
+Memorial University of Newfoundland|4|47.57|-52.73|6
+Memramcook|3|46.00|-64.55|3
+Menisa||53.44|-113.45|1
+Mercier|10|45.31|-73.74
+Mercier–Hochelaga-Maisonneuve|10|45.57|-73.55
+Merritt|1|50.11|-120.79|2
+Métabetchouan|10|48.37|-72.02
+Metabetchouan-Lac-a-la-Croix|10|48.41|-71.78
+Metcalfe|8|45.23|-75.47
+Metchosin|1|48.38|-123.54|2
+Metrotown|1|49.23|-123.00|2
+Meyokumin||53.45|-113.43|1
+Meyonohk||53.46|-113.46|1
+Michaels Park||53.48|-113.45|1
+Micmac Village|6|44.68|-63.56|3
+Middlegate|1|49.22|-122.95|2
+Middle Sackville|6|44.82|-63.72|3
+Middleton (Annapolis County)|6|44.94|-65.07|3
+Middleton (Colchester)|6|45.72|-63.18|3
+Midland|8|44.75|-79.88
+Midnapore||50.92|-114.06|1
+Mildmay|8|44.04|-81.12
+Mile End|10|45.52|-73.60
+Mile Square|8|44.24|-76.62
+Milford|3|45.27|-66.11|4
+Milford Station|6|45.04|-63.44|3
+Mill Bay|1|48.65|-123.55|2
+Millbrook|8|44.15|-78.45
+Mill Courtland Woodside Park|8|43.44|-80.48
+Miller||53.61|-113.41|1
+Millet||53.09|-113.47|1
+Millidgeville|3|45.30|-66.10|4
+Milliken|8|43.82|-79.30
+Millrise||50.92|-114.08|1
+Millview|6|44.71|-63.67|3
+Mill Woods Town Centre||53.46|-113.43|1
+Milton|8|43.52|-79.88
+Milton-Parc|10|45.51|-73.57
+Mimico|8|43.62|-79.51
+Minchau||53.47|-113.41|1
+Mineville|6|44.69|-63.37|3
+Minnedosa|2|50.25|-99.84|7
+Minto|3|46.08|-66.06|4
+Mirabel|10|45.65|-74.08
+Miramichi|3|47.03|-65.50|4
+Miramichi River Valley|3|46.61|-65.90|4
+Mission||51.03|-114.07|1
+Mission|1|49.13|-122.30|2
+Mississauga|8|43.58|-79.66
+Mississauga Beach|8|43.26|-79.09|11
+Mississippi Mills|8|45.23|-76.20
+Mistissini|10|50.42|-73.87
+Moncton|3|46.09|-64.80|4
+Montague|9|46.17|-62.65|3
+Montcalm|2|49.81|-97.15|7
+Mont-Carmel|10|47.44|-69.86
+Montebello|6|44.70|-63.54|3
+Monterey Park||51.08|-113.93|1
+Montgomery||51.08|-114.16|1
+Montgomery Place|11|52.11|-106.73|5
+Mont-Joli|10|48.58|-68.19
+Mont-Laurier|10|46.55|-75.50
+Montmagny|10|46.98|-70.55
+Montréal|10|45.51|-73.59
+Montréal-Est|10|45.63|-73.51
+Montréal-Nord|10|45.60|-73.63
+Montréal-Ouest|10|45.45|-73.65
+Montrose||53.58|-113.44|1
+Mont-Royal|10|45.52|-73.65
+Mont-Saint-Grégoire|10|45.33|-73.17
+Mont-Saint-Hilaire|10|45.57|-73.19
+Mont-Tremblant|10|46.21|-74.58
+Moose Factory|8|51.27|-80.62|10
+Moose Jaw|11|50.40|-105.53|5
+Moose Lake|2|49.21|-95.31|7
+Moosomin|11|50.14|-101.67|5
+Moosonee|8|51.28|-80.63
+Morden|2|49.19|-98.10|7
+Morin-Heights|10|45.90|-74.25
+Morinville||53.80|-113.65|1
+Morley-Buckingham|1|49.23|-122.96|2
+Morningside|8|43.79|-79.21
+Morris|2|49.35|-97.37|7
+Morrisburg|8|44.90|-75.18|11
+Moss Park|8|43.65|-79.37
+Mountain Meadows|1|49.29|-122.82|2
+Mount Albert|8|44.13|-79.32
+Mount Brydges|8|42.90|-81.48
+Mount Cashel|4|47.59|-52.71|6
+Mount Currie|1|50.32|-122.72|2
+Mount Dennis|8|43.69|-79.49
+Mount Forest|8|43.98|-80.72
+Mount Hope Huron Park|8|43.46|-80.50
+Mount Lehman|1|49.12|-122.38|2
+Mount Olive-Silverstone-Jamestown|8|43.75|-79.59
+Mount Pearl|4|47.52|-52.78|6
+Mount Pleasant||51.07|-114.08|1
+Mount Pleasant|1|49.27|-123.10|2
+Mount Pleasant East|8|43.70|-79.38
+Mount Pleasant West|8|43.70|-79.39
+Mount Royal|11|52.14|-106.70|5
+Mount Uniacke|6|44.90|-63.83|3
+Mt. Edward|9|46.26|-63.13|3
+Mt Pleasant|1|49.26|-123.10|2
+Mundy Pond|4|47.55|-52.75|6
+Munster|8|45.16|-75.94
+Murrayville|1|49.08|-122.62|2
+Musqueam|1|49.23|-123.19|2
+Musquodoboit Harbour|6|44.78|-63.15|3
+Nackawic-Millville|3|46.08|-67.23|4
+Nahanni Butte|5|61.03|-123.39|16
+Nain|4|56.54|-61.70|13
+Nakusp|1|50.25|-117.80|2
+Nanaimo|1|49.17|-123.94|2
+Nanoose Bay|1|49.27|-124.19|2
+Nanton||50.35|-113.77|1
+Nantucket|6|44.67|-63.51|3
+Napanee|8|44.25|-76.95
+Napanee Downtown|8|44.25|-76.95
+Napierville|10|45.19|-73.40
+Naramata|1|49.60|-119.59|2
+Nashwaaksis|3|45.98|-66.66|4
+Naujaat|7|66.53|-86.24|15
+Nauwigewauk|3|45.47|-65.90|4
+Neebing|8|48.17|-89.42
+Neepawa|2|50.23|-99.47|7
+Neguac|3|47.25|-65.07|4
+Nelson|1|49.50|-117.29|2
+Nelson-Miramichi|3|46.98|-65.54|4
+Nepean|8|45.34|-75.72
+Neufchâtel-Est–Lebourgneuf|10|46.85|-71.34
+Neuville|10|46.70|-71.58
+New Brighton||50.92|-113.95|1
+New Carlisle|10|48.01|-65.34|4
+Newcastle|3|47.00|-65.57|4
+New Dundee|8|43.35|-80.54
+New Edinburgh|8|45.44|-75.69
+New Glasgow|6|45.58|-62.65|3
+New Hamburg|8|43.38|-80.70
+New Horizons|1|49.28|-122.78|2
+Newmarket|8|44.05|-79.47
+New Maryland|3|45.90|-66.68|4
+New Minas|6|45.07|-64.47|3
+New-Richmond|10|48.16|-65.86
+Newton||53.57|-113.42|1
+Newton|1|49.13|-122.85|2
+Newton|4|47.66|-52.72|6
+Newtonbrook East|8|43.79|-79.41
+Newtonbrook West|8|43.79|-79.43
+New Toronto|8|43.60|-79.51
+Newtown|4|47.51|-52.80|6
+New Victoria|6|46.25|-60.13|8
+New Waterford|6|46.25|-60.08|8
+New Westminster|1|49.21|-122.91|2
+New-Wes-Valley|4|49.15|-53.56|6
+Niagara|8|43.64|-79.41
+Niagara Falls|8|43.10|-79.07
+Niagara-on-the-Lake|8|43.26|-79.09|11
+Nicolet|10|46.23|-72.61
+Nipawin|11|53.37|-104.00|5
+Nipigon|8|49.02|-88.27
+Niverville|2|49.61|-97.04|7
+Nolan Hill||51.18|-114.17|1
+Noonan|3|45.97|-66.53|4
+Norfolk County|8|42.83|-80.38
+Norgate|1|49.32|-123.12|2
+Normandin|10|48.83|-72.53
+Normanview|11|50.48|-104.66|5
+Normanview West|11|50.48|-104.68|5
+Norman Wells|5|65.28|-126.83|16
+North Battleford|11|52.78|-108.30|9
+North Bay|8|46.32|-79.47
+North Central|11|50.46|-104.63|5
+North Cowichan|1|48.84|-123.69|2
+North Delta|1|49.17|-122.92|2
+North Devon|3|45.97|-66.63|4
+Northeast Regina|11|50.48|-104.61|5
+North End|3|45.27|-66.08|4
+North Glenmore||51.00|-114.11|1
+North Glenora||53.55|-113.56|1
+North Hanwell|3|45.96|-66.68|4
+North Haven||51.10|-114.09|1
+North Kamloops|1|50.70|-120.37|2
+Northmount||53.60|-113.48|1
+North Oyster/Yellow Point|1|49.05|-123.83|2
+North Park|1|48.43|-123.35|2
+North Park|11|52.15|-106.65|5
+North Perth|8|43.73|-80.97
+North Riverdale|8|43.67|-79.35
+North Saanich|1|48.67|-123.42|2
+North St.James Town|8|43.67|-79.38
+North Sydney|6|46.21|-60.25|8
+North Vancouver|1|49.32|-123.07|2
+Northward|8|43.47|-80.48
+Northwood|8|48.39|-89.28
+Norton|3|45.64|-65.70|4
+Norway House|2|53.98|-97.83|7
+Norwood|8|44.38|-77.98
+Norwood Queens|1|49.34|-123.08|2
+Notre-Dame-de-Grâce|10|45.48|-73.61
+Notre-Dame-de-l'Île-Perrot|10|45.37|-73.93
+Notre-Dame-de-Lourdes|10|46.10|-73.43
+Notre-Dame-des-Neiges|10|48.10|-69.21
+Notre-Dame-des-Pins|10|46.19|-70.71
+Notre-Dame-des-Prairies|10|46.05|-73.43
+Notre-Dame-du-Lac|10|46.75|-79.05
+Notre-Dame-du-Mont-Carmel (Mauricie)|10|46.49|-72.66
+Notre-Dame-du-Mont-Carmel (Outaouais)|10|46.02|-75.08
+Notre-Dame-du-Portage|10|47.77|-69.61
+Nouvelle-Arcadie|3|46.70|-65.36|4
+Noyan|10|45.07|-73.30
+Nutana|11|52.12|-106.66|5
+Nutana Park|11|52.09|-106.63|5
+Nutana Sector|11|52.10|-106.64|5
+Nutana Urban Centre|11|52.10|-106.61|5
+Oakalla|1|49.23|-122.98|2
+Oak Bay|1|48.45|-123.30|2
+Oaklands|1|48.44|-123.34|2
+Oakmount|6|44.74|-63.65|3
+Oakridge||50.97|-114.13|1
+Oakridge|1|49.23|-123.12|2
+Oakridge|8|43.70|-79.28
+Oakville|8|43.45|-79.68
+Oakwood Village|8|43.68|-79.44
+O'Connor-Parkview|8|43.71|-79.31
+Ogden||50.99|-114.01|1
+Ogilvie Ridge||53.46|-113.56|1
+Ohsweken|8|43.07|-80.12
+Oka|10|45.46|-74.09
+Okanagan Falls|1|49.35|-119.57|2
+Okanagan Mission|1|49.82|-119.48|2
+Okotoks||50.73|-113.98|1
+Old East York|8|43.70|-79.34
+Olds||51.78|-114.10|1
+Old Tuxedo|2|49.87|-97.21|7
+Old West End|4|47.55|-52.73|6
+O'Leary's|4|47.56|-52.77|6
+Oleskiw||53.50|-113.61|1
+Oliver|1|49.18|-119.55|12
+Olympic Village|1|49.27|-123.11|2
+Omemee|8|44.30|-78.56
+Ootischenia|1|49.28|-117.64|2
+Orangeville|8|43.92|-80.10
+Orford|10|45.38|-72.20
+Orillia|8|44.61|-79.42
+Orléans|8|45.46|-75.50
+Ormsby Place||53.50|-113.64|1
+Ormstown|10|45.13|-74.00
+Oromocto|3|45.84|-66.48|4
+Osgoode|8|45.15|-75.60
+Oshawa|8|43.90|-78.85
+Osoyoos|1|49.03|-119.47|12
+Ottawa|8|45.41|-75.70
+Ottawa South|8|45.39|-75.69
+Otterburn Park|10|45.53|-73.22
+Otter Lake|10|45.85|-76.43
+Ottewell||53.53|-113.43|1
+Outlook|11|51.49|-107.06|9
+Outremont|10|45.52|-73.61
+Overbrook|8|45.43|-75.65
+Overlanders||53.58|-113.38|1
+Owen Sound|8|44.57|-80.94
+Oxbow|11|49.23|-102.17|5
+Oxford||53.62|-113.55|1
+Oxford|6|45.73|-63.87|3
+Oxford Heights|1|49.28|-122.76|2
+Oxford House|2|54.95|-95.27|7
+Oyster River|1|49.87|-125.13|2
+Ozerna||53.62|-113.45|1
+Pacific Heights|11|52.13|-106.74|5
+Paisley|8|44.31|-81.27
+Palliser||50.96|-114.11|1
+Palmerston-Little Italy|8|43.66|-79.42
+Pangnirtung|7|66.15|-65.70|10
+Panorama Hills||51.15|-114.08|1
+Paper Mill Lake|6|44.71|-63.68|3
+Papineauville|10|45.62|-75.02
+Paradise|4|47.53|-52.88|6
+Parc-Boutin|10|45.29|-73.26
+Parc-Extension|10|45.53|-73.63
+Parc La Salle|2|49.77|-97.16|7
+Paris|8|43.20|-80.38
+Parkallen||53.50|-113.52|1
+Parkdale (Calgary)||51.06|-114.14|1
+Parkdale (Edmonton)||53.57|-113.47|1
+Parkdale|8|48.39|-89.31
+Parkdale|9|46.25|-63.12|3
+Parkhill||51.02|-114.07|1
+Parkhill|8|43.16|-81.68
+Parkland||50.91|-114.02|1
+Parkridge|11|52.12|-106.75|5
+Parksville|1|49.32|-124.32|2
+Parkton|3|46.09|-64.80|4
+Parkview||53.52|-113.57|1
+Parkway|1|49.31|-122.97|2
+Parkwoods-Donalda|8|43.76|-79.33
+Parrsboro|6|45.41|-64.33|3
+Parry Sound|8|45.35|-80.04
+Pasadena|4|49.02|-57.60|6
+Patricia Heights||53.51|-113.60|1
+Patterson||51.06|-114.17|1
+Peace River||56.24|-117.29|1
+Peachland|1|49.77|-119.75|2
+Peachytown|4|47.51|-52.99|6
+Pearlgate|4|47.50|-52.80|6
+Pelican Narrows|11|55.17|-102.93|5
+Pelmo Park-Humberlea|8|43.72|-79.53
+Pemberton|1|50.32|-122.80|2
+Pemberton Heights|1|49.33|-123.11|2
+Pembina Strip|2|49.82|-97.15|7
+Pembroke|8|45.82|-77.12
+Penbrooke Meadows||51.05|-113.95|1
+Penetanguishene|8|44.78|-79.92
+Penhold||52.13|-113.87|1
+Pennfield|3|45.10|-66.74|4
+Penobsquis|3|45.78|-65.38|4
+Penticton|1|49.48|-119.59|2
+Perce|10|48.49|-64.30|4
+Perth|8|44.90|-76.25
+Perth-Andover|3|46.74|-67.70|4
+Petawawa|8|45.89|-77.28
+Peterborough|8|44.30|-78.32
+Petitcodiac|3|45.94|-65.18|4
+Petite-Bourgogne|10|45.49|-73.57
+Petit-Rocher|3|47.78|-65.72|4
+Petrolia|8|42.88|-82.15
+Pickering|8|43.90|-79.13
+Picton|8|44.00|-77.15
+Pictou|6|45.68|-62.71|3
+Picture Butte||49.88|-112.79|1
+Piedmont|10|45.90|-74.13
+Pierrefonds|10|45.46|-73.89
+Pierrefonds-Roxboro|10|45.50|-73.84
+Pierreville|10|46.07|-72.81
+Pilot Butte|11|50.48|-104.42|5
+Pincher Creek||49.48|-113.95|1
+Pincourt|10|45.38|-73.98
+Pineridge||51.07|-113.95|1
+Pioneer Park|8|43.39|-80.44
+Pitt Meadows|1|49.22|-122.69|2
+Placentia|4|47.23|-53.96|6
+Plantagenet|8|45.53|-74.99
+Plaster Rock|3|46.91|-67.39|4
+Plattsville|8|43.31|-80.62
+Playter Estates-Danforth|8|43.68|-79.35
+Pleasant Hill|11|52.13|-106.70|5
+Pleasantside|1|49.29|-122.85|2
+Pleasantview||53.49|-113.51|1
+Pleasant View|8|43.79|-79.34
+Pleasantville|4|47.59|-52.68|6
+Plessisville|10|46.22|-71.76
+Pohénégamook|10|47.46|-69.23|11
+Pointe-à-la-Croix|10|48.02|-66.68
+Pointe-Calumet|10|45.50|-73.97
+Pointe-Claire|10|45.45|-73.82
+Pointe-du-Lac|10|48.50|-71.78
+Pointe-Saint-Charles|10|45.48|-73.55
+Point McKay||51.06|-114.15|1
+Point Road|2|49.85|-97.15|7
+Pollard Meadows||53.45|-113.41|1
+Polson Park|8|44.23|-76.53
+Pond Inlet|7|72.70|-77.96|10
+Ponoka||52.68|-113.58|1
+Pont-Rouge|10|46.75|-71.70
+Pont Rouge|10|48.88|-72.08
+Pont-Viau|10|45.57|-73.69
+Popcorn House|8|43.42|-80.30
+Popkum|1|49.20|-121.74|2
+Portage la Prairie|2|49.97|-98.29|7
+Port Alberni|1|49.24|-124.80|2
+Port-Cartier|10|50.03|-66.87
+Port Colborne|8|42.90|-79.23
+Port Coquitlam|1|49.27|-122.77|2
+Port Elgin|8|44.44|-81.39
+Porters Lake|6|44.74|-63.31|3
+Port Haney|1|49.21|-122.60|2
+Port Hardy|1|50.72|-127.49|2
+Port Hawkesbury|6|45.62|-61.36|8
+Port Hood|6|46.02|-61.53|8
+Port Hope|8|44.02|-78.40
+Portland Estates|6|44.66|-63.52|3
+Portland Hills|6|44.66|-63.50|3
+Port McNeill|1|50.59|-127.09|2
+Port Moody|1|49.28|-122.82|2
+Portneuf|10|46.69|-71.89
+Port Perry|8|44.11|-78.94
+Port Rowan|8|42.62|-80.47
+Port Stanley|8|42.67|-81.22
+Portugal Cove-St. Phillip’s|4|47.63|-52.85|6
+Port Wallace|6|44.70|-63.55|3
+Port Williams|6|45.10|-64.42|3
+Potter Greens||53.52|-113.67|1
+Pouch Cove|4|47.77|-52.76|6
+Powassan|8|46.03|-79.35
+Powell River|1|49.83|-124.52|2
+Prairie Pointe|2|49.78|-97.20|7
+Prairie View|11|50.48|-104.69|5
+Preeceville|11|51.95|-102.67|5
+Prescott|8|44.72|-75.52
+Preston|6|44.72|-63.43|3
+Preston Centre|8|43.39|-80.36
+Preston Heights|8|43.40|-80.38
+Prévost|10|45.87|-74.08
+Price|10|48.60|-68.13
+Prince Albert|11|53.20|-105.77|5
+Prince Charles||53.58|-113.53|1
+Prince Edward|8|44.00|-77.25
+Prince George|1|53.92|-122.75|2
+Prince Rupert||53.56|-113.52|1
+Prince Rupert|1|54.32|-130.32|2
+Princess-Rosethorn|8|43.67|-79.54
+Princeton|1|49.46|-120.51|2
+Princeville|6|45.77|-61.30|8
+Princeville|10|46.17|-71.87
+Pritchard|1|50.68|-119.82|2
+Promontory|1|49.10|-121.94|2
+Provost||52.35|-110.27|9
+Pump Hill||50.97|-114.10|1
+Punjabi Market|1|49.23|-123.10|2
+Puntledge|1|49.67|-125.03|2
+Puvirnituq|10|60.04|-77.27|10
+Qualicum Beach|1|49.35|-124.44|2
+Quarryville|3|46.83|-65.78|4
+Québec|10|46.81|-71.21
+Queen Alexandra||53.51|-113.51|1
+Queen Elizabeth|11|52.10|-106.66|5
+Queen Mary Park||53.55|-113.52|1
+Queen's|8|44.23|-76.50
+Queensborough|1|49.18|-122.93|2
+Queensland||50.94|-114.02|1
+Queens Park|1|49.22|-122.91|2
+Queen Square|3|45.96|-66.64|4
+Queenswood Heights|8|45.47|-75.51
+Quesnel|1|52.98|-122.49|2
+Quidi Vidi|4|47.58|-52.68|6
+Quilchena|1|49.24|-123.15|2
+Quinpool District|6|44.64|-63.60|3
+Quinte West|8|44.11|-77.57
+Quinton Heights|3|45.25|-66.12|4
+Quispamsis|3|45.42|-65.95|4
+Rabbit Town|3|45.96|-66.65|4
+Rabbittown|4|47.57|-52.72|6
+Radium Hot Springs|1|50.62|-116.07|1
+Ragueneau|10|49.07|-68.53
+Ramsay||51.04|-114.04|1
+Ramsay Heights||53.48|-113.58|1
+Ranchlands||51.12|-114.18|1
+Ranch Park|1|49.26|-122.81|2
+Rankin Inlet|7|62.81|-92.09|15
+Rawdon|10|46.05|-73.72
+Raymond||49.46|-112.66|1
+Rayside-Balfour|8|46.61|-81.21
+Red Carpet||51.04|-113.94|1
+Redcliff||50.08|-110.78|1
+Red Deer||52.27|-113.80|1
+Reddendale|8|44.22|-76.57
+Red Head|3|45.25|-66.00|4
+Red Lake (Kenora District)|8|51.02|-93.83|7
+Redstone||51.17|-113.96|1
+Regent Park|8|43.66|-79.36
+Regent Park|11|50.47|-104.65|5
+Regina|11|50.45|-104.62|5
+Regina Beach|11|50.79|-104.98|5
+Renfrew||51.06|-114.04|1
+Renfrew|8|45.47|-76.68
+Renfrew-Collingwood|1|49.24|-123.04|2
+Renfrew Heights|1|49.25|-123.03|2
+Repentigny|10|45.74|-73.45
+Reserve Mines|6|46.18|-60.02|8
+Revelstoke|1|51.00|-118.20|2
+Rexdale-Kipling|8|43.72|-79.57
+Rhatigan Ridge||53.47|-113.59|1
+Richelieu|10|45.44|-73.25
+Richfield||53.47|-113.46|1
+Richibucto|3|46.68|-64.88|4
+Richmond||51.03|-114.11|1
+Richmond|1|49.17|-123.14|2
+Richmond|8|45.18|-75.83
+Richmond|10|45.67|-72.15
+Richmond Hill|8|43.87|-79.44
+Richmond Lakes|2|49.77|-97.17|7
+Richmond West|2|49.78|-97.17|7
+Rideau Heights|8|44.26|-76.49
+Rideau Park||53.48|-113.50|1
+Ridgetown|8|42.44|-81.89
+Ridgewood South|2|49.85|-97.30|7
+Rigaud|10|45.48|-74.30
+Riley Park|1|49.24|-123.09|2
+Rimbey||52.63|-114.24|1
+Rimouski|10|48.45|-68.52
+Rio Terrace||53.51|-113.59|1
+Ripon|10|45.78|-75.10
+Ritchie||53.51|-113.48|1
+Riverbend||50.98|-114.01|1
+Riverdale||53.54|-113.47|1
+River Heights|11|52.16|-106.63|5
+River John|6|45.75|-63.05|3
+Rivers|2|50.03|-100.24|7
+Riversdale|11|52.13|-106.68|5
+River Springs|1|49.28|-122.77|2
+Riverview|3|46.05|-64.82|4
+River West Park|2|49.87|-97.32|7
+Riverwood|1|49.26|-122.74|2
+Riviere-Bleue|10|47.43|-69.04|11
+Rivière-des-Prairies–Pointe-aux-Trembles|10|45.64|-73.58
+Rivière-du-Loup|10|47.83|-69.54
+Rivière-du-Nord|3|47.72|-65.18|4
+Rivière-Rouge|10|46.42|-74.87
+Roberts Creek|1|49.42|-123.65|2
+Roberval|10|48.52|-72.23
+Roblin|2|51.23|-101.36|5
+Rockcliffe Park|8|45.45|-75.68
+Rockcliffe-Smythe|8|43.67|-79.49
+Rock Forest|10|45.36|-72.00
+Rockingham|6|44.67|-63.64|3
+Rockland|1|48.42|-123.34|2
+Rockway|8|43.44|-80.46
+Rockwood|8|43.62|-80.14
+Rocky Mountain House||52.37|-114.92|1
+Rocky Ridge||51.14|-114.24|1
+Rogersville|3|46.73|-65.43|4
+Roncesvalles|8|43.65|-79.45
+Ropewalk Lane|4|47.56|-52.74|6
+Rosedale||51.06|-114.08|1
+Rosedale|1|49.18|-121.80|2
+Rosedale-Moore Park|8|43.68|-79.38
+Rosemère|10|45.63|-73.80
+Rosemont||51.08|-114.09|1
+Rosemont–La Petite-Patrie|10|45.54|-73.61
+Rosemont-Mount Royal|11|50.46|-104.66|5
+Rosemount|8|43.46|-80.46
+Rosetown|11|51.55|-108.00|9
+Rosewood|11|52.09|-106.55|5
+Rosscarrock||51.04|-114.15|1
+Rossland|1|49.08|-117.80|2
+Rosslyn||53.60|-113.50|1
+Rosthern|11|52.67|-106.33|5
+Rothesay|3|45.38|-65.97|4
+Rouge|8|43.80|-79.17
+Rougemont|10|45.43|-73.05
+Rouyn-Noranda|10|48.24|-79.02
+Roxboro|10|45.51|-73.81
+Roxton|10|45.55|-72.52
+Roxton Pond|10|45.48|-72.67
+Royal Gardens||53.48|-113.53|1
+Royal Oak||51.14|-114.22|1
+Royal Oak|1|48.48|-123.38|2
+Royston|1|49.65|-124.95|2
+Rundle||51.07|-113.97|1
+Rundle Heights||53.56|-113.39|1
+Runnymede-Bloor West Village|8|43.66|-79.49
+Rural East-Country Squire|8|43.52|-80.50
+Rural Saanich|1|48.50|-123.43|2
+Rusagonis|3|45.80|-66.62|4
+Russell|8|45.25|-75.37
+Russell Lake|6|44.66|-63.53|3
+Rustic|8|43.71|-79.50
+Rutherford||53.42|-113.53|1
+Rutland|1|49.90|-119.39|2
+Rutland Park||51.02|-114.14|1
+Ryder Lake|1|49.10|-121.88|2
+Saanich|1|48.55|-123.37|2
+Saanich Core|1|48.45|-123.37|2
+Saanichton|1|48.60|-123.42|2
+Sackville|3|45.90|-64.37|3
+Sacré-Coeur|10|48.23|-69.80
+Saddle Ridge||51.13|-113.95|1
+Sage Hill||51.18|-114.14|1
+Saguenay|10|48.42|-71.07
+Sahali|1|50.65|-120.33|2
+Saint-Adolphe-d'Howard|10|45.97|-74.33
+Saint-Agapit|10|46.56|-71.44
+Saint-Alexandre (Côte-Nord)|10|50.03|-66.86
+Saint-Alexandre (Outaouais)|10|45.50|-75.75
+Saint-Alexis|10|45.93|-73.62
+Saint-Alphonse-de-Granby|10|45.33|-72.82
+Saint-Amable|10|45.65|-73.30
+Saint-Ambroise|10|48.55|-71.32
+Saint-Ambroise-de-Kildare|10|46.08|-73.56
+Saint-Anaclet-de-Lessard|10|48.47|-68.42
+Saint-André-Avellin|10|45.72|-75.07
+Saint Andrews|3|45.07|-67.05|4
+Saint-Anselme|3|46.06|-64.71|4
+Saint-Anselme|10|46.63|-70.97
+Saint-Antoine|3|46.36|-64.75|4
+Saint-Antoine-de-Tilly|10|46.66|-71.57
+Saint-Antonin|10|47.76|-69.48
+Saint-Apollinaire|10|46.61|-71.51
+Saint-Augustin|10|51.23|-58.65|24
+Saint-Augustin-de-Desmaures|10|46.74|-71.45
+Saint-Barnabé-Sud|10|45.73|-72.92
+Saint-Basile-le-Grand|10|45.53|-73.28
+Saint-Benjamin|10|46.28|-70.59
+Saint-Benoît-Labre|10|46.07|-70.79
+Saint-Bernard-de-Lacolle|10|45.08|-73.43
+Saint-Boniface|10|46.50|-75.98
+Saint-Bruno|10|48.47|-71.65
+Saint-Bruno-de-Guigues|10|47.47|-79.43
+Saint-Bruno-de-Montarville|10|45.53|-73.35
+Saint-Canut|10|45.72|-74.08
+Saint-Césaire|10|45.41|-73.00
+Saint-Charles|10|45.70|-73.55
+Saint-Charles-Borromée|10|46.05|-73.47
+Saint-Charles-de-Bellechasse|10|46.77|-70.94
+Saint-Christophe-d'Arthabaska|10|46.03|-71.94
+Saint-Colomban|10|45.73|-74.13
+Saint-Côme|10|46.27|-73.77
+Saint-Côme-Linière|10|46.07|-70.52
+Saint-Constant|10|45.37|-73.57
+Saint-Cyprien|10|47.90|-69.02
+Saint-Cyrille-de-Wendover|10|45.93|-72.43
+Saint-Damase|10|45.53|-73.00
+Saint-Damien|10|46.33|-73.48
+Saint-Denis-de-Brompton|10|45.46|-72.08
+Saint-Denis-sur-Richelieu|10|45.78|-73.15
+Saint-Donat-de-Montcalm|10|46.32|-74.22
+Sainte-Adèle|10|45.95|-74.13
+Sainte-Agathe-de-Lotbinière|10|46.38|-71.41
+Sainte-Agathe-des-Monts|10|46.05|-74.28
+Sainte-Angèle-de-Monnoir|10|45.39|-73.11
+Sainte-Anne-de-Bellevue|10|45.41|-73.95
+Sainte-Anne-de-la-Pérade|10|46.58|-72.20
+Sainte-Anne-de-Sabrevois|10|45.21|-73.23
+Sainte-Anne-des-Lacs|10|45.85|-74.14
+Sainte-Anne-des-Monts|10|49.12|-66.49
+Sainte-Anne-de-Sorel|10|46.05|-73.07
+Sainte-Anne-des-Plaines|10|45.76|-73.81
+Sainte-Barbe|10|45.16|-74.19
+Sainte-Béatrix|10|46.20|-73.62
+Sainte-Catherine (Mauricie)|10|46.32|-72.57
+Sainte-Catherine (Montérégie)|10|45.40|-73.58
+Sainte Catherine de la Jacques Cartier|10|46.85|-71.62
+Sainte-Cécile-de-Milton|10|45.48|-72.74
+Sainte-Claire|10|46.60|-70.86
+Sainte-Clotilde|10|45.15|-73.68
+Sainte-Clotilde-de-Horton|10|45.98|-72.23
+Sainte-Croix (Chaudière-Appalaches)|10|46.62|-71.73
+Sainte-Croix (Estrie)|10|45.13|-72.80
+Saint-Édouard|10|45.23|-73.52
+Saint-Édouard-de-Lotbinière|10|46.57|-71.84
+Sainte-Élisabeth|10|46.10|-73.35
+Sainte-Foy|10|46.78|-71.29
+Sainte-Foy–Sillery–Cap-Rouge|10|46.76|-71.35
+Sainte-Geneviève-de-Batiscan|10|46.53|-72.34
+Sainte-Geneviève-de-Berthier|10|46.09|-73.21
+Sainte-Hénédine|10|46.56|-70.98
+Sainte-Jeanne-d'Arc (Bas-Saint-Laurent)|10|48.50|-67.96
+Sainte-Jeanne-d'Arc (Saguenay/Lac-Saint-Jean)|10|48.87|-72.08
+Sainte-Julie|10|45.58|-73.33
+Sainte-Julienne|10|45.97|-73.72
+Saint-Élie-de-Caxton|10|46.48|-72.97
+Saint-Elzéar (Chaudière-Appalaches)|10|46.41|-71.06
+Saint-Elzéar (Laval)|10|45.60|-73.73
+Sainte-Madeleine|10|45.60|-73.10
+Sainte-Marguerite|10|46.51|-70.94
+Sainte-Marguerite-du-Lac-Masson|10|46.03|-74.07
+Sainte-Marie|10|46.43|-71.01
+Sainte-Marie-Salomé|10|45.93|-73.50
+Sainte-Marthe-sur-le-Lac|10|45.53|-73.93
+Sainte-Martine|10|45.25|-73.80
+Sainte-Monique|10|48.73|-71.85
+Sainte-Perpétue|10|47.06|-69.93
+Sainte-Pétronille|10|46.85|-71.13
+Saint-Éphrem-de-Beauce|10|46.07|-70.95
+Sainte-Sophie|10|45.82|-73.90
+Saint-Esprit|10|45.90|-73.67
+Sainte-Thècle|10|46.82|-72.50
+Sainte-Thérèse|10|45.64|-73.83
+Saint-Étienne-des-Grès|10|46.44|-72.78
+Sainte-Ursule|10|46.28|-73.02
+Saint-Eustache|10|45.56|-73.91
+Saint-Félicien|10|48.65|-72.45
+Saint-Félix-de-Valois|10|46.17|-73.43
+Saint-François-de-la-Rivière-du-Sud|10|46.89|-70.71
+Saint-François-Xavier-de-Brompton|10|45.53|-72.05
+Saint-Frédéric|10|46.30|-70.98
+Saint-Fulgence|10|48.45|-70.90
+Saint-Gabriel|10|46.30|-73.38
+Saint-Gabriel-de-Brandon|10|46.28|-73.38
+Saint-Gédéon|10|48.50|-71.77
+Saint-Georges|10|46.11|-70.67
+Saint-Germain-de-Grantham|10|45.83|-72.57
+Saint-Gervais|10|46.71|-70.89
+Saint Helen's Park|1|49.19|-122.87|2
+Saint-Henri (Chaudière-Appalaches)|10|46.69|-71.07
+Saint-Henri (Montréal)|10|45.47|-73.60
+Saint-Hippolyte|10|45.93|-74.02
+Saint-Honoré|10|48.53|-71.08
+Saint-Hubert|10|45.50|-73.42
+Saint-Hyacinthe|10|45.63|-72.96
+Saint-Ignace-de-Loyola|10|46.06|-73.13
+Saint-Isidore (Abitibi-Témiscamingue)|10|47.43|-79.30
+Saint-Isidore (Chaudière-Appalaches)|10|46.58|-71.09
+Saint-Isidore (Montérégie)|10|45.30|-73.68
+Saint-Jacques|10|45.95|-73.57
+Saint-Jacques-le-Mineur|10|45.28|-73.42
+Saint-Janvier-de-Joly|10|46.48|-71.67
+Saint-Jean-Baptiste|10|45.38|-74.01
+Saint-Jean-de-Matha|10|46.23|-73.53
+Saint-Jean-sur-Richelieu|10|45.31|-73.26
+Saint-Jérôme|10|45.78|-74.00
+Saint-Joachim|10|47.06|-70.86
+Saint John|3|45.27|-66.06|4
+Saint John East|3|45.29|-66.04|4
+Saint John West|3|45.26|-66.08|4
+Saint-Joseph|10|45.96|-73.22
+Saint-Joseph-de-Beauce|10|46.30|-70.87
+Saint-Joseph-de-Coleraine|10|45.97|-71.37
+Saint-Joseph-de-Sorel|10|46.03|-73.12
+Saint-Joseph-du-Lac|10|45.53|-74.00
+Saint-Lambert-de-Lauzon|10|46.59|-71.21
+Saint-Laurent|10|45.50|-73.67
+Saint-Laurent-de-l'Île-d'Orléans|10|46.86|-71.00
+Saint-Lazare|10|45.40|-74.13
+Saint-Lazare-de-Bellechasse|10|46.65|-70.81
+Saint-Léonard|3|47.16|-67.92|4
+Saint-Léonard|10|45.59|-73.60
+Saint-Léonard-d'Aston|10|46.11|-72.37
+Saint-Liboire|10|45.65|-72.76
+Saint-Liguori|10|46.01|-73.57
+Saint-Lin-Laurentides|10|45.85|-73.77
+Saint-Louis-de-Blandford|10|46.25|-72.01
+Saint-Louis-de-Gonzague|10|45.21|-74.00
+Saint-Louis-de-Terrebonne|10|45.70|-73.79
+Saint-Louis-du-Ha! Ha!|10|47.67|-68.98|11
+Saint-Lucien|10|45.87|-72.27
+Saint-Majorique-de-Grantham|10|45.93|-72.58
+Saint-Marc-des-Carrières|10|46.68|-72.05
+Saint-Mathieu|10|45.32|-73.52
+Saint-Michel|10|45.57|-73.62
+Saint-Michel-des-Saints|10|46.68|-73.92
+Saint-Michel-du-Squatec|10|47.88|-68.72
+Saint-Narcisse|10|46.56|-72.47
+Saint-Narcisse-de-Beaurivage|10|46.48|-71.23
+Saint-Nazaire|10|48.59|-71.55
+Saint-Norbert|10|46.17|-73.31
+Saint-Norbert-d'Arthabaska|10|46.09|-71.77
+Saint-Pacôme|10|47.40|-69.95
+Saint-Pamphile|10|46.96|-69.78
+Saint-Pascal|10|47.52|-69.80
+Saint-Paul-d'Abbotsford|10|45.44|-72.88
+Saint-Paul-de-l'Île-aux-Noix|10|45.13|-73.28
+Saint-Philippe|10|45.38|-73.48
+Saint-Philippe-de-La Prairie|10|45.36|-73.48
+Saint-Pie|10|45.50|-72.91
+Saint-Pierre-les-Becquets|10|46.50|-72.20
+Saint-Pie-V|10|46.00|-72.75
+Saint-Placide|10|45.53|-74.20
+Saint-Polycarpe|10|45.30|-74.30
+Saint-Prime|10|48.59|-72.34
+Saint-Prosper|10|46.21|-70.48
+Saint-Quentin|3|47.51|-67.39|4
+Saint-Raphaël (Chaudière-Appalaches)|10|46.80|-70.76
+Saint-Raphaël (Outaouais)|10|46.25|-76.02
+Saint-Raymond (Capitale-Nationale)|10|46.89|-71.83
+Saint-Raymond (Montréal)|10|45.47|-73.61
+Saint-Rémi|10|45.27|-73.62
+Saint-Rémi-de-Tingwick|10|45.87|-71.82
+Saint-Robert|10|45.97|-73.00
+Saint-Roch-de-l'Achigan|10|45.86|-73.59
+Saint Romuald|10|46.76|-71.24
+Saint-Sauveur|10|45.89|-74.18
+Saint-Sauveur-des-Monts|10|45.90|-74.17
+Saint-Siméon (Capitale-Nationale)|10|47.84|-69.88
+Saint-Siméon (Gaspésie-Îles-de-la-Madeleine)|10|48.07|-65.57|4
+Saint-Simon|10|45.73|-72.87
+Saint-Stanislas-de-Kostka|10|45.18|-74.13
+Saint-Sylvestre|10|46.36|-71.23
+Saint-Thomas|10|46.02|-73.35
+Saint-Tite|10|46.73|-72.57
+Saint-Ubalde|10|46.75|-72.27
+Saint-Ulric|10|48.79|-67.70
+Saint-Valère|10|46.07|-72.10
+Saint-Victor (Chaudière-Appalaches)|10|46.15|-70.90
+Saint-Victor (Montréal)|10|45.61|-73.52
+Saint-Vincent-de-Paul|10|45.62|-73.65
+Saint-Zotique|10|45.25|-74.25
+Sakaw||53.44|-113.43|1
+Salaberry-de-Valleyfield|10|45.25|-74.13
+Salisbury|3|46.04|-65.05|4
+Salluit|10|62.20|-75.64|10
+Salmo|1|49.20|-117.28|12
+Salmon Arm|1|50.70|-119.27|2
+Saltair|1|48.95|-123.77|2
+Sand Pits|4|47.57|-52.73|6
+Sandstone Valley||51.14|-114.09|1
+Sandy Hill|8|45.43|-75.68
+Sanikiluaq|7|56.54|-79.23|10
+Sapperton|1|49.23|-122.89|2
+Sardis|1|49.13|-121.95|2
+Sarnia|8|42.98|-82.40
+Saskatoon|11|52.13|-106.67|5
+Satoo||53.45|-113.46|1
+Sault Ste. Marie|8|46.52|-84.33
+Sayabec|10|48.56|-67.69
+Scarboro||51.04|-114.10|1
+Scarborough Village|8|43.74|-79.22
+Scenic Acres||51.12|-114.22|1
+Schmidtville|6|44.64|-63.58|3
+Schonsee||53.63|-113.45|1
+Schreiber|8|48.81|-87.26
+Scotchtown|6|46.24|-60.10|8
+Scott|10|46.50|-71.07
+Scott Creek|1|49.29|-122.81|2
+Seafair|1|49.15|-123.18|2
+Seaforth|8|43.55|-81.40
+Seal Cove|4|47.47|-53.08|6
+Seaview|1|49.28|-122.87|2
+Sechelt|1|49.48|-123.76|2
+Second Street|1|49.22|-122.92|2
+Secord||53.53|-113.70|1
+Selkirk|2|50.14|-96.88|7
+Senneterre|10|48.39|-77.24
+Sentinel Hill|1|49.34|-123.15|2
+Sept-Îles|10|50.20|-66.38
+Sesame Park|4|47.52|-52.76|6
+Seton||50.87|-113.95|1
+Sexsmith||55.35|-118.79|1
+Seymour Heights|1|49.33|-123.00|2
+Shad Bay|6|44.52|-63.79|3
+Shaganappi||51.04|-114.13|1
+Shannon|10|46.88|-71.51
+Sharbot Lake|8|44.77|-76.69
+Sharpton/Glenvale|8|44.33|-76.62
+Shaughnessy|1|49.25|-123.13|2
+Shaunavon|11|49.65|-108.42|9
+Shawinigan|10|46.57|-72.75
+Shawnee Slopes||50.93|-114.08|1
+Shawnessy||50.91|-114.08|1
+Shawnigan Lake|1|48.65|-123.64|2
+Shawville|10|45.60|-76.48
+Shea Heights|4|47.55|-52.71|6
+Shearwater|6|44.63|-63.51|3
+Shediac|3|46.22|-64.54|3
+Shediac Bridge-Shediac River|3|46.27|-64.60|3
+Sheffield Estates|4|47.53|-52.74|6
+Shefford|10|45.35|-72.57
+Shelbourne|1|48.45|-123.33|2
+Shelburne|6|43.76|-65.32|3
+Shelburne|8|44.08|-80.20
+Shellbrook|11|53.22|-106.40|5
+Shellmont|1|49.13|-123.10|2
+Sherbrooke||53.58|-113.55|1
+Sherbrooke|10|45.40|-71.90
+Sherwood (Calgary)||51.16|-114.15|1
+Sherwood (Edmonton)||53.53|-113.58|1
+Sherwood|9|46.27|-63.13|3
+Sherwood-McCarthy|11|50.49|-104.68|5
+Sherwood Park||53.52|-113.32|1
+Sheshatshiu|4|53.52|-60.15|13
+Shilo|2|49.81|-99.65|7
+Shippagan|3|47.74|-64.71|4
+Shuniah|8|48.46|-89.21
+Shuniah Township|8|48.52|-89.11
+Sicamous|1|50.83|-118.99|2
+Sidney|1|48.65|-123.40|2
+Sifton Park||53.59|-113.41|1
+Signal Hill||51.02|-114.17|1
+Signal Hill|4|47.57|-52.69|6
+Silverado||50.88|-114.07|1
+Silver Berry||53.46|-113.38|1
+Silver Falls|3|45.30|-66.02|4
+Silver Heights|2|49.88|-97.25|7
+Silver Heights|8|43.44|-80.31
+Silverspring|11|52.16|-106.59|5
+Silver Springs||51.10|-114.19|1
+Silverwood Heights|11|52.18|-106.62|5
+Simcoe|8|42.83|-80.30
+Sioux Lookout (Kenora District)|8|50.10|-91.92|7
+Six Mile|1|48.46|-123.46|2
+Skatepark|8|44.25|-76.94
+Skyline Acres|3|45.93|-66.64|4
+Skyrattler||53.45|-113.52|1
+Skyview Ranch||51.16|-113.96|1
+Slave Lake||55.28|-114.77|1
+Smith Creek|1|49.85|-119.62|2
+Smithers|1|54.78|-127.17|2
+Smiths Falls|8|44.90|-76.02
+Smoky Lake||54.12|-112.47|1
+Smooth Rock Falls|8|49.28|-81.63
+Snowdon|10|45.49|-73.63
+Snow Lake|2|54.88|-100.04|7
+Somerset||50.90|-114.09|1
+Sooke|1|48.37|-123.73|2
+Sorel-Tracy|10|46.04|-73.11
+Sorrento|1|50.88|-119.47|2
+Souris|2|49.62|-100.26|7
+Souris|9|46.35|-62.25|3
+South Arm|1|49.14|-123.12|2
+Southboine|2|49.86|-97.30|7
+South Calgary||51.03|-114.10|1
+South Cambie|1|49.25|-123.12|2
+South Clearbrook|1|49.04|-122.33|2
+Southdale|6|44.66|-63.55|3
+Southdale|8|43.43|-80.49
+South End|1|49.15|-123.93|2
+South End|3|45.27|-66.05|4
+Southern Victoria|3|46.77|-67.72|4
+South Granville|1|49.26|-123.14|2
+South Huron|8|43.32|-81.52
+Southlands|4|47.49|-52.82|6
+South Lynnmour|1|49.31|-123.04|2
+South Parkdale|8|43.64|-79.44
+South Pender Harbour|1|49.62|-124.02|2
+South Pointe|2|49.78|-97.18|7
+Southport|9|46.23|-63.10|3
+South River|8|45.83|-79.38
+South Riverdale|8|43.65|-79.34
+South Slope|1|49.22|-123.00|2
+South Surrey|1|49.05|-122.79|2
+South Terwillegar||53.44|-113.58|1
+South Tuxedo|2|49.85|-97.22|7
+Southview||51.03|-113.98|1
+Southwood||50.96|-114.08|1
+Southwood|8|43.34|-80.33
+Southwood Park|3|45.92|-66.63|4
+Spallumcheen|1|50.40|-119.22|2
+Spaniard's Bay|4|47.62|-53.28|6
+Sparwood|1|49.73|-114.89|1
+Spirit River||55.78|-118.84|1
+Springbank Hill||51.03|-114.19|1
+Springbrook||52.18|-113.88|1
+Springdale|4|49.50|-56.06|6
+Springfield Lake|6|44.81|-63.74|3
+Spring Garden|6|44.64|-63.58|3
+Springhill|6|45.65|-64.05|3
+Spring Park|9|46.25|-63.14|3
+Spruce Avenue||53.56|-113.50|1
+Spruce Cliff||51.05|-114.14|1
+Spruce Grove||53.53|-113.92|1
+Spruce Meadows|4|47.60|-52.72|6
+Spryfield|6|44.61|-63.62|3
+Squamish|1|49.70|-123.16|2
+St. Adolphe|2|49.67|-97.11|7
+St. Alban's|4|47.87|-55.85|6
+St. Albert||53.63|-113.64|1
+St-André|3|47.10|-67.76|4
+St. Andrews Heights||51.06|-114.12|1
+St. Andrew-Windfields|8|43.76|-79.38
+Stanley Park|8|43.45|-80.44
+Stanstead|10|45.01|-72.09
+St. Anthony|4|51.37|-55.60|6
+St. Catharines|8|43.17|-79.24
+St. Clements|8|43.52|-80.65
+Ste. Anne|2|49.67|-96.65|7
+Steeles|8|43.81|-79.33
+Steinbach|2|49.53|-96.68|7
+Steinhauer||53.46|-113.51|1
+Stellarton|6|45.56|-62.66|3
+Stephenville|4|48.55|-58.58|6
+Stephenville Crossing|4|48.50|-58.44|6
+Stettler||52.32|-112.72|1
+Steveston|1|49.13|-123.18|2
+Stewiacke|6|45.13|-63.35|3
+St. George|3|45.13|-66.83|4
+St. George|8|43.24|-80.25
+St. George's|4|48.43|-58.48|6
+Stillwater Lake|6|44.70|-63.84|3
+Stirling|8|44.30|-77.55
+Stittsville|8|45.25|-75.92
+St. Jacobs|8|43.53|-80.56
+St. James-Assiniboia East|2|49.89|-97.23|7
+St-Jean-Port-Joli|10|47.21|-70.27
+St. John's|4|47.56|-52.71|6
+St. Lawrence|4|46.92|-55.40|6
+St. Marys|8|43.25|-81.13
+St. Norbert|2|49.77|-97.15|7
+Stonebridge|11|52.08|-106.62|5
+Stonegate-Queensway|8|43.64|-79.50
+Stonepark|9|46.27|-63.12|3
+Stoneridge|6|44.63|-63.63|3
+Stonewall|2|50.13|-97.33|7
+Stoney Creek|8|43.22|-79.77
+Stoney Point|8|44.27|-79.53
+Stoney Point/Pointe-aux-Roches|8|42.30|-82.55
+Stony Plain||53.53|-114.00|1
+Stouffville|8|43.97|-79.25
+St. Paul||53.98|-111.29|1
+St. Peter's|6|45.66|-60.87|8
+Strait Shores|3|46.09|-64.08|3
+Stratford|8|43.37|-80.95
+Stratford|9|46.22|-63.08|3
+Stratford|10|45.79|-71.34
+Strathcona||53.52|-113.48|1
+Strathcona|1|49.28|-123.09|2
+Strathcona Park||51.05|-114.17|1
+Strathcona Park|8|44.26|-76.52
+Strathearn||53.53|-113.46|1
+Strathmore||51.05|-113.39|1
+Strathroy|8|42.96|-81.62
+Strawberry Hill|1|49.13|-122.88|2
+Stride Hill|1|49.21|-122.96|2
+St. Stephen|3|45.18|-67.30|4
+St. Thomas|8|42.77|-81.18
+Sturgeon Falls|8|46.37|-79.92
+Suder Greens||53.52|-113.68|1
+Summerland|1|49.60|-119.67|2
+Summerlea||53.52|-113.62|1
+Summerside||53.42|-113.46|1
+Summerside|9|46.39|-63.79|3
+Summerville|4|47.57|-52.74|6
+Sunalta||51.04|-114.10|1
+Sunbury-York South|3|45.84|-66.61|4
+Suncrest|1|49.22|-123.02|2
+Sundance||50.90|-114.04|1
+Sundre||51.80|-114.64|1
+Sunny Brae|3|46.10|-64.78|4
+Sunnyside||51.06|-114.08|1
+Sunnyside|8|44.23|-76.51
+Sun Peaks|1|50.88|-119.91|2
+Sunset|1|49.22|-123.10|2
+Sunset Acres|3|45.98|-66.68|4
+Sunset Acres|6|44.69|-63.49|3
+Sunshine Hills|1|49.12|-122.90|2
+Surrey|1|49.11|-122.83|2
+Surrey Centre|1|49.12|-122.75|2
+Surrey City Centre|1|49.19|-122.85|2
+Sussex|3|45.72|-65.51|4
+Sussex Corner|3|45.71|-65.48|4
+Sutherland|11|52.14|-106.60|5
+Sutton|10|45.10|-72.62
+Sutton Mills|8|44.25|-76.58
+Swan Hills||54.72|-115.40|1
+Swan River|2|52.11|-101.27|5
+Sweet Grass||53.46|-113.53|1
+Swift Current|11|50.28|-107.80|9
+Sydenham (Frontenac County)|8|44.23|-76.49
+Sydenham (Grey County)|8|44.57|-80.80
+Sydney|6|46.14|-60.18|8
+Sydney Forks|6|46.06|-60.30|8
+Sydney Mines|6|46.24|-60.22|8
+Sylvan Lake||52.31|-114.08|1
+Taber||49.79|-112.15|1
+Tamarack||53.46|-113.36|1
+Tam O'Shanter Ridge|6|44.69|-63.53|3
+Tam O'Shanter-Sullivan|8|43.78|-79.30
+Tantramar|3|45.93|-64.40|3
+Taradale||51.12|-113.94|1
+Tavistock|8|43.32|-80.83
+Tawa||53.46|-113.42|1
+Taylor|1|56.15|-120.68|14
+Taylor-Massey|8|43.70|-79.30
+Tecumseh|8|42.32|-82.88
+Telkwa|1|54.70|-127.05|2
+Témiscaming|10|46.72|-79.10
+Témiscouata-sur-le-Lac|10|47.68|-68.88|11
+Temiskaming Shores|8|47.49|-79.72
+Temple||51.09|-113.95|1
+Templeton-Est|10|45.49|-75.59
+Terrace|1|54.52|-128.60|2
+Terrace Bay|8|48.78|-87.10
+Terrace Heights||53.54|-113.43|1
+Terra Losa||53.53|-113.62|1
+Terra Nova|1|49.17|-123.19|2
+Terrasse-des-Pins|10|45.86|-74.07
+Terrasse-Vaudreuil|10|45.40|-73.98
+Terrebonne|10|45.70|-73.65
+Terwillegar Towne||53.45|-113.58|1
+Thamesford|8|43.06|-81.00
+The Beaches|8|43.67|-79.30
+The Blue Mountains|8|44.56|-80.46
+The Glebe|8|45.40|-75.69
+The Hamptons||53.49|-113.68|1
+The Pas|2|53.82|-101.24|7
+Thessalon|8|46.25|-83.57
+Thetford-Mines|10|46.09|-71.31
+Thistletown-Beaumond Heights|8|43.74|-79.56
+Thompson|1|49.17|-123.17|2
+Thompson|2|55.74|-97.86|7
+Thorncliff||53.52|-113.62|1
+Thorncliffe||51.10|-114.07|1
+Thorncliffe Park|8|43.71|-79.35
+Thornhill|6|44.60|-63.61|3
+Thornhill|8|43.81|-79.42
+Thorold|8|43.12|-79.20
+Three Hills||51.70|-113.27|1
+Three Rivers|3|45.91|-65.15|4
+Three Rivers|9|46.18|-62.57|3
+Thunder Bay|8|48.38|-89.25
+Thurso|10|45.60|-75.25
+Tidnish|6|45.99|-64.01|3
+Tilbury|8|42.27|-82.43
+Tillicum|1|48.45|-123.40|2
+Tillsonburg|8|42.86|-80.73
+Timberlea|6|44.66|-63.75|3
+Timmins|8|48.47|-81.33
+Tingwick|10|45.88|-71.94
+Tipaskan||53.46|-113.46|1
+Tisdale|11|52.85|-104.05|5
+Tobermory|8|45.25|-81.67
+Tobique Valley|3|46.93|-67.39|4
+Tofield||53.37|-112.67|1
+Tofino|1|49.15|-125.91|2
+Topsail|4|47.54|-52.93|6
+Torbay|4|47.67|-52.73|6
+Toronto|8|43.65|-79.38
+Tottenham|8|44.02|-79.81
+Townline|1|49.06|-122.36|2
+Town Plat|3|45.96|-66.65|4
+Tracadie-Sheila|3|47.51|-64.92|4
+Trail|1|49.10|-117.70|2
+Trécesson|10|48.65|-78.30
+Trenton|6|45.62|-62.64|3
+Tring-Jonction|10|46.27|-71.00
+Trinity Bay North|4|48.52|-53.07|6
+Trinity-Bellwoods|8|43.65|-79.41
+Trois Pistoles|10|48.12|-69.17
+Trois-Rivières|10|46.35|-72.55
+Truro|6|45.37|-63.27|3
+Tsawwassen|1|49.02|-123.08|2
+Tsleil-Waututh|1|49.31|-122.98|2
+Tufts Cove|6|44.68|-63.60|3
+Tumbler Ridge|1|55.13|-120.99|14
+Turner Valley||50.67|-114.29|1
+Tuscany||51.12|-114.24|1
+Tuxedo|2|49.86|-97.22|7
+Tuxedo Industrial|2|49.84|-97.21|7
+Tuxedo Park||51.07|-114.06|1
+Tweddle Place||53.48|-113.46|1
+Tweed|8|44.48|-77.32
+Twillingate|4|49.65|-54.76|6
+Twin Brooks||53.44|-113.53|1
+Twin Creeks|1|49.30|-122.83|2
+Twin Lakes|11|50.50|-104.68|5
+Two Hills||53.71|-111.75|1
+Ucluelet|1|48.94|-125.55|2
+UDistrict|1|49.03|-122.29|2
+Union Bay|1|49.58|-124.89|2
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde|8|45.20|-78.42
+Unity|11|52.45|-109.17|9
+Univercity|1|49.28|-122.91|2
+University Downs|8|43.48|-80.49
+University Endowment Lands|1|49.26|-123.24|2
+University Heights||51.07|-114.14|1
+University Heights|11|52.14|-106.58|5
+University Heights Urban Centre|11|52.15|-106.58|5
+University of Toronto|8|43.66|-79.40
+U of S Lands South Management Area|11|52.13|-106.62|5
+Uplands|11|50.49|-104.61|5
+Upper Delbrook|1|49.35|-123.08|2
+Upper Gullies|4|47.48|-53.05|6
+Upper Hammonds Plains|6|44.75|-63.84|3
+Upper Island Cove|4|47.65|-53.21|6
+Upper Lynn|1|49.35|-123.03|2
+Upper Miramichi|3|46.47|-66.41|4
+Upper Mount Royal||51.03|-114.08|1
+Upper Sackville|6|44.82|-63.76|3
+Upper West Lynn|1|49.33|-123.04|2
+Uptown|1|49.21|-122.92|2
+Uptown Fredericton|3|45.94|-66.67|4
+Uptown Saint John|3|45.27|-66.06|4
+Uxbridge|8|44.10|-79.12
+Valcourt|10|45.50|-72.32
+Val-David|10|46.03|-74.22
+Val-des-Arbres|10|45.60|-73.68
+Val-des-Monts|10|45.65|-75.67
+Val-des-Sources|10|45.77|-71.93
+Val-d'Or|10|48.10|-77.80
+Valemount|1|52.83|-119.25|1
+Vallée-des-Rivières|3|47.22|-67.96|4
+Vallée-Jonction|10|46.37|-70.92
+Valley East|8|46.64|-81.00
+Valley Ridge||51.10|-114.26|1
+Valleyview||55.07|-117.29|1
+Valley Waters|3|45.67|-65.84|4
+Val-Morin|10|46.00|-74.18
+Vancouver|1|49.25|-123.12|2
+Vanderhoof|1|54.02|-124.02|2
+Vanier (Ottawa)|8|45.44|-75.66
+Vanier (Regional Municipality of Waterloo)|8|43.43|-80.45
+Varennes|10|45.68|-73.43
+Varsity||51.09|-114.16|1
+Varsity View|2|49.86|-97.26|7
+Varsity View|11|52.12|-106.64|5
+Vaudreuil-Dorion|10|45.40|-74.03
+Vaughan|8|43.84|-79.50
+Vauxhall||50.07|-112.12|1
+Vedder Crossing|1|49.10|-121.97|2
+Vegreville||53.50|-112.05|1
+Venise-en-Québec|10|45.08|-73.13
+Verchères|10|45.78|-73.35
+Verdun|10|45.46|-73.57
+Vermilion||53.35|-110.86|1
+Vermilion Bay|8|49.86|-93.39|7
+Vernon|1|50.27|-119.27|2
+Vickers Park|8|48.38|-89.26
+Victoria|1|48.44|-123.35|2
+Victoria|4|47.77|-53.23|6
+Victoria-Downtown|1|48.43|-123.36|2
+Victoria-Fraserview|1|49.22|-123.07|2
+Victoria Hills|8|43.44|-80.52
+Victoria Village|8|43.73|-79.31
+Victoriaville|10|46.05|-71.97
+Victoria West|1|48.43|-123.38|2
+Victory Heights|1|49.24|-122.90|2
+Vieux-Montréal|10|45.51|-73.54
+View Royal|1|48.46|-123.45|2
+Viking||53.10|-111.78|1
+Ville-Émard|10|45.45|-73.60
+Ville-Marie (Abitibi-Témiscamingue)|10|47.33|-79.43
+Ville-Marie (Montréal)|10|45.50|-73.57
+Villeray–Saint-Michel–Parc-Extension|10|45.56|-73.61
+Vineland|8|43.15|-79.39
+Virden|2|49.85|-100.93|7
+Virgil|8|43.22|-79.13
+Virginia Park|4|47.60|-52.69|6
+Viscount Alexander Park|8|45.45|-75.63
+Vista Heights||51.07|-114.01|1
+Vulcan||50.40|-113.25|1
+Wabana|4|47.63|-52.95|6
+Wabasca-Desmarais||55.97|-113.85|1
+Wabush|4|52.90|-66.87|13
+Wadena|11|51.95|-103.80|5
+Wainwright||52.83|-110.85|1
+Wakefield|10|45.67|-75.83
+Walden||50.87|-114.03|1
+Waldheim|11|52.62|-106.65|5
+Walker||53.42|-113.43|1
+Walkerton|8|44.13|-81.15
+Wallaceburg|8|42.59|-82.39
+Wallace Heights|6|44.69|-63.61|3
+Walnut Grove|1|49.16|-122.64|2
+Walpole Island|8|42.62|-82.51
+Walsh Acres-Lakeridge-Garden Ridge|11|50.50|-104.66|5
+Warfield|1|49.10|-117.75|2
+Warman|11|52.32|-106.57|5
+Warwick|10|45.95|-71.98
+Wasaga Beach|8|44.52|-80.02
+Waskaganish|10|51.48|-78.75|10
+Waswanipi|10|49.73|-76.17
+Waterdown|8|43.33|-79.88
+Waterford|8|42.93|-80.28
+Waterford Valley|4|47.54|-52.73|6
+Waterfront Communities-The Island|8|43.63|-79.38
+Waterloo|8|43.47|-80.52
+Waterloo|10|45.35|-72.52
+Waterloo Village|8|44.25|-76.55
+Watford|8|42.95|-81.88
+Watrous|11|51.67|-105.47|5
+Watson Lake|12|60.06|-128.71|18
+Waverley|6|44.78|-63.60|3
+Waverley Heights|2|49.81|-97.17|7
+Wawa|8|47.99|-84.77
+Wedgewood Heights||53.48|-113.65|1
+Wedgewood Park|4|47.61|-52.71|6
+Weedon Centre|10|45.71|-71.46
+Weinlos||53.46|-113.41|1
+Welcome Beach|1|49.48|-123.89|2
+Welland|8|42.98|-79.25
+Wellesley|8|43.48|-80.76
+Wellington||53.60|-113.55|1
+Wellington|1|49.22|-124.04|2
+Wells|3|45.39|-65.93|4
+Wembley||55.15|-119.14|1
+Wendake|10|46.86|-71.36
+Wendover|8|45.57|-75.13
+Westbrook Estates||53.47|-113.55|1
+Westbury|10|45.51|-71.66
+West Cambie|1|49.18|-123.12|2
+West Clayton|1|49.13|-122.72|2
+Westdale|2|49.85|-97.32|7
+West End (Metro Vancouver Regional District)|1|49.28|-123.13|2
+West End (Thompson-Nicola Regional District)|1|50.67|-120.35|2
+West End|4|47.53|-52.77|6
+West End|8|48.44|-89.25
+Westfort|8|48.37|-89.29
+Westgate||51.04|-114.16|1
+Westgate|4|47.54|-52.80|6
+West Hill|8|43.77|-79.18
+West Hillhurst||51.05|-114.12|1
+West Humber-Clairville|8|43.72|-79.60
+West Jasper Place||53.54|-113.58|1
+West Kelowna|1|49.86|-119.58|2
+Westlake||55.22|-118.80|1
+Westlock||54.15|-113.87|1
+West Lorne|8|42.60|-81.60
+West Lynn Terrace|1|49.33|-123.03|2
+West Meadowlark Park||53.53|-113.61|1
+Westminster-Branson|8|43.78|-79.45
+Westmorland Heights|3|45.29|-66.04|4
+Westmount||53.55|-113.54|1
+Westmount|1|49.35|-123.22|2
+Westmount (Cape Breton County)|6|46.14|-60.22|8
+Westmount (Halifax Regional Municipality)|6|44.65|-63.61|3
+Westmount|8|43.46|-80.53
+Westmount|10|45.48|-73.60
+Westmount|11|52.13|-106.69|5
+West Nipissing|8|46.37|-79.92
+Weston|8|43.70|-79.52
+Weston-Pellam Park|8|43.67|-79.46
+Westphal|6|44.69|-63.54|3
+West Point Grey|1|49.27|-123.20|2
+Westridge||53.51|-113.61|1
+Westridge|1|49.28|-122.95|2
+West Royalty|9|46.26|-63.16|3
+West Springs||51.06|-114.20|1
+West St. Paul|2|50.01|-97.14|7
+Westsyde|1|50.77|-120.35|2
+Westvale|8|43.44|-80.56
+West Vancouver|1|49.33|-123.16|2
+Westview|11|52.15|-106.70|5
+Westview Village||53.55|-113.70|1
+Westville|6|45.57|-62.72|3
+Westwood||53.58|-113.50|1
+Westwood Plateau|1|49.30|-122.79|2
+Westwoods|8|44.26|-76.60
+Wetaskiwin||52.97|-113.37|1
+Wexford/Maryvale|8|43.75|-79.30
+Weyburn|11|49.67|-103.85|5
+Weymontachie|10|47.90|-73.78
+Whalley|1|49.18|-122.87|2
+Whatcom|1|49.04|-122.24|2
+Whistler|1|50.12|-122.95|2
+Whitbourne|4|47.42|-53.53|6
+Whitby|8|43.88|-78.93
+Whitchurch-Stouffville|8|44.00|-79.32
+White City|11|50.43|-104.37|5
+Whitecourt||54.15|-115.69|1
+White Hills|4|47.59|-52.69|6
+Whitehorn||51.08|-113.97|1
+Whitehorse|12|60.72|-135.05|18
+White Rock|1|49.02|-122.80|2
+Whitmore Park|11|50.40|-104.61|5
+Whitney Pier|6|46.16|-60.19|8
+Whonnock|1|49.18|-122.47|2
+Whyte Ridge|2|49.81|-97.21|7
+Wiarton|8|44.74|-81.14
+Wîhkwêntôwin||53.54|-113.52|1
+Wild Rose||53.47|-113.38|1
+Wildwood||51.05|-114.15|1
+Wildwood|2|49.85|-97.13|7
+Wildwood|11|52.11|-106.59|5
+Wildwood Lake|6|44.69|-63.50|3
+Wilkie|11|52.42|-108.70|9
+Williams Lake|1|52.14|-122.14|2
+Williams Lake|6|44.62|-63.61|3
+Williamsville|8|44.24|-76.50
+Willingdon Heights|1|49.27|-123.01|2
+Willoughby|1|49.13|-122.68|2
+Willowdale|6|44.65|-63.48|3
+Willowdale (Regional Municipality of Waterloo)|8|43.48|-80.50
+Willowdale (Toronto county)|8|43.77|-79.40
+Willowdale East|8|43.77|-79.40
+Willowdale West|8|43.77|-79.43
+Willowgrove|11|52.15|-106.55|5
+Willow Park||50.96|-114.06|1
+Willowridge-Martingrove-Richview|8|43.68|-79.55
+Winchester|8|45.08|-75.35
+Windermere||53.44|-113.62|1
+Windsor|6|44.98|-64.13|3
+Windsor|8|42.30|-83.02
+Windsor|10|45.57|-72.00
+Windsor Junction|6|44.79|-63.64|3
+Windsor Park (Calgary)||51.01|-114.08|1
+Windsor Park (Edmonton)||53.52|-113.53|1
+Windsor Park|1|49.31|-122.99|2
+Winfield|1|50.02|-119.41|2
+Wingham|8|43.89|-81.31
+Winkler|2|49.18|-97.94|7
+Winnipeg|2|49.88|-97.15|7
+Winsloe|9|46.29|-63.18|3
+Winston Heights-Mountview||51.07|-114.04|1
+Wishingwell Park|4|47.56|-52.73|6
+Witless Bay|4|47.28|-52.83|6
+Woburn|8|43.77|-79.23
+Wolfville|6|45.08|-64.37|3
+Woodbine||50.94|-114.13|1
+Woodbine Corridor|8|43.68|-79.32
+Woodbine-Lumsden|8|43.69|-79.31
+Woodcroft||53.57|-113.56|1
+Woodhaven|2|49.87|-97.27|7
+Woodhaven Court|3|46.12|-64.87|4
+Woodlands||50.94|-114.11|1
+Woodlawn|6|44.68|-63.53|3
+Woodside|6|44.65|-63.55|3
+Woodstock|3|46.16|-67.58|4
+Woodstock|8|43.13|-80.75
+Woodwards|1|49.15|-123.15|2
+Wychwood|8|43.68|-79.42
+Wynyard|11|51.77|-104.18|5
+Wyoming|8|42.95|-82.12
+Yaletown|1|49.28|-123.12|2
+Yamachiche|10|46.28|-72.83
+Yarmouth|6|43.83|-66.12|3
+Yarrow|1|49.08|-122.05|2
+Yellowknife|5|62.45|-114.37|1
+Yennadon|1|49.23|-122.59|2
+Yonge-Eglinton|8|43.70|-79.40
+Yonge-St.Clair|8|43.69|-79.40
+York||53.60|-113.43|1
+Yorkdale-Glen Park|8|43.71|-79.46
+Yorkton|11|51.22|-102.47|5
+York University Heights|8|43.77|-79.49
+Youbou|1|48.87|-124.20|2
+Youngs Crossing|3|45.97|-66.60|4

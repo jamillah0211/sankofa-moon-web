@@ -1,0 +1,23 @@
+America/Martinique
+Martinique
+Basse-Pointe||14.87|-61.12
+Ducos||14.58|-60.97
+Fort-de-France||14.60|-61.07
+L'Ajoupa-Bouillon||14.82|-61.12
+La Trinité||14.74|-60.96
+Le François||14.62|-60.90
+Le Gros-Morne||14.70|-61.00
+Le Lamentin||14.61|-61.00
+Le Lorrain||14.83|-61.06
+Le Marin||14.47|-60.87
+Le Morne-Rouge||14.78|-61.14
+Le Robert||14.68|-60.94
+Les Trois-Îlets||14.54|-61.03
+Le Vauclin||14.55|-60.84
+Rivière-Pilote||14.49|-60.90
+Sainte-Anne||14.43|-60.88
+Sainte-Luce||14.47|-60.92
+Sainte-Marie||14.78|-60.99
+Saint-Esprit||14.55|-60.93
+Saint-Joseph||14.67|-61.04
+Saint-Pierre||14.74|-61.18

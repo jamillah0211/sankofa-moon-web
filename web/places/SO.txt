@@ -1,0 +1,77 @@
+Africa/Mogadishu|Africa/Addis_Ababa|Africa/Nairobi
+Awdal|Bakool|Banaadir|Bari|Bay|Galguduud|Gedo|Hiiraan|Lower Juba|Lower Shabeelle|Middle Juba|Middle Shabele|Mudug|Nugaal|Sanaag|Sool|Togdheer|Woqooyi Galbeed
+Adado|5|6.14|46.63|1
+Afgooye|9|2.14|45.12
+Agabar|17|9.93|43.92
+Baardheere|6|2.34|42.28
+Baidoa|4|3.11|43.65
+Baki||9.89|43.39
+Balanbale|5|5.77|45.76|1
+Baligubadle|17|9.00|44.00|1
+Bandarbeyla|3|9.49|50.81
+Bargaal|3|11.29|51.08
+Beled Hawo|6|3.93|41.88|1
+Beledweyne|7|4.74|45.20
+Berbera|17|10.44|45.01
+Bereeda|3|11.87|51.06
+Borama||9.94|43.18
+Bosaso|3|11.28|49.18
+Bu’aale|10|1.08|42.58
+Buhodle|16|8.23|46.33
+Burao|16|9.52|45.53
+Buulobarde|7|3.85|45.57
+Buur Gaabo|8|-1.22|41.84
+Buurhakaba|4|2.80|44.08
+Cabudwaaq|5|6.25|46.22|1
+Cadale|11|2.76|46.32
+Caluula|3|11.97|50.76
+Ceek|16|9.00|45.36
+Ceelbuur|5|4.69|46.62
+Ceeldheer|5|3.85|47.18
+Ceerigaabo|14|10.62|47.37
+Dhabad|5|6.43|46.46|1
+Dhamas|6|3.15|41.34
+Dhobley|8|0.41|41.01|2
+Dhuusamarreeb|5|5.54|46.39
+Diga gaw|12|5.70|48.47
+Diinsoor|4|2.41|42.98
+Dujuuma|10|1.25|42.57
+El Dibir|3|11.77|51.22
+Eyl|13|7.98|49.82
+Gaalkacyo|12|6.77|47.43
+Garadag|14|9.49|46.87
+Garbahaarrey|6|3.33|42.22
+Garoowe|13|8.40|48.48
+Gebiley|17|9.70|43.62
+Gorayacowl||9.87|43.23
+Hargeysa|17|9.56|44.06
+Hobyo|12|5.35|48.53
+Iskushuban|3|10.28|50.23
+Jalalaqsi|7|3.38|45.60
+Jamaame|8|0.07|42.74
+Jawhar|11|2.78|45.50
+Jilib|10|0.49|42.79
+Kaambooni|8|-1.64|41.59
+Kismayo|8|-0.36|42.55
+Laascaanood|15|8.48|47.36
+Las Khorey|14|11.16|48.20
+Lughaye||10.69|43.94
+Luuq|6|3.80|42.54|1
+Mahaddayweyne|11|2.97|45.53
+Marka|9|1.72|44.77
+Mogadishu|2|2.04|45.34
+Oodweyne|16|9.41|45.06
+Qandala|3|11.47|49.87
+Qoryooley|9|1.79|44.53
+Ruqi||9.97|43.43
+Saacow|10|1.63|42.44
+Saaxo|12|6.77|46.80|1
+Saylac||11.35|43.47
+Tayeeglow|1|4.02|44.51
+Tog Wajaale|17|9.60|43.34
+Waajid|1|3.81|43.25
+Wanlaweyn|9|2.62|44.89
+Xarardheere|12|4.65|47.86
+Xuddur|1|4.12|43.89
+Yagoori|15|8.75|46.96
+Yeed|1|4.55|43.03|1

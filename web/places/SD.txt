@@ -1,0 +1,114 @@
+Africa/Khartoum|Africa/Ndjamena|Africa/Addis_Ababa
+Al Jazirah|Al Qaḑārif|Blue Nile|Central Darfur|Eastern Darfur|Kassala|Khartoum|North Kordofan|Northern Darfur|Northern State|Red Sea|River Nile|Sennar|Southern Darfur|Southern Kordofan|West Kordofan|Western Darfur|White Nile
+Abu Jibeha|14|11.46|31.23
+Abū Zabad|15|12.35|29.25
+Abyei|15|9.60|28.43
+Ad Dabbah|9|18.05|30.95
+Ad-Damazin|2|11.79|34.36
+Ad-Damir|11|17.60|33.97
+Ad Dindar|12|13.20|34.17
+Ad-Dindar|12|13.33|34.09
+Ad Douiem|17|14.00|32.31
+ALdinigila wad dhahi|17|13.88|32.38
+Al-Fashaqah|1|14.40|35.87
+Al-Fāw|1|14.11|34.09
+Al Fūlah|14|11.73|28.36
+Al-Fulah|15|11.71|28.35
+Al Giref Gharb|6|15.57|32.58
+Al Hasaheisa||14.75|33.30
+Al Ḩawātah|1|13.42|34.63
+Al Hilāliyya||14.94|33.23
+Al Jazeera Aba|17|13.32|32.61
+Al-Junaynah|16|13.45|22.45|1
+Al Kawa|17|13.75|32.50
+Al Kiremit al ‘Arakiyyīn||14.35|32.94
+Al Lagowa|15|11.40|29.13
+Al Manāqil||14.25|32.99
+Al Manshiya|6|15.59|32.58
+Al Masallamiyya||14.57|33.34
+Al Mijlad|15|11.03|27.73
+Al Qadarif|1|14.03|35.38
+Al Qiţena|17|14.86|32.37
+Al-Quṭaynah|17|14.73|32.27
+ِAl Taif|6|15.57|32.57
+An Nuhūd|15|12.70|28.43
+'Ārdamatā|16|13.48|22.49|1
+Argo|9|19.52|30.42
+Aroma|5|15.82|36.13
+Ar Rahad|7|12.72|30.65
+Ash Shallāl|2|11.80|34.40
+As Sūkī|12|13.32|33.88
+Atbara|11|17.70|33.99
+Babanūsah|15|11.33|27.80
+Bārah|7|13.70|30.37
+Berber|11|18.02|33.98
+Burām|13|10.86|25.16
+Burri Al Drayssah|6|15.60|32.57
+Burri Al Lamab|6|15.60|32.58
+Burri Al Mahas|6|15.61|32.56
+Burri Al Shreef|6|15.60|32.58
+Dilling|14|12.05|29.65
+Doka|1|13.52|35.77
+Dongola|9|19.18|30.48
+El Bauga|11|18.26|33.91
+El Daein|4|11.46|26.13
+El Fasher|8|13.63|25.35
+El Geneina Fort|16|13.47|22.46|1
+El Matama|11|16.71|33.36
+El Obeid|7|13.18|30.22
+Er Roseires|2|11.87|34.39
+Garden City|6|15.61|32.57
+Gebeit|10|21.07|36.32
+Gereida|13|11.28|25.14
+Ghubaysh|15|12.15|27.35
+Jalqani|12|12.45|34.22
+Jubayt|10|18.95|36.83
+Kabkābīyah|8|13.65|24.08
+Kadugli|14|11.01|29.72
+Karmah an Nuzul|9|19.63|30.42
+Kas|13|12.51|24.29
+Kassala|5|15.45|36.40
+Khartoum|6|15.55|32.53
+Khartoum North|6|15.65|32.53
+Khashm al Qirbah|1|14.97|35.92
+Kināna|12|14.04|33.17
+Kosti|17|13.16|32.66
+Kuraymah|9|18.55|31.85
+Kurmuk|2|10.56|34.29|2
+Kutum|8|14.20|24.67
+Maiurno|12|13.42|33.67
+Marabba|17|12.35|32.18
+Mellit|8|14.13|25.55
+Merowe|9|18.47|31.81
+Nagaro||14.47|33.25
+Najaru||14.47|33.25
+Nasir Extension|6|15.59|32.56
+New Halfa|5|15.33|35.60
+Nyala|13|12.05|24.88
+Omdurman|6|15.64|32.48
+Port Sudan|10|19.62|37.22
+Rabak|17|13.18|32.74
+Rahad al Bardi|13|11.30|23.88
+Riyadh|6|15.58|32.57
+Rufā‘a||14.76|33.37
+Sennar|12|13.57|33.57
+Shendi|11|16.69|33.43
+Sh'īarīah|4|12.44|25.58
+Singa|12|13.15|33.93
+Sinkat|10|18.84|36.84
+Suakin|10|19.11|37.33
+Talodi|14|10.63|30.38
+Tandaltī|17|13.02|31.87
+Tokār|10|18.43|37.73
+Tullus|13|11.09|24.53
+Um Jar Al Gharbiyya|17|13.80|32.41
+Umm Dafog|13|10.46|23.32
+Umm Kaddadah|8|13.60|26.69
+Umm Ruwaba|7|12.91|31.22
+Umm Shawkah|12|13.32|33.77
+Wad az Zāki|17|14.46|32.21
+Wadi Halfa|9|21.80|31.37
+Wad Medani||14.40|33.52
+Wad Rāwah||15.16|33.14
+Wagar|5|16.15|36.20
+Zalinjay|3|12.91|23.47

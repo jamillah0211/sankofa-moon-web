@@ -1,0 +1,128 @@
+Africa/Banjul|Africa/Dakar
+|Banjul|Central River|Lower River|North Bank|Upper River|Western
+Abuko|6|13.40|-16.66
+Albadarr|4|13.33|-16.39
+Alohungari|5|13.32|-14.23|1
+Amdalai|6|13.43|-16.72
+Badja Kunda|5|13.47|-14.05|1
+Bakadagy|5|13.30|-14.38|1
+Bakau|1|13.48|-16.68
+Bakau New Town|1|13.47|-16.69
+Bakau Wasulun||13.48|-16.67
+Bakoti|6|13.43|-16.70
+Bambali|4|13.48|-15.33
+Banjul|1|13.45|-16.58
+Banjul NDing|6|13.37|-16.66
+Bansang|2|13.43|-14.65|1
+Baro Kunda|3|13.48|-15.27
+Barra|4|13.48|-16.55
+Basse Santa Su|5|13.31|-14.21|1
+Bijilo|6|13.42|-16.73
+Brifu|5|13.50|-13.93|1
+Brikama|6|13.27|-16.65
+Brikama Ba|2|13.53|-14.93|1
+Brikama Nding|2|13.53|-14.93|1
+Brufut|6|13.39|-16.75
+Bulok|6|13.18|-16.42
+Bununka Kunda|1|13.43|-16.69
+Bureng|3|13.42|-15.28
+Busumbala|6|13.34|-16.69
+Bwiam|6|13.24|-16.09
+Chilla|4|13.55|-16.28
+Daba Kunda|5|13.32|-14.30|1
+Dankunku|2|13.57|-15.32
+Daru Rilwan|4|13.55|-15.98
+Demba Kunda|5|13.25|-14.27|1
+Denton|2|13.50|-14.93|1
+Diabugu|5|13.38|-14.40|1
+Diabugu Basilla|5|13.33|-13.95|1
+Dippa Kunda|1|13.44|-16.69
+Djalabango|6|13.28|-16.68
+Essau|4|13.48|-16.53
+Faji Kunda|6|13.42|-16.67
+Farafenni|4|13.57|-15.60
+Farato|5|13.40|-14.22|1
+Galleh Manda|2|13.43|-14.78|1
+Gambissar|5|13.32|-13.95|1
+Garawol|5|13.42|-13.95|1
+Ghana Town|6|13.38|-16.77
+Gunjur|4|13.52|-16.03
+Gunjur|6|13.20|-16.73
+Gunjur Kuta|5|13.53|-14.12|1
+Ibo Town|1|13.44|-16.68
+Jakhaly|2|13.55|-14.97|1
+Jali|3|13.35|-15.97
+Jambanjali|6|13.28|-16.73
+Jamisa|6|13.42|-16.72
+Janjanbureh|2|13.54|-14.76|1
+Jarreng|2|13.62|-15.18
+Jenoi|3|13.48|-15.57
+Jifarong|3|13.30|-15.87|1
+Kaiaf|3|13.40|-15.62
+Kaimbujae NDing|6|13.29|-16.62
+Kalagi|6|13.25|-15.84|1
+Kanifing|1|13.45|-16.67
+Karantaba|2|13.67|-15.03
+Karantaba|3|13.43|-15.52
+Kartung|6|13.09|-16.76|1
+Kass Wollof|2|13.78|-14.93|1
+Katchang|4|13.50|-15.75
+Keneba|3|13.33|-16.02
+Kerewan|4|13.49|-16.09
+Kerr Serign|6|13.43|-16.72
+Koina|5|13.48|-13.87|1
+Kololi|6|13.45|-16.72
+Kotu|1|13.46|-16.71
+Kulari|5|13.40|-14.08|1
+Kumbija|5|13.27|-14.18|1
+Kunkujang|6|13.39|-16.67
+Kuntaur|2|13.67|-14.89|1
+Kunting|2|13.53|-14.67|1
+Lamin|4|13.35|-16.43
+Latri Kunda|1|13.45|-16.69
+Latri Sabiji|6|13.41|-16.68
+Madiana|2|13.52|-14.53|1
+Mandinari|6|13.37|-16.60
+Manjai Kunda|1|13.45|-16.70
+Mansa Konko|3|13.44|-15.54
+Nema Kunku|6|13.25|-15.88|1
+New Jeshwang|1|13.45|-16.66
+Nioro|3|13.35|-15.75|1
+No Kunda|4|13.57|-15.83
+Nyamanari|5|13.33|-13.87|1
+Old Jeswang|1|13.46|-16.66
+Old Yundum|6|13.36|-16.69
+Pakali Nding|3|13.47|-15.55
+Pateh Sam|2|13.62|-15.07
+Perai|5|13.38|-14.03|1
+Saba|4|13.52|-16.05
+Sabi|5|13.23|-14.20|1
+Salikene|4|13.48|-15.97
+Sami|2|13.58|-15.20|1
+Sanchaba|6|13.42|-16.71
+Sankwia|3|13.47|-15.52
+Sanyang|6|13.27|-16.76
+Sara Kunda|4|13.53|-15.42
+Saruja|2|13.55|-14.92|1
+Serekunda|1|13.44|-16.68
+Sifoe|6|13.18|-16.70
+Si Kunda|3|13.43|-15.57
+Sinchu Alagi|6|13.37|-16.68
+Sinchu Balla|2|13.60|-15.03
+Sinchu Sorry|6|13.39|-16.69
+Soma|3|13.43|-15.53
+Somita|6|13.21|-16.31
+Sudowol|5|13.37|-13.97|1
+Sukuta|2|13.62|-14.92|1
+Sukuta|6|13.41|-16.71
+Sun Kunda|5|13.38|-13.85|1
+Sutukoba|5|13.50|-14.02|1
+Sutukung|3|13.47|-15.27
+Talinding|1|13.43|-16.67
+Tanji|6|13.35|-16.79
+Toniataba|3|13.43|-15.58
+Tujering|6|13.32|-16.79
+Wassu|2|13.69|-14.88|1
+Welingara|6|13.40|-16.67
+Wellingara Ba|3|13.42|-15.40
+Yundum|6|13.35|-16.67

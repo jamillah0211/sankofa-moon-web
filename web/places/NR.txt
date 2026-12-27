@@ -1,0 +1,12 @@
+Pacific/Nauru
+Aiwo District|Anabar District|Anibare District|Baiti District|Denigomodu District|Ijuw District|Meneng District|Uaboe District|Yaren District
+Anabar|1|-0.51|166.95
+Anibare|2|-0.53|166.95
+Arijejen||-0.53|166.91
+Baiti|3|-0.51|166.93
+Denigomodu|4|-0.53|166.91
+Ijuw|5|-0.52|166.96
+Menen|6|-0.55|166.95
+Uaboe|7|-0.51|166.92
+Yangor||-0.54|166.91
+Yaren|8|-0.55|166.93
