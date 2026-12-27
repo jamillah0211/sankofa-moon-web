@@ -45,22 +45,17 @@ const Living = (() => {
   const goddess = (o, back, front = "", g = "stardust", z = 1.180, y = 106) => back + who(o, 120, y, z) + front + fx(g, W, (o.skin ?? 5) + 3);
   const bubble = (x, y, w, h, tail, inner, d) => `<g class="l-pop" style="animation-delay:${d}s">${`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="17" fill="url(#ppearl)" stroke="${LINE}" stroke-width="1.300"/>`}${P(tail, "#f3e9dc", LINE, 1.300)}${inner}</g>`;
   // SANKOFA: our own bird, after the Akan idea of going back to fetch what was left behind. Neck and body are a crescent moon, and the beak reaches back for the full moon. x, y is the middle, z the size
-  const plume = (x, y, a, l, w, c, i = 0) => `<g transform="translate(${x} ${y}) rotate(${a})"><g class="l-nod" style="transform-origin:0 0;animation-delay:${f(-i * .6)}s">${P(`M0 5C${-w} ${f(-l * .35)} ${-w} ${f(-l * .8)} 0 ${-l}C${w} ${f(-l * .8)} ${w} ${f(-l * .35)} 0 5Z`, c, "#f3d99a", 1.6)}${P(`M0 0V${f(-l * .7)}`, "none", "#fbeecb", 1.100, 'opacity=".7"')}${C(0, f(-l * .72), f(w * .36), "url(#ppearl)")}${C(0, f(-l * .72), f(w * .17), "var(--n0)")}</g></g>`;
-  const bird = (x = 120, y = 120, z = 1, full = 1) => { const gold = "url(#pmetal)", night = "var(--n0)", jewel = ["#a63f55", "#2f7280", "#dc9a35", "#c4603c"];
-    const feather = (cx, cy, a, l, w, c) => `<g transform="translate(${cx} ${cy}) rotate(${a})">${P(`M0 -3C${w} ${f(l * .1)} ${w} ${f(l * .7)} 0 ${l}C${-w} ${f(l * .7)} ${-w} ${f(l * .1)} 0 -3Z`, c, "#f6dfa6", 1.300)}${P(`M0 2V${f(l * .72)}M0 ${f(l * .5)}L${f(w * .42)} ${f(l * .36)}M0 ${f(l * .5)}L${f(-w * .42)} ${f(l * .36)}`, "none", "#fbeecb", .9, 'opacity=".6"')}</g>`;
-    const along = (r, n, a0, a1) => Array.from({ length: n }, (_, i) => { const t = (a0 + (a1 - a0) * i / (n - 1)) * Math.PI / 180; return [f(130 + r * Math.cos(t)), f(102 + r * .98 * Math.sin(t)), a0 + (a1 - a0) * i / (n - 1) - 90]; });
+  // Kept plain on purpose: 1 gold crescent, 1 wing of 3 feathers, 3 tail feathers. Jamillah found the first one, with its pearls and rows of color, overdone
+  const plume = (x, y, a, l, w, c, i = 0) => `<g transform="translate(${x} ${y}) rotate(${a})"><g class="l-nod" style="transform-origin:0 0;animation-delay:${f(-i * .6)}s">${P(`M0 5C${-w} ${f(-l * .3)} ${-w} ${f(-l * .8)} 0 ${-l}C${w} ${f(-l * .8)} ${w} ${f(-l * .3)} 0 5Z`, c, "#f3d99a", 1.8)}${P(`M0 -4V${f(-l * .72)}`, "none", "#f3d99a", 1.300, 'opacity=".8"')}</g></g>`;
+  const bird = (x = 120, y = 120, z = 1, full = 1) => { const gold = "url(#pmetal)", night = "var(--n0)", deep = "#8f3350", sea = "#2f6f7c";
     return `<g transform="translate(${x} ${y}) scale(${z}) translate(-120 -120)">
-      ${[[112, 50, 10, 2], [90, 60, 11, 1], [68, 66, 11, 0], [47, 66, 11, 3], [26, 60, 10, 1]].map(([a, l, w, c], i) => plume(180, 158, a, l, w, jewel[c], i)).join("")}
-      ${[[106, 200], [132, 200]].map(([a, b]) => P(`M${a} ${b - 6}L${a - 3} 222`, "none", gold, 4.500) + P(`M${a - 3} 221C${a - 10} 219 ${a - 17} 221 ${a - 22} 225M${a - 3} 221C${a - 8} 223 ${a - 11} 227 ${a - 12} 230M${a - 3} 221C${a} 223 ${a + 4} 225 ${a + 9} 225`, "none", gold, 3.400)).join("")}
+      ${[[94, 56, 12, deep], [66, 64, 13, sea], [38, 58, 12, deep]].map(([a, l, w, c], i) => plume(178, 160, a, l, w, c, i)).join("")}
+      ${[[106, 200], [130, 200]].map(([a, b]) => P(`M${a} ${b - 6}L${a - 2} 222M${a - 2} 221H${a - 18}M${a - 2} 221L${a + 8} 225`, "none", gold, 4)).join("")}
       <g class="l-breath">${P("M108 22C90 19 74 28 63 43C42 71 30 104 37 138C46 180 86 206 128 202C164 199 187 180 193 158C194 151 187 148 181 152C167 162 152 166 134 164C104 161 80 138 78 106C77 84 84 68 98 60C104 57 110 57 116 54C130 47 129 26 108 22Z", gold, "#7a551c", 1.200)}
-      ${along(80, 9, 162, 52).map(([a, b, r], i) => feather(a, b, r, 23, 8.500, jewel[i % 4])).join("")}
-      ${along(70, 9, 168, 46).map(([a, b, r], i) => feather(a, b, r, 19, 7.500, jewel[(i + 2) % 4])).join("")}
-      ${along(66.500, 17, 176, 38).map(([a, b]) => C(a, b, 2.200, "url(#ppearl)", "#7a551c", .5)).join("")}
-      ${[[82, 41, 40, .62], [70, 56, 28, .72], [61, 74, 18, .82], [56, 94, 8, .92]].map(([a, b, r, q]) => `<g transform="translate(${a} ${b}) rotate(${r}) scale(${q})">${P("M-9 -2A9.500 9.500 0 0 0 9 -2A13 13 0 0 1 -9 -2Z", night, night, .8)}${C(0, -3, 1.700, night)}</g>`).join("")}
-      ${P("M100 27C86 28 74 37 65 50", "none", "#fff4d2", 1.800, 'opacity=".6"')}
-      ${P("M122 34C134 37 143 47 145 62C136 57 126 55 117 53C124 49 126 41 122 34Z", "#b9533a", "#f6dfa6", 1.200)}${P("M123 45C131 48 139 54 145 62", "none", "#5a2418", 1.100)}
-      ${C(108, 38, 4.600, "#fbeecb", "#7a551c", .8)}${C(109.300, 38.600, 2.400, night)}${C(110.100, 37.700, .8, "#fff")}
-      ${[[90, 24, -52], [99, 21, -30], [108, 21, -8]].map(([a, b, r], i) => `<g transform="translate(${a} ${b}) rotate(${r})">${P("M0 3C-3.500 -5 -2 -10 0 -14C2 -10 3.500 -5 0 3Z", jewel[i], "#f6dfa6", .9)}${C(0, -15, 1.800, "url(#ppearl)")}</g>`).join("")}</g>
+      ${[["M58 128C70 166 108 188 156 180C140 192 112 196 88 184C70 174 59 152 58 128Z", deep], ["M50 118C54 146 68 168 90 180C70 176 50 154 50 118Z", sea]].map(([d, c]) => P(d, c, "#f6dfa6", 1.400)).join("")}
+      ${P("M100 27C86 28 74 37 65 50", "none", "#fff4d2", 1.800, 'opacity=".55"')}
+      ${P("M122 34C134 37 143 47 145 62C136 57 126 55 117 53C124 49 126 41 122 34Z", "#c9712f", "#f6dfa6", 1.200)}
+      ${C(108, 38, 3.200, night)}${C(109, 37, .9, "#fff")}</g>
       ${full ? moonAt(133, 104, 42, 12) : ""}</g>`; };
   const silks = c => c.map((k, i) => `<g class="l-silk" style="transform-origin:120px 120px;animation-delay:${f(-i * .7)}s">${P(`M-20 ${f(150 + i * 13 - c.length * 5)}C50 ${f(96 + i * 13 - c.length * 5)} 90 ${f(206 + i * 13 - c.length * 5)} 150 ${f(150 + i * 13 - c.length * 5)}S230 ${f(110 + i * 13 - c.length * 5)} 262 ${f(140 + i * 13 - c.length * 5)}`, "none", k, 13.500, 'opacity=".82"')}</g>`).join("");
   const ALL = {
