@@ -2,7 +2,7 @@
 const KEY = TRY ? "sankofamoon.tryout" : "sankofamoon.v1", OLD = TRY ? ["-", "--"] : ["sacredmoon.v1", "mooncycle.v1"], $ = s => document.querySelector(s), app = $("#app"), over = $("#over");
 const LANGS = [["en", "English"], ["es", "Español"], ["zh", "中文"], ["ko", "한국어"]], HTMLLANG = { en: "en", es: "es", zh: "zh-Hans", ko: "ko" };
 const guess = (navigator.language || "en").slice(0, 2), fresh = () => ({ lang: HTMLLANG[guess] ? guess : "en", people: [], cur: 0, plus: false, until: 0, trial: null, agreed: null, remind: true, intimate: false, mine: [], checks: [], notes: "", auto: false, gift: 0, off: null, read: [], push: false, topic: "", account: "", reg: "", draft: null, links: [], saved: [], invite: "", team: false, noteam: false });
-const VERSION = "52";   // raise it with every build that goes to testers. It stands at the end of You
+const VERSION = "53";   // raise it with every build that goes to testers. It stands at the end of You
 let S = fresh(), view = "today", tab = 0, world = -1, month = 0, graph = 0, sheet = null, skip = 0, range = null, armed = false, page = "", autoPick = false;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD[0]) || localStorage.getItem(OLD[1]) || "{}") }; } catch {}
 (S.people ?? []).forEach(p => { delete p.pap; });   // a question that is gone since version 37
@@ -975,7 +975,7 @@ const e164 = s => { const t = String(s ?? "").trim(), n = t.replace(/\D/g, ""); 
 const needReg = () => !S.reg && !(page === "kid");
 const TRACKS = ["cycle", "ttc", "avoid", "preg", "post", "peri", "meno", "mind", "none"], trackList = p => TRACKS.filter(k => age(p) >= 18 ? !(TRANS.includes(p.gender) && !p.conc && ["ttc", "preg", "post"].includes(k)) : ["cycle", "mind", "none"].includes(k));
 const PERSONAL = ["name", "y", "m", "d", "gender", "gtext", "pron", "ptext", "horm", "stage", "tracks", "due", "born", "diet", "needs", "land", "landst", "words", "avatar", "conc", "inter"];
-const whyBox = () => `<section class="note stack why">${Living.show("sankofa", "gif", "")}<h2>${T("whyh")}</h2><p>${T("why1")}</p><p>${T("why2")}</p><p>${T("why3")}</p></section>`;
+const whyBox = () => `<section class="note stack why">${Living.show("sankofa", "gif", "")}<h2>${T("whyh")}</h2><p>${T("why1")}</p><p>${T("why2")}</p><p>${T("why3")}</p><hr style="width:100%;border:0;border-top:1px solid #0003"><p><i>${T("fs_q")}</i></p><p><b>${T("fs_by")}</b></p><p class="soft">${T("fs_more")}</p></section>`;
 // The founder's story, in her words, shown with her yes (2026-12-28). Under You, from 13 on
 const storyPage = () => `${b("page", "‹ " + T("back"), "bare", 'data-v="" style="justify-self:start"')}${Living.show("sankofa", "gif", "")}<h1>${T("fs_h")}</h1>${[1, 2, 3, 4].map(i => `<section class="note stack"><h2>${T("fs_h" + i)}</h2>${T("fs_" + i).split("^").map(x => `<p>${x}</p>`).join("")}</section>`).join("")}<p><b>${T("fs_by")}</b></p>`;
 const LANG2 = ["en", "es", "zh", "ko"], testPlan = () => !Native.real && (TEST ? !!S.tester : testing()), soldNow = () => !Native.real && !testing();   // at sign-up: Plus free while testing, or after the launch a plan chosen on the next page
