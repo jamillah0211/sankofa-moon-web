@@ -390,6 +390,66 @@ const WORDS = {
 "与伴侣或青少年子女分享时,只分享双方都同意的内容。",
 "파트너나 청소년 자녀와는 서로 동의한 것만 나눠요."
 ],
+"yh": [
+"For young people, at their own pace",
+"Para gente joven, a su propio ritmo",
+"陪伴孩子,按自己的节奏成长",
+"어린 사람들에게, 저마다의 속도로"
+],
+"y0": [
+"First cycles are easier when someone explains them. Sankofa Moon teaches young people how their bodies work, in words made for their age.",
+"Los primeros ciclos son más fáciles cuando alguien los explica. Sankofa Moon enseña a la gente joven cómo funciona su cuerpo, con palabras para su edad.",
+"有人讲解,最初的周期就不那么慌张。Sankofa Moon 用适合年龄的语言,帮助孩子了解自己的身体。",
+"누군가 설명해 주면 첫 주기가 한결 편해져요. Sankofa Moon은 나이에 맞는 말로 몸이 어떻게 움직이는지 알려 줘요."
+],
+"y1": [
+"Ages 8 to 12: short guides and a calendar inside a parent or guardian's app. No account, no chat.",
+"De 8 a 12 años: guías cortas y un calendario dentro de la app de su madre, padre o tutor. Sin cuenta ni chat.",
+"8至12岁:在父母或监护人的应用里使用简短指南和日历。无需账户,没有聊天。",
+"만 8~12세: 부모나 보호자의 앱 안에서 보는 짧은 안내와 달력. 계정도 채팅도 없어요."
+],
+"y2": [
+"Ages 13 to 17: their own account, with guides on cycles, body changes, feelings and staying safe. What they log is theirs, and they choose what to share.",
+"De 13 a 17 años: su propia cuenta, con guías sobre ciclos, cambios del cuerpo, emociones y seguridad. Lo que registran es suyo y deciden qué compartir.",
+"13至17岁:拥有自己的账户,了解周期、身体变化、情绪与自我保护。记录属于自己,分享什么由自己决定。",
+"만 13~17세: 내 계정에서 주기, 몸의 변화, 감정, 안전에 대한 안내를 봐요. 기록은 내 것이고, 무엇을 나눌지도 내가 정해요."
+],
+"y3": [
+"For families: tips for talking about cycles, and ideas for showing up on hard days.",
+"Para familias: consejos para hablar de los ciclos e ideas para acompañar en los días difíciles.",
+"给家人:怎样聊周期,以及在难熬的日子里如何陪伴。",
+"가족에게: 주기 이야기를 나누는 방법과 힘든 날 곁에 있는 방법."
+],
+"th": [
+"Trans and nonbinary people belong here",
+"Las personas trans y no binarias tienen su lugar aquí",
+"这里也属于跨性别与非二元人士",
+"트랜스젠더와 논바이너리도 이곳의 주인이에요"
+],
+"t0": [
+"Not every person who bleeds is a woman, and not every woman bleeds. The app is built with that in mind.",
+"No toda persona que sangra es mujer, y no toda mujer sangra. La app está hecha pensando en eso.",
+"并非每个有月经的人都是女性,也并非每位女性都有月经。这个应用从设计之初就考虑到了这一点。",
+"피를 흘리는 모든 사람이 여성은 아니고, 모든 여성이 피를 흘리는 것도 아니에요. 앱은 이 점을 생각하며 만들었어요."
+],
+"t1": [
+"Your name, your pronouns and your words: choose \"bleeding\" and the app stops saying \"period\".",
+"Tu nombre, tus pronombres y tus palabras: elige \"sangrado\" y la app deja de decir \"periodo\".",
+"你的名字、你的代词、你的用词:选择“出血”,应用就不再说“月经”。",
+"내 이름, 내 대명사, 내 표현: \"출혈\"을 고르면 앱은 \"생리\"라는 말을 쓰지 않아요."
+],
+"t2": [
+"Guides for people on testosterone or estrogen, and care that works with or without a cycle.",
+"Guías para quienes usan testosterona o estrógeno, y cuidados con ciclo o sin él.",
+"为使用睾酮或雌激素的人准备的指南,以及有无周期都适用的关怀。",
+"테스토스테론이나 에스트로겐을 쓰는 사람을 위한 안내, 그리고 주기가 있든 없든 맞는 돌봄."
+],
+"t3": [
+"A trans and nonbinary Circle of their own, for adults, and portraits of people like you.",
+"Un Círculo propio para personas adultas trans y no binarias, y retratos de gente como tú.",
+"专属于成年跨性别与非二元人士的圈子,以及与你相似的人物画像。",
+"성인 트랜스젠더와 논바이너리를 위한 서클, 그리고 나와 닮은 사람들의 그림."
+],
 "rh": [
 "What people say",
 "Lo que dice la gente",
