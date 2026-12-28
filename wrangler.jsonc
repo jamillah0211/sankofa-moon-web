@@ -1,0 +1,6 @@
+// The website sankofamoon.com: Cloudflare serves the folder site as it is
+{
+  "name": "sankofa-moon-web",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
