@@ -45,7 +45,7 @@ const Living = (() => {
   const goddess = (o, back, front = "", g = "stardust", z = 1.180, y = 106) => back + who(o, 120, y, z) + front + fx(g, W, (o.skin ?? 5) + 3);
   const bubble = (x, y, w, h, tail, inner, d) => `<g class="l-pop" style="animation-delay:${d}s">${`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="17" fill="url(#ppearl)" stroke="${LINE}" stroke-width="1.300"/>`}${P(tail, "#f3e9dc", LINE, 1.300)}${inner}</g>`;
   // SANKOFA: our own bird, after the Akan idea of going back to fetch what was left behind. Neck and body are a crescent moon, and the beak reaches back for the full moon. x, y is the middle, z the size
-  // Kept plain on purpose: 1 gold crescent, 1 wing of 3 feathers, 3 tail feathers. Jamillah found the first one, with its pearls and rows of color, overdone
+  // Kept plain on purpose: 1 gold crescent, 1 wing of 3 feathers, 3 tail feathers. the owner found the first one, with its pearls and rows of color, overdone
   const plume = (x, y, a, l, w, c, i = 0) => `<g transform="translate(${x} ${y}) rotate(${a})"><g class="l-nod" style="transform-origin:0 0;animation-delay:${f(-i * .6)}s">${P(`M0 5C${-w} ${f(-l * .3)} ${-w} ${f(-l * .8)} 0 ${-l}C${w} ${f(-l * .8)} ${w} ${f(-l * .3)} 0 5Z`, c, "#f3d99a", 1.8)}${P(`M0 -4V${f(-l * .72)}`, "none", "#f3d99a", 1.300, 'opacity=".8"')}</g></g>`;
   const bird = (x = 120, y = 120, z = 1, full = 1) => { const gold = "url(#pmetal)", night = "var(--n0)", deep = "#8f3350", sea = "#2f6f7c";
     return `<g transform="translate(${x} ${y}) scale(${z}) translate(-120 -120)">
