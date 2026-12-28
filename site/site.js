@@ -1,8 +1,8 @@
 // The website: ratings, classes and the waiting list. The words stand in the pages already. No cookies, no trackers
 (() => {
   const URL0 = "https://rjpbvtzgvcxojkugcifr.supabase.co/rest/v1/rpc/", KEY = "sb_publishable_BC7XZELUbFlGXjXUr3Sbjw_qossXfA0";
-  const L = ["en", "es", "zh", "ko"], TAG = { en: "en", es: "es", zh: "zh-Hans", ko: "ko" }, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s), form = $("#wait"), leave = $("#leave"), rate = $("#rate"), l = document.documentElement.dataset.l ?? "en";
-  const T = k => WORDS[k] ?? "", bare = location.pathname.replace(/^\/(es|zh|ko)(?=\/)/, ""), there = x => (x === "en" ? "" : "/" + x) + bare;
+  const L = ["en", "es", "zh", "ko", "pt", "ne"], TAG = { en: "en", es: "es", zh: "zh-Hans", ko: "ko", pt: "pt-BR", ne: "ne-u-nu-latn" }, SRV = x => x === "pt" || x === "ne" ? "en" : x, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s), form = $("#wait"), leave = $("#leave"), rate = $("#rate"), l = document.documentElement.dataset.l ?? "en";
+  const T = k => WORDS[k] ?? "", bare = location.pathname.replace(/^\/(es|zh|ko|pt|ne)(?=\/)/, ""), there = x => (x === "en" ? "" : "/" + x) + bare;
   { const old = new URLSearchParams(location.search).get("l"); if (L.includes(old) && old !== l) return location.replace(there(old) + location.hash); }   // links from before each language had its own address
   { const mine = L.find(x => (navigator.language || "").toLowerCase().startsWith(x)), a = $("#yours"); if (mine && mine !== l && a) { a.hidden = false; a.href = there(mine); a.lang = TAG[mine]; a.textContent = WORDS.otherl[mine]; } }
   let info = null;
@@ -22,7 +22,7 @@
     $("#revs")?.replaceChildren(...((x?.reviews ?? []).length ? x.reviews.map(card) : [el("p", { class: "soft", text: T("nowords") })])); now();
     const list = (box, ul, items, when) => { if (!$(box)) return; $(box).hidden = !items?.length; $(ul).replaceChildren(...(items ?? []).map(e => el("li", {}, el("span", { class: "price", text: usd(e.price) }), el("b", { text: e.title }), el("span", { class: "small", text: [when(e), e.host].filter(Boolean).join(" · ") }), ...(e.about ? [el("p", { text: e.about })] : []), el("a", { href: "https://app.sankofamoon.com/#event=open", text: T("inapp") })))); };
     list("#events", "#evs", x?.events, e => day(e.starts, { weekday: "long", month: "long", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" })); list("#videos", "#vids", x?.videos, e => day(e.starts, { month: "long", day: "numeric", year: "numeric" })); }
-  if (form) form.elements.lang.value = l;
+  if (form) form.elements.lang.value = SRV(l);
   // The birds to tap: 5 real radio buttons, so a keyboard and a screen reader work too
   if (rate) { $("#five").replaceChildren(...[1, 2, 3, 4, 5].map(n => el("label", {}, el("input", { type: "radio", name: "birds", value: n, "aria-label": T("of5").replace("{n}", n) }), bird(0)))); const paint = () => { const v = +rate.elements.birds.value; $("#five").querySelectorAll("label").forEach((e, i) => e.replaceChild(bird(i < v ? 1 : 0), e.lastChild)); }; $("#five").addEventListener("change", paint); rate.addEventListener("reset", () => setTimeout(paint)); }
   show(); if ($("#now")) turn(0);
@@ -33,5 +33,5 @@
   const send = (f, go, done) => f?.addEventListener("submit", async e => { e.preventDefault(); const b = f.querySelector("button:not([type])"); b.disabled = true; tell(f, ""); try { await go(f.elements); f.reset(); if (f === form) f.elements.lang.value = l; tell(f, done, 1); if (f === rate) fetchInfo(); } catch (x) { tell(f, x.pick ? "ratepick" : /contact/.test(x.why) ? "ratelink" : /once a day/.test(x.why) ? "rateday" : f !== rate && x.message === "23514" ? "badmail" : "fail"); } b.disabled = false; });
   send(form, x => x.site.value ? Promise.resolve() : call("join_waitlist", { email: x.email.value, lang: x.lang.value, phone: x.phone.value }), "joined");
   send(leave, x => call("leave_waitlist", { email: x.email.value }), "left");
-  send(rate, x => { if (!x.birds.value) throw { pick: 1 }; return x.site.value ? Promise.resolve() : call("site_review", { birds: +x.birds.value, words: x.words.value, name: x.name.value, lang: l, used: x.used.checked }); }, "rateok");
+  send(rate, x => { if (!x.birds.value) throw { pick: 1 }; return x.site.value ? Promise.resolve() : call("site_review", { birds: +x.birds.value, words: x.words.value, name: x.name.value, lang: SRV(l), used: x.used.checked }); }, "rateok");
 })();
