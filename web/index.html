@@ -22,6 +22,8 @@ small,.soft{color:var(--soft)}small{font-size:14px}
 .months{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px;background:#fdf1d2;border-radius:16px;padding:8px 4px;color:#1a1210}.months figure{margin:0;text-align:center;border-radius:12px;padding:3px 0;font-size:14px}.months svg{width:100%;height:auto;display:block}.months .on{background:var(--gold);font-weight:750}
 
 /* ROWS OF GUIDES that slide sideways, so You stays short */
+#app .shelf.gems{display:grid;grid-auto-columns:112px}.gems button{display:grid;justify-items:center;align-content:start;gap:4px;padding:8px 4px 10px;font-size:14px;line-height:1.2}.gems img{width:96px;height:96px;object-fit:contain}.gems [aria-expanded=true]{outline:3px solid currentColor;outline-offset:-3px}.gem1{display:grid;gap:12px;justify-items:center}.gem1 img{width:190px;height:190px;object-fit:contain}.gem1>div{width:100%}html.wide .gem1{grid-template-columns:auto 1fr;align-items:center;gap:22px}html.wide #app .shelf.gems{grid-auto-columns:124px}
+.leave{position:sticky;top:calc(env(safe-area-inset-top) + 8px);z-index:6}html.wide .leave{top:76px}
 #app .shelf{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(124px,34%);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;margin-inline:-18px;padding:4px 18px 16px;scroll-padding:18px;scrollbar-width:none;gap:12px}#app .shelf::-webkit-scrollbar{display:none}.shelf>*{scroll-snap-align:start;font-size:15.5px}
 /* CARDS AND STARS */
 .tcard{position:relative;display:block;width:min(270px,78vw);aspect-ratio:5/7;margin:0 auto;padding:0;border:0;border-radius:18px;background:none;box-shadow:none;perspective:1000px;min-height:0}
@@ -258,7 +260,7 @@ const again = () => { globalThis.freshPass?.(); location.reload(); }, go = globa
 const bar = () => { if (!ready || document.querySelector(".fresh")) return; const e = document.createElement("button"); e.className = "fresh"; e.textContent = freshText(); e.onclick = again; document.body.append(e); };
 globalThis.freshen = async () => { if (!reg) throw 0; await reg.update(); const w = reg.installing ?? reg.waiting; if (!w && !ready) return false; seen = Date.now(); if (ready) go(); return true; };
 // The iPhone can announce 1 update twice. So the page looks at the files kept on the phone: is the newest version another one than its own?
-const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-ed6ae473d8"; } catch { return true; } };
+const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-079366ad3a"; } catch { return true; } };
 sw?.addEventListener("controllerchange", async () => { if (!had || !await newer()) return; ready = true; if (Date.now() - seen < 20000) go(); setTimeout(bar, 400); });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; seen = Date.now(); if (ready) go(); else reg?.update().catch(() => {}); });
 sw?.register("sw.js").then(r => { reg = r; }).catch(() => {}); navigator.storage?.persist?.().catch(() => {});
