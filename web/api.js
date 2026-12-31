@@ -23,10 +23,17 @@ const Api = (cfg, store) => {
   // PRF: the passkey also gives 32 secret bytes that open the backup. They stay in "face", on this phone, and are cut out of all that goes to the server (above)
   let face = null; const PRF = { prf: { eval: { first: new TextEncoder().encode("sankofamoon backup 1") } } }, bits = c => { const f = c.getClientExtensionResults?.().prf?.results?.first; face = f ? { id: c.id, bits: new Uint8Array(f) } : null; };
   let halt = null; const stoppable = () => { halt?.abort(); halt = new AbortController(); return halt.signal; };
-  let ways = null; const RAND = n => to64(crypto.getRandomValues(new Uint8Array(n)));
+  const RAND = n => to64(crypto.getRandomValues(new Uint8Array(n)));
+  // MANY CALLS, 1 REQUEST. What is asked for in the same moment travels together. A dozen requests at once made the database wait for itself, up to 4 seconds
+  const READS = /^(active_now|admin_(applications|cases|classes|events|ideas|ideas_past|live|log|online|owner|people|plans|queue|reviews|shared|trans|users|waitlist)|bg_sweep|community_library|credits_list|events_list|feed|guards_mine|has_recovery|herb_library|instructor_list|links_mine|my_(classes|ideas|keys|label|plan|reasons|shared|state|tags)|names_here|news|recipe_library|site_events|staff_state|team_chat)$/;
+  let line = [], alone = false; const one = (name, args) => call("/rest/v1/rpc/" + name, args);
+  const go = () => { const l = line; line = []; const each = () => l.forEach(x => one(x.name, x.args).then(x.ok, x.no)); if (l.length === 1 || alone) return each();
+    call("/rest/v1/rpc/many", { calls: l.map(x => ({ n: x.name, a: x.args ?? {} })) }).then(r => l.forEach((x, i) => "e" in r[i] ? x.no(Object.assign(new Error(r[i].e), { status: r[i].s })) : x.ok(r[i].r)), e => { if (e.status === 404) { alone = true; each(); } else l.forEach(x => x.no(e)); }); };
+  // After these someone may be waiting to hear of it
+  const KNOCK = /^(send_post|staff_reply|decide_post|ask_to_join|ask_shared|ask_trans|apply_send|send_idea|ask_class|decide_class|note_plan|save_review|send_message|save_event|cancel_event|peer_say|hide_post|ban_answer|ask_team|team_say|guard_answer|event_refund)$/;
   return {
     // Which other ways to sign in are switched on in Supabase. Asked once; a way that is off shows no button
-    ways: () => ways ??= Promise.all([call("/auth/v1/settings", null, false, "GET").catch(() => ({})), hasKeys() ? call("/auth/v1/passkeys/authentication/options", {}, false).then(() => true, () => false) : false]).then(([s, k]) => ({ apple: !!s.external?.apple, google: !!s.external?.google, passkey: k })),
+    ways: () => Api.ways ??= Promise.all([call("/auth/v1/settings", null, false, "GET").catch(() => ({})), hasKeys() ? call("/auth/v1/passkeys/authentication/options", {}, false).then(() => true, () => false) : false]).then(([s, k]) => ({ apple: !!s.external?.apple, google: !!s.external?.google, passkey: k })),
     async addKey() { await fresh(); const o = await call("/auth/v1/passkeys/registration/options"), q = o.options.publicKey ?? o.options, c = await navigator.credentials.create({ publicKey: { ...q, extensions: { ...q.extensions, ...PRF }, challenge: un64(q.challenge), user: { ...q.user, id: un64(q.user.id) }, excludeCredentials: ids(q.excludeCredentials) } }); bits(c);
       await call("/auth/v1/passkeys/registration/verify", { challenge_id: o.challenge_id, credential: { ...base64(c), response: { clientDataJSON: to64(c.response.clientDataJSON), attestationObject: to64(c.response.attestationObject), transports: c.response.getTransports?.() ?? [] } } }); return { id: c.id, user: to64(un64(q.user.id)) }; },
     // Only the phone answers: is this the right face or finger? Works with no connection. The passkeys belong to sankofamoon.com, not to app.sankofamoon.com, so that has to be said
@@ -41,7 +48,7 @@ const Api = (cfg, store) => {
     alive: () => fresh().then(() => !!session, () => !!session),   // is the sign-in still good? Offline it stays as it is
     remember: (ms, who) => store.keep?.(KEY, ms, who),
     live, get signedIn() { return !!session; }, get face() { return face; }, signOut: () => { face = null; return keep(null); },
-    async rpc(name, args) { await fresh(); return call("/rest/v1/rpc/" + name, args); },
+    async rpc(name, args) { await fresh(); if (session && READS.test(name)) return new Promise((ok, no) => { if (line.push({ name, args, ok, no }) === 1) setTimeout(go); }); const x = await one(name, args); if (KNOCK.test(name)) call("/functions/v1/alert", {}).catch(() => {}); return x; },
     // A phone notice for a message. backend/push checks again that the owner asks
     async push(id) { await fresh(); return call("/functions/v1/push", { id }); },
     update: fields => fresh().then(() => call("/auth/v1/user", fields, true, "PUT")),   // a new moderator adds an email, then a password, to the account that the app made
