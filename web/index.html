@@ -120,7 +120,7 @@ button.tag{border:0;box-shadow:none}button.tag[data-a=topic]{border:var(--edge)}
 nav{inset:auto 12px calc(10px + env(safe-area-inset-bottom));max-width:496px;margin:auto;border-radius:28px;padding:7px;background:linear-gradient(145deg,#f8c654,#eeb02f);border:1px solid #8a5a00;box-shadow:0 8px 24px #7d123045}
 body::after{content:"";position:fixed;inset:auto 0 0;height:calc(104px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 62%);z-index:2;pointer-events:none}body:has(nav[hidden])::after{display:none}.note.row{display:flex}
 nav button{border:1px solid transparent;border-radius:22px;box-shadow:none;min-height:54px}nav button[aria-current]{background:var(--face);border-color:#8a5a00;box-shadow:inset 2px 2px 5px #7a4d0040}
-#app{padding-bottom:calc(128px + env(safe-area-inset-bottom))}.sheet{border-radius:32px 32px 0 0;padding-top:22px}.fresh{bottom:calc(98px + env(safe-area-inset-bottom));min-height:48px}html:not(.wide) :is(nav,.fresh),html:not(.wide) body::after{translate:0 var(--lift,0px)}html.typing:not(.wide) nav,html.typing:not(.wide) body::after{visibility:hidden}
+#app{padding-bottom:calc(128px + env(safe-area-inset-bottom))}.sheet{border-radius:32px 32px 0 0;padding-top:22px}.fresh{bottom:calc(98px + env(safe-area-inset-bottom));min-height:48px}html:not(.wide) :is(nav,.fresh),html:not(.wide) body::after{translate:0 var(--barfix,0px)}html.typing:not(.wide) nav,html.typing:not(.wide) body::after{visibility:hidden}
 .warn{border-radius:20px}.months,.page{border:1px solid #f3c4cd}.months{border-radius:20px}.testbar{box-shadow:none}
 /* Nothing runs off a narrow screen. Phones give date, time and list fields a width of their own, so it is taken back here */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-wrap:break-word}
@@ -261,7 +261,7 @@ const again = () => { globalThis.freshPass?.(); location.reload(); }, go = globa
 const bar = () => { if (!ready || document.querySelector(".fresh")) return; const e = document.createElement("button"); e.className = "fresh"; e.textContent = freshText(); e.onclick = again; document.body.append(e); };
 globalThis.freshen = async () => { if (!reg) throw 0; await reg.update(); const w = reg.installing ?? reg.waiting; if (!w && !ready) return false; seen = Date.now(); if (ready) go(); return true; };
 // The iPhone can announce 1 update twice. So the page looks at the files kept on the phone: is the newest version another one than its own?
-const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-be9565c2db"; } catch { return true; } };
+const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-e28fcf8132"; } catch { return true; } };
 sw?.addEventListener("controllerchange", async () => { if (!had || !await newer()) return; ready = true; if (Date.now() - seen < 20000) go(); setTimeout(bar, 400); });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; seen = Date.now(); if (ready) go(); else reg?.update().catch(() => {}); });
 sw?.register("sw.js").then(r => { reg = r; }).catch(() => {}); navigator.storage?.persist?.().catch(() => {});

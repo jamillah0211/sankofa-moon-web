@@ -11,7 +11,7 @@ const langAt = {}, needLang = l => LAZY.includes(l) && !LX[l] && Date.now() - (l
 const loadLang = l => needLang(l) ? new Promise(ok => { langAt[l] = Date.now(); const s = document.createElement("script"); s.src = `l-${l}.js`; s.onload = s.onerror = ok; document.head.append(s); }) : Promise.resolve();
 const tr = a => a?.[li()] ?? LX[S.lang]?.[a?.[0]], own = a => tr(a) ?? (gaps++, a?.[0]), cws = x => x.t[li()] ?? x.t[0].map(y => LX[S.lang]?.[y] ?? (gaps++, y)), cw = (x, i) => cws(x)[i];   // cws: texts that stand together, first by language
 const guess = (navigator.language || "en").slice(0, 2), fresh = () => ({ lang: HTMLLANG[guess] ? guess : "en", people: [], cur: 0, plus: false, until: 0, trial: null, agreed: null, remind: true, intimate: false, mine: [], checks: [], notes: "", auto: false, gift: 0, off: null, read: [], push: false, topic: "", account: "", reg: "", draft: null, links: [], saved: [], invite: "", team: false, noteam: false });
-const VERSION = "81";   // raise it with every build that goes to testers. It stands at the end of You
+const VERSION = "82";   // raise it with every build that goes to testers. It stands at the end of You
 let S = fresh(), view = "today", tab = 0, world = -1, month = 0, graph = 0, sheet = null, skip = 0, range = null, armed = false, page = "", autoPick = false;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD[0]) || localStorage.getItem(OLD[1]) || "{}") }; } catch {}
 (S.people ?? []).forEach(p => { delete p.pap; });   // a question that is gone since version 37
@@ -1114,7 +1114,7 @@ function hold(t) {
   if (!t.closest("#app")) return () => {}; const at = lastSpot, keys = ["a", "v", "k", "i", "id", "d", "w"], same = () => [...document.querySelectorAll("#app [data-a]")].filter(x => keys.every(k => x.dataset[k] === t.dataset[k])), n = same().indexOf(t), boxOf = x => x.closest(".note,.item,details,form,section") ?? x, y = x => x.getBoundingClientRect().top, box = boxOf(t), kind = box.tagName + box.className, top = y(box), was = y(t);
   return () => { if (lastSpot !== at) return; const x = same()[n]; if (!x) return; const q = boxOf(x), d = q.tagName + q.className === kind ? y(q) - top : y(x) - was; if (Math.abs(d) > 1) scrollBy({ top: d, behavior: "instant" }); if (y(x) < 60 && was >= 60) scrollBy({ top: y(x) - was, behavior: "instant" }); };
 }
-// THE BAR AT THE BOTTOM. While the keyboard is up it goes away, so it never sits on what is being written. After the keyboard closes, some versions of iOS keep everything fixed as if it were still there (WebKit 297779), and the bar floats in the middle of the screen. A nudge of the page usually brings it back. If not, the bar is moved down by what is missing (--lift), only in the installed app, where the height of the screen is known
+// THE BAR AT THE BOTTOM. While the keyboard is up it goes away, so it never sits on what is being written. After the keyboard closes, some versions of iOS keep everything fixed as if it were still there (WebKit 297779), and the bar floats in the middle of the screen. A nudge of the page usually brings it back. If not, the bar is moved down by what is missing (--barfix. Not --lift: that is a color of the looks), only in the installed app, where the height of the screen is known
 const Foot = (() => {
   const vv = globalThis.visualViewport, root = document.documentElement, solo = () => navigator.standalone || matchMedia("(display-mode: standalone)").matches, touch = matchMedia("(pointer: coarse)"); let full = 0, wide = 0, since = 0, last = null, lift = 0, nudged = 0;
   const writes = e => !!e && (e.tagName === "TEXTAREA" || e.tagName === "INPUT" && !/^(checkbox|radio|range|button|submit|file|color|date|time|month|week)$/.test(e.type)) && !e.readOnly && !e.disabled;
@@ -1122,7 +1122,7 @@ const Foot = (() => {
     if (e !== last) { last = e; since = now; } const up = !!vv && full - vv.height * vv.scale > 120, typing = touch.matches && !root.classList.contains("wide") && writes(e) && (up || now - since < 900); root.classList.toggle("typing", typing);
     let gap = !typing && !(writes(e) && up) && vv && Math.abs(vv.scale - 1) < .02 && solo() ? Math.round(vv.offsetTop + full - root.clientHeight) : 0; if (gap < 60 || gap > full * .7) gap = 0;
     if (gap && !lift && now - nudged > 1500) { nudged = now; const y = scrollY; scrollTo({ top: y + 1, behavior: "instant" }); requestAnimationFrame(() => { scrollTo({ top: y, behavior: "instant" }); setTimeout(look, 60); }); }
-    if (gap !== lift) { lift = gap; root.style.setProperty("--lift", gap + "px"); } };
+    if (gap !== lift) { lift = gap; root.style.setProperty("--barfix", gap + "px"); } };
   const soon = () => { look(); for (const t of [120, 400, 1000]) setTimeout(look, t); };
   addEventListener("focusin", soon); addEventListener("focusout", soon); vv?.addEventListener("resize", look); vv?.addEventListener("scroll", look); addEventListener("pageshow", soon); addEventListener("visibilitychange", soon); setInterval(look, 1000); return { look, soon };
 })();
