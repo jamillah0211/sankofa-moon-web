@@ -248,7 +248,7 @@ const UI = {
 "~gwomb":["Belly and pelvic care","Cuidado del vientre y la pelvis","腹部与骨盆护理","배와 골반 돌봄"],
 "peryear":["{p} for a full year, 1 payment","{p} por un año completo, 1 pago","{p} 全年，一次付清","1년 {p}, 한 번에 결제"],
 "permonth":["{p} a month","{p} al mes","每月 {p}","월 {p}"],
-"save10":["Save 10%","Ahorra 10 %","省10%","10% 할인"],
+"save10":["Save 41%","Ahorra 41 %","省41%","41% 할인"],
 "restore":["Restore a purchase","Restaurar una compra","恢复购买","구매 복원"],
 "norestore":["No purchase found","No se encontró ninguna compra","没有找到购买记录","구매 내역이 없어요"],
 "onemonth":["{p} for 1 month","{p} por 1 mes","{p} 一个月","1개월 {p}"],
@@ -516,7 +516,7 @@ const UI = {
 "howpay":["How would you like to pay?","¿Cómo quieres pagar?","如何付款？","어떻게 결제할까요?"],
 "bymonth":["Monthly: {p} a month","Mensual: {p} al mes","按月：每月{p}","월간: 매달 {p}"],
 "bymonthteen":["1 month: {p}","1 mes: {p}","1个月：{p}","1개월: {p}"],
-"byyear":["Full year: {p}, 10% off","Año completo: {p}, 10% menos","全年：{p},优惠10%","1년 전체: {p}, 10% 할인"],
+"byyear":["Full year: {p}, 41% off","Año completo: {p}, 41% menos","全年：{p},优惠41%","1년 전체: {p}, 41% 할인"],
 "autoyear":["Your choice. After 7 days, {p} is charged once for 12 months. It doesn't renew. Cancel at least 1 day before the trial ends and you pay nothing.","Tú eliges. Después de 7 días se cobran {p} una vez por 12 meses. No se renueva. Cancela al menos 1 día antes de que termine la prueba y no pagas nada.","由你选择。7天后一次性扣款{p},可用12个月，不会续费。在试用结束前至少1天取消，则无需付款。","선택 사항이에요. 7일 뒤 12개월분 {p}이 한 번 결제되고 갱신되지 않아요. 체험이 끝나기 하루 전까지 취소하면 내지 않아요."],
 "madefor":["Made for you","Hecho para ti","为你准备","나를 위한 안내"],
 "periest":["Cycles shift in perimenopause, so this range is wide.","Los ciclos cambian en la perimenopausia, por eso el rango es amplio.","围绝经期周期多变，所以范围较宽。","폐경 이행기에는 주기가 바뀌어서 범위가 넓어요."],
@@ -2799,6 +2799,7 @@ const CONTENT = {
 {"id":"seabuck","flag":"A","latin":"Hippophae rhamnoides, Hippophae salicifolia","t":["Sea buckthorn","Espino amarillo","沙棘","산자나무 열매"],"roots":["Tibetan amchi, who have named it in medical books for centuries, and families in Mustang, Bhutan and Mongolia.","Amchi del Tíbet, que lo nombran en libros de medicina desde hace siglos, y familias de Mustang, Bután y Mongolia.","藏医amchi几百年来把它写进医书，木斯塘、不丹和蒙古的家庭也用。","수백 년 동안 의서에 적어 온 티베트의 암치들, 무스탕과 부탄, 몽골의 가정."],"use":["Winter coughs, tiredness and dry skin, in Himalayan tradition. The berries are rich in vitamin C.","Tos de invierno, cansancio y piel seca, en la tradición del Himalaya. Las bayas son ricas en vitamina C.","在喜马拉雅传统中用于冬天咳嗽、疲劳和皮肤干燥。浆果富含维生素C。","히말라야 전통에서 겨울 기침, 피로, 건조한 피부에 써요. 열매에 비타민 C가 많아요."],"how":["Juice: 2 tablespoons in warm water. On skin: 1 drop of oil mixed into plain cream. It stains orange.","Jugo: 2 cucharadas en agua tibia. En la piel: 1 gota de aceite en crema simple. Mancha de naranja.","果汁：2大匙加温水。外用：1滴油混入普通面霜。会染成橙色。","주스: 따뜻한 물에 2큰술. 피부: 순한 크림에 오일 1방울. 주황색으로 물들어요."],"no":["Ask first in pregnancy and nursing, with blood thinners or low blood pressure, and stop 2 weeks before surgery.","Pregunta antes en el embarazo y la lactancia, con anticoagulantes o presión baja, y déjalo 2 semanas antes de una cirugía.","怀孕和哺乳期、服用抗凝药或血压低的人请先咨询，手术前2周停用。","임신과 수유 중, 항응고제를 먹거나 혈압이 낮으면 먼저 물어보고, 수술 2주 전에 멈춰요."]}
 ],
 "whatsnew":[
+{"v":79,"t":[["+A year of Plus now costs $69.99. A month stays $9.99, and nothing is charged while we test"],["+Un año de Plus ahora cuesta $69.99. El mes sigue en $9.99, y no se cobra nada mientras probamos"],["+Plus 一年现在是 $69.99。每月仍是 $9.99，测试期间不收任何费用"],["+Plus 1년은 이제 $69.99예요. 한 달은 그대로 $9.99이고, 테스트하는 동안에는 아무것도 결제되지 않아요"]]},
 {"v":78,"t":[["New people can tell us how they found the app. We only count the answers, never who gave them"],["Quienes llegan pueden contarnos cómo encontraron la app. Solo contamos las respuestas, nunca quién las dio"],["新来的朋友可以告诉我们是怎么找到应用的。我们只统计数量，从不记录是谁回答的"],["새로 온 분은 앱을 어떻게 알게 되었는지 알려 줄 수 있어요. 답의 수만 세고 누가 답했는지는 남기지 않아요"]]},
 {"v":77,"t":[["Allergies: you can now say that you have none. The allergy note on recipe pages stays closed until you open it","Our website, email and Instagram are at the end of You"],["Alergias: ahora puedes indicar que no tienes ninguna. La nota sobre alergias en las páginas de recetas queda cerrada hasta que la abras","Nuestro sitio web, correo e Instagram están al final de Tú"],["过敏：现在可以选择没有过敏。配方页面上的过敏提示会保持收起，直到你打开它","我们的网站、邮箱和 Instagram 在“我”的底部"],["알레르기: 이제 없다고 표시할 수 있어요. 레시피 페이지의 알레르기 안내는 직접 열 때까지 접혀 있어요","웹사이트, 이메일, Instagram은 나 화면 맨 아래에 있어요"]]},
 {"v":76,"t":[["New moderators start with alerts for posts that wait for review, and are asked once to allow them on their phone","+The picture and text of 2 charts together now end with an invitation to Sankofa Moon"],["Quienes empiezan a moderar reciben desde el principio avisos de publicaciones que esperan revisión, y la app les pide permiso una vez en su teléfono","+La imagen y el texto de 2 cartas en conjunto ahora terminan con una invitación a Sankofa Moon"],["新版主一开始就会收到待审核帖子的通知，应用会请他们在手机上允许一次","+两张星盘合在一起的图片和文字，现在结尾都有 Sankofa Moon 的邀请"],["새 운영자는 처음부터 검토를 기다리는 글의 알림을 받고, 휴대폰에서 허용할지 한 번 물어봐요","+두 차트를 함께 담은 그림과 글 끝에 이제 Sankofa Moon 초대가 있어요"]]},
