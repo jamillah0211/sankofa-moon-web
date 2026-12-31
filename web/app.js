@@ -11,7 +11,7 @@ const langAt = {}, needLang = l => LAZY.includes(l) && !LX[l] && Date.now() - (l
 const loadLang = l => needLang(l) ? new Promise(ok => { langAt[l] = Date.now(); const s = document.createElement("script"); s.src = `l-${l}.js`; s.onload = s.onerror = ok; document.head.append(s); }) : Promise.resolve();
 const tr = a => a?.[li()] ?? LX[S.lang]?.[a?.[0]], own = a => tr(a) ?? (gaps++, a?.[0]), cws = x => x.t[li()] ?? x.t[0].map(y => LX[S.lang]?.[y] ?? (gaps++, y)), cw = (x, i) => cws(x)[i];   // cws: texts that stand together, first by language
 const guess = (navigator.language || "en").slice(0, 2), fresh = () => ({ lang: HTMLLANG[guess] ? guess : "en", people: [], cur: 0, plus: false, until: 0, trial: null, agreed: null, remind: true, intimate: false, mine: [], checks: [], notes: "", auto: false, gift: 0, off: null, read: [], push: false, topic: "", account: "", reg: "", draft: null, links: [], saved: [], invite: "", team: false, noteam: false });
-const VERSION = "77";   // raise it with every build that goes to testers. It stands at the end of You
+const VERSION = "78";   // raise it with every build that goes to testers. It stands at the end of You
 let S = fresh(), view = "today", tab = 0, world = -1, month = 0, graph = 0, sheet = null, skip = 0, range = null, armed = false, page = "", autoPick = false;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD[0]) || localStorage.getItem(OLD[1]) || "{}") }; } catch {}
 (S.people ?? []).forEach(p => { delete p.pap; });   // a question that is gone since version 37
@@ -1180,7 +1180,7 @@ function regPage() {
     plan: () => `<h1>${T("regplan")}</h1><p class="soft">${T("plushas")}</p><div class="stack">${radio("plan", "free", d.plan === "free", T("planfree"), T("planfreetxt"))}${mayTry ? radio("plan", "try", d.plan === "try", T("plantry"), T("plantrytxt")) : ""}${testPlan() ? radio("plan", "test", d.plan === "test", T("rg_test"), T("rg_testt")) : soldNow() && age(p) >= 18 ? radio("plan", "buy", d.plan === "buy", T("planpay"), T("rg_next")) : ""}${shop ? radio("plan", "buy", d.plan === "buy", T("planpay"), T("planpaytxt")) : ""}</div>
       ${d.plan === "try" && age(p) >= 18 && shop ? `<label class="check" style="align-items:start"><input type="checkbox" data-r="auto" ${d.auto ? "checked" : ""}><span><b>${T("autopick")}</b></span></label>` : ""}
       ${shop && (d.plan === "buy" || d.plan === "try" && d.auto && age(p) >= 18) ? `<div class="note stack"><b>${T("howpay")}</b>${radio("pay", "month", d.pay !== "year", T(age(p) < 18 ? "bymonthteen" : "bymonth").replace("{p}", shop.month))}${Native.real && d.plan === "try" ? "" : radio("pay", "year", d.pay === "year", T("byyear").replace("{p}", shop.year))}<small>${d.plan === "try" ? T(d.pay === "year" ? "autoyear" : "autotxt").replace("{p}", d.pay === "year" ? shop.year : shop.month) : T(age(p) < 18 ? "renewteen" : "renewadult")}</small></div>` : ""}${soldNow() ? "" : `<small>${T("preview")}</small>`}`,
-    terms: () => `${S.agreed?.v === WAIVER ? "" : `<h1>${T("terms")}</h1>${waiver()}<div id="agree" class="stack">${box("ag", "agree")}${age(p) < 18 ? box("gu", "guardian") : ""}</div>`}${S.invite ? `<div class="note stack"><h2>${T("linkask").replace("{n}", esc(S.inviter || T("someone")))}</h2>${[0, 2, 1].map(n => radio("link", n, d.link === String(n), T("link" + n))).join("")}<small>${T("linktxt")}</small></div>` : ""}`,
+    terms: () => `${S.agreed?.v === WAIVER ? "" : `<h1>${T("terms")}</h1>${waiver()}<div id="agree" class="stack">${box("ag", "agree")}${age(p) < 18 ? box("gu", "guardian") : ""}</div>`}${S.invite ? `<div class="note stack"><h2>${T("linkask").replace("{n}", esc(S.inviter || T("someone")))}</h2>${[0, 2, 1].map(n => radio("link", n, d.link === String(n), T("link" + n))).join("")}<small>${T("linktxt")}</small></div>` : ""}${me() ? "" : `<label>${T("ho_h")}<select data-r="found">${opts([["", T("ho_no")], ...["friend", "partner", "instagram", "social", "search", "event", "other"].map(x => [x, T("ho_" + x)])], d.found ?? "")}</select></label><small>${T("ho_t")}</small>`}`,
   }[k]();
   return `${head}<div class="row between">${i ? b("regback", "‹ " + T("back"), "bare") : "<span></span>"}<small>${T("regstep").replace("{n}", i + 1).replace("{t}", steps.length)}</small></div><form id="reg" class="stack" data-step="${k}">${body}<button class="main">${T(i === steps.length - 1 ? "finish" : "continue")}</button></form>${i === 0 && !S.account && !TEST ? (faceFlag() === "on" ? b("way", T("wpass"), "main", 'data-v="wpass" type="button"') : "") + b("havacc", T("haveacc")) : ""}<small>${T("privacy")}</small>${i === 0 ? whyBox() : ""}`;
 }
@@ -1193,12 +1193,13 @@ function regRead() {
   if (k === "track") { p.stage = q('[data-r="now"]').value; p.tracks = [...new Set([...ownTrack(p), ...[...f.querySelectorAll('[data-r="track"]:checked')].map(e => e.value)])]; const cb = q("[data-conc]"); if (cb) { p.conc = cb.checked; if (!p.conc) p.tracks = p.tracks.filter(x => trackList(p).includes(x)); if (!stages(p).includes(p.stage)) p.stage = "cycle"; } for (const x of ["due", "born"]) { const e = q(`[data-r="${x}"]`); if (e) { const v = fromIso(e.value); if (v == null) delete p[x]; else p[x] = v; } } if (q('[data-r="last"]')) d.last = q('[data-r="last"]').value; }
   if (k === "food") readFood(f, p);
   if (k === "plan") { d.plan = q('[name="plan"]:checked')?.value ?? ""; const a = q('[data-r="auto"]'); if (a) d.auto = a.checked; d.pay = q('[name="pay"]:checked')?.value ?? d.pay; }
-  if (k === "terms") d.link = q('[name="link"]:checked')?.value ?? "";
+  if (k === "terms") { d.link = q('[name="link"]:checked')?.value ?? ""; d.found = q('[data-r="found"]')?.value ?? ""; }
 }
 function regChange(e) {
   regRead(); const p = S.draft.p;
   if (e.dataset.f === "gender" || e.dataset.f === "pron") { const own = $("#reg").querySelector(e.dataset.f === "gender" ? '[data-f="gtext"]' : '[data-f="ptext"]'); own.hidden = e.value !== "go"; if (!own.hidden) own.focus(); if (p.stage && !stages(p.y ? p : { y: 1990, m: 1, d: 1, gender: p.gender }).includes(p.stage)) p.stage = "cycle"; if (e.value === "gtw" && !p.stage) p.stage = "none"; }
-  save(); if (e.dataset.r || e.dataset.conc != null || e.name === "plan" || e.name === "pay" || e.dataset.g === "land") draw(1);
+  save(); if (e.dataset.r === "found") return;   // drawing again would clear the ticks above it
+  if (e.dataset.r || e.dataset.conc != null || e.name === "plan" || e.name === "pay" || e.dataset.g === "land") draw(1);
 }
 async function regNext(f) {
   regRead(); const d = S.draft, p = d.p, steps = regSteps(d), k = f.dataset.step, last = steps.indexOf(k) === steps.length - 1;
@@ -1210,7 +1211,8 @@ async function regNext(f) {
   const old = me(), x = old ?? { starts: [], ends: [], days: {} }; for (const n of PERSONAL) if (!["stage", "due", "born"].includes(n) && p[n] !== undefined) x[n] = p[n];
   if (!old) { S.people.push(x); S.cur = 0; } const l = fromIso(d.last); if (l != null && l <= today() && !x.starts.includes(l)) x.starts.push(l);
   if (x.stage !== p.stage || !old) setStage(x, stages(x).includes(p.stage) ? p.stage : "cycle"); if (x.stage === "preg" && p.due != null) x.due = p.due; if (x.stage === "post" && p.born != null) x.born = p.born;
-  if (!old) { S.seen = +VERSION; S.hi = true; S.askn = 1; } S.reg = VERSION; const plan = d.plan, auto = d.auto && age(x) >= 18, pay = d.pay, link = d.link; S.draft = null; regPass = ""; view = "today"; page = ""; save(); draw();
+  if (!old) { S.seen = +VERSION; S.hi = true; S.askn = 1; } S.reg = VERSION; const plan = d.plan, auto = d.auto && age(x) >= 18, pay = d.pay, link = d.link; if (!old && d.found) server.rpc("found_us", { how: d.found }).catch(() => {});   // a number goes up, nothing stays on the phone or beside the account
+  S.draft = null; regPass = ""; view = "today"; page = ""; save(); draw();
   if (plan === "test") { S.plus = true; S.noteam = true; S.tester = 0; } if (plan === "try") { try { if (!auto) S.trial = await Native.trial(); else if (Native.real) setPlan(await Native.autoTrial()); else { S.trial = Date.now(); S.auto = pay; } } catch { toast(T("offline")); } remind(); } else if (plan === "buy") await acts.buy(pay);
   if (link === "1" || link === "2") await takeInvite(link === "1"); S.invite = ""; S.inviter = "";
   save(); draw(1); await sync(); if (made || Vault.noCode) await newRecovery().catch(() => {});   // if this fails, Today asks for it

@@ -25,7 +25,7 @@ const Api = (cfg, store) => {
   let halt = null; const stoppable = () => { halt?.abort(); halt = new AbortController(); return halt.signal; };
   const RAND = n => to64(crypto.getRandomValues(new Uint8Array(n)));
   // MANY CALLS, 1 REQUEST. What is asked for in the same moment travels together. A dozen requests at once made the database wait for itself, up to 4 seconds
-  const READS = /^(active_now|admin_(applications|cases|classes|events|ideas|ideas_past|live|log|online|owner|people|plans|queue|reviews|shared|trans|users|waitlist)|bg_sweep|community_library|credits_list|events_list|feed|guards_mine|has_recovery|herb_library|instructor_list|links_mine|my_(classes|ideas|keys|label|plan|reasons|shared|state|tags)|names_here|news|recipe_library|site_events|staff_state|team_chat)$/;
+  const READS = /^(active_now|admin_(applications|cases|classes|events|ideas|ideas_past|live|log|online|owner|people|plans|queue|reviews|shared|trans|users|waitlist|found)|bg_sweep|community_library|credits_list|events_list|feed|guards_mine|has_recovery|herb_library|instructor_list|links_mine|my_(classes|ideas|keys|label|plan|reasons|shared|state|tags)|names_here|news|recipe_library|site_events|staff_state|team_chat)$/;
   let line = [], alone = false; const one = (name, args) => call("/rest/v1/rpc/" + name, args);
   const go = () => { const l = line; line = []; const each = () => l.forEach(x => one(x.name, x.args).then(x.ok, x.no)); if (l.length === 1 || alone) return each();
     call("/rest/v1/rpc/many", { calls: l.map(x => ({ n: x.name, a: x.args ?? {} })) }).then(r => l.forEach((x, i) => "e" in r[i] ? x.no(Object.assign(new Error(r[i].e), { status: r[i].s })) : x.ok(r[i].r)), e => { if (e.status === 404) { alone = true; each(); } else l.forEach(x => x.no(e)); }); };
