@@ -261,7 +261,7 @@ const again = () => { globalThis.freshPass?.(); location.reload(); }, go = globa
 const bar = () => { if (!ready || document.querySelector(".fresh")) return; const e = document.createElement("button"); e.className = "fresh"; e.textContent = freshText(); e.onclick = again; document.body.append(e); };
 globalThis.freshen = async () => { if (!reg) throw 0; await reg.update(); const w = reg.installing ?? reg.waiting; if (!w && !ready) return false; seen = Date.now(); if (ready) go(); return true; };
 // The iPhone can announce 1 update twice. So the page looks at the files kept on the phone: is the newest version another one than its own?
-const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-1d26d8194f"; } catch { return true; } };
+const newer = async () => { try { const k = (await caches.keys()).filter(x => x.startsWith("sankofamoon-")); return !k.length || k.at(-1) !== "sankofamoon-8acff05fbb"; } catch { return true; } };
 sw?.addEventListener("controllerchange", async () => { if (!had || !await newer()) return; ready = true; if (Date.now() - seen < 20000) go(); setTimeout(bar, 400); });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; seen = Date.now(); if (ready) go(); else reg?.update().catch(() => {}); });
 sw?.register("sw.js").then(r => { reg = r; }).catch(() => {}); navigator.storage?.persist?.().catch(() => {});
