@@ -2842,7 +2842,11 @@ const UI = {
 "rn_who":["Optional. Only the admin of Sankofa Moon sees it, next to your email. Never moderators, other members or linked accounts. You can change or remove it in Settings.","Opcional. Solo lo ve la administradora de Sankofa Moon, junto a tu correo. Nunca quienes moderan, otras personas ni las cuentas vinculadas. Puedes cambiarlo o quitarlo en Ajustes.","选填。只有 Sankofa Moon 的管理员能看到，显示在你的邮箱旁。圈子管理员、其他成员和关联账号都看不到。你可以在设置中更改或删除。","선택이에요. Sankofa Moon 관리자만 이메일 옆에서 볼 수 있어요. 서클 운영자, 다른 회원, 연결된 계정은 볼 수 없어요. 설정에서 바꾸거나 지울 수 있어요."],
 "rn_ok":["Your name is saved","Tu nombre está guardado","姓名已保存","이름을 저장했어요"],
 "rn_gone":["Your name is removed","Tu nombre se quitó","姓名已删除","이름을 지웠어요"],
-"rn_later":["That's fine. You can add it in Settings","Está bien. Puedes agregarlo en Ajustes","没关系。你可以在设置中添加","괜찮아요. 설정에서 추가할 수 있어요"]
+"rn_later":["That's fine. You can add it in Settings","Está bien. Puedes agregarlo en Ajustes","没关系。你可以在设置中添加","괜찮아요. 설정에서 추가할 수 있어요"],
+"onceadult":["This code is for adults, 18 and up","Este código es para personas adultas, de 18 años o más","此兑换码仅限18岁及以上的成年人使用","18세 이상 성인만 쓸 수 있는 코드예요"],
+"oncegone":["This code has been used. Write to us under Contact us if it wasn't you","Este código ya se usó. Si no fuiste tú, escríbenos en Contáctanos","此兑换码已被使用。如果不是你本人，请通过\"联系我们\"告诉我们","이미 쓴 코드예요. 본인이 쓰지 않았다면 문의하기로 알려 주세요"],
+"oncesoon":["Your code starts to work when the app opens to everyone. It's kept here, and you lose no day","Tu código empieza a funcionar cuando la app abra para todas las personas. Queda guardado aquí y no pierdes ningún día","应用向所有人开放后，你的兑换码就会生效。它已保存在这里，一天也不会少","앱이 모두에게 열리면 코드를 쓸 수 있어요. 여기에 보관되고, 하루도 줄지 않아요"],
+"oncehere":["Your code for Plus is here","Tu código para Plus está aquí","你的 Plus 兑换码在这里","Plus 코드가 여기 있어요"]
 };
 const CONTENT = {
 "deck":[
@@ -2950,6 +2954,7 @@ const CONTENT = {
 {"id":"seabuck","flag":"A","latin":"Hippophae rhamnoides, Hippophae salicifolia","t":["Sea buckthorn","Espino amarillo","沙棘","산자나무 열매"],"roots":["Tibetan amchi, who have named it in medical books for centuries, and families in Mustang, Bhutan and Mongolia.","Amchi del Tíbet, que lo nombran en libros de medicina desde hace siglos, y familias de Mustang, Bután y Mongolia.","藏医amchi几百年来把它写进医书，木斯塘、不丹和蒙古的家庭也用。","수백 년 동안 의서에 적어 온 티베트의 암치들, 무스탕과 부탄, 몽골의 가정."],"use":["Winter coughs, tiredness and dry skin, in Himalayan tradition. The berries are rich in vitamin C.","Tos de invierno, cansancio y piel seca, en la tradición del Himalaya. Las bayas son ricas en vitamina C.","在喜马拉雅传统中用于冬天咳嗽、疲劳和皮肤干燥。浆果富含维生素C。","히말라야 전통에서 겨울 기침, 피로, 건조한 피부에 써요. 열매에 비타민 C가 많아요."],"how":["Juice: 2 tablespoons in warm water. On skin: 1 drop of oil mixed into plain cream. It stains orange.","Jugo: 2 cucharadas en agua tibia. En la piel: 1 gota de aceite en crema simple. Mancha de naranja.","果汁：2大匙加温水。外用：1滴油混入普通面霜。会染成橙色。","주스: 따뜻한 물에 2큰술. 피부: 순한 크림에 오일 1방울. 주황색으로 물들어요."],"no":["Ask first in pregnancy and nursing, with blood thinners or low blood pressure, and stop 2 weeks before surgery.","Pregunta antes en el embarazo y la lactancia, con anticoagulantes o presión baja, y déjalo 2 semanas antes de una cirugía.","怀孕和哺乳期、服用抗凝药或血压低的人请先咨询，手术前2周停用。","임신과 수유 중, 항응고제를 먹거나 혈압이 낮으면 먼저 물어보고, 수술 2주 전에 멈춰요."]}
 ],
 "whatsnew":[
+{"v":86,"t":[["+Codes that come with the Sankofa Moon planner can be used here once the app opens to everyone"],["+Los códigos que vienen con la agenda de Sankofa Moon se podrán usar aquí cuando la app abra para todas las personas"],["+应用向所有人开放后，Sankofa Moon 手账附带的兑换码可以在这里使用"],["+Sankofa Moon 플래너에 담긴 코드는 앱이 모두에게 열리면 여기서 쓸 수 있어요"]]},
 {"v":85,"t":[["+The picture of the Dream Room stays inside its circle"],["+El dibujo de la Sala de los Sueños ya no se sale de su círculo"],["+梦之屋的图画不再超出圆圈"],["+꿈의 방 그림이 이제 원 안에 잘 들어가요"]]},
 {"v":84,"t":[["+If you like, add your first and last name. Only the admin sees it, and you can remove it in Settings"],["+Si quieres, agrega tu nombre y apellido. Solo los ve la administradora, y puedes quitarlos en Ajustes"],["+如果愿意，可以填写姓名。只有管理员能看到，你也可以在设置中删除"],["+원하면 이름과 성을 추가하세요. 관리자만 볼 수 있고, 설정에서 지울 수 있어요"]]},
 {"v":83,"t":[["+The Dream Room is open, under Rituals: dream with intention, visit the akashic records awake, or just rest","Sankofa Moon LLC now stands behind the app, so we ask you to agree to the terms again","More guides in Portuguese and Nepali"],["+La Sala de los Sueños está abierta, en Rituales: sueña con intención, visita los registros akáshicos sin dormir o solo descansa","Sankofa Moon LLC ahora respalda la app, por eso te pedimos aceptar los términos otra vez","Más guías en portugués y nepalí"],["+梦之屋已开放，就在\"仪式\"里：带着心意入梦、醒着探访阿卡西记录，或只是休息","现在由 Sankofa Moon LLC 运营本应用，所以请你重新同意条款","更多葡萄牙语和尼泊尔语指南"],["+꿈의 방이 의식 탭에 열렸어요. 뜻을 품고 꿈꾸거나, 깨어서 아카식 기록을 찾아가거나, 그냥 쉬세요","이제 Sankofa Moon LLC가 앱을 운영해서 약관 동의를 다시 부탁드려요","포르투갈어와 네팔어 안내가 늘었어요"]]},
@@ -3907,5 +3912,42 @@ const STAFF = {
 "How people found the app":["How people found the app","Cómo encontraron la app","大家如何找到应用","앱을 알게 된 경로"],
 "{n} answers":["{n} answers","{n} respuestas","{n} 个回答","답변 {n}개"],
 "Shows once 5 people have answered.":["Shows once 5 people have answered.","Aparece cuando hayan respondido 5 personas.","有 5 人回答后显示。","5명이 답하면 보여요."],
-"Only numbers, up to the end of last week. Who said what is never saved.":["Only numbers, up to the end of last week. Who said what is never saved.","Solo números, hasta el final de la semana pasada. Nunca se guarda quién dijo qué.","只有数字，截至上周末。从不保存是谁选的。","지난주 말까지의 숫자만 보여요. 누가 골랐는지는 저장하지 않아요."]
+"Only numbers, up to the end of last week. Who said what is never saved.":["Only numbers, up to the end of last week. Who said what is never saved.","Solo números, hasta el final de la semana pasada. Nunca se guarda quién dijo qué.","只有数字，截至上周末。从不保存是谁选的。","지난주 말까지의 숫자만 보여요. 누가 골랐는지는 저장하지 않아요."],
+"One-time codes":["One-time codes","Códigos de un solo uso","一次性兑换码","일회용 코드"],
+"Each code works once, for 1 adult. For people who buy the planner.":["Each code works once, for 1 adult. For people who buy the planner.","Cada código sirve una vez, para 1 persona adulta. Para quienes compran la agenda.","每个兑换码只能由1位成年人使用1次。送给购买手账的人。","코드마다 성인 1명이 한 번만 쓸 수 있어요. 플래너를 산 사람을 위한 코드예요."],
+"What they are for":["What they are for","Para qué son","用途","용도"],
+"Planner 2027":["Planner 2027","Agenda 2027","2027手账","2027 플래너"],
+"What each code gives":["What each code gives","Qué da cada código","每个兑换码的内容","코드마다 주는 것"],
+"30 days of Plus":["30 days of Plus","30 días de Plus","30天 Plus","Plus 30일"],
+"1 year of Plus":["1 year of Plus","1 año de Plus","1年 Plus","Plus 1년"],
+"21 days of Plus":["21 days of Plus","21 días de Plus","21天 Plus","Plus 21일"],
+"14 days of Plus":["14 days of Plus","14 días de Plus","14天 Plus","Plus 14일"],
+"How many codes":["How many codes","Cuántos códigos","兑换码数量","코드 수"],
+"Make codes":["Make codes","Crear códigos","生成兑换码","코드 만들기"],
+"They start to work on the day the app opens to everyone. Nobody can look up who used a code.":["They start to work on the day the app opens to everyone. Nobody can look up who used a code.","Empiezan a funcionar el día en que la app abra para todas las personas. Nadie puede ver quién usó un código.","应用向所有人开放当天开始生效。没有人能查到是谁使用了兑换码。","앱이 모두에게 열리는 날부터 쓸 수 있어요. 누가 코드를 썼는지는 아무도 볼 수 없어요."],
+"Codes: {n}":["Codes: {n}","Códigos: {n}","共{n}个","코드: {n}"],
+"Given: {n}":["Given: {n}","Entregados: {n}","已发出：{n}","준 코드: {n}"],
+"{n} codes are ready to copy":["{n} codes are ready to copy","{n} códigos listos para copiar","{n}个兑换码可以复制","코드 {n}개를 복사할 수 있어요"],
+"Copy with the message":["Copy with the message","Copiar con el mensaje","连同信息一起复制","메시지와 함께 복사"],
+"Copy the codes":["Copy the codes","Copiar los códigos","复制兑换码","코드 복사"],
+"They count as given now, so nobody else gets them.":["They count as given now, so nobody else gets them.","Ya cuentan como entregados, así nadie más los recibe.","现在已算作发出，不会再给别人。","이제 준 것으로 표시돼서 다른 사람에게 가지 않아요."],
+"Give 1 code":["Give 1 code","Entregar 1 código","发出1个","코드 1개 주기"],
+"Give all that are left":["Give all that are left","Entregar todos los que quedan","发出剩余全部","남은 코드 모두 주기"],
+"Stop unused codes":["Stop unused codes","Detener los códigos sin usar","停用未使用的兑换码","안 쓴 코드 멈추기"],
+"Look up a code":["Look up a code","Buscar un código","查询兑换码","코드 찾기"],
+"Look up":["Look up","Buscar","查询","찾기"],
+"There is no such code. Check the letters.":["There is no such code. Check the letters.","No existe ese código. Revisa las letras.","没有这个兑换码。请检查字母。","그런 코드가 없어요. 글자를 확인하세요."],
+"Used on {n}":["Used on {n}","Usado el {n}","使用于{n}","{n}에 썼어요"],
+"Given on {n}, not used yet":["Given on {n}, not used yet","Entregado el {n}, aún sin usar","{n}发出，尚未使用","{n}에 줬고, 아직 안 썼어요"],
+"Not given yet":["Not given yet","Aún sin entregar","尚未发出","아직 주지 않았어요"],
+"Codes made.":["Codes made.","Códigos creados.","兑换码已生成。","코드를 만들었어요."],
+"Your Sankofa Moon code gives you {n} days of Plus.":["Your Sankofa Moon code gives you {n} days of Plus.","Tu código de Sankofa Moon te da {n} días de Plus.","你的 Sankofa Moon 兑换码含{n}天 Plus。","Sankofa Moon 코드로 Plus를 {n}일 동안 쓸 수 있어요."],
+"For 1 adult, 1 time. The days start when you use it. No card, and nothing renews by itself.":["For 1 adult, 1 time. The days start when you use it. No card, and nothing renews by itself.","Para 1 persona adulta, 1 vez. Los días empiezan cuando lo usas. Sin tarjeta, y nada se renueva solo.","限1位成年人使用1次。从使用当天开始计算。无需银行卡，也不会自动续费。","성인 1명이 한 번 쓸 수 있어요. 쓰는 날부터 시작돼요. 카드가 필요 없고, 저절로 갱신되지 않아요."],
+"say what the codes are for":["say what the codes are for","di para qué son los códigos","请填写兑换码的用途","코드의 용도를 적어 주세요"],
+"use 1 to 366 days":["use 1 to 366 days","usa de 1 a 366 días","请填写1至366天","1~366일로 적어 주세요"],
+"make 1 to 500 codes":["make 1 to 500 codes","crea de 1 a 500 códigos","请生成1至500个","1~500개를 만들 수 있어요"],
+"no codes are left here":["no codes are left here","ya no quedan códigos aquí","这里没有剩余的兑换码","남은 코드가 없어요"],
+"made one-time codes":["made one-time codes","creó códigos de un solo uso","生成一次性兑换码","일회용 코드 만듦"],
+"stopped one-time codes":["stopped one-time codes","detuvo códigos de un solo uso","停用一次性兑换码","일회용 코드 멈춤"],
+"opened one-time codes":["opened one-time codes","reabrió códigos de un solo uso","重新启用一次性兑换码","일회용 코드 다시 엶"]
 };
