@@ -49,6 +49,8 @@ const Api = (cfg, store) => {
     remember: (ms, who) => store.keep?.(KEY, ms, who),
     live, get signedIn() { return !!session; }, get face() { return face; }, signOut: () => { face = null; return keep(null); },
     async rpc(name, args) { await fresh(); if (session && READS.test(name)) return new Promise((ok, no) => { if (line.push({ name, args, ok, no }) === 1) setTimeout(go); }); const x = await one(name, args); if (KNOCK.test(name)) call("/functions/v1/alert", {}).catch(() => {}); return x; },
+    // A file of the shop, put in place or replaced. The database lets only the owner do it, with the second step
+    async putFile(path, file) { await fresh(); const r = await fetch(`${base}/storage/v1/object/${path}`, { method: "POST", headers: { apikey: cfg.key, Authorization: "Bearer " + session?.access_token, "x-upsert": "true", "Content-Type": file.type || "application/octet-stream" }, body: file }); if (!r.ok) throw Object.assign(new Error("the file could not be added"), { status: r.status }); },
     // A phone notice for a message. backend/push checks again that the owner asks
     async push(id) { await fresh(); return call("/functions/v1/push", { id }); },
     update: fields => fresh().then(() => call("/auth/v1/user", fields, true, "PUT")),   // a new moderator adds an email, then a password, to the account that the app made

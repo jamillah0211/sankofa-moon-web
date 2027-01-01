@@ -11,7 +11,7 @@ const langAt = {}, needLang = l => LAZY.includes(l) && !LX[l] && Date.now() - (l
 const loadLang = l => needLang(l) ? new Promise(ok => { langAt[l] = Date.now(); const s = document.createElement("script"); s.src = `l-${l}.js`; s.onload = s.onerror = ok; document.head.append(s); }) : Promise.resolve();
 const tr = a => a?.[li()] ?? LX[S.lang]?.[a?.[0]], own = a => tr(a) ?? (gaps++, a?.[0]), cws = x => x.t[li()] ?? x.t[0].map(y => LX[S.lang]?.[y] ?? (gaps++, y)), cw = (x, i) => cws(x)[i];   // cws: texts that stand together, first by language
 const guess = (navigator.language || "en").slice(0, 2), fresh = () => ({ lang: HTMLLANG[guess] ? guess : "en", people: [], cur: 0, plus: false, until: 0, trial: null, agreed: null, remind: true, intimate: false, mine: [], checks: [], notes: "", auto: false, gift: 0, off: null, read: [], push: false, topic: "", account: "", reg: "", draft: null, links: [], saved: [], invite: "", team: false, noteam: false });
-const VERSION = "86";   // raise it with every build that goes to testers. It stands at the end of You
+const VERSION = "87";   // raise it with every build that goes to testers. It stands at the end of You
 let S = fresh(), view = "today", tab = 0, world = -1, month = 0, graph = 0, sheet = null, skip = 0, range = null, armed = false, page = "", autoPick = false;
 try { S = { ...S, ...JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD[0]) || localStorage.getItem(OLD[1]) || "{}") }; } catch {}
 (S.people ?? []).forEach(p => { delete p.pap; });   // a question that is gone since version 37
