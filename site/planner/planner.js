@@ -13,7 +13,7 @@ all.forEach(b=>{b.disabled=true});
 const show=x=>{open=x.open;const c=Object.fromEntries(x.items.map(i=>[i.id,i.cents]));
   document.querySelectorAll('[data-price]').forEach(e=>{if(c[e.dataset.price])e.textContent=usd(c[e.dataset.price])});
   const apart=c.way27s+6999;$('#apart').textContent=apart>c.way27y?`${usd(apart)} when bought apart. You save ${usd(apart-c.way27y)}.`:'';
-  all.forEach(b=>{b.disabled=!open});$('#soon').hidden=$('#when').hidden=open;
+  all.forEach(b=>{b.disabled=!open});$('#soon').hidden=$('#when').hidden=open;$('#early').hidden=!!x.launched;
   if(k){const m=$('#mine');m.hidden=false;m.textContent=open?'Your test link. The buttons work.':'This test link is closed. Open it in the care team tools, under Shop.'}};
 const wrong=t=>{const o=$('#oops');o.textContent=t;o.hidden=false};
 ask({look:1,k}).then(show,()=>wrong("The shop can't be reached right now. Check your connection and open the page again."));

@@ -7,8 +7,8 @@ const show=x=>{say("It's yours. Thank you.",x.title);$('#test').hidden=!x.test;
   $('#files').replaceChildren(...x.files.map(f=>{const a=document.createElement('a');a.className='btn';a.textContent=f.url?LABEL(f.name):'A file is missing. '+mail;if(f.url)a.href=f.url;return a}));
   document.querySelectorAll('.st').forEach(e=>{e.hidden=x.files.length<2});
   $('#code').textContent=x.code.match(/^PL|.{4}/g).join(' ');$('#gives').textContent=(x.days===365?'1 year':x.days+' days')+' of Plus in the Sankofa Moon app'+(x.used?'. This code has been used.':'');
-  $('#when').textContent=x.launched?'':'The app opens to everyone on Thursday, February 11, 2027. Your code starts to work that day. Come back to this page then, or keep the code until you are ready.';
-  $('#app').href='https://app.sankofamoon.com/'+(x.launched?'#code='+x.code:'');
+  $('#when').textContent=x.launched?'':"You're in early. Open the app with the button and make your account: everything in Plus is open to you now. The app opens to everyone on Thursday, February 11, 2027. Use your code after that, and your days start then.";
+  $('#app').href='https://app.sankofamoon.com/#code='+x.code;
   $('#copy').onclick=e=>copy(e.target,x.code);$('#keep').onclick=e=>copy(e.target,location.href);$('#all').hidden=false};
 const look=async n=>{let x;try{const r=await fetch(SHOP,{method:'POST',headers:{'content-type':'application/json',apikey:K},body:JSON.stringify({order:id})});if(r.status===404)return say("We can't find this order",'Open the link in your receipt once more. '+mail);if(!r.ok)throw 0;x=await r.json()}catch{x=null}
   if(x?.paid)return show(x);if(x?.back)return say('This order was paid back','The downloads are closed, and your money is on its way. '+mail);
